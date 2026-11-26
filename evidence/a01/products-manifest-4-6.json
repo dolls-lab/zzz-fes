@@ -1,0 +1,2319 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "productId": "a01-p4-badge-01",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 49,
+        "y": 222,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-01.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-02",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 125,
+        "y": 212,
+        "width": 55,
+        "height": 57
+      },
+      "output": "assets/a01/products/a01-p4-badge-02.webp",
+      "width": 55,
+      "height": 57
+    },
+    {
+      "productId": "a01-p4-badge-03",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 102,
+        "y": 243,
+        "width": 57,
+        "height": 57
+      },
+      "output": "assets/a01/products/a01-p4-badge-03.webp",
+      "width": 57,
+      "height": 57
+    },
+    {
+      "productId": "a01-p4-badge-04",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 184,
+        "y": 212,
+        "width": 56,
+        "height": 57
+      },
+      "output": "assets/a01/products/a01-p4-badge-04.webp",
+      "width": 56,
+      "height": 57
+    },
+    {
+      "productId": "a01-p4-badge-05",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 164,
+        "y": 242,
+        "width": 57,
+        "height": 57
+      },
+      "output": "assets/a01/products/a01-p4-badge-05.webp",
+      "width": 57,
+      "height": 57
+    },
+    {
+      "productId": "a01-p4-badge-06",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 234,
+        "y": 222,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-06.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-07",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 296,
+        "y": 222,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-07.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-08",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 358,
+        "y": 222,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-08.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-09",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 419,
+        "y": 222,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-09.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-10",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 222,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-10.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-11",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 49,
+        "y": 294,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-11.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-12",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 110,
+        "y": 294,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-12.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-13",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 294,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-13.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-14",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 234,
+        "y": 294,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-14.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-15",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 296,
+        "y": 294,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-15.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-16",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 358,
+        "y": 294,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-16.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-17",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 419,
+        "y": 294,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-17.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-18",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 294,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-18.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-19",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 49,
+        "y": 360,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-19.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-20",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 110,
+        "y": 360,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-20.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-21",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 360,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-21.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-22",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 234,
+        "y": 360,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-22.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-23",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 297,
+        "y": 366,
+        "width": 58,
+        "height": 59
+      },
+      "output": "assets/a01/products/a01-p4-badge-23.webp",
+      "width": 58,
+      "height": 59
+    },
+    {
+      "productId": "a01-p4-badge-24",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 332,
+        "y": 346,
+        "width": 53,
+        "height": 57
+      },
+      "output": "assets/a01/products/a01-p4-badge-24.webp",
+      "width": 53,
+      "height": 57
+    },
+    {
+      "productId": "a01-p4-badge-25",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 358,
+        "y": 360,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-25.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-26",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 419,
+        "y": 360,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-26.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-27",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 360,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-27.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-28",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 49,
+        "y": 426,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-28.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-29",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 110,
+        "y": 426,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-29.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-30",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 426,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-30.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-31",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 234,
+        "y": 426,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-31.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-32",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 296,
+        "y": 426,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-32.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-33",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 358,
+        "y": 426,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-33.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-34",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 419,
+        "y": 426,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-34.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-35",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 426,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-35.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-36",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 49,
+        "y": 493,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-36.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-37",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 110,
+        "y": 493,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-37.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-38",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 493,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-38.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-39",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 234,
+        "y": 493,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-39.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-40",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 296,
+        "y": 493,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-40.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-41",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 358,
+        "y": 493,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-41.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-42",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 419,
+        "y": 493,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-42.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-43",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 493,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-43.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-44",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 49,
+        "y": 560,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-44.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-45",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 110,
+        "y": 560,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-45.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-46",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 560,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-46.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-47",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 234,
+        "y": 560,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-47.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-48",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 296,
+        "y": 560,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-48.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-49",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 358,
+        "y": 560,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-49.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-50",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 430,
+        "y": 554,
+        "width": 54,
+        "height": 54
+      },
+      "output": "assets/a01/products/a01-p4-badge-50.webp",
+      "width": 54,
+      "height": 54
+    },
+    {
+      "productId": "a01-p4-badge-51",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 403,
+        "y": 584,
+        "width": 54,
+        "height": 54
+      },
+      "output": "assets/a01/products/a01-p4-badge-51.webp",
+      "width": 54,
+      "height": 54
+    },
+    {
+      "productId": "a01-p4-badge-52",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 560,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-52.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-53",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 49,
+        "y": 627,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-53.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-54",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 110,
+        "y": 627,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-54.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-55",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 627,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-55.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-56",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 234,
+        "y": 627,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-56.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-57",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 296,
+        "y": 627,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-57.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-58",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 358,
+        "y": 627,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-58.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-59",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 419,
+        "y": 627,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-59.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-60",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 627,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-60.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-61",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 49,
+        "y": 695,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-61.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-62",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 110,
+        "y": 695,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-62.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-63",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 695,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-63.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-64",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 234,
+        "y": 695,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-64.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-65",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 296,
+        "y": 695,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-65.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-66",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 358,
+        "y": 695,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-66.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-67",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 419,
+        "y": 695,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-67.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-68",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 695,
+        "width": 63,
+        "height": 64
+      },
+      "output": "assets/a01/products/a01-p4-badge-68.webp",
+      "width": 63,
+      "height": 64
+    },
+    {
+      "productId": "a01-p4-badge-random-pack",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 47,
+        "y": 216,
+        "width": 498,
+        "height": 546
+      },
+      "output": "assets/a01/products/a01-p4-badge-random-pack.webp",
+      "width": 498,
+      "height": 546
+    },
+    {
+      "productId": "a01-p4-badge-full-set",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 47,
+        "y": 216,
+        "width": 498,
+        "height": 546
+      },
+      "output": "assets/a01/products/a01-p4-badge-full-set.webp",
+      "width": 498,
+      "height": 546
+    },
+    {
+      "productId": "a01-p4-chip-01",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 556,
+        "y": 214,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-01.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-02",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 650,
+        "y": 214,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-02.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-03",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 744,
+        "y": 214,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-03.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-04",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 838,
+        "y": 214,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-04.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-05",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 932,
+        "y": 214,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-05.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-06",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 556,
+        "y": 326,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-06.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-07",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 650,
+        "y": 326,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-07.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-08",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 744,
+        "y": 326,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-08.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-09",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 838,
+        "y": 326,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-09.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-10",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 932,
+        "y": 326,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-10.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-11",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 556,
+        "y": 438,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-11.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-12",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 650,
+        "y": 438,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-12.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-13",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 744,
+        "y": 438,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-13.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-14",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 838,
+        "y": 438,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-14.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-15",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 932,
+        "y": 438,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-15.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-16",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 556,
+        "y": 551,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-16.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-17",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 650,
+        "y": 551,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-17.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-18",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 744,
+        "y": 551,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-18.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-19",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 838,
+        "y": 551,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-19.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-20",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 932,
+        "y": 551,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-20.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-21",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 556,
+        "y": 666,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-21.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-22",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 650,
+        "y": 666,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-22.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-23",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 744,
+        "y": 666,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-23.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-24",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 838,
+        "y": 666,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-24.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-25",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 932,
+        "y": 666,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-25.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-26",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 556,
+        "y": 780,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-26.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-27",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 650,
+        "y": 780,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-27.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-28",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 744,
+        "y": 780,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-28.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-29",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 838,
+        "y": 780,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-29.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-30",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 932,
+        "y": 780,
+        "width": 96,
+        "height": 116
+      },
+      "output": "assets/a01/products/a01-p4-chip-30.webp",
+      "width": 96,
+      "height": 116
+    },
+    {
+      "productId": "a01-p4-chip-full-set",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 556,
+        "y": 214,
+        "width": 474,
+        "height": 682
+      },
+      "output": "assets/a01/products/a01-p4-chip-full-set.webp",
+      "width": 474,
+      "height": 682
+    },
+    {
+      "productId": "a01-p4-transfer-single",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 414,
+        "y": 848,
+        "width": 120,
+        "height": 122
+      },
+      "output": "assets/a01/products/a01-p4-transfer-single.webp",
+      "width": 120,
+      "height": 122
+    },
+    {
+      "productId": "a01-p4-transfer-set-a",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 48,
+        "y": 1157,
+        "width": 236,
+        "height": 238
+      },
+      "output": "assets/a01/products/a01-p4-transfer-set-a.webp",
+      "width": 236,
+      "height": 238
+    },
+    {
+      "productId": "a01-p4-transfer-set-b",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 307,
+        "y": 1048,
+        "width": 235,
+        "height": 250
+      },
+      "output": "assets/a01/products/a01-p4-transfer-set-b.webp",
+      "width": 235,
+      "height": 250
+    },
+    {
+      "productId": "a01-p4-mousepad-blue-orange",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 576,
+        "y": 1016,
+        "width": 386,
+        "height": 174
+      },
+      "output": "assets/a01/products/a01-p4-mousepad-blue-orange.webp",
+      "width": 386,
+      "height": 174
+    },
+    {
+      "productId": "a01-p4-mousepad-mint-pink",
+      "source": "evidence/a01/menu-4.webp",
+      "crop": {
+        "x": 641,
+        "y": 1206,
+        "width": 390,
+        "height": 172
+      },
+      "output": "assets/a01/products/a01-p4-mousepad-mint-pink.webp",
+      "width": 390,
+      "height": 172
+    },
+    {
+      "productId": "a01-p5-eye-badge-01",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 49,
+        "y": 210,
+        "width": 216,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p5-eye-badge-01.webp",
+      "width": 216,
+      "height": 81
+    },
+    {
+      "productId": "a01-p5-eye-badge-02",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 272,
+        "y": 210,
+        "width": 216,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p5-eye-badge-02.webp",
+      "width": 216,
+      "height": 81
+    },
+    {
+      "productId": "a01-p5-eye-badge-03",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 49,
+        "y": 299,
+        "width": 216,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p5-eye-badge-03.webp",
+      "width": 216,
+      "height": 81
+    },
+    {
+      "productId": "a01-p5-eye-badge-04",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 272,
+        "y": 299,
+        "width": 216,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p5-eye-badge-04.webp",
+      "width": 216,
+      "height": 81
+    },
+    {
+      "productId": "a01-p5-eye-badge-05",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 49,
+        "y": 387,
+        "width": 216,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p5-eye-badge-05.webp",
+      "width": 216,
+      "height": 81
+    },
+    {
+      "productId": "a01-p5-eye-badge-06",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 272,
+        "y": 387,
+        "width": 216,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p5-eye-badge-06.webp",
+      "width": 216,
+      "height": 81
+    },
+    {
+      "productId": "a01-p5-lenticular-17-01",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 49,
+        "y": 580,
+        "width": 157,
+        "height": 194
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-17-01.webp",
+      "width": 157,
+      "height": 194
+    },
+    {
+      "productId": "a01-p5-lenticular-17-02",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 206,
+        "y": 580,
+        "width": 157,
+        "height": 194
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-17-02.webp",
+      "width": 157,
+      "height": 194
+    },
+    {
+      "productId": "a01-p5-lenticular-17-03",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 364,
+        "y": 580,
+        "width": 157,
+        "height": 194
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-17-03.webp",
+      "width": 157,
+      "height": 194
+    },
+    {
+      "productId": "a01-p5-lenticular-17-04",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 49,
+        "y": 773,
+        "width": 157,
+        "height": 194
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-17-04.webp",
+      "width": 157,
+      "height": 194
+    },
+    {
+      "productId": "a01-p5-lenticular-17-05",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 206,
+        "y": 773,
+        "width": 157,
+        "height": 194
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-17-05.webp",
+      "width": 157,
+      "height": 194
+    },
+    {
+      "productId": "a01-p5-lenticular-17-06",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 364,
+        "y": 773,
+        "width": 157,
+        "height": 194
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-17-06.webp",
+      "width": 157,
+      "height": 194
+    },
+    {
+      "productId": "a01-p5-tear-card-set-01",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 558,
+        "y": 208,
+        "width": 235,
+        "height": 220
+      },
+      "output": "assets/a01/products/a01-p5-tear-card-set-01.webp",
+      "width": 235,
+      "height": 220
+    },
+    {
+      "productId": "a01-p5-tear-card-set-02",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 796,
+        "y": 208,
+        "width": 235,
+        "height": 220
+      },
+      "output": "assets/a01/products/a01-p5-tear-card-set-02.webp",
+      "width": 235,
+      "height": 220
+    },
+    {
+      "productId": "a01-p5-tear-card-set-03",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 558,
+        "y": 436,
+        "width": 235,
+        "height": 220
+      },
+      "output": "assets/a01/products/a01-p5-tear-card-set-03.webp",
+      "width": 235,
+      "height": 220
+    },
+    {
+      "productId": "a01-p5-tear-card-set-04",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 796,
+        "y": 436,
+        "width": 235,
+        "height": 220
+      },
+      "output": "assets/a01/products/a01-p5-tear-card-set-04.webp",
+      "width": 235,
+      "height": 220
+    },
+    {
+      "productId": "a01-p5-tear-card-set-05",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 558,
+        "y": 664,
+        "width": 235,
+        "height": 220
+      },
+      "output": "assets/a01/products/a01-p5-tear-card-set-05.webp",
+      "width": 235,
+      "height": 220
+    },
+    {
+      "productId": "a01-p5-tear-card-set-06",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 796,
+        "y": 664,
+        "width": 235,
+        "height": 220
+      },
+      "output": "assets/a01/products/a01-p5-tear-card-set-06.webp",
+      "width": 235,
+      "height": 220
+    },
+    {
+      "productId": "a01-p5-lenticular-175-01",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 49,
+        "y": 1075,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-01.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-02",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 179,
+        "y": 1075,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-02.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-03",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 310,
+        "y": 1075,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-03.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-04",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 441,
+        "y": 1075,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-04.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-05",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 571,
+        "y": 1075,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-05.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-06",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 49,
+        "y": 1234,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-06.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-07",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 179,
+        "y": 1234,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-07.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-08",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 310,
+        "y": 1234,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-08.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-09",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 441,
+        "y": 1234,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-09.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p5-lenticular-175-10",
+      "source": "evidence/a01/menu-5.webp",
+      "crop": {
+        "x": 571,
+        "y": 1234,
+        "width": 132,
+        "height": 158
+      },
+      "output": "assets/a01/products/a01-p5-lenticular-175-10.webp",
+      "width": 132,
+      "height": 158
+    },
+    {
+      "productId": "a01-p6-heart-pu-nicole",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 49,
+        "y": 211,
+        "width": 132,
+        "height": 137
+      },
+      "output": "assets/a01/products/a01-p6-heart-pu-nicole.webp",
+      "width": 132,
+      "height": 137
+    },
+    {
+      "productId": "a01-p6-heart-pu-nekomata",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 172,
+        "y": 294,
+        "width": 135,
+        "height": 132
+      },
+      "output": "assets/a01/products/a01-p6-heart-pu-nekomata.webp",
+      "width": 135,
+      "height": 132
+    },
+    {
+      "productId": "a01-p6-heart-badge-nicole",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 300,
+        "y": 211,
+        "width": 135,
+        "height": 111
+      },
+      "output": "assets/a01/products/a01-p6-heart-badge-nicole.webp",
+      "width": 135,
+      "height": 111
+    },
+    {
+      "productId": "a01-p6-heart-badge-anby",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 429,
+        "y": 211,
+        "width": 134,
+        "height": 112
+      },
+      "output": "assets/a01/products/a01-p6-heart-badge-anby.webp",
+      "width": 134,
+      "height": 112
+    },
+    {
+      "productId": "a01-p6-heart-badge-nekomata",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 357,
+        "y": 313,
+        "width": 145,
+        "height": 111
+      },
+      "output": "assets/a01/products/a01-p6-heart-badge-nekomata.webp",
+      "width": 145,
+      "height": 111
+    },
+    {
+      "productId": "a01-p6-heart-polaroid-nicole",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 49,
+        "y": 479,
+        "width": 133,
+        "height": 204
+      },
+      "output": "assets/a01/products/a01-p6-heart-polaroid-nicole.webp",
+      "width": 133,
+      "height": 204
+    },
+    {
+      "productId": "a01-p6-heart-polaroid-nekomata",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 230,
+        "y": 479,
+        "width": 133,
+        "height": 204
+      },
+      "output": "assets/a01/products/a01-p6-heart-polaroid-nekomata.webp",
+      "width": 133,
+      "height": 204
+    },
+    {
+      "productId": "a01-p6-heart-polaroid-anby",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 410,
+        "y": 479,
+        "width": 133,
+        "height": 204
+      },
+      "output": "assets/a01/products/a01-p6-heart-polaroid-anby.webp",
+      "width": 133,
+      "height": 204
+    },
+    {
+      "productId": "a01-p6-heart-shikishi-nicole",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 49,
+        "y": 755,
+        "width": 160,
+        "height": 162
+      },
+      "output": "assets/a01/products/a01-p6-heart-shikishi-nicole.webp",
+      "width": 160,
+      "height": 162
+    },
+    {
+      "productId": "a01-p6-heart-shikishi-nekomata",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 216,
+        "y": 755,
+        "width": 160,
+        "height": 162
+      },
+      "output": "assets/a01/products/a01-p6-heart-shikishi-nekomata.webp",
+      "width": 160,
+      "height": 162
+    },
+    {
+      "productId": "a01-p6-heart-shikishi-anby",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 382,
+        "y": 755,
+        "width": 160,
+        "height": 162
+      },
+      "output": "assets/a01/products/a01-p6-heart-shikishi-anby.webp",
+      "width": 160,
+      "height": 162
+    },
+    {
+      "productId": "a01-p6-victoria-glitter-rina",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 584,
+        "y": 184,
+        "width": 118,
+        "height": 117
+      },
+      "output": "assets/a01/products/a01-p6-victoria-glitter-rina.webp",
+      "width": 118,
+      "height": 117
+    },
+    {
+      "productId": "a01-p6-victoria-glitter-lycaon",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 693,
+        "y": 184,
+        "width": 118,
+        "height": 117
+      },
+      "output": "assets/a01/products/a01-p6-victoria-glitter-lycaon.webp",
+      "width": 118,
+      "height": 117
+    },
+    {
+      "productId": "a01-p6-victoria-glitter-ellen",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 802,
+        "y": 184,
+        "width": 118,
+        "height": 117
+      },
+      "output": "assets/a01/products/a01-p6-victoria-glitter-ellen.webp",
+      "width": 118,
+      "height": 117
+    },
+    {
+      "productId": "a01-p6-victoria-glitter-corin",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 911,
+        "y": 184,
+        "width": 118,
+        "height": 117
+      },
+      "output": "assets/a01/products/a01-p6-victoria-glitter-corin.webp",
+      "width": 118,
+      "height": 117
+    },
+    {
+      "productId": "a01-p6-victoria-polaroid-gold-rina",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 584,
+        "y": 359,
+        "width": 118,
+        "height": 155
+      },
+      "output": "assets/a01/products/a01-p6-victoria-polaroid-gold-rina.webp",
+      "width": 118,
+      "height": 155
+    },
+    {
+      "productId": "a01-p6-victoria-polaroid-gold-lycaon",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 693,
+        "y": 359,
+        "width": 118,
+        "height": 155
+      },
+      "output": "assets/a01/products/a01-p6-victoria-polaroid-gold-lycaon.webp",
+      "width": 118,
+      "height": 155
+    },
+    {
+      "productId": "a01-p6-victoria-polaroid-gold-ellen",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 802,
+        "y": 359,
+        "width": 118,
+        "height": 155
+      },
+      "output": "assets/a01/products/a01-p6-victoria-polaroid-gold-ellen.webp",
+      "width": 118,
+      "height": 155
+    },
+    {
+      "productId": "a01-p6-victoria-polaroid-gold-corin",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 911,
+        "y": 359,
+        "width": 118,
+        "height": 155
+      },
+      "output": "assets/a01/products/a01-p6-victoria-polaroid-gold-corin.webp",
+      "width": 118,
+      "height": 155
+    },
+    {
+      "productId": "a01-p6-victoria-postcard-rina",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 583,
+        "y": 581,
+        "width": 103,
+        "height": 149
+      },
+      "output": "assets/a01/products/a01-p6-victoria-postcard-rina.webp",
+      "width": 103,
+      "height": 149
+    },
+    {
+      "productId": "a01-p6-victoria-postcard-lycaon",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 699,
+        "y": 581,
+        "width": 103,
+        "height": 149
+      },
+      "output": "assets/a01/products/a01-p6-victoria-postcard-lycaon.webp",
+      "width": 103,
+      "height": 149
+    },
+    {
+      "productId": "a01-p6-victoria-postcard-ellen",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 813,
+        "y": 581,
+        "width": 103,
+        "height": 149
+      },
+      "output": "assets/a01/products/a01-p6-victoria-postcard-ellen.webp",
+      "width": 103,
+      "height": 149
+    },
+    {
+      "productId": "a01-p6-victoria-postcard-corin",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 929,
+        "y": 581,
+        "width": 103,
+        "height": 149
+      },
+      "output": "assets/a01/products/a01-p6-victoria-postcard-corin.webp",
+      "width": 103,
+      "height": 149
+    },
+    {
+      "productId": "a01-p6-victoria-photo-stick-rina",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 583,
+        "y": 814,
+        "width": 102,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p6-victoria-photo-stick-rina.webp",
+      "width": 102,
+      "height": 81
+    },
+    {
+      "productId": "a01-p6-victoria-photo-stick-lycaon",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 684,
+        "y": 814,
+        "width": 118,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p6-victoria-photo-stick-lycaon.webp",
+      "width": 118,
+      "height": 81
+    },
+    {
+      "productId": "a01-p6-victoria-photo-stick-corin",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 583,
+        "y": 893,
+        "width": 102,
+        "height": 73
+      },
+      "output": "assets/a01/products/a01-p6-victoria-photo-stick-corin.webp",
+      "width": 102,
+      "height": 73
+    },
+    {
+      "productId": "a01-p6-victoria-photo-stick-ellen",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 685,
+        "y": 893,
+        "width": 117,
+        "height": 73
+      },
+      "output": "assets/a01/products/a01-p6-victoria-photo-stick-ellen.webp",
+      "width": 117,
+      "height": 73
+    },
+    {
+      "productId": "a01-p6-victoria-full-stand-rina",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 810,
+        "y": 793,
+        "width": 111,
+        "height": 84
+      },
+      "output": "assets/a01/products/a01-p6-victoria-full-stand-rina.webp",
+      "width": 111,
+      "height": 84
+    },
+    {
+      "productId": "a01-p6-victoria-full-stand-lycaon",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 920,
+        "y": 793,
+        "width": 112,
+        "height": 84
+      },
+      "output": "assets/a01/products/a01-p6-victoria-full-stand-lycaon.webp",
+      "width": 112,
+      "height": 84
+    },
+    {
+      "productId": "a01-p6-victoria-full-stand-ellen",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 810,
+        "y": 876,
+        "width": 111,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p6-victoria-full-stand-ellen.webp",
+      "width": 111,
+      "height": 81
+    },
+    {
+      "productId": "a01-p6-victoria-full-stand-corin",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 920,
+        "y": 876,
+        "width": 112,
+        "height": 81
+      },
+      "output": "assets/a01/products/a01-p6-victoria-full-stand-corin.webp",
+      "width": 112,
+      "height": 81
+    },
+    {
+      "productId": "a01-p6-victoria-chibi-stand-rina",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 551,
+        "y": 1109,
+        "width": 121,
+        "height": 220
+      },
+      "output": "assets/a01/products/a01-p6-victoria-chibi-stand-rina.webp",
+      "width": 121,
+      "height": 220
+    },
+    {
+      "productId": "a01-p6-victoria-chibi-stand-ellen",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 673,
+        "y": 1132,
+        "width": 117,
+        "height": 197
+      },
+      "output": "assets/a01/products/a01-p6-victoria-chibi-stand-ellen.webp",
+      "width": 117,
+      "height": 197
+    },
+    {
+      "productId": "a01-p6-victoria-chibi-stand-lycaon",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 794,
+        "y": 1104,
+        "width": 119,
+        "height": 225
+      },
+      "output": "assets/a01/products/a01-p6-victoria-chibi-stand-lycaon.webp",
+      "width": 119,
+      "height": 225
+    },
+    {
+      "productId": "a01-p6-victoria-chibi-stand-corin",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 915,
+        "y": 1130,
+        "width": 116,
+        "height": 199
+      },
+      "output": "assets/a01/products/a01-p6-victoria-chibi-stand-corin.webp",
+      "width": 116,
+      "height": 199
+    },
+    {
+      "productId": "a01-p6-victoria-polaroid-silver-rina",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 48,
+        "y": 1029,
+        "width": 120,
+        "height": 186
+      },
+      "output": "assets/a01/products/a01-p6-victoria-polaroid-silver-rina.webp",
+      "width": 120,
+      "height": 186
+    },
+    {
+      "productId": "a01-p6-victoria-polaroid-silver-lycaon",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 170,
+        "y": 1029,
+        "width": 118,
+        "height": 186
+      },
+      "output": "assets/a01/products/a01-p6-victoria-polaroid-silver-lycaon.webp",
+      "width": 118,
+      "height": 186
+    },
+    {
+      "productId": "a01-p6-victoria-polaroid-silver-ellen",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 48,
+        "y": 1215,
+        "width": 120,
+        "height": 177
+      },
+      "output": "assets/a01/products/a01-p6-victoria-polaroid-silver-ellen.webp",
+      "width": 120,
+      "height": 177
+    },
+    {
+      "productId": "a01-p6-victoria-polaroid-silver-corin",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 170,
+        "y": 1215,
+        "width": 118,
+        "height": 177
+      },
+      "output": "assets/a01/products/a01-p6-victoria-polaroid-silver-corin.webp",
+      "width": 118,
+      "height": 177
+    },
+    {
+      "productId": "a01-p6-victoria-card-rina",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 309,
+        "y": 1029,
+        "width": 115,
+        "height": 149
+      },
+      "output": "assets/a01/products/a01-p6-victoria-card-rina.webp",
+      "width": 115,
+      "height": 149
+    },
+    {
+      "productId": "a01-p6-victoria-card-lycaon",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 426,
+        "y": 1029,
+        "width": 115,
+        "height": 149
+      },
+      "output": "assets/a01/products/a01-p6-victoria-card-lycaon.webp",
+      "width": 115,
+      "height": 149
+    },
+    {
+      "productId": "a01-p6-victoria-card-ellen",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 309,
+        "y": 1178,
+        "width": 115,
+        "height": 151
+      },
+      "output": "assets/a01/products/a01-p6-victoria-card-ellen.webp",
+      "width": 115,
+      "height": 151
+    },
+    {
+      "productId": "a01-p6-victoria-card-corin",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 426,
+        "y": 1178,
+        "width": 115,
+        "height": 151
+      },
+      "output": "assets/a01/products/a01-p6-victoria-card-corin.webp",
+      "width": 115,
+      "height": 151
+    },
+    {
+      "productId": "a01-p6-victoria-card-set",
+      "source": "evidence/a01/menu-6.webp",
+      "crop": {
+        "x": 309,
+        "y": 1029,
+        "width": 232,
+        "height": 300
+      },
+      "output": "assets/a01/products/a01-p6-victoria-card-set.webp",
+      "width": 232,
+      "height": 300
+    }
+  ]
+}

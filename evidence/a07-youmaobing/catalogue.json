@@ -1,0 +1,3971 @@
+{
+  "boothFacts": {
+    "number": "A07",
+    "zone": "A",
+    "name": "三分甜麦麦薯饼",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "有猫饼同人社",
+      "xhsId": "6346339408",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4",
+      "verifiedAt": "2026-11-26"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+    "sourceImageCount": 9,
+    "note": "正式菜单白色标题为有猫饼同人社；已排除同图中三甜/麦麦作品，动物款两种工艺分别录入，套餐不当作单款重复售卖。"
+  },
+  "checkedAt": "2026-11-26",
+  "unreadable": [
+    {
+      "field": "跨档满赠",
+      "note": "满88毛毡板注明可叠加；满50与88档能否同时领取未明确，不自动承诺。"
+    }
+  ],
+  "products": [
+    {
+      "id": "a07-youmaobing-animal-01-magnet",
+      "name": "动物凶萌·仪玄·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-01-magnet.webp",
+        "alt": "动物凶萌·仪玄·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-01-thick",
+      "name": "动物凶萌·仪玄·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-01-thick.webp",
+        "alt": "动物凶萌·仪玄·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-02-magnet",
+      "name": "动物凶萌·浅羽悠真·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-02-magnet.webp",
+        "alt": "动物凶萌·浅羽悠真·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-02-thick",
+      "name": "动物凶萌·浅羽悠真·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-02-thick.webp",
+        "alt": "动物凶萌·浅羽悠真·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-03-magnet",
+      "name": "动物凶萌·星见雅·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-03-magnet.webp",
+        "alt": "动物凶萌·星见雅·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-03-thick",
+      "name": "动物凶萌·星见雅·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-03-thick.webp",
+        "alt": "动物凶萌·星见雅·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-04-magnet",
+      "name": "动物凶萌·艾莲·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-04-magnet.webp",
+        "alt": "动物凶萌·艾莲·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-04-thick",
+      "name": "动物凶萌·艾莲·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-04-thick.webp",
+        "alt": "动物凶萌·艾莲·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-05-magnet",
+      "name": "动物凶萌·莱卡恩·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-05-magnet.webp",
+        "alt": "动物凶萌·莱卡恩·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-05-thick",
+      "name": "动物凶萌·莱卡恩·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-05-thick.webp",
+        "alt": "动物凶萌·莱卡恩·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-06-magnet",
+      "name": "动物凶萌·耀嘉音·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-06-magnet.webp",
+        "alt": "动物凶萌·耀嘉音·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-06-thick",
+      "name": "动物凶萌·耀嘉音·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-06-thick.webp",
+        "alt": "动物凶萌·耀嘉音·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-07-magnet",
+      "name": "动物凶萌·伊芙琳·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-07-magnet.webp",
+        "alt": "动物凶萌·伊芙琳·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-07-thick",
+      "name": "动物凶萌·伊芙琳·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-07-thick.webp",
+        "alt": "动物凶萌·伊芙琳·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-08-magnet",
+      "name": "动物凶萌·简·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "简"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-08-magnet.webp",
+        "alt": "动物凶萌·简·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-08-thick",
+      "name": "动物凶萌·简·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "简"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-08-thick.webp",
+        "alt": "动物凶萌·简·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-09-magnet",
+      "name": "动物凶萌·雨果·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-09-magnet.webp",
+        "alt": "动物凶萌·雨果·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-09-thick",
+      "name": "动物凶萌·雨果·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-09-thick.webp",
+        "alt": "动物凶萌·雨果·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-10-magnet",
+      "name": "动物凶萌·薇薇安·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-10-magnet.webp",
+        "alt": "动物凶萌·薇薇安·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-10-thick",
+      "name": "动物凶萌·薇薇安·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-10-thick.webp",
+        "alt": "动物凶萌·薇薇安·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-11-magnet",
+      "name": "动物凶萌·妮可·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "妮可"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-11-magnet.webp",
+        "alt": "动物凶萌·妮可·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-11-thick",
+      "name": "动物凶萌·妮可·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "妮可"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-11-thick.webp",
+        "alt": "动物凶萌·妮可·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-12-magnet",
+      "name": "动物凶萌·浮波柚叶·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-12-magnet.webp",
+        "alt": "动物凶萌·浮波柚叶·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-12-thick",
+      "name": "动物凶萌·浮波柚叶·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-12-thick.webp",
+        "alt": "动物凶萌·浮波柚叶·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-13-magnet",
+      "name": "动物凶萌·爱丽丝·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-13-magnet.webp",
+        "alt": "动物凶萌·爱丽丝·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-13-thick",
+      "name": "动物凶萌·爱丽丝·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-13-thick.webp",
+        "alt": "动物凶萌·爱丽丝·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-14-magnet",
+      "name": "动物凶萌·橘福福·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-14-magnet.webp",
+        "alt": "动物凶萌·橘福福·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-14-thick",
+      "name": "动物凶萌·橘福福·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-14-thick.webp",
+        "alt": "动物凶萌·橘福福·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-15-magnet",
+      "name": "动物凶萌·安比·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "安比"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-15-magnet.webp",
+        "alt": "动物凶萌·安比·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-15-thick",
+      "name": "动物凶萌·安比·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "安比"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-15-thick.webp",
+        "alt": "动物凶萌·安比·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-16-magnet",
+      "name": "动物凶萌·月城柳·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-16-magnet.webp",
+        "alt": "动物凶萌·月城柳·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-16-thick",
+      "name": "动物凶萌·月城柳·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-16-thick.webp",
+        "alt": "动物凶萌·月城柳·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-17-magnet",
+      "name": "动物凶萌·扳机·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "扳机"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-17-magnet.webp",
+        "alt": "动物凶萌·扳机·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-17-thick",
+      "name": "动物凶萌·扳机·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "扳机"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-17-thick.webp",
+        "alt": "动物凶萌·扳机·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-18-magnet",
+      "name": "动物凶萌·莱特·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "莱特"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-18-magnet.webp",
+        "alt": "动物凶萌·莱特·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-18-thick",
+      "name": "动物凶萌·莱特·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "莱特"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-18-thick.webp",
+        "alt": "动物凶萌·莱特·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-19-magnet",
+      "name": "动物凶萌·赛斯·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-19-magnet.webp",
+        "alt": "动物凶萌·赛斯·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-19-thick",
+      "name": "动物凶萌·赛斯·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-19-thick.webp",
+        "alt": "动物凶萌·赛斯·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-20-magnet",
+      "name": "动物凶萌·青衣·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "青衣"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-20-magnet.webp",
+        "alt": "动物凶萌·青衣·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-20-thick",
+      "name": "动物凶萌·青衣·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "青衣"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-20-thick.webp",
+        "alt": "动物凶萌·青衣·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-21-magnet",
+      "name": "动物凶萌·伊德海莉·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "伊德海莉"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-21-magnet.webp",
+        "alt": "动物凶萌·伊德海莉·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-21-thick",
+      "name": "动物凶萌·伊德海莉·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "伊德海莉"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-21-thick.webp",
+        "alt": "动物凶萌·伊德海莉·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-22-magnet",
+      "name": "动物凶萌·般岳·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "般岳"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-22-magnet.webp",
+        "alt": "动物凶萌·般岳·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-22-thick",
+      "name": "动物凶萌·般岳·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "般岳"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-22-thick.webp",
+        "alt": "动物凶萌·般岳·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-23-magnet",
+      "name": "动物凶萌·奥菲丝·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "奥菲丝"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-23-magnet.webp",
+        "alt": "动物凶萌·奥菲丝·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-23-thick",
+      "name": "动物凶萌·奥菲丝·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "奥菲丝"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-23-thick.webp",
+        "alt": "动物凶萌·奥菲丝·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-24-magnet",
+      "name": "动物凶萌·哲·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-24-magnet.webp",
+        "alt": "动物凶萌·哲·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-24-thick",
+      "name": "动物凶萌·哲·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-24-thick.webp",
+        "alt": "动物凶萌·哲·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-25-magnet",
+      "name": "动物凶萌·铃·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-25-magnet.webp",
+        "alt": "动物凶萌·铃·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-25-thick",
+      "name": "动物凶萌·铃·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-25-thick.webp",
+        "alt": "动物凶萌·铃·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-26-magnet",
+      "name": "动物凶萌·琉音·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "琉音"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-26-magnet.webp",
+        "alt": "动物凶萌·琉音·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-26-thick",
+      "name": "动物凶萌·琉音·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "琉音"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-26-thick.webp",
+        "alt": "动物凶萌·琉音·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-27-magnet",
+      "name": "动物凶萌·叶瞬光·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-27-magnet.webp",
+        "alt": "动物凶萌·叶瞬光·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-27-thick",
+      "name": "动物凶萌·叶瞬光·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-27-thick.webp",
+        "alt": "动物凶萌·叶瞬光·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-28-magnet",
+      "name": "动物凶萌·照·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-28-magnet.webp",
+        "alt": "动物凶萌·照·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-28-thick",
+      "name": "动物凶萌·照·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-28-thick.webp",
+        "alt": "动物凶萌·照·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-29-magnet",
+      "name": "动物凶萌·席德·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "席德"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-29-magnet.webp",
+        "alt": "动物凶萌·席德·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-29-thick",
+      "name": "动物凶萌·席德·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "席德"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-29-thick.webp",
+        "alt": "动物凶萌·席德·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-30-magnet",
+      "name": "动物凶萌·真斗·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "真斗"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-30-magnet.webp",
+        "alt": "动物凶萌·真斗·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-30-thick",
+      "name": "动物凶萌·真斗·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "真斗"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-30-thick.webp",
+        "alt": "动物凶萌·真斗·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-31-magnet",
+      "name": "动物凶萌·普罗米娅·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-31-magnet.webp",
+        "alt": "动物凶萌·普罗米娅·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-31-thick",
+      "name": "动物凶萌·普罗米娅·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-31-thick.webp",
+        "alt": "动物凶萌·普罗米娅·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-32-magnet",
+      "name": "动物凶萌·诺姆·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "诺姆"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-32-magnet.webp",
+        "alt": "动物凶萌·诺姆·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-32-thick",
+      "name": "动物凶萌·诺姆·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "诺姆"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-32-thick.webp",
+        "alt": "动物凶萌·诺姆·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-33-magnet",
+      "name": "动物凶萌·星辉·比利·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "星辉·比利"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-33-magnet.webp",
+        "alt": "动物凶萌·星辉·比利·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-33-thick",
+      "name": "动物凶萌·星辉·比利·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "星辉·比利"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-33-thick.webp",
+        "alt": "动物凶萌·星辉·比利·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-34-magnet",
+      "name": "动物凶萌·爱芮·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-34-magnet.webp",
+        "alt": "动物凶萌·爱芮·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-34-thick",
+      "name": "动物凶萌·爱芮·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-34-thick.webp",
+        "alt": "动物凶萌·爱芮·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-35-magnet",
+      "name": "动物凶萌·千夏·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-35-magnet.webp",
+        "alt": "动物凶萌·千夏·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-35-thick",
+      "name": "动物凶萌·千夏·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-35-thick.webp",
+        "alt": "动物凶萌·千夏·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-36-magnet",
+      "name": "动物凶萌·南宫羽·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-36-magnet.webp",
+        "alt": "动物凶萌·南宫羽·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-36-thick",
+      "name": "动物凶萌·南宫羽·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-36-thick.webp",
+        "alt": "动物凶萌·南宫羽·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-37-magnet",
+      "name": "动物凶萌·蕾米埃尔（黑）·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-37-magnet.webp",
+        "alt": "动物凶萌·蕾米埃尔（黑）·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-37-thick",
+      "name": "动物凶萌·蕾米埃尔（黑）·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-37-thick.webp",
+        "alt": "动物凶萌·蕾米埃尔（黑）·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-38-magnet",
+      "name": "动物凶萌·蕾米埃尔（白）·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-38-magnet.webp",
+        "alt": "动物凶萌·蕾米埃尔（白）·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-38-thick",
+      "name": "动物凶萌·蕾米埃尔（白）·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-38-thick.webp",
+        "alt": "动物凶萌·蕾米埃尔（白）·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-39-magnet",
+      "name": "动物凶萌·希希芙·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "希希芙"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-39-magnet.webp",
+        "alt": "动物凶萌·希希芙·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-39-thick",
+      "name": "动物凶萌·希希芙·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "希希芙"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-39-thick.webp",
+        "alt": "动物凶萌·希希芙·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-40-magnet",
+      "name": "动物凶萌·维琳娜·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-40-magnet.webp",
+        "alt": "动物凶萌·维琳娜·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-40-thick",
+      "name": "动物凶萌·维琳娜·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-40-thick.webp",
+        "alt": "动物凶萌·维琳娜·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-41-magnet",
+      "name": "动物凶萌·知更鸟·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "知更鸟"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。原图标注星铁联动。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-41-magnet.webp",
+        "alt": "动物凶萌·知更鸟·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-41-thick",
+      "name": "动物凶萌·知更鸟·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "知更鸟"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。原图标注星铁联动。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-41-thick.webp",
+        "alt": "动物凶萌·知更鸟·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-42-magnet",
+      "name": "动物凶萌·卡芙卡·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "卡芙卡"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。原图标注星铁联动。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-42-magnet.webp",
+        "alt": "动物凶萌·卡芙卡·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-42-thick",
+      "name": "动物凶萌·卡芙卡·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "卡芙卡"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。原图标注星铁联动。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-42-thick.webp",
+        "alt": "动物凶萌·卡芙卡·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-43-magnet",
+      "name": "动物凶萌·林德薇恩·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-43-magnet.webp",
+        "alt": "动物凶萌·林德薇恩·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-43-thick",
+      "name": "动物凶萌·林德薇恩·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-43-thick.webp",
+        "alt": "动物凶萌·林德薇恩·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-44-magnet",
+      "name": "动物凶萌·艾尔妲·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-44-magnet.webp",
+        "alt": "动物凶萌·艾尔妲·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-44-thick",
+      "name": "动物凶萌·艾尔妲·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-44-thick.webp",
+        "alt": "动物凶萌·艾尔妲·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-45-magnet",
+      "name": "动物凶萌·德蕾琪娜·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-45-magnet.webp",
+        "alt": "动物凶萌·德蕾琪娜·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-45-thick",
+      "name": "动物凶萌·德蕾琪娜·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-45-thick.webp",
+        "alt": "动物凶萌·德蕾琪娜·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-46-magnet",
+      "name": "动物凶萌·克拉蕾·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-46-magnet.webp",
+        "alt": "动物凶萌·克拉蕾·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-46-thick",
+      "name": "动物凶萌·克拉蕾·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-46-thick.webp",
+        "alt": "动物凶萌·克拉蕾·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-47-magnet",
+      "name": "动物凶萌·洛克茜·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-47-magnet.webp",
+        "alt": "动物凶萌·洛克茜·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-47-thick",
+      "name": "动物凶萌·洛克茜·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-47-thick.webp",
+        "alt": "动物凶萌·洛克茜·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-48-magnet",
+      "name": "动物凶萌·卢西娅·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "卢西娅"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-48-magnet.webp",
+        "alt": "动物凶萌·卢西娅·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-48-thick",
+      "name": "动物凶萌·卢西娅·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "卢西娅"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-48-thick.webp",
+        "alt": "动物凶萌·卢西娅·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-49-magnet",
+      "name": "动物凶萌·柏妮思·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "柏妮思"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-49-magnet.webp",
+        "alt": "动物凶萌·柏妮思·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-49-thick",
+      "name": "动物凶萌·柏妮思·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "柏妮思"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-49-thick.webp",
+        "alt": "动物凶萌·柏妮思·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-50-magnet",
+      "name": "动物凶萌·菲欧妮·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-50-magnet.webp",
+        "alt": "动物凶萌·菲欧妮·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-50-thick",
+      "name": "动物凶萌·菲欧妮·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-50-thick.webp",
+        "alt": "动物凶萌·菲欧妮·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-51-magnet",
+      "name": "动物凶萌·希格莉德·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "希格莉德"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-51-magnet.webp",
+        "alt": "动物凶萌·希格莉德·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-51-thick",
+      "name": "动物凶萌·希格莉德·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "希格莉德"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-51-thick.webp",
+        "alt": "动物凶萌·希格莉德·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-52-magnet",
+      "name": "动物凶萌·赛维里安·无边亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-52-magnet.webp",
+        "alt": "动物凶萌·赛维里安·无边亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-animal-52-thick",
+      "name": "动物凶萌·赛维里安·无边彩窗亚克力厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "菜单共用角色图，分别提供冰箱贴与厚立两种工艺；未把相同角色的工艺合并。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-animal-52-thick.webp",
+        "alt": "动物凶萌·赛维里安·无边彩窗亚克力厚立 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-stand-1",
+      "name": "羽影和旋·蕾米埃尔（白）·彩窗亚克力双插立牌",
+      "category": "摆件",
+      "price": 36,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-stand-1.webp",
+        "alt": "羽影和旋·蕾米埃尔（白）·彩窗亚克力双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 121,
+        "sourceHeight": 186,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-board-1",
+      "name": "羽影和旋·蕾米埃尔（白）·包边色纸",
+      "category": "色纸",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-board-1.webp",
+        "alt": "羽影和旋·蕾米埃尔（白）·包边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 115,
+        "sourceHeight": 176,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-badge-1",
+      "name": "羽影和旋·蕾米埃尔（白）·双闪浮雕椭圆徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-badge-1.webp",
+        "alt": "羽影和旋·蕾米埃尔（白）·双闪浮雕椭圆徽章 · 原摊宣独立裁图",
+        "sourceWidth": 94,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-card-1",
+      "name": "羽影和旋·蕾米埃尔（白）·烫色羽毛透卡",
+      "category": "卡片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-card-1.webp",
+        "alt": "羽影和旋·蕾米埃尔（白）·烫色羽毛透卡 · 原摊宣独立裁图",
+        "sourceWidth": 67,
+        "sourceHeight": 196,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-stand-2",
+      "name": "羽影和旋·蕾米埃尔（黑）·彩窗亚克力双插立牌",
+      "category": "摆件",
+      "price": 36,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-stand-2.webp",
+        "alt": "羽影和旋·蕾米埃尔（黑）·彩窗亚克力双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 116,
+        "sourceHeight": 187,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-board-2",
+      "name": "羽影和旋·蕾米埃尔（黑）·包边色纸",
+      "category": "色纸",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-board-2.webp",
+        "alt": "羽影和旋·蕾米埃尔（黑）·包边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 115,
+        "sourceHeight": 176,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-badge-2",
+      "name": "羽影和旋·蕾米埃尔（黑）·双闪浮雕椭圆徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-badge-2.webp",
+        "alt": "羽影和旋·蕾米埃尔（黑）·双闪浮雕椭圆徽章 · 原摊宣独立裁图",
+        "sourceWidth": 90,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-card-2",
+      "name": "羽影和旋·蕾米埃尔（黑）·烫色羽毛透卡",
+      "category": "卡片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-card-2.webp",
+        "alt": "羽影和旋·蕾米埃尔（黑）·烫色羽毛透卡 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 196,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-pair-stand",
+      "name": "羽影和旋·彩窗亚克力双插立牌一对",
+      "category": "摆件",
+      "price": 70,
+      "unit": "对",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "黑白两款优惠对装；与单款是不同购买方案。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-pair-stand.webp",
+        "alt": "羽影和旋·彩窗亚克力双插立牌一对 · 原摊宣独立裁图",
+        "sourceWidth": 239,
+        "sourceHeight": 187,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-pair-board",
+      "name": "羽影和旋·包边色纸一对",
+      "category": "色纸",
+      "price": 28,
+      "unit": "对",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "黑白两款优惠对装；与单款是不同购买方案。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-pair-board.webp",
+        "alt": "羽影和旋·包边色纸一对 · 原摊宣独立裁图",
+        "sourceWidth": 233,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-pair-badge",
+      "name": "羽影和旋·双闪浮雕椭圆徽章一对",
+      "category": "徽章",
+      "price": 30,
+      "unit": "对",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "黑白两款优惠对装；与单款是不同购买方案。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-pair-badge.webp",
+        "alt": "羽影和旋·双闪浮雕椭圆徽章一对 · 原摊宣独立裁图",
+        "sourceWidth": 183,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-feather-pair-card",
+      "name": "羽影和旋·烫色羽毛透卡一对",
+      "category": "卡片",
+      "price": 18,
+      "unit": "对",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "黑白两款优惠对装；与单款是不同购买方案。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-feather-pair-card.webp",
+        "alt": "羽影和旋·烫色羽毛透卡一对 · 原摊宣独立裁图",
+        "sourceWidth": 137,
+        "sourceHeight": 196,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-fall-board",
+      "name": "羽落烬·蕾米埃尔包边色纸",
+      "category": "色纸",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-fall-board.webp",
+        "alt": "羽落烬·蕾米埃尔包边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-fall-stand",
+      "name": "羽落烬·蕾米埃尔单插亚克力立牌",
+      "category": "摆件",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-fall-stand.webp",
+        "alt": "羽落烬·蕾米埃尔单插亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 190,
+        "sourceHeight": 182,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-summer-board",
+      "name": "夏日特调·蕾米埃尔包边色纸",
+      "category": "色纸",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-summer-board.webp",
+        "alt": "夏日特调·蕾米埃尔包边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 121,
+        "sourceHeight": 170,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-summer-stand",
+      "name": "夏日特调·蕾米埃尔桌边亚克力立牌",
+      "category": "摆件",
+      "price": 20,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-summer-stand.webp",
+        "alt": "夏日特调·蕾米埃尔桌边亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 133,
+        "sourceHeight": 164,
+        "sourcePoster": "assets/a07-youmaobing/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-trio-stand",
+      "name": "三挽昼·彩窗亚克力四插立牌",
+      "category": "摆件",
+      "price": 68,
+      "unit": "",
+      "characters": [
+        "林德薇恩",
+        "艾尔妲",
+        "德蕾琪娜"
+      ],
+      "note": "FES首发；售价取正式总菜单第3张，图片使用本人第8张实物照。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "priceSourcePoster": "assets/a07-youmaobing/menu-3.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-trio-stand.webp",
+        "alt": "三挽昼·彩窗亚克力四插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 1069,
+        "sourceHeight": 1105,
+        "sourcePoster": "assets/a07-youmaobing/menu-8.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-bag",
+      "name": "有猫饼满50赠·蕾米埃尔双面纸袋",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "仅有猫饼同人社制品满50元；双面纸袋×1，未将两面拆开。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 50,
+        "stacking": "unspecified"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-bag.webp",
+        "alt": "有猫饼满50赠·蕾米埃尔双面纸袋 · 原摊宣独立裁图",
+        "sourceWidth": 138,
+        "sourceHeight": 317,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-01",
+      "name": "有猫饼满88赠·超大毛毡板·叶瞬光",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-01.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·叶瞬光 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-01",
+      "name": "随单加购·超大毛毡板·叶瞬光",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-01.webp",
+        "alt": "随单加购·超大毛毡板·叶瞬光 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-02",
+      "name": "有猫饼满88赠·超大毛毡板·艾莲",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-02.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-02",
+      "name": "随单加购·超大毛毡板·艾莲",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-02.webp",
+        "alt": "随单加购·超大毛毡板·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-03",
+      "name": "有猫饼满88赠·超大毛毡板·莱卡恩",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-03.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-03",
+      "name": "随单加购·超大毛毡板·莱卡恩",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-03.webp",
+        "alt": "随单加购·超大毛毡板·莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-04",
+      "name": "有猫饼满88赠·超大毛毡板·莱特",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "莱特"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-04.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-04",
+      "name": "随单加购·超大毛毡板·莱特",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "莱特"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-04.webp",
+        "alt": "随单加购·超大毛毡板·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-05",
+      "name": "有猫饼满88赠·超大毛毡板·雨果",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-05.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-05",
+      "name": "随单加购·超大毛毡板·雨果",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "雨果"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-05.webp",
+        "alt": "随单加购·超大毛毡板·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-06",
+      "name": "有猫饼满88赠·超大毛毡板·薇薇安",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-06.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-06",
+      "name": "随单加购·超大毛毡板·薇薇安",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-06.webp",
+        "alt": "随单加购·超大毛毡板·薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-07",
+      "name": "有猫饼满88赠·超大毛毡板·星见雅",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-07.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-07",
+      "name": "随单加购·超大毛毡板·星见雅",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-07.webp",
+        "alt": "随单加购·超大毛毡板·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-08",
+      "name": "有猫饼满88赠·超大毛毡板·浅羽悠真",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-08.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-08",
+      "name": "随单加购·超大毛毡板·浅羽悠真",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-08.webp",
+        "alt": "随单加购·超大毛毡板·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-09",
+      "name": "有猫饼满88赠·超大毛毡板·浮波柚叶",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-09.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·浮波柚叶 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-09",
+      "name": "随单加购·超大毛毡板·浮波柚叶",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-09.webp",
+        "alt": "随单加购·超大毛毡板·浮波柚叶 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-10",
+      "name": "有猫饼满88赠·超大毛毡板·爱丽丝",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-10.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-10",
+      "name": "随单加购·超大毛毡板·爱丽丝",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-10.webp",
+        "alt": "随单加购·超大毛毡板·爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-11",
+      "name": "有猫饼满88赠·超大毛毡板·爱芮",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-11.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·爱芮 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-11",
+      "name": "随单加购·超大毛毡板·爱芮",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-11.webp",
+        "alt": "随单加购·超大毛毡板·爱芮 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-12",
+      "name": "有猫饼满88赠·超大毛毡板·千夏",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-12.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·千夏 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-12",
+      "name": "随单加购·超大毛毡板·千夏",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-12.webp",
+        "alt": "随单加购·超大毛毡板·千夏 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-13",
+      "name": "有猫饼满88赠·超大毛毡板·南宫羽",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-13.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·南宫羽 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-13",
+      "name": "随单加购·超大毛毡板·南宫羽",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-13.webp",
+        "alt": "随单加购·超大毛毡板·南宫羽 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-14",
+      "name": "有猫饼满88赠·超大毛毡板·简",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "简"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-14.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·简 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-14",
+      "name": "随单加购·超大毛毡板·简",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "简"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-14.webp",
+        "alt": "随单加购·超大毛毡板·简 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-15",
+      "name": "有猫饼满88赠·超大毛毡板·赛斯",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-15.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·赛斯 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-15",
+      "name": "随单加购·超大毛毡板·赛斯",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-15.webp",
+        "alt": "随单加购·超大毛毡板·赛斯 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-16",
+      "name": "有猫饼满88赠·超大毛毡板·赛维里安",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-16.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·赛维里安 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-16",
+      "name": "随单加购·超大毛毡板·赛维里安",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-16.webp",
+        "alt": "随单加购·超大毛毡板·赛维里安 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-17",
+      "name": "有猫饼满88赠·超大毛毡板·希希芙",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "希希芙"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-17.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·希希芙 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-17",
+      "name": "随单加购·超大毛毡板·希希芙",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "希希芙"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-17.webp",
+        "alt": "随单加购·超大毛毡板·希希芙 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-18",
+      "name": "有猫饼满88赠·超大毛毡板·林德薇恩",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-18.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·林德薇恩 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-18",
+      "name": "随单加购·超大毛毡板·林德薇恩",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-18.webp",
+        "alt": "随单加购·超大毛毡板·林德薇恩 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-19",
+      "name": "有猫饼满88赠·超大毛毡板·艾尔妲",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-19.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·艾尔妲 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-19",
+      "name": "随单加购·超大毛毡板·艾尔妲",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-19.webp",
+        "alt": "随单加购·超大毛毡板·艾尔妲 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-20",
+      "name": "有猫饼满88赠·超大毛毡板·德蕾琪娜",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-20.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·德蕾琪娜 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-20",
+      "name": "随单加购·超大毛毡板·德蕾琪娜",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-20.webp",
+        "alt": "随单加购·超大毛毡板·德蕾琪娜 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-21",
+      "name": "有猫饼满88赠·超大毛毡板·蕾米埃尔（黑）",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-21.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·蕾米埃尔（黑） · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-21",
+      "name": "随单加购·超大毛毡板·蕾米埃尔（黑）",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-21.webp",
+        "alt": "随单加购·超大毛毡板·蕾米埃尔（黑） · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-22",
+      "name": "有猫饼满88赠·超大毛毡板·蕾米埃尔（白）",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-22.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·蕾米埃尔（白） · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-22",
+      "name": "随单加购·超大毛毡板·蕾米埃尔（白）",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-22.webp",
+        "alt": "随单加购·超大毛毡板·蕾米埃尔（白） · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-23",
+      "name": "有猫饼满88赠·超大毛毡板·菲欧妮",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-23.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·菲欧妮 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-23",
+      "name": "随单加购·超大毛毡板·菲欧妮",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-23.webp",
+        "alt": "随单加购·超大毛毡板·菲欧妮 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-24",
+      "name": "有猫饼满88赠·超大毛毡板·维琳娜",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "仅有猫饼同人社制品满88元档，可叠加；默认随机，想指定需提前向作者说明，心愿标记不保证指定有货。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "giftCondition": {
+        "creatorName": "有猫饼同人社",
+        "minimumSpend": 88,
+        "repeatable": true,
+        "selection": "default-random-request-in-advance"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-24.webp",
+        "alt": "有猫饼满88赠·超大毛毡板·维琳娜 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-24",
+      "name": "随单加购·超大毛毡板·维琳娜",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "原图另写可15元/个随单加购；须与有猫饼订单一起购买，不是无条件单售。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "priceLabel": "15元/个（随单加购）",
+      "purchaseCondition": "仅随有猫饼订单加购",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "有猫饼同人社",
+      "image": {
+        "src": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-24.webp",
+        "alt": "随单加购·超大毛毡板·维琳娜 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-youmaobing/menu-4.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 170,
+    "independentProductImages": 170
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

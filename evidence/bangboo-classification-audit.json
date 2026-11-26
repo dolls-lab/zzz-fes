@@ -1,0 +1,600 @@
+{
+  "date": "2026-11-26",
+  "scope": "现有图鉴邦布分类；用户明确指定伊埃斯、鲨鱼布、狮耶、瘦长邦影，补查其余命名与漏标。",
+  "classificationNames": [
+    "伊埃斯",
+    "鲨鱼布",
+    "狮耶",
+    "瘦长邦影",
+    "巴特勒",
+    "加班布"
+  ],
+  "existingNamedProductCount": 21,
+  "addedBangbooLabels": 51,
+  "changes": [
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-many-stand",
+      "name": "18 ON WORK·1.0好多布多插立牌",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-many-ticket",
+      "name": "18 ON WORK·1.0触银银卡镭射票",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-many-card",
+      "name": "18 ON WORK·1.0好多布烫色方卡",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-robin-charms",
+      "name": "18 ON WORK·1.0罗宾巴特挂件",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-work-card",
+      "name": "18 ON WORK·2.0加班布光栅方卡",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-work-stand",
+      "name": "18 ON WORK·2.0加班布满版立牌",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-lowdps-stand",
+      "name": "18 ON WORK·3.0缺少输出满版立牌",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-lowdps-stamp",
+      "name": "18 ON WORK·3.0缺少输出三联邮票",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-parking-shaker",
+      "name": "18 ON WORK·侧方停车摇摇乐",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-parking-mat",
+      "name": "18 ON WORK·侧方停车鼠标垫",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-gamepad-stamp",
+      "name": "18 ON WORK·游戏手柄烫色邮票",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-towel",
+      "name": "18 ON WORK·FES限定·超细纤维长毛巾",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-set-1",
+      "name": "18 ON WORK·1.0迷你吧唧端盒",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-1-1",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款1",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-1-2",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款2",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-1-3",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款3",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-1-4",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款4",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-1-5",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款5",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-1-6",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款6",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-set-2",
+      "name": "18 ON WORK·2.0迷你吧唧端盒",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-2-1",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款1",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-2-2",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款2",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-2-3",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款3",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-2-4",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款4",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-2-5",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款5",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-2-6",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款6",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-2-7",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款7",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-set-3",
+      "name": "18 ON WORK·3.0迷你吧唧端盒",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-3-1",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款1",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-3-2",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款2",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-3-3",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款3",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-3-4",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款4",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-3-5",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款5",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-boo-random-3-6",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款6",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-work-single-1",
+      "name": "18 ON WORK·2.0单布立牌·图示款1",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-work-single-2",
+      "name": "18 ON WORK·2.0单布立牌·图示款2",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-work-single-3",
+      "name": "18 ON WORK·2.0单布立牌·图示款3",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-work-single-4",
+      "name": "18 ON WORK·2.0单布立牌·图示款4",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-work-single-5",
+      "name": "18 ON WORK·2.0单布立牌·图示款5",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-lowdps-single-1",
+      "name": "18 ON WORK·3.0单布立牌·图示款1",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-lowdps-single-2",
+      "name": "18 ON WORK·3.0单布立牌·图示款2",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p4-lowdps-single-3",
+      "name": "18 ON WORK·3.0单布立牌·图示款3",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/frame-04.webp"
+    },
+    {
+      "booth": "A06",
+      "id": "a06-maomaotou-p5-black-boo",
+      "name": "雪景系列·黑色邦布图示款",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-black-boo.webp"
+    },
+    {
+      "booth": "B01",
+      "id": "b01-qs-tv-harumaboo",
+      "name": "光栅小电视·悠真布",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/b01-qiyueshu/products/b01-qs-tv-harumaboo.webp"
+    },
+    {
+      "booth": "B01",
+      "id": "b01-qs-squishy-wanzhou",
+      "name": "捏捏邦布·不要捏挽昼",
+      "originalCharacters": [
+        "挽昼"
+      ],
+      "characters": [
+        "挽昼",
+        "邦布"
+      ],
+      "evidence": "dist/assets/b01-qiyueshu/products/b01-qs-squishy-wanzhou.webp"
+    },
+    {
+      "booth": "C05",
+      "id": "c05-wwc-mini-bangboo-01",
+      "name": "4cm厚亚克力小立牌·邦布款01",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/c05-wawacai/menu-3.webp"
+    },
+    {
+      "booth": "C05",
+      "id": "c05-wwc-mini-bangboo-02",
+      "name": "4cm厚亚克力小立牌·邦布款02",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/c05-wawacai/menu-3.webp"
+    },
+    {
+      "booth": "C05",
+      "id": "c05-wwc-mini-bangboo-03",
+      "name": "4cm厚亚克力小立牌·邦布款03",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/c05-wawacai/menu-3.webp"
+    },
+    {
+      "booth": "C05",
+      "id": "c05-wwc-mini-bangboo-04",
+      "name": "4cm厚亚克力小立牌·邦布款04",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/c05-wawacai/menu-3.webp"
+    },
+    {
+      "booth": "C05",
+      "id": "c05-wwc-mini-bangboo-05",
+      "name": "4cm厚亚克力小立牌·邦布款05",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/c05-wawacai/menu-3.webp"
+    },
+    {
+      "booth": "C05",
+      "id": "c05-wwc-mini-bangboo-06",
+      "name": "4cm厚亚克力小立牌·邦布款06",
+      "originalCharacters": [],
+      "characters": [
+        "邦布"
+      ],
+      "evidence": "dist/assets/c05-wawacai/menu-3.webp"
+    }
+  ],
+  "sourceFiles": [
+    "evidence/a06-maomaotou/catalogue.json",
+    "evidence/c05-wawacai/catalogue.json",
+    "evidence/b01-qiyueshu/catalogue.json"
+  ],
+  "excluded": [
+    {
+      "name": "可可",
+      "reason": "原图是戴帽长发人形",
+      "evidence": "dist/assets/a07-hamburger-part2/products/a07-hamburger-milk-stand-2.webp"
+    },
+    {
+      "name": "红豆",
+      "reason": "原图是金发戴墨镜人形",
+      "evidence": "dist/assets/b07-lvtu-part2/products/b07-maguazuo-hongdou-badge.webp"
+    },
+    {
+      "name": "达米安",
+      "reason": "人形搭档，并非邦布",
+      "evidence": "dist/assets/d02-seseren/products/d02-seseren-magnetic-zhao-damian.webp"
+    },
+    {
+      "name": "鬼火",
+      "reason": "奥菲丝与鬼火联合代理人；没有邦布依据",
+      "evidence": "https://zenless.hoyoverse.com/zh-tw/news/159910"
+    },
+    {
+      "name": "没有这样的邦布系列 异形抱枕",
+      "reason": "原图为角色Q版人形头；仅系列名含邦布不足以增补邦布分类",
+      "evidence": [
+        "dist/assets/d09/products/d09-menu3-shaped-pillow-1.webp",
+        "dist/assets/d09/products/d09-menu3-shaped-pillow-3.webp"
+      ]
+    },
+    {
+      "name": "布梦系列",
+      "reason": "原图为Q版人形；不按布字模糊匹配",
+      "evidence": "dist/assets/c02-thoyadoggy/products/c02-thoya-p03-coaster.webp"
+    }
+  ],
+  "officialSources": [
+    {
+      "name": "巴特勒",
+      "url": "https://zenless.hoyoverse.com/zh-tw/news/124563",
+      "support": "官方卓越搭档调频说明明确列为S级邦布"
+    },
+    {
+      "name": "加班布",
+      "url": "https://www.bilibili.com/opus/1058535923982008327",
+      "support": "绝区零官方账号花语未明之言活动说明明确为全新A级邦布"
+    }
+  ],
+  "verification": {
+    "productIdsPreserved": true,
+    "otherProductFieldsPreserved": true,
+    "sourceCatalogueUpdates": 51,
+    "distDataUpdates": 51,
+    "uniqueBangbooProducts": 114,
+    "boothsWithBangboo": 13,
+    "characterTestsPassed": 20,
+    "cartTestsPassed": 41,
+    "offlineScriptCheck": "passed",
+    "ui": {
+      "Chrome": "passed",
+      "Codex IAB": "passed",
+      "filterOptions": "single 邦布 option, six individual labels removed",
+      "A03": "鲨鱼布与巴特勒同组，2件",
+      "A06": "邦布43件（18 ON WORK42件）",
+      "cacheRefresh": "versioned data import verified"
+    }
+  }
+}

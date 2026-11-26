@@ -1,0 +1,690 @@
+{
+  "boothFacts": {
+    "number": "B01",
+    "name": "空巡局"
+  },
+  "unreadable": [
+    {
+      "field": "toy_stock",
+      "reason": "菜单限25，正文限30，不推断实际库存。"
+    },
+    {
+      "field": "display_or_sale",
+      "reason": "正文说更多技术展示，但菜单有明确售价，按图示报价记录，现场情况另核。"
+    }
+  ],
+  "products": [
+    {
+      "id": "b01-qs-tv-eous",
+      "name": "光栅小电视·伊埃斯",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-eous.webp",
+        "alt": "光栅小电视·伊埃斯 · 原摊宣独立裁图",
+        "sourceWidth": 143,
+        "sourceHeight": 136,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": []
+    },
+    {
+      "id": "b01-qs-tv-harumaboo",
+      "name": "光栅小电视·悠真布",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-harumaboo.webp",
+        "alt": "光栅小电视·悠真布 · 原摊宣独立裁图",
+        "sourceWidth": 141,
+        "sourceHeight": 142,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [
+        "邦布"
+      ]
+    },
+    {
+      "id": "b01-qs-tv-butler",
+      "name": "光栅小电视·巴特勒",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-butler.webp",
+        "alt": "光栅小电视·巴特勒 · 原摊宣独立裁图",
+        "sourceWidth": 185,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": []
+    },
+    {
+      "id": "b01-qs-tv-miyabi",
+      "name": "光栅小电视·星见雅",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-miyabi.webp",
+        "alt": "光栅小电视·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 144,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": []
+    },
+    {
+      "id": "b01-qs-tv-anby",
+      "name": "光栅小电视·安比",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-anby.webp",
+        "alt": "光栅小电视·安比 · 原摊宣独立裁图",
+        "sourceWidth": 140,
+        "sourceHeight": 137,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": []
+    },
+    {
+      "id": "b01-qs-tv-perois",
+      "name": "光栅小电视·柏妮思",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-perois.webp",
+        "alt": "光栅小电视·柏妮思 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 137,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": []
+    },
+    {
+      "id": "b01-qs-tv-vivian",
+      "name": "光栅小电视·薇薇安",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-vivian.webp",
+        "alt": "光栅小电视·薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 130,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": []
+    },
+    {
+      "id": "b01-qs-tv-harumasa",
+      "name": "光栅小电视·浅羽悠真",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-harumasa.webp",
+        "alt": "光栅小电视·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 140,
+        "sourceHeight": 136,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": []
+    },
+    {
+      "id": "b01-qs-tv-gold",
+      "name": "光栅小电视·金色传说",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-gold.webp",
+        "alt": "光栅小电视·金色传说 · 原摊宣独立裁图",
+        "sourceWidth": 183,
+        "sourceHeight": 137,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [],
+      "sourceKey": "b01-qiyueshu",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b01-qs-tv-gold"
+      }
+    },
+    {
+      "id": "b01-qs-tv-potion",
+      "name": "光栅小电视·新艾利都药剂八完了",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-potion.webp",
+        "alt": "光栅小电视·新艾利都药剂八完了 · 原摊宣独立裁图",
+        "sourceWidth": 176,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [
+        "铃"
+      ],
+      "sourceKey": "b01-qiyueshu",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b01-qs-tv-potion"
+      }
+    },
+    {
+      "id": "b01-qs-tv-vivian-fes",
+      "name": "光栅小电视·薇薇安·2026FES纪念版",
+      "category": "摆件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-tv-vivian-fes.webp",
+        "alt": "光栅小电视·薇薇安·2026FES纪念版 · 原摊宣独立裁图",
+        "sourceWidth": 181,
+        "sourceHeight": 146,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": []
+    },
+    {
+      "id": "b01-qs-magnet-yeshunguang",
+      "name": "磁吸贴贴摆件·叶瞬光",
+      "category": "摆件",
+      "price": 45,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-magnet-yeshunguang.webp",
+        "alt": "磁吸贴贴摆件·叶瞬光 · 原摊宣独立裁图",
+        "sourceWidth": 180,
+        "sourceHeight": 160,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-magnet-wanzhou",
+      "name": "磁吸贴贴摆件·挽昼",
+      "category": "摆件",
+      "price": 45,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-magnet-wanzhou.webp",
+        "alt": "磁吸贴贴摆件·挽昼 · 原摊宣独立裁图",
+        "sourceWidth": 162,
+        "sourceHeight": 196,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-magnet-hugo",
+      "name": "磁吸贴贴摆件·雨果",
+      "category": "摆件",
+      "price": 45,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "雨果"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-magnet-hugo.webp",
+        "alt": "磁吸贴贴摆件·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 192,
+        "sourceHeight": 210,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-magnet-aria",
+      "name": "磁吸贴贴摆件·爱芮",
+      "category": "摆件",
+      "price": 45,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-magnet-aria.webp",
+        "alt": "磁吸贴贴摆件·爱芮 · 原摊宣独立裁图",
+        "sourceWidth": 186,
+        "sourceHeight": 160,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-magnet-sunna",
+      "name": "磁吸贴贴摆件·千夏",
+      "category": "摆件",
+      "price": 45,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "千夏"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-magnet-sunna.webp",
+        "alt": "磁吸贴贴摆件·千夏 · 原摊宣独立裁图",
+        "sourceWidth": 168,
+        "sourceHeight": 173,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-magnet-yixuan",
+      "name": "磁吸贴贴摆件·菲欧妮",
+      "category": "摆件",
+      "price": 45,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-magnet-yixuan.webp",
+        "alt": "磁吸贴贴摆件·菲欧妮 · 原摊宣独立裁图",
+        "sourceWidth": 177,
+        "sourceHeight": 181,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-toy-aria",
+      "name": "可动小玩偶·爱芮",
+      "category": "摆件",
+      "price": 49,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "3D打印组装、关节可动。菜单写每款限量25个，正文写30个，两处不一致，以现场为准。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-toy-aria.webp",
+        "alt": "可动小玩偶·爱芮 · 原摊宣独立裁图",
+        "sourceWidth": 289,
+        "sourceHeight": 274,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-toy-sunna",
+      "name": "可动小玩偶·千夏",
+      "category": "摆件",
+      "price": 49,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "千夏"
+      ],
+      "note": "3D打印组装、关节可动。菜单写每款限量25个，正文写30个，两处不一致，以现场为准。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-toy-sunna.webp",
+        "alt": "可动小玩偶·千夏 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 280,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-toy-yeshunguang",
+      "name": "可动小玩偶·叶瞬光",
+      "category": "摆件",
+      "price": 49,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "3D打印组装、关节可动。菜单写每款限量25个，正文写30个，两处不一致，以现场为准。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-toy-yeshunguang.webp",
+        "alt": "可动小玩偶·叶瞬光 · 原摊宣独立裁图",
+        "sourceWidth": 215,
+        "sourceHeight": 257,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-toy-miyabi",
+      "name": "可动小玩偶·星见雅",
+      "category": "摆件",
+      "price": 49,
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "3D打印组装、关节可动。菜单写每款限量25个，正文写30个，两处不一致，以现场为准。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-toy-miyabi.webp",
+        "alt": "可动小玩偶·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 176,
+        "sourceHeight": 311,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-apron",
+      "name": "妄想天使一次性围裙",
+      "category": "生活用品",
+      "price": null,
+      "acquisition": "free",
+      "unit": "件",
+      "note": "拍摄摊位发布社交平台 OR 消费满25元即可领；正文称三天准备800份。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-apron.webp",
+        "alt": "妄想天使一次性围裙 · 原摊宣独立裁图",
+        "sourceWidth": 201,
+        "sourceHeight": 231,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b01-qs-blind-stand",
+      "name": "盲盒小立牌·打卡礼",
+      "category": "立牌",
+      "price": null,
+      "acquisition": "free",
+      "unit": "个",
+      "note": "打卡就送，按随机盲盒一项记录，不把图示各款记成自选。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-blind-stand.webp",
+        "alt": "盲盒小立牌·打卡礼 · 原摊宣独立裁图",
+        "sourceWidth": 230,
+        "sourceHeight": 153,
+        "sourcePoster": "assets/b01-qiyueshu/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [
+        "艾莲",
+        "可琳",
+        "青衣",
+        "朱鸢",
+        "铃",
+        "伊埃斯",
+        "哲",
+        "莱卡恩",
+        "简·杜",
+        "浅羽悠真",
+        "星见雅",
+        "妮可",
+        "安比",
+        "猫又",
+        "莱特",
+        "柏妮思",
+        "苍角",
+        "派派",
+        "凯撒",
+        "露西",
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "sourceKey": "b01-qiyueshu",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b01-qs-blind-stand"
+      }
+    },
+    {
+      "id": "b01-qs-flip-tiger",
+      "name": "翻页动画机·云岿山虎款",
+      "category": "摆件",
+      "price": 29,
+      "acquisition": "sale",
+      "unit": "台",
+      "sourceImage": 2,
+      "note": "转动旋钮后松手自动翻页，10帧连续动画。示意图中同款操作展示不重复计件。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-flip-tiger.webp",
+        "alt": "翻页动画机·云岿山虎款 · 原摊宣独立裁图",
+        "sourceWidth": 241,
+        "sourceHeight": 203,
+        "sourcePoster": "assets/b01-qiyueshu/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [
+        "橘福福"
+      ]
+    },
+    {
+      "id": "b01-qs-flip-miyabi",
+      "name": "翻页动画机·顶瓜雅款",
+      "category": "摆件",
+      "price": 29,
+      "acquisition": "sale",
+      "unit": "台",
+      "sourceImage": 2,
+      "note": "转动旋钮后松手自动翻页，10帧连续动画。示意图中同款操作展示不重复计件。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-flip-miyabi.webp",
+        "alt": "翻页动画机·顶瓜雅款 · 原摊宣独立裁图",
+        "sourceWidth": 238,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/b01-qiyueshu/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [
+        "星见雅"
+      ]
+    },
+    {
+      "id": "b01-qs-flip-dance",
+      "name": "翻页动画机·Dance款",
+      "category": "摆件",
+      "price": 29,
+      "acquisition": "sale",
+      "unit": "台",
+      "sourceImage": 2,
+      "note": "转动旋钮后松手自动翻页，10帧连续动画。示意图中同款操作展示不重复计件。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-flip-dance.webp",
+        "alt": "翻页动画机·Dance款 · 原摊宣独立裁图",
+        "sourceWidth": 253,
+        "sourceHeight": 208,
+        "sourcePoster": "assets/b01-qiyueshu/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [
+        "铃"
+      ],
+      "sourceKey": "b01-qiyueshu",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b01-qs-flip-dance"
+      }
+    },
+    {
+      "id": "b01-qs-squishy-eous",
+      "name": "捏捏邦布·不要捏伊埃斯",
+      "category": "其他制品",
+      "price": 15,
+      "acquisition": "sale",
+      "unit": "只",
+      "sourceImage": 2,
+      "characters": [
+        "伊埃斯"
+      ],
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-squishy-eous.webp",
+        "alt": "捏捏邦布·不要捏伊埃斯 · 原摊宣独立裁图",
+        "sourceWidth": 291,
+        "sourceHeight": 278,
+        "sourcePoster": "assets/b01-qiyueshu/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "note": ""
+    },
+    {
+      "id": "b01-qs-squishy-wanzhou",
+      "name": "捏捏邦布·不要捏挽昼",
+      "category": "其他制品",
+      "price": 15,
+      "acquisition": "sale",
+      "unit": "只",
+      "sourceImage": 2,
+      "characters": [
+        "挽昼",
+        "邦布"
+      ],
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-squishy-wanzhou.webp",
+        "alt": "捏捏邦布·不要捏挽昼 · 原摊宣独立裁图",
+        "sourceWidth": 291,
+        "sourceHeight": 279,
+        "sourcePoster": "assets/b01-qiyueshu/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "note": ""
+    },
+    {
+      "id": "b01-qs-chain-harumasa",
+      "name": "立牌/钥匙扣·不想上班浅羽悠真",
+      "category": "挂件",
+      "price": 18,
+      "acquisition": "sale",
+      "unit": "只",
+      "sourceImage": 2,
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原栏目写立牌/钥匙扣，按一个菜单选项记录。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-chain-harumasa.webp",
+        "alt": "立牌/钥匙扣·不想上班浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 238,
+        "sourceHeight": 331,
+        "sourcePoster": "assets/b01-qiyueshu/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔"
+    },
+    {
+      "id": "b01-qs-chain-master",
+      "name": "立牌/钥匙扣·摆尾巴大师姐",
+      "category": "挂件",
+      "price": 15,
+      "acquisition": "sale",
+      "unit": "只",
+      "sourceImage": 2,
+      "note": "角色按原菜单称呼保留；原栏目写立牌/钥匙扣。",
+      "image": {
+        "src": "assets/b01-qiyueshu/products/b01-qs-chain-master.webp",
+        "alt": "立牌/钥匙扣·摆尾巴大师姐 · 原摊宣独立裁图",
+        "sourceWidth": 214,
+        "sourceHeight": 315,
+        "sourcePoster": "assets/b01-qiyueshu/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+      "creatorName": "摸鱼的契约叔",
+      "characters": [
+        "橘福福"
+      ]
+    }
+  ],
+  "counts": {
+    "products": 30,
+    "independentProductImages": 30
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

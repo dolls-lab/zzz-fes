@@ -1,0 +1,14 @@
+{
+  "products": 400,
+  "independentImages": 399,
+  "sales": 395,
+  "gifts": 5,
+  "gridCharacterVariants": 72,
+  "unconfirmedGridLabels": 2,
+  "randomTargets": 91,
+  "missingImages": [
+    "a06-maomaotou-p7-city-fold-book"
+  ],
+  "review": "All six source frames and 20 product contact sheets reviewed. Unknown labels and uncertain craft mappings remain explicitly annotated; no missing product artwork synthesized. Six frame copies are pixel identical to original PNGs; manifest contains exact pixel crops.",
+  "verifiedAt": "2026-11-26"
+}

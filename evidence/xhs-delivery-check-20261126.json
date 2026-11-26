@@ -1,0 +1,52 @@
+{
+  "zip": "绝区零FES-小红书小工具.zip",
+  "bytes": 9640152,
+  "files": 4215,
+  "productImages": 4211,
+  "unpackedBytes": 10606297,
+  "sha256": "90145b4a4ecdd422ba5d2eada1c35b99c6ead8fcff91311469baf6b66db7aa95",
+  "crc": "passed",
+  "entry": "index.html",
+  "syntax": "ES2017 / Chrome 61 (static)",
+  "pending": [
+    "creator platform simulator",
+    "Android device",
+    "iOS device",
+    "Chrome 61 CSS/device performance"
+  ],
+  "date": "2026-11-26",
+  "skill": "minitool-zip-builder 1.11.1",
+  "skillUrl": "https://fe-static.xhscdn.com/minitool/20261117152455/minitool-zip-builder-1.11.1.skill",
+  "contract": "https://miniapp-sandbox.xiaohongshu.com/minitool/doc",
+  "directoryAudit": {
+    "status": "pass",
+    "warnings": 0
+  },
+  "zipAudit": {
+    "status": "pass",
+    "warnings": [
+      "ZIP exceeds recommended 2 MiB, below hard 10 MiB limit"
+    ]
+  },
+  "tests": {
+    "unit": 101,
+    "artifact": 5,
+    "failed": 0
+  },
+  "web": {
+    "url": "http://127.0.0.1:4173/",
+    "navigation": [
+      "摊位图鉴",
+      "购物清单"
+    ],
+    "checks": [
+      "HTTP 200",
+      "Chrome search and detail",
+      "shopping dialog opens",
+      "removed My List entry",
+      "no console errors observed"
+    ]
+  },
+  "personalData": "Excluded; browser records and container Storage remain local",
+  "originalArtwork": "Preserved locally; unchanged source hashes; not included in public repository except required product crops"
+}

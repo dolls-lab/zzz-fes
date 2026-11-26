@@ -1,0 +1,2033 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "productId": "a04-fp-p2-crush-coaster",
+      "source": "evidence/a04-fangperson/menu-2.webp",
+      "crop": {
+        "x": 127,
+        "y": 256,
+        "width": 385,
+        "height": 383
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p2-crush-coaster.webp",
+      "width": 385,
+      "height": 383
+    },
+    {
+      "productId": "a04-fp-p2-crush-poster",
+      "source": "evidence/a04-fangperson/menu-2.webp",
+      "crop": {
+        "x": 568,
+        "y": 248,
+        "width": 391,
+        "height": 550
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p2-crush-poster.webp",
+      "width": 391,
+      "height": 550
+    },
+    {
+      "productId": "a04-fp-p2-vivian-postcard",
+      "source": "evidence/a04-fangperson/menu-2.webp",
+      "crop": {
+        "x": 347,
+        "y": 926,
+        "width": 315,
+        "height": 470
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p2-vivian-postcard.webp",
+      "width": 315,
+      "height": 470
+    },
+    {
+      "productId": "a04-fp-p3-midsummer-badge-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 34,
+        "y": 73,
+        "width": 87,
+        "height": 89
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-midsummer-badge-01.webp",
+      "width": 87,
+      "height": 89
+    },
+    {
+      "productId": "a04-fp-p3-midsummer-badge-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 125,
+        "y": 73,
+        "width": 90,
+        "height": 89
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-midsummer-badge-02.webp",
+      "width": 90,
+      "height": 89
+    },
+    {
+      "productId": "a04-fp-p3-midsummer-acrylic-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 34,
+        "y": 168,
+        "width": 78,
+        "height": 109
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-midsummer-acrylic-01.webp",
+      "width": 78,
+      "height": 109
+    },
+    {
+      "productId": "a04-fp-p3-midsummer-acrylic-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 115,
+        "y": 168,
+        "width": 78,
+        "height": 109
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-midsummer-acrylic-02.webp",
+      "width": 78,
+      "height": 109
+    },
+    {
+      "productId": "a04-fp-p3-midsummer-postcard-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 220,
+        "y": 70,
+        "width": 107,
+        "height": 140
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-midsummer-postcard-01.webp",
+      "width": 107,
+      "height": 140
+    },
+    {
+      "productId": "a04-fp-p3-midsummer-postcard-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 329,
+        "y": 70,
+        "width": 109,
+        "height": 141
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-midsummer-postcard-02.webp",
+      "width": 109,
+      "height": 141
+    },
+    {
+      "productId": "a04-fp-p3-midsummer-wallart-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 220,
+        "y": 70,
+        "width": 107,
+        "height": 140
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-midsummer-wallart-01.webp",
+      "width": 107,
+      "height": 140
+    },
+    {
+      "productId": "a04-fp-p3-midsummer-wallart-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 329,
+        "y": 70,
+        "width": 109,
+        "height": 141
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-midsummer-wallart-02.webp",
+      "width": 109,
+      "height": 141
+    },
+    {
+      "productId": "a04-fp-p3-supper-badge-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 34,
+        "y": 331,
+        "width": 91,
+        "height": 93
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-supper-badge-01.webp",
+      "width": 91,
+      "height": 93
+    },
+    {
+      "productId": "a04-fp-p3-supper-badge-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 128,
+        "y": 331,
+        "width": 92,
+        "height": 93
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-supper-badge-02.webp",
+      "width": 92,
+      "height": 93
+    },
+    {
+      "productId": "a04-fp-p3-supper-polaroid-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 226,
+        "y": 319,
+        "width": 102,
+        "height": 111
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-supper-polaroid-01.webp",
+      "width": 102,
+      "height": 111
+    },
+    {
+      "productId": "a04-fp-p3-supper-polaroid-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 331,
+        "y": 319,
+        "width": 101,
+        "height": 111
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-supper-polaroid-02.webp",
+      "width": 101,
+      "height": 111
+    },
+    {
+      "productId": "a04-fp-p3-supper-clearcard-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 34,
+        "y": 434,
+        "width": 136,
+        "height": 134
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-supper-clearcard-01.webp",
+      "width": 136,
+      "height": 134
+    },
+    {
+      "productId": "a04-fp-p3-supper-clearcard-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 173,
+        "y": 434,
+        "width": 134,
+        "height": 134
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-supper-clearcard-02.webp",
+      "width": 134,
+      "height": 134
+    },
+    {
+      "productId": "a04-fp-p3-season-polaroid-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 43,
+        "y": 628,
+        "width": 88,
+        "height": 115
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-season-polaroid-01.webp",
+      "width": 88,
+      "height": 115
+    },
+    {
+      "productId": "a04-fp-p3-season-polaroid-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 137,
+        "y": 629,
+        "width": 77,
+        "height": 114
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-season-polaroid-02.webp",
+      "width": 77,
+      "height": 114
+    },
+    {
+      "productId": "a04-fp-p3-season-postcard-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 222,
+        "y": 615,
+        "width": 107,
+        "height": 143
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-season-postcard-01.webp",
+      "width": 107,
+      "height": 143
+    },
+    {
+      "productId": "a04-fp-p3-season-postcard-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 329,
+        "y": 615,
+        "width": 105,
+        "height": 143
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-season-postcard-02.webp",
+      "width": 105,
+      "height": 143
+    },
+    {
+      "productId": "a04-fp-p3-season-fridge-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 34,
+        "y": 758,
+        "width": 124,
+        "height": 115
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-season-fridge-01.webp",
+      "width": 124,
+      "height": 115
+    },
+    {
+      "productId": "a04-fp-p3-season-fridge-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 163,
+        "y": 758,
+        "width": 129,
+        "height": 115
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-season-fridge-02.webp",
+      "width": 129,
+      "height": 115
+    },
+    {
+      "productId": "a04-fp-p3-drift-badge",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 510,
+        "y": 74,
+        "width": 90,
+        "height": 91
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-drift-badge.webp",
+      "width": 90,
+      "height": 91
+    },
+    {
+      "productId": "a04-fp-p3-drift-polaroid",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 609,
+        "y": 74,
+        "width": 123,
+        "height": 90
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-drift-polaroid.webp",
+      "width": 123,
+      "height": 90
+    },
+    {
+      "productId": "a04-fp-p3-drift-shikishi",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 475,
+        "y": 169,
+        "width": 189,
+        "height": 108
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-drift-shikishi.webp",
+      "width": 189,
+      "height": 108
+    },
+    {
+      "productId": "a04-fp-p3-dream-badge",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 466,
+        "y": 330,
+        "width": 119,
+        "height": 116
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-dream-badge.webp",
+      "width": 119,
+      "height": 116
+    },
+    {
+      "productId": "a04-fp-p3-dream-polaroid",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 594,
+        "y": 334,
+        "width": 73,
+        "height": 112
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-dream-polaroid.webp",
+      "width": 73,
+      "height": 112
+    },
+    {
+      "productId": "a04-fp-p3-dream-postcard",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 675,
+        "y": 319,
+        "width": 101,
+        "height": 129
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-dream-postcard.webp",
+      "width": 101,
+      "height": 129
+    },
+    {
+      "productId": "a04-fp-p3-writeprotect-charm",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 555,
+        "y": 531,
+        "width": 132,
+        "height": 89
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-writeprotect-charm.webp",
+      "width": 132,
+      "height": 89
+    },
+    {
+      "productId": "a04-fp-p3-writeprotect-polaroid",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 693,
+        "y": 533,
+        "width": 84,
+        "height": 86
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-writeprotect-polaroid.webp",
+      "width": 84,
+      "height": 86
+    },
+    {
+      "productId": "a04-fp-p3-wonder-card-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 565,
+        "y": 673,
+        "width": 94,
+        "height": 95
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-wonder-card-01.webp",
+      "width": 94,
+      "height": 95
+    },
+    {
+      "productId": "a04-fp-p3-wonder-card-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 668,
+        "y": 673,
+        "width": 96,
+        "height": 95
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-wonder-card-02.webp",
+      "width": 96,
+      "height": 95
+    },
+    {
+      "productId": "a04-fp-p3-wonder-card-03",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 565,
+        "y": 773,
+        "width": 94,
+        "height": 95
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-wonder-card-03.webp",
+      "width": 94,
+      "height": 95
+    },
+    {
+      "productId": "a04-fp-p3-wonder-card-04",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 668,
+        "y": 773,
+        "width": 96,
+        "height": 95
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-wonder-card-04.webp",
+      "width": 96,
+      "height": 95
+    },
+    {
+      "productId": "a04-fp-p3-one-badge-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 988,
+        "y": 59,
+        "width": 85,
+        "height": 86
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-one-badge-01.webp",
+      "width": 85,
+      "height": 86
+    },
+    {
+      "productId": "a04-fp-p3-one-badge-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1083,
+        "y": 59,
+        "width": 86,
+        "height": 86
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-one-badge-02.webp",
+      "width": 86,
+      "height": 86
+    },
+    {
+      "productId": "a04-fp-p3-one-polaroid-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 806,
+        "y": 152,
+        "width": 91,
+        "height": 123
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-01.webp",
+      "width": 91,
+      "height": 123
+    },
+    {
+      "productId": "a04-fp-p3-one-polaroid-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 900,
+        "y": 152,
+        "width": 92,
+        "height": 123
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-02.webp",
+      "width": 92,
+      "height": 123
+    },
+    {
+      "productId": "a04-fp-p3-one-polaroid-03",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 995,
+        "y": 152,
+        "width": 91,
+        "height": 123
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-03.webp",
+      "width": 91,
+      "height": 123
+    },
+    {
+      "productId": "a04-fp-p3-one-polaroid-04",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1088,
+        "y": 152,
+        "width": 91,
+        "height": 123
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-04.webp",
+      "width": 91,
+      "height": 123
+    },
+    {
+      "productId": "a04-fp-p3-pvc-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 820,
+        "y": 334,
+        "width": 59,
+        "height": 84
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-01.webp",
+      "width": 59,
+      "height": 84
+    },
+    {
+      "productId": "a04-fp-p3-pvc-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 887,
+        "y": 349,
+        "width": 61,
+        "height": 70
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-02.webp",
+      "width": 61,
+      "height": 70
+    },
+    {
+      "productId": "a04-fp-p3-pvc-03",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 961,
+        "y": 348,
+        "width": 60,
+        "height": 72
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-03.webp",
+      "width": 60,
+      "height": 72
+    },
+    {
+      "productId": "a04-fp-p3-pvc-04",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1029,
+        "y": 349,
+        "width": 61,
+        "height": 71
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-04.webp",
+      "width": 61,
+      "height": 71
+    },
+    {
+      "productId": "a04-fp-p3-pvc-05",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 819,
+        "y": 426,
+        "width": 61,
+        "height": 74
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-05.webp",
+      "width": 61,
+      "height": 74
+    },
+    {
+      "productId": "a04-fp-p3-pvc-06",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 890,
+        "y": 430,
+        "width": 59,
+        "height": 70
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-06.webp",
+      "width": 59,
+      "height": 70
+    },
+    {
+      "productId": "a04-fp-p3-pvc-07",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 957,
+        "y": 428,
+        "width": 65,
+        "height": 73
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-07.webp",
+      "width": 65,
+      "height": 73
+    },
+    {
+      "productId": "a04-fp-p3-pvc-08",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1028,
+        "y": 426,
+        "width": 60,
+        "height": 76
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-08.webp",
+      "width": 60,
+      "height": 76
+    },
+    {
+      "productId": "a04-fp-p3-pvc-09",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 819,
+        "y": 517,
+        "width": 63,
+        "height": 69
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-09.webp",
+      "width": 63,
+      "height": 69
+    },
+    {
+      "productId": "a04-fp-p3-pvc-10",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 887,
+        "y": 515,
+        "width": 61,
+        "height": 71
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-10.webp",
+      "width": 61,
+      "height": 71
+    },
+    {
+      "productId": "a04-fp-p3-pvc-11",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 957,
+        "y": 505,
+        "width": 65,
+        "height": 81
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-11.webp",
+      "width": 65,
+      "height": 81
+    },
+    {
+      "productId": "a04-fp-p3-pvc-12",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1030,
+        "y": 512,
+        "width": 61,
+        "height": 75
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-12.webp",
+      "width": 61,
+      "height": 75
+    },
+    {
+      "productId": "a04-fp-p3-pvc-13",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1103,
+        "y": 511,
+        "width": 63,
+        "height": 75
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-13.webp",
+      "width": 63,
+      "height": 75
+    },
+    {
+      "productId": "a04-fp-p3-pvc-angel",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1104,
+        "y": 382,
+        "width": 65,
+        "height": 99
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-pvc-angel.webp",
+      "width": 65,
+      "height": 99
+    },
+    {
+      "productId": "a04-fp-p3-summer-box-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 810,
+        "y": 658,
+        "width": 104,
+        "height": 119
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-summer-box-01.webp",
+      "width": 104,
+      "height": 119
+    },
+    {
+      "productId": "a04-fp-p3-summer-box-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 934,
+        "y": 636,
+        "width": 55,
+        "height": 66
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-summer-box-02.webp",
+      "width": 55,
+      "height": 66
+    },
+    {
+      "productId": "a04-fp-p3-summer-box-03",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 914,
+        "y": 703,
+        "width": 58,
+        "height": 68
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-summer-box-03.webp",
+      "width": 58,
+      "height": 68
+    },
+    {
+      "productId": "a04-fp-p3-summer-box-04",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 976,
+        "y": 703,
+        "width": 45,
+        "height": 68
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-summer-box-04.webp",
+      "width": 45,
+      "height": 68
+    },
+    {
+      "productId": "a04-fp-p3-summer-cardset",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1022,
+        "y": 644,
+        "width": 151,
+        "height": 213
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-summer-cardset.webp",
+      "width": 151,
+      "height": 213
+    },
+    {
+      "productId": "a04-fp-p3-gift-paper",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1213,
+        "y": 122,
+        "width": 333,
+        "height": 292
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-gift-paper.webp",
+      "width": 333,
+      "height": 292
+    },
+    {
+      "productId": "a04-fp-p3-gift-fes-set",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1270,
+        "y": 464,
+        "width": 196,
+        "height": 97
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-gift-fes-set.webp",
+      "width": 196,
+      "height": 97
+    },
+    {
+      "productId": "a04-fp-p3-gift-bag-01",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1208,
+        "y": 631,
+        "width": 186,
+        "height": 145
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-gift-bag-01.webp",
+      "width": 186,
+      "height": 145
+    },
+    {
+      "productId": "a04-fp-p3-gift-bag-02",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1403,
+        "y": 591,
+        "width": 138,
+        "height": 188
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-gift-bag-02.webp",
+      "width": 138,
+      "height": 188
+    },
+    {
+      "productId": "a04-fp-p3-gift-stand",
+      "source": "evidence/a04-fangperson/menu-3.webp",
+      "crop": {
+        "x": 1317,
+        "y": 825,
+        "width": 106,
+        "height": 158
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p3-gift-stand.webp",
+      "width": 106,
+      "height": 158
+    },
+    {
+      "productId": "a04-fp-p4-relax-postcard",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 37,
+        "y": 77,
+        "width": 130,
+        "height": 95
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-relax-postcard.webp",
+      "width": 130,
+      "height": 95
+    },
+    {
+      "productId": "a04-fp-p4-relax-shikishi",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 173,
+        "y": 79,
+        "width": 137,
+        "height": 94
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-relax-shikishi.webp",
+      "width": 137,
+      "height": 94
+    },
+    {
+      "productId": "a04-fp-p4-relax-album",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 37,
+        "y": 183,
+        "width": 115,
+        "height": 109
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-relax-album.webp",
+      "width": 115,
+      "height": 109
+    },
+    {
+      "productId": "a04-fp-p4-relax-wallart",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 160,
+        "y": 185,
+        "width": 149,
+        "height": 104
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-relax-wallart.webp",
+      "width": 149,
+      "height": 104
+    },
+    {
+      "productId": "a04-fp-p4-curtain-postcard",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 35,
+        "y": 394,
+        "width": 128,
+        "height": 94
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-curtain-postcard.webp",
+      "width": 128,
+      "height": 94
+    },
+    {
+      "productId": "a04-fp-p4-curtain-shikishi",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 397,
+        "width": 134,
+        "height": 90
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-curtain-shikishi.webp",
+      "width": 134,
+      "height": 90
+    },
+    {
+      "productId": "a04-fp-p4-curtain-film",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 35,
+        "y": 496,
+        "width": 111,
+        "height": 82
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-curtain-film.webp",
+      "width": 111,
+      "height": 82
+    },
+    {
+      "productId": "a04-fp-p4-curtain-wallart",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 151,
+        "y": 493,
+        "width": 157,
+        "height": 110
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-curtain-wallart.webp",
+      "width": 157,
+      "height": 110
+    },
+    {
+      "productId": "a04-fp-p4-hatching-fridge-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 43,
+        "y": 718,
+        "width": 65,
+        "height": 71
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-01.webp",
+      "width": 65,
+      "height": 71
+    },
+    {
+      "productId": "a04-fp-p4-hatching-fridge-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 109,
+        "y": 719,
+        "width": 63,
+        "height": 70
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-02.webp",
+      "width": 63,
+      "height": 70
+    },
+    {
+      "productId": "a04-fp-p4-hatching-fridge-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 44,
+        "y": 790,
+        "width": 61,
+        "height": 60
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-03.webp",
+      "width": 61,
+      "height": 60
+    },
+    {
+      "productId": "a04-fp-p4-hatching-fridge-04",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 109,
+        "y": 788,
+        "width": 59,
+        "height": 64
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-04.webp",
+      "width": 59,
+      "height": 64
+    },
+    {
+      "productId": "a04-fp-p4-hatching-charm-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 176,
+        "y": 728,
+        "width": 63,
+        "height": 75
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-01.webp",
+      "width": 63,
+      "height": 75
+    },
+    {
+      "productId": "a04-fp-p4-hatching-charm-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 242,
+        "y": 729,
+        "width": 62,
+        "height": 73
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-02.webp",
+      "width": 62,
+      "height": 73
+    },
+    {
+      "productId": "a04-fp-p4-hatching-charm-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 210,
+        "y": 801,
+        "width": 63,
+        "height": 66
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-03.webp",
+      "width": 63,
+      "height": 66
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-card-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 344,
+        "y": 76,
+        "width": 70,
+        "height": 91
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-01.webp",
+      "width": 70,
+      "height": 91
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-card-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 417,
+        "y": 75,
+        "width": 72,
+        "height": 91
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-02.webp",
+      "width": 72,
+      "height": 91
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-card-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 375,
+        "y": 134,
+        "width": 69,
+        "height": 84
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-03.webp",
+      "width": 69,
+      "height": 84
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-clearcard-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 542,
+        "y": 77,
+        "width": 98,
+        "height": 68
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-01.webp",
+      "width": 98,
+      "height": 68
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-clearcard-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 497,
+        "y": 139,
+        "width": 98,
+        "height": 78
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-02.webp",
+      "width": 98,
+      "height": 78
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-clearcard-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 590,
+        "y": 143,
+        "width": 98,
+        "height": 74
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-03.webp",
+      "width": 98,
+      "height": 74
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-stand-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 686,
+        "y": 52,
+        "width": 70,
+        "height": 169
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-01.webp",
+      "width": 70,
+      "height": 169
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-stand-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 759,
+        "y": 52,
+        "width": 70,
+        "height": 169
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-02.webp",
+      "width": 70,
+      "height": 169
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-stand-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 833,
+        "y": 52,
+        "width": 78,
+        "height": 169
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-03.webp",
+      "width": 78,
+      "height": 169
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-postcardset",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 535,
+        "y": 237,
+        "width": 254,
+        "height": 113
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-postcardset.webp",
+      "width": 254,
+      "height": 113
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-photostick-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 342,
+        "y": 222,
+        "width": 60,
+        "height": 125
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-01.webp",
+      "width": 60,
+      "height": 125
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-photostick-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 409,
+        "y": 222,
+        "width": 61,
+        "height": 125
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-02.webp",
+      "width": 61,
+      "height": 125
+    },
+    {
+      "productId": "a04-fp-p4-heartbeat-photostick-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 473,
+        "y": 222,
+        "width": 60,
+        "height": 126
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-03.webp",
+      "width": 60,
+      "height": 126
+    },
+    {
+      "productId": "a04-fp-p4-invite-badge-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 339,
+        "y": 415,
+        "width": 57,
+        "height": 57
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-01.webp",
+      "width": 57,
+      "height": 57
+    },
+    {
+      "productId": "a04-fp-p4-invite-badge-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 398,
+        "y": 415,
+        "width": 56,
+        "height": 57
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-02.webp",
+      "width": 56,
+      "height": 57
+    },
+    {
+      "productId": "a04-fp-p4-invite-badge-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 455,
+        "y": 415,
+        "width": 56,
+        "height": 57
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-03.webp",
+      "width": 56,
+      "height": 57
+    },
+    {
+      "productId": "a04-fp-p4-invite-badge-04",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 511,
+        "y": 415,
+        "width": 58,
+        "height": 57
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-04.webp",
+      "width": 58,
+      "height": 57
+    },
+    {
+      "productId": "a04-fp-p4-invite-badge-05",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 568,
+        "y": 415,
+        "width": 57,
+        "height": 57
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-05.webp",
+      "width": 57,
+      "height": 57
+    },
+    {
+      "productId": "a04-fp-p4-invite-polaroid-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 339,
+        "y": 479,
+        "width": 56,
+        "height": 81
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-01.webp",
+      "width": 56,
+      "height": 81
+    },
+    {
+      "productId": "a04-fp-p4-invite-polaroid-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 397,
+        "y": 479,
+        "width": 55,
+        "height": 81
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-02.webp",
+      "width": 55,
+      "height": 81
+    },
+    {
+      "productId": "a04-fp-p4-invite-polaroid-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 454,
+        "y": 479,
+        "width": 55,
+        "height": 81
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-03.webp",
+      "width": 55,
+      "height": 81
+    },
+    {
+      "productId": "a04-fp-p4-invite-polaroid-04",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 511,
+        "y": 479,
+        "width": 55,
+        "height": 81
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-04.webp",
+      "width": 55,
+      "height": 81
+    },
+    {
+      "productId": "a04-fp-p4-invite-polaroid-05",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 569,
+        "y": 479,
+        "width": 55,
+        "height": 81
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-05.webp",
+      "width": 55,
+      "height": 81
+    },
+    {
+      "productId": "a04-fp-p4-invite-stand-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 337,
+        "y": 567,
+        "width": 70,
+        "height": 108
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-01.webp",
+      "width": 70,
+      "height": 108
+    },
+    {
+      "productId": "a04-fp-p4-invite-stand-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 407,
+        "y": 567,
+        "width": 68,
+        "height": 108
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-02.webp",
+      "width": 68,
+      "height": 108
+    },
+    {
+      "productId": "a04-fp-p4-invite-stand-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 474,
+        "y": 567,
+        "width": 68,
+        "height": 108
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-03.webp",
+      "width": 68,
+      "height": 108
+    },
+    {
+      "productId": "a04-fp-p4-invite-stand-04",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 542,
+        "y": 567,
+        "width": 68,
+        "height": 108
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-04.webp",
+      "width": 68,
+      "height": 108
+    },
+    {
+      "productId": "a04-fp-p4-invite-stand-05",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 610,
+        "y": 567,
+        "width": 68,
+        "height": 108
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-05.webp",
+      "width": 68,
+      "height": 108
+    },
+    {
+      "productId": "a04-fp-p4-invite-qstand-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 636,
+        "y": 397,
+        "width": 56,
+        "height": 80
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-01.webp",
+      "width": 56,
+      "height": 80
+    },
+    {
+      "productId": "a04-fp-p4-invite-qstand-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 693,
+        "y": 397,
+        "width": 56,
+        "height": 80
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-02.webp",
+      "width": 56,
+      "height": 80
+    },
+    {
+      "productId": "a04-fp-p4-invite-qstand-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 751,
+        "y": 397,
+        "width": 56,
+        "height": 80
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-03.webp",
+      "width": 56,
+      "height": 80
+    },
+    {
+      "productId": "a04-fp-p4-invite-qstand-04",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 809,
+        "y": 397,
+        "width": 56,
+        "height": 80
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-04.webp",
+      "width": 56,
+      "height": 80
+    },
+    {
+      "productId": "a04-fp-p4-invite-qstand-05",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 866,
+        "y": 397,
+        "width": 56,
+        "height": 80
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-05.webp",
+      "width": 56,
+      "height": 80
+    },
+    {
+      "productId": "a04-fp-p4-invite-cardset-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 631,
+        "y": 479,
+        "width": 99,
+        "height": 71
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-01.webp",
+      "width": 99,
+      "height": 71
+    },
+    {
+      "productId": "a04-fp-p4-invite-cardset-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 730,
+        "y": 479,
+        "width": 100,
+        "height": 71
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-02.webp",
+      "width": 100,
+      "height": 71
+    },
+    {
+      "productId": "a04-fp-p4-invite-cardset-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 831,
+        "y": 479,
+        "width": 93,
+        "height": 71
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-03.webp",
+      "width": 93,
+      "height": 71
+    },
+    {
+      "productId": "a04-fp-p4-invite-cardset-04",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 730,
+        "y": 550,
+        "width": 100,
+        "height": 73
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-04.webp",
+      "width": 100,
+      "height": 73
+    },
+    {
+      "productId": "a04-fp-p4-invite-cardset-05",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 831,
+        "y": 550,
+        "width": 93,
+        "height": 73
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-05.webp",
+      "width": 93,
+      "height": 73
+    },
+    {
+      "productId": "a04-fp-p4-coast-card-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 969,
+        "y": 277,
+        "width": 49,
+        "height": 72
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-card-01.webp",
+      "width": 49,
+      "height": 72
+    },
+    {
+      "productId": "a04-fp-p4-coast-card-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1053,
+        "y": 277,
+        "width": 49,
+        "height": 74
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-card-02.webp",
+      "width": 49,
+      "height": 74
+    },
+    {
+      "productId": "a04-fp-p4-coast-card-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1137,
+        "y": 276,
+        "width": 48,
+        "height": 77
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-card-03.webp",
+      "width": 48,
+      "height": 77
+    },
+    {
+      "productId": "a04-fp-p4-coast-card-04",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1010,
+        "y": 332,
+        "width": 45,
+        "height": 70
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-card-04.webp",
+      "width": 45,
+      "height": 70
+    },
+    {
+      "productId": "a04-fp-p4-coast-card-05",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1096,
+        "y": 330,
+        "width": 46,
+        "height": 74
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-card-05.webp",
+      "width": 46,
+      "height": 74
+    },
+    {
+      "productId": "a04-fp-p4-coast-stand-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 961,
+        "y": 405,
+        "width": 75,
+        "height": 132
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-01.webp",
+      "width": 75,
+      "height": 132
+    },
+    {
+      "productId": "a04-fp-p4-coast-stand-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1037,
+        "y": 404,
+        "width": 57,
+        "height": 133
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-02.webp",
+      "width": 57,
+      "height": 133
+    },
+    {
+      "productId": "a04-fp-p4-coast-stand-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1098,
+        "y": 406,
+        "width": 55,
+        "height": 131
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-03.webp",
+      "width": 55,
+      "height": 131
+    },
+    {
+      "productId": "a04-fp-p4-coast-stand-04",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1161,
+        "y": 406,
+        "width": 68,
+        "height": 132
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-04.webp",
+      "width": 68,
+      "height": 132
+    },
+    {
+      "productId": "a04-fp-p4-coast-stand-05",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 972,
+        "y": 537,
+        "width": 163,
+        "height": 139
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-05.webp",
+      "width": 163,
+      "height": 139
+    },
+    {
+      "productId": "a04-fp-p4-sweet-badge-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1262,
+        "y": 78,
+        "width": 65,
+        "height": 65
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-sweet-badge-01.webp",
+      "width": 65,
+      "height": 65
+    },
+    {
+      "productId": "a04-fp-p4-sweet-badge-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1327,
+        "y": 78,
+        "width": 66,
+        "height": 65
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-sweet-badge-02.webp",
+      "width": 66,
+      "height": 65
+    },
+    {
+      "productId": "a04-fp-p4-sweet-polaroid-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1262,
+        "y": 146,
+        "width": 64,
+        "height": 84
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-sweet-polaroid-01.webp",
+      "width": 64,
+      "height": 84
+    },
+    {
+      "productId": "a04-fp-p4-sweet-polaroid-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1327,
+        "y": 146,
+        "width": 67,
+        "height": 84
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-sweet-polaroid-02.webp",
+      "width": 67,
+      "height": 84
+    },
+    {
+      "productId": "a04-fp-p4-sweet-stand-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1394,
+        "y": 56,
+        "width": 78,
+        "height": 161
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-sweet-stand-01.webp",
+      "width": 78,
+      "height": 161
+    },
+    {
+      "productId": "a04-fp-p4-sweet-stand-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1471,
+        "y": 56,
+        "width": 77,
+        "height": 161
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-sweet-stand-02.webp",
+      "width": 77,
+      "height": 161
+    },
+    {
+      "productId": "a04-fp-p4-sweet-lacecard-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1398,
+        "y": 217,
+        "width": 74,
+        "height": 101
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-sweet-lacecard-01.webp",
+      "width": 74,
+      "height": 101
+    },
+    {
+      "productId": "a04-fp-p4-sweet-lacecard-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1473,
+        "y": 217,
+        "width": 74,
+        "height": 101
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-sweet-lacecard-02.webp",
+      "width": 74,
+      "height": 101
+    },
+    {
+      "productId": "a04-fp-p4-dance-postcard",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1281,
+        "y": 390,
+        "width": 103,
+        "height": 130
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-dance-postcard.webp",
+      "width": 103,
+      "height": 130
+    },
+    {
+      "productId": "a04-fp-p4-dance-stand",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1278,
+        "y": 525,
+        "width": 126,
+        "height": 143
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-dance-stand.webp",
+      "width": 126,
+      "height": 143
+    },
+    {
+      "productId": "a04-fp-p4-dance-shikishi",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1407,
+        "y": 373,
+        "width": 122,
+        "height": 178
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-dance-shikishi.webp",
+      "width": 122,
+      "height": 178
+    },
+    {
+      "productId": "a04-fp-p4-knight-cardset",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1283,
+        "y": 731,
+        "width": 95,
+        "height": 222
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-knight-cardset.webp",
+      "width": 95,
+      "height": 222
+    },
+    {
+      "productId": "a04-fp-p4-knight-stand",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1397,
+        "y": 712,
+        "width": 130,
+        "height": 173
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-knight-stand.webp",
+      "width": 130,
+      "height": 173
+    },
+    {
+      "productId": "a04-fp-p4-call-card-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 346,
+        "y": 752,
+        "width": 44,
+        "height": 72
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-card-01.webp",
+      "width": 44,
+      "height": 72
+    },
+    {
+      "productId": "a04-fp-p4-call-card-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 428,
+        "y": 751,
+        "width": 44,
+        "height": 74
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-card-02.webp",
+      "width": 44,
+      "height": 74
+    },
+    {
+      "productId": "a04-fp-p4-call-card-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 388,
+        "y": 803,
+        "width": 44,
+        "height": 68
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-card-03.webp",
+      "width": 44,
+      "height": 68
+    },
+    {
+      "productId": "a04-fp-p4-call-bag-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 535,
+        "y": 732,
+        "width": 88,
+        "height": 88
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-bag-01.webp",
+      "width": 88,
+      "height": 88
+    },
+    {
+      "productId": "a04-fp-p4-call-bag-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 627,
+        "y": 733,
+        "width": 100,
+        "height": 88
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-bag-02.webp",
+      "width": 100,
+      "height": 88
+    },
+    {
+      "productId": "a04-fp-p4-call-bag-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 580,
+        "y": 781,
+        "width": 101,
+        "height": 88
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-bag-03.webp",
+      "width": 101,
+      "height": 88
+    },
+    {
+      "productId": "a04-fp-p4-call-fridgestand-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 772,
+        "y": 755,
+        "width": 66,
+        "height": 76
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-01.webp",
+      "width": 66,
+      "height": 76
+    },
+    {
+      "productId": "a04-fp-p4-call-fridgestand-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 801,
+        "y": 799,
+        "width": 67,
+        "height": 74
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-02.webp",
+      "width": 67,
+      "height": 74
+    },
+    {
+      "productId": "a04-fp-p4-call-fridgestand-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 859,
+        "y": 744,
+        "width": 61,
+        "height": 131
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-03.webp",
+      "width": 61,
+      "height": 131
+    },
+    {
+      "productId": "a04-fp-p4-call-phonechain",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 933,
+        "y": 727,
+        "width": 105,
+        "height": 147
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-phonechain.webp",
+      "width": 105,
+      "height": 147
+    },
+    {
+      "productId": "a04-fp-p4-call-charm-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1034,
+        "y": 765,
+        "width": 63,
+        "height": 104
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-charm-01.webp",
+      "width": 63,
+      "height": 104
+    },
+    {
+      "productId": "a04-fp-p4-call-charm-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1097,
+        "y": 806,
+        "width": 54,
+        "height": 63
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-charm-02.webp",
+      "width": 54,
+      "height": 63
+    },
+    {
+      "productId": "a04-fp-p4-call-charm-03",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 1153,
+        "y": 806,
+        "width": 52,
+        "height": 63
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-call-charm-03.webp",
+      "width": 52,
+      "height": 63
+    },
+    {
+      "productId": "a04-fp-p4-free-arrival-01",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 792,
+        "y": 900,
+        "width": 108,
+        "height": 149
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-free-arrival-01.webp",
+      "width": 108,
+      "height": 149
+    },
+    {
+      "productId": "a04-fp-p4-free-arrival-02",
+      "source": "evidence/a04-fangperson/menu-4.webp",
+      "crop": {
+        "x": 900,
+        "y": 895,
+        "width": 111,
+        "height": 155
+      },
+      "output": "assets/a04-fangperson/products/a04-fp-p4-free-arrival-02.webp",
+      "width": 111,
+      "height": 155
+    }
+  ]
+}

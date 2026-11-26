@@ -1,0 +1,3242 @@
+[
+  {
+    "id": "b09-xmm-stand0",
+    "source": "formal-7.webp",
+    "box": [
+      331,
+      36,
+      416,
+      184
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand0.webp",
+    "sha256": "6bb1d4f3b4d99bb7824e1f0a114e4a2bf9425c1f0934777e51fabda5db0afbce"
+  },
+  {
+    "id": "b09-xmm-stand1",
+    "source": "formal-7.webp",
+    "box": [
+      415,
+      36,
+      507,
+      184
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand1.webp",
+    "sha256": "e933def644df2a8bd79418e94ab40fffe6cf25ca18adbcb3480cf3ac7c228eeb"
+  },
+  {
+    "id": "b09-xmm-stand2",
+    "source": "formal-7.webp",
+    "box": [
+      507,
+      36,
+      591,
+      184
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand2.webp",
+    "sha256": "9922a8576345c938d81d3cd8171348e55815ff0dd5e1deebaee14f1d1e048f93"
+  },
+  {
+    "id": "b09-xmm-stand3",
+    "source": "formal-7.webp",
+    "box": [
+      591,
+      36,
+      668,
+      184
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand3.webp",
+    "sha256": "4c25ef80ea9c3b1160e94b923a335f975a878c45a4fe2511dec28df1555b2586"
+  },
+  {
+    "id": "b09-xmm-stand4",
+    "source": "formal-7.webp",
+    "box": [
+      665,
+      36,
+      752,
+      184
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand4.webp",
+    "sha256": "1d9dec5685271a66363b3f5a420a4177a75d4073b2da268b494c8208625578a6"
+  },
+  {
+    "id": "b09-xmm-stand5",
+    "source": "formal-7.webp",
+    "box": [
+      752,
+      36,
+      836,
+      184
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand5.webp",
+    "sha256": "e13ed9dff57df9d98c44bd24cfe2db81804346472ce490605f62aeba84076956"
+  },
+  {
+    "id": "b09-xmm-stand6",
+    "source": "formal-7.webp",
+    "box": [
+      838,
+      36,
+      925,
+      184
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand6.webp",
+    "sha256": "adfef9503f280ab1577217b2d8bb97385042095826cfa6385dbe0386d2c1c366"
+  },
+  {
+    "id": "b09-xmm-stand7",
+    "source": "formal-7.webp",
+    "box": [
+      925,
+      36,
+      1041,
+      184
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand7.webp",
+    "sha256": "34cf68d150ef2db7cf868a3d62dfda083d04d70831a0eeb365d0cd5623227ae3"
+  },
+  {
+    "id": "b09-xmm-stand8",
+    "source": "formal-7.webp",
+    "box": [
+      330,
+      186,
+      417,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand8.webp",
+    "sha256": "218d7bb9afabd62084af9ee97862066a35ebbb2858472e1dffbc32e35fb43c86"
+  },
+  {
+    "id": "b09-xmm-stand9",
+    "source": "formal-7.webp",
+    "box": [
+      417,
+      186,
+      506,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand9.webp",
+    "sha256": "9798361ed9c346562c73cfd1d27eedf34c82bb66f00028d52bec05eae34d3253"
+  },
+  {
+    "id": "b09-xmm-stand10",
+    "source": "formal-7.webp",
+    "box": [
+      505,
+      186,
+      591,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand10.webp",
+    "sha256": "0bbc4fc280dbddd4d273c92ed7f6f275bccf92ba8345618bfbb4770a90ce5a07"
+  },
+  {
+    "id": "b09-xmm-stand11",
+    "source": "formal-7.webp",
+    "box": [
+      589,
+      186,
+      672,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand11.webp",
+    "sha256": "5a52ebcf7d56586f703cea5718cfb90fd189aa4b0f455bccc43c927628e93d29"
+  },
+  {
+    "id": "b09-xmm-stand12",
+    "source": "formal-7.webp",
+    "box": [
+      672,
+      186,
+      756,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand12.webp",
+    "sha256": "6e3c4d4e6912e064191181a396a0a78aebad8689ce52ce269fa9f13b2630836a"
+  },
+  {
+    "id": "b09-xmm-stand13",
+    "source": "formal-7.webp",
+    "box": [
+      755,
+      186,
+      838,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand13.webp",
+    "sha256": "81494c539c4b76ac09308c027178e98ac407bc3d0f77324415470b94bf2250fc"
+  },
+  {
+    "id": "b09-xmm-stand14",
+    "source": "formal-7.webp",
+    "box": [
+      837,
+      186,
+      925,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand14.webp",
+    "sha256": "295863cbcf753a9f60ee8225d0eb71d453d56442bc043479ade7b5613d5202ed"
+  },
+  {
+    "id": "b09-xmm-stand15",
+    "source": "formal-7.webp",
+    "box": [
+      925,
+      186,
+      1041,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand15.webp",
+    "sha256": "7b7c02174207457ac2ba01dda934195cc377d72417df20a6e18f68e9226f8f9d"
+  },
+  {
+    "id": "b09-xmm-stand16",
+    "source": "formal-7.webp",
+    "box": [
+      330,
+      327,
+      416,
+      451
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand16.webp",
+    "sha256": "f74f6fbfc908a4f03d0fc4a498899d9a20114d84f50c56dafd41ac5c55e7438d"
+  },
+  {
+    "id": "b09-xmm-stand17",
+    "source": "formal-7.webp",
+    "box": [
+      417,
+      327,
+      505,
+      451
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand17.webp",
+    "sha256": "9169f1cef3ae3be901bfea099d0f26c4e19fd81aa9863ac068b05aa0ff36da0d"
+  },
+  {
+    "id": "b09-xmm-stand18",
+    "source": "formal-7.webp",
+    "box": [
+      505,
+      327,
+      591,
+      451
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand18.webp",
+    "sha256": "36a3953a87e2fc02ad608feb01ef32e4e927e88229439feba83488bc0f9fcbe6"
+  },
+  {
+    "id": "b09-xmm-stand19",
+    "source": "formal-7.webp",
+    "box": [
+      589,
+      327,
+      673,
+      451
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand19.webp",
+    "sha256": "fc33e38a395a5e42fb9c02e096c0d9016732b508fa9d41806681712986de0cae"
+  },
+  {
+    "id": "b09-xmm-stand20",
+    "source": "formal-7.webp",
+    "box": [
+      673,
+      327,
+      758,
+      451
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand20.webp",
+    "sha256": "630b366feb37e9637a5906e6a3bd3bf7fca64568239f6b6b02882ef71cf5556d"
+  },
+  {
+    "id": "b09-xmm-stand21",
+    "source": "formal-7.webp",
+    "box": [
+      758,
+      327,
+      845,
+      451
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand21.webp",
+    "sha256": "41bdbb1f6fa27d816a93812d4b0bf57ce6354da222001c898b030dacd6951b00"
+  },
+  {
+    "id": "b09-xmm-stand22",
+    "source": "formal-7.webp",
+    "box": [
+      842,
+      327,
+      929,
+      451
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand22.webp",
+    "sha256": "a6cd488195e4a35d29ecd630568b0f97426f328acea2ffbd29981ddd2589da6d"
+  },
+  {
+    "id": "b09-xmm-stand23",
+    "source": "formal-7.webp",
+    "box": [
+      927,
+      327,
+      1041,
+      451
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand23.webp",
+    "sha256": "19f457473587a474ad5a804e482e53db963c1efe086ca22ff11bae393882dd07"
+  },
+  {
+    "id": "b09-xmm-stand24",
+    "source": "formal-7.webp",
+    "box": [
+      329,
+      457,
+      416,
+      601
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand24.webp",
+    "sha256": "12ab812a031ca5019b3c188d96ffa962440bee67fb4d75b249641bb1d2926613"
+  },
+  {
+    "id": "b09-xmm-stand25",
+    "source": "formal-7.webp",
+    "box": [
+      418,
+      457,
+      504,
+      601
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand25.webp",
+    "sha256": "18ad44009a70a2e53fdd76c53ea982ffeca9b14681b7aa4936d8602ce15d0f90"
+  },
+  {
+    "id": "b09-xmm-stand26",
+    "source": "formal-7.webp",
+    "box": [
+      505,
+      457,
+      587,
+      601
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand26.webp",
+    "sha256": "f64a8303ca2258264de2052999f082e2aeeb7c21cd16d06fded5b1747baebb02"
+  },
+  {
+    "id": "b09-xmm-stand27",
+    "source": "formal-7.webp",
+    "box": [
+      586,
+      457,
+      675,
+      601
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand27.webp",
+    "sha256": "75ec5401f738fc0cde462c37555eebdefdcfb8098b6961c47221018c38cc73df"
+  },
+  {
+    "id": "b09-xmm-stand28",
+    "source": "formal-7.webp",
+    "box": [
+      674,
+      457,
+      760,
+      601
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand28.webp",
+    "sha256": "ad5ff30f71c6aacd694bacb677277536c5246afb6dd136c74fa16c42fc0889ac"
+  },
+  {
+    "id": "b09-xmm-stand29",
+    "source": "formal-7.webp",
+    "box": [
+      758,
+      457,
+      842,
+      601
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand29.webp",
+    "sha256": "d61b6b834669a4c9d820706365d07402b7a48914dd95c6b68fadaba4da93baf8"
+  },
+  {
+    "id": "b09-xmm-stand30",
+    "source": "formal-7.webp",
+    "box": [
+      842,
+      457,
+      926,
+      601
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand30.webp",
+    "sha256": "6f00cc452f4c60b14bb4504a95f10cc4d1696c7a6a6071501afa7871c08c0011"
+  },
+  {
+    "id": "b09-xmm-stand31",
+    "source": "formal-7.webp",
+    "box": [
+      925,
+      457,
+      1041,
+      601
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stand31.webp",
+    "sha256": "83ec5f47fbbbdd49e403e770b57427b0bcf5ff23d4fdfeb19b6fb5380f860761"
+  },
+  {
+    "id": "b09-xmm-key0",
+    "source": "formal-7.webp",
+    "box": [
+      12,
+      227,
+      70,
+      352
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key0.webp",
+    "sha256": "87749e5e9873d081af92951c5e1869c48460bbdaf92fb440c0d85531d06229f2"
+  },
+  {
+    "id": "b09-xmm-key1",
+    "source": "formal-7.webp",
+    "box": [
+      70,
+      227,
+      128,
+      352
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key1.webp",
+    "sha256": "b0c22f046b63673e1a2573a5fdd6395f0ff99eac623191888c45b230e78519f1"
+  },
+  {
+    "id": "b09-xmm-key2",
+    "source": "formal-7.webp",
+    "box": [
+      129,
+      227,
+      189,
+      352
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key2.webp",
+    "sha256": "dfb9bd4f7e5b3d42b22e0e239e85376d7d064d845c8f92d14c4f0e8214bed985"
+  },
+  {
+    "id": "b09-xmm-key3",
+    "source": "formal-7.webp",
+    "box": [
+      188,
+      227,
+      245,
+      352
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key3.webp",
+    "sha256": "aee7845165679813c93d2d52d668dbce91531632607bbf63ee8e7a2ee87d6a2e"
+  },
+  {
+    "id": "b09-xmm-key4",
+    "source": "formal-7.webp",
+    "box": [
+      244,
+      227,
+      304,
+      352
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key4.webp",
+    "sha256": "3933a4e8c0fe087adb5bee59c19a27cb7fff9f12e1d3ab8abb1d9e1d6ab49150"
+  },
+  {
+    "id": "b09-xmm-key5",
+    "source": "formal-7.webp",
+    "box": [
+      12,
+      353,
+      71,
+      434
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key5.webp",
+    "sha256": "adda56cb9446ec70990e0b8f228219cddfadf7366e31d5a31abfe4ea86ff7960"
+  },
+  {
+    "id": "b09-xmm-key6",
+    "source": "formal-7.webp",
+    "box": [
+      72,
+      353,
+      131,
+      434
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key6.webp",
+    "sha256": "43337cdcf01a6e14ff2407de4d58a5d8fdf845d4301f080560e1211141f61f60"
+  },
+  {
+    "id": "b09-xmm-key7",
+    "source": "formal-7.webp",
+    "box": [
+      131,
+      353,
+      189,
+      434
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key7.webp",
+    "sha256": "30ecb273ffb5b689ae0eaed501966dd325c12001e61e5f35c034311012861a62"
+  },
+  {
+    "id": "b09-xmm-key8",
+    "source": "formal-7.webp",
+    "box": [
+      188,
+      353,
+      245,
+      434
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key8.webp",
+    "sha256": "e439949614f57d3315e0069dfc84b848e03e1117e8152340e0710558ab8faeac"
+  },
+  {
+    "id": "b09-xmm-key9",
+    "source": "formal-7.webp",
+    "box": [
+      244,
+      353,
+      309,
+      434
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key9.webp",
+    "sha256": "978778add79022c1819dd6810321a4ea0f0ca4b64bbf16d67f2c809f49d3949a"
+  },
+  {
+    "id": "b09-xmm-key10",
+    "source": "formal-7.webp",
+    "box": [
+      12,
+      434,
+      70,
+      521
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key10.webp",
+    "sha256": "2791941cf565e12e96f11cfb464adaa5f0249aad7c5788a0a61ef04245f927b6"
+  },
+  {
+    "id": "b09-xmm-key11",
+    "source": "formal-7.webp",
+    "box": [
+      69,
+      434,
+      128,
+      521
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key11.webp",
+    "sha256": "1f8d461cb0fd37ad8193d069e57c242939e515fdeaf2437e78d857406f4a1c8d"
+  },
+  {
+    "id": "b09-xmm-key12",
+    "source": "formal-7.webp",
+    "box": [
+      128,
+      434,
+      189,
+      521
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key12.webp",
+    "sha256": "b72d606c4242ad52fd5818ca5ef0f3949fb3ef96dec8732825668ae767f5f14c"
+  },
+  {
+    "id": "b09-xmm-key13",
+    "source": "formal-7.webp",
+    "box": [
+      188,
+      434,
+      247,
+      521
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key13.webp",
+    "sha256": "425e63608bbf6d8b1e3baece59c60ac2e0830d211ee11952a3d637c25ea1a353"
+  },
+  {
+    "id": "b09-xmm-key14",
+    "source": "formal-7.webp",
+    "box": [
+      247,
+      434,
+      316,
+      521
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key14.webp",
+    "sha256": "6a154d10790da087874b690c0c5f7f2f663d88442de3aa04ee9cbed0180da320"
+  },
+  {
+    "id": "b09-xmm-key15",
+    "source": "formal-7.webp",
+    "box": [
+      12,
+      522,
+      71,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key15.webp",
+    "sha256": "0ab3a4f37ab367f61436717b5dbc20482fb42b4d989861a27d4d479ee9722822"
+  },
+  {
+    "id": "b09-xmm-key16",
+    "source": "formal-7.webp",
+    "box": [
+      71,
+      522,
+      130,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key16.webp",
+    "sha256": "0f43bedf4ae74ef46e546c29fd04326e20245e9efb2d39a2dd927a768fd7605b"
+  },
+  {
+    "id": "b09-xmm-key17",
+    "source": "formal-7.webp",
+    "box": [
+      131,
+      522,
+      194,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key17.webp",
+    "sha256": "e2710c9850a3c06204efd2f1433a7b9f195df1b27208e52301945ce249cf81b8"
+  },
+  {
+    "id": "b09-xmm-key18",
+    "source": "formal-7.webp",
+    "box": [
+      190,
+      522,
+      250,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key18.webp",
+    "sha256": "d9a6a5b5e2488bc63d75d875e324058acfd50adad40af37d319c5e539f978f32"
+  },
+  {
+    "id": "b09-xmm-key19",
+    "source": "formal-7.webp",
+    "box": [
+      248,
+      522,
+      312,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key19.webp",
+    "sha256": "ac85b33053d26d25457605d6f9eff472c184e2e0991c0d949017d97588235bcd"
+  },
+  {
+    "id": "b09-xmm-key20",
+    "source": "formal-7.webp",
+    "box": [
+      12,
+      600,
+      75,
+      685
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key20.webp",
+    "sha256": "08aee85bccd7aa016f509b64177af632d53a819599e2fc05e51840d970cc9136"
+  },
+  {
+    "id": "b09-xmm-key21",
+    "source": "formal-7.webp",
+    "box": [
+      74,
+      600,
+      136,
+      685
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key21.webp",
+    "sha256": "6432b4cf68d33ca64b18defdd6ad32e127ff7ee363b47478f79ae8a40042189a"
+  },
+  {
+    "id": "b09-xmm-key22",
+    "source": "formal-7.webp",
+    "box": [
+      131,
+      600,
+      192,
+      685
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key22.webp",
+    "sha256": "f379fe185d07433129828d81dd468ab8e2c40885a93f9ab545d071509f8dfe48"
+  },
+  {
+    "id": "b09-xmm-key23",
+    "source": "formal-7.webp",
+    "box": [
+      188,
+      600,
+      255,
+      685
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-key23.webp",
+    "sha256": "8431f1ff653f837d7a731e87acbaed8e463958c024a54489296c4526bfa9b325"
+  },
+  {
+    "id": "b09-xmm-badge580",
+    "source": "formal-7.webp",
+    "box": [
+      22,
+      710,
+      110,
+      800
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge580.webp",
+    "sha256": "f78342ce06bfd050fb59519cc78a48d04059466c22ccde15e768882272fc61ff"
+  },
+  {
+    "id": "b09-xmm-badge581",
+    "source": "formal-7.webp",
+    "box": [
+      112,
+      710,
+      200,
+      800
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge581.webp",
+    "sha256": "e4c09da26acd2780e372d13e4318cb8a95a2d9c401dfd1cdb0ebe31ea975696f"
+  },
+  {
+    "id": "b09-xmm-badge582",
+    "source": "formal-7.webp",
+    "box": [
+      201,
+      710,
+      289,
+      800
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge582.webp",
+    "sha256": "51c2d3510e4e0b595419380e88fcc179db318f4b3df1fa08ddfb52bc390632ae"
+  },
+  {
+    "id": "b09-xmm-badge583",
+    "source": "formal-7.webp",
+    "box": [
+      291,
+      710,
+      379,
+      800
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge583.webp",
+    "sha256": "1851b3977bbb06cde3fc370fc769eb6cda35d3666a19f51c59794e367632064a"
+  },
+  {
+    "id": "b09-xmm-badge584",
+    "source": "formal-7.webp",
+    "box": [
+      380,
+      710,
+      468,
+      800
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge584.webp",
+    "sha256": "2cdafab9b64cf1ce00a490b5d9adf54765c221ce2f67a3fc225c992f41ff2a5c"
+  },
+  {
+    "id": "b09-xmm-badge585",
+    "source": "formal-7.webp",
+    "box": [
+      470,
+      710,
+      558,
+      800
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge585.webp",
+    "sha256": "f0ac84ba6c1b258f60f77de515d9e97cc42a86433d86388627825ec30f079d3e"
+  },
+  {
+    "id": "b09-xmm-badge586",
+    "source": "formal-7.webp",
+    "box": [
+      560,
+      710,
+      648,
+      800
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge586.webp",
+    "sha256": "dc9c136997c89a2757fd938e33ba0f9411dc3ba609b4a933d0ec2cd90a9d9dad"
+  },
+  {
+    "id": "b09-xmm-badge587",
+    "source": "formal-7.webp",
+    "box": [
+      649,
+      710,
+      737,
+      800
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge587.webp",
+    "sha256": "0d49588f6aa631b54ce8590dc5dfac290461840951a3c9325eedc8fedba90ce4"
+  },
+  {
+    "id": "b09-xmm-badge588",
+    "source": "formal-7.webp",
+    "box": [
+      22,
+      799,
+      110,
+      889
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge588.webp",
+    "sha256": "047c2d9e09a8c117ce73eca80b8e3d95db4e8b7967bf3883a3b4c0205a65ba17"
+  },
+  {
+    "id": "b09-xmm-badge589",
+    "source": "formal-7.webp",
+    "box": [
+      112,
+      799,
+      200,
+      889
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge589.webp",
+    "sha256": "3ae57031301ffb4510355b5ce622b3990ed6850c10c0ee8438b8819cf7912a09"
+  },
+  {
+    "id": "b09-xmm-badge5810",
+    "source": "formal-7.webp",
+    "box": [
+      201,
+      799,
+      289,
+      889
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5810.webp",
+    "sha256": "981a7b2db20209086b892cc5afc572c3910265a0b52d685dcf9949b48bf9a3e5"
+  },
+  {
+    "id": "b09-xmm-badge5811",
+    "source": "formal-7.webp",
+    "box": [
+      291,
+      799,
+      379,
+      889
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5811.webp",
+    "sha256": "4b4cf047d51a8a3f0bdb3b3957ab405cad083ce1bd9aaa535d31c3f0229af965"
+  },
+  {
+    "id": "b09-xmm-badge5812",
+    "source": "formal-7.webp",
+    "box": [
+      380,
+      799,
+      468,
+      889
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5812.webp",
+    "sha256": "c8e9e01d6f055e935be819e1bbf0f53dc7817eac0a23edbcdf13153ef6f79ecc"
+  },
+  {
+    "id": "b09-xmm-badge5813",
+    "source": "formal-7.webp",
+    "box": [
+      470,
+      799,
+      558,
+      889
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5813.webp",
+    "sha256": "ef0719ce241d44cc28843acf478973403d6297731af919a154148cbf3d23b647"
+  },
+  {
+    "id": "b09-xmm-badge5814",
+    "source": "formal-7.webp",
+    "box": [
+      560,
+      799,
+      648,
+      889
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5814.webp",
+    "sha256": "aa25af638d9897336cffdb213ed50f3ae4a0c7fc37c7134c57d22d193bcf22fc"
+  },
+  {
+    "id": "b09-xmm-badge5815",
+    "source": "formal-7.webp",
+    "box": [
+      649,
+      799,
+      737,
+      889
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5815.webp",
+    "sha256": "d407ee88662c801519f1b109e4e3934385de92e33d3522f5e03e5a1980964406"
+  },
+  {
+    "id": "b09-xmm-badge5816",
+    "source": "formal-7.webp",
+    "box": [
+      22,
+      888,
+      110,
+      978
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5816.webp",
+    "sha256": "841c65fb0bfbd8000cf0ffaab3a9ba2712b0e1df994529f6fcb0b78e00e8507a"
+  },
+  {
+    "id": "b09-xmm-badge5817",
+    "source": "formal-7.webp",
+    "box": [
+      112,
+      888,
+      200,
+      978
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5817.webp",
+    "sha256": "bbffd542e8af719eba27f7bbe87570f7660f59ac5fdb78b3d918fe4221e70aa0"
+  },
+  {
+    "id": "b09-xmm-badge5818",
+    "source": "formal-7.webp",
+    "box": [
+      201,
+      888,
+      289,
+      978
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5818.webp",
+    "sha256": "5a6741e454d667f55aeb2a7eee14e96c53e2b2e8dfb7496328e0e8501143480a"
+  },
+  {
+    "id": "b09-xmm-badge5819",
+    "source": "formal-7.webp",
+    "box": [
+      291,
+      888,
+      379,
+      978
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5819.webp",
+    "sha256": "988f2ed8539ca83f95fdf1b1dde554537cf6e1b2f6bfd25ddfc5b3f85be4795d"
+  },
+  {
+    "id": "b09-xmm-badge5820",
+    "source": "formal-7.webp",
+    "box": [
+      380,
+      888,
+      468,
+      978
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5820.webp",
+    "sha256": "3b6e546614288c312604b1b0ce657899798b12efa77d18719c7ed8bc075606fc"
+  },
+  {
+    "id": "b09-xmm-badge5821",
+    "source": "formal-7.webp",
+    "box": [
+      470,
+      888,
+      558,
+      978
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5821.webp",
+    "sha256": "f0118ea4019a51fe165d4a03a58e98549c5e207c53375aa3a6990416bd28646c"
+  },
+  {
+    "id": "b09-xmm-badge5822",
+    "source": "formal-7.webp",
+    "box": [
+      560,
+      888,
+      648,
+      978
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5822.webp",
+    "sha256": "89b0b3b98f082fa0ee47e698908aeedee7a8a087a6dee9bf03fed47458d92a91"
+  },
+  {
+    "id": "b09-xmm-badge5823",
+    "source": "formal-7.webp",
+    "box": [
+      649,
+      888,
+      737,
+      978
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5823.webp",
+    "sha256": "97a6c83652041587821055eced8a969757f33a4cc451313771fd12de0463bb80"
+  },
+  {
+    "id": "b09-xmm-badge5824",
+    "source": "formal-7.webp",
+    "box": [
+      22,
+      977,
+      110,
+      1067
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5824.webp",
+    "sha256": "c31e57a5148df261dd648176f3daedfb62342c91f3a75d99976da93bb6b1791d"
+  },
+  {
+    "id": "b09-xmm-badge5825",
+    "source": "formal-7.webp",
+    "box": [
+      112,
+      977,
+      200,
+      1067
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5825.webp",
+    "sha256": "d02fb9f06e7a2e169c3bda31013ddf619af4cbba7a2457c967a1bc494a431c20"
+  },
+  {
+    "id": "b09-xmm-badge5826",
+    "source": "formal-7.webp",
+    "box": [
+      201,
+      977,
+      289,
+      1067
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5826.webp",
+    "sha256": "260a3e7ad2a3e90cd6b430a30a16b061fdd8517126281c87f32fc3e1b5c79193"
+  },
+  {
+    "id": "b09-xmm-badge5827",
+    "source": "formal-7.webp",
+    "box": [
+      291,
+      977,
+      379,
+      1067
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5827.webp",
+    "sha256": "d9647b49fe188948e56d9b9526857fdb8363d323b1a3df5a55f29e8141e1ff47"
+  },
+  {
+    "id": "b09-xmm-badge5828",
+    "source": "formal-7.webp",
+    "box": [
+      380,
+      977,
+      468,
+      1067
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5828.webp",
+    "sha256": "0c62c476fa23412b333f21c6e85426e569f0ed86fbe0f017219e3a0a0b90c7e2"
+  },
+  {
+    "id": "b09-xmm-badge5829",
+    "source": "formal-7.webp",
+    "box": [
+      470,
+      977,
+      558,
+      1067
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5829.webp",
+    "sha256": "ff4cb9a083da437404af9337563fe023b7e438ce0f31f19075e1e180c31099a5"
+  },
+  {
+    "id": "b09-xmm-badge5830",
+    "source": "formal-7.webp",
+    "box": [
+      560,
+      977,
+      648,
+      1067
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5830.webp",
+    "sha256": "4074d50e9863430ca74827faecdb1fdcf4e85a9397307a2241f5eb0e40763e70"
+  },
+  {
+    "id": "b09-xmm-badge5831",
+    "source": "formal-7.webp",
+    "box": [
+      649,
+      977,
+      737,
+      1067
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge5831.webp",
+    "sha256": "ee79aa1b9ed8295ce81f1c376214b41651226390eeb51c397e838d95694317d3"
+  },
+  {
+    "id": "b09-xmm-paper100",
+    "source": "formal-7.webp",
+    "box": [
+      32,
+      1080,
+      119,
+      1167
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper100.webp",
+    "sha256": "3561a2eafa30b90249fc706fdef18333e9f4e873875de264b130b9e72390c194"
+  },
+  {
+    "id": "b09-xmm-paper101",
+    "source": "formal-7.webp",
+    "box": [
+      118,
+      1080,
+      205,
+      1167
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper101.webp",
+    "sha256": "1db885b12f0be3368129c8deb6699311c175efe3db930e02cc0145432d6d75cc"
+  },
+  {
+    "id": "b09-xmm-paper102",
+    "source": "formal-7.webp",
+    "box": [
+      205,
+      1080,
+      292,
+      1167
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper102.webp",
+    "sha256": "ceb096c7d139f2721b6c35db85d628d66e3ef012e35260bda0af6fb66458cce5"
+  },
+  {
+    "id": "b09-xmm-paper103",
+    "source": "formal-7.webp",
+    "box": [
+      292,
+      1080,
+      379,
+      1167
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper103.webp",
+    "sha256": "fced918c53f02d04f206072300116137c2bbabfb8d1d5b2ca6206a3d9b90ddad"
+  },
+  {
+    "id": "b09-xmm-paper104",
+    "source": "formal-7.webp",
+    "box": [
+      378,
+      1080,
+      465,
+      1167
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper104.webp",
+    "sha256": "ebfcd59620dac0a44622feaec77b31d462d57126df84f0f51295e4fb2bf4c1c1"
+  },
+  {
+    "id": "b09-xmm-paper105",
+    "source": "formal-7.webp",
+    "box": [
+      464,
+      1080,
+      551,
+      1167
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper105.webp",
+    "sha256": "dee68a7120d192eedfdaa40cc9873c75c38f0950dba57ac0a27642628608839a"
+  },
+  {
+    "id": "b09-xmm-paper106",
+    "source": "formal-7.webp",
+    "box": [
+      551,
+      1080,
+      638,
+      1167
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper106.webp",
+    "sha256": "f26516092eaad12b89c00e9f0759abe0d48d69f8a51f0fa9123362e0dfc7800d"
+  },
+  {
+    "id": "b09-xmm-paper107",
+    "source": "formal-7.webp",
+    "box": [
+      638,
+      1080,
+      725,
+      1167
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper107.webp",
+    "sha256": "9f5a9632f4f46eeb62fddd3343e465d69714e989846a2e2133f0cc8618fb6308"
+  },
+  {
+    "id": "b09-xmm-paper108",
+    "source": "formal-7.webp",
+    "box": [
+      32,
+      1166,
+      119,
+      1253
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper108.webp",
+    "sha256": "80282a231043a35f7da82d45abc91269a93868a441181ee6d8a1ec67f40c9ba6"
+  },
+  {
+    "id": "b09-xmm-paper109",
+    "source": "formal-7.webp",
+    "box": [
+      118,
+      1166,
+      205,
+      1253
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper109.webp",
+    "sha256": "ebb47cac496b5e8497cfe25e05075b3f4827bb0ee9f0473207326c455983a371"
+  },
+  {
+    "id": "b09-xmm-paper1010",
+    "source": "formal-7.webp",
+    "box": [
+      205,
+      1166,
+      292,
+      1253
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1010.webp",
+    "sha256": "5f6ab0094c2dcaf5ef4f3b18d21d8cf749c6ad8ab4a7ee8524e81520b2aec0a8"
+  },
+  {
+    "id": "b09-xmm-paper1011",
+    "source": "formal-7.webp",
+    "box": [
+      292,
+      1166,
+      379,
+      1253
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1011.webp",
+    "sha256": "8bfc071f1ca537993509ab35d3f320bfb6b6ff37824631fa69b202882f5783fa"
+  },
+  {
+    "id": "b09-xmm-paper1012",
+    "source": "formal-7.webp",
+    "box": [
+      378,
+      1166,
+      465,
+      1253
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1012.webp",
+    "sha256": "5d5b2dc5dfaceef8c2602ce04072a831136d7ada3241be6d09e07f7045b614d2"
+  },
+  {
+    "id": "b09-xmm-paper1013",
+    "source": "formal-7.webp",
+    "box": [
+      464,
+      1166,
+      551,
+      1253
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1013.webp",
+    "sha256": "989d2c78df953367d0f2cf5581f017ac97f76da0faa51fefa4ba0f61d7323ed4"
+  },
+  {
+    "id": "b09-xmm-paper1014",
+    "source": "formal-7.webp",
+    "box": [
+      551,
+      1166,
+      638,
+      1253
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1014.webp",
+    "sha256": "f972d661b7586a4b72c0b7e25f0da35ad05155801b93e9502fdcabad34ecc081"
+  },
+  {
+    "id": "b09-xmm-paper1015",
+    "source": "formal-7.webp",
+    "box": [
+      638,
+      1166,
+      725,
+      1253
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1015.webp",
+    "sha256": "4b4cb272ec42015d657a8c8855af2e4f4624dc0f9f8a33c52f91b5d6559f9dde"
+  },
+  {
+    "id": "b09-xmm-paper1016",
+    "source": "formal-7.webp",
+    "box": [
+      32,
+      1252,
+      119,
+      1339
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1016.webp",
+    "sha256": "a721598e65dd187bbe6240611a1d525ddfd7904f96514be0755768060fc70b12"
+  },
+  {
+    "id": "b09-xmm-paper1017",
+    "source": "formal-7.webp",
+    "box": [
+      118,
+      1252,
+      205,
+      1339
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1017.webp",
+    "sha256": "2661c31da4cdc8a464d20d8018d8b26baba66ef05ff7c8f5b48a609a716653dd"
+  },
+  {
+    "id": "b09-xmm-paper1018",
+    "source": "formal-7.webp",
+    "box": [
+      205,
+      1252,
+      292,
+      1339
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1018.webp",
+    "sha256": "30c61c035c534ef970ee08454ddfcf5b613bffc3d8f691b5bc340ea7e213821d"
+  },
+  {
+    "id": "b09-xmm-paper1019",
+    "source": "formal-7.webp",
+    "box": [
+      292,
+      1252,
+      379,
+      1339
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1019.webp",
+    "sha256": "1a6a8d1d2065b143e648af754982921c296b4a0a69ea7a7ba8d8c7c869aa0b17"
+  },
+  {
+    "id": "b09-xmm-paper1020",
+    "source": "formal-7.webp",
+    "box": [
+      378,
+      1252,
+      465,
+      1339
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1020.webp",
+    "sha256": "9ad4041e5fbcd99433434f606af973cc55ce1993a996268f543329c3fa43c251"
+  },
+  {
+    "id": "b09-xmm-paper1021",
+    "source": "formal-7.webp",
+    "box": [
+      464,
+      1252,
+      551,
+      1339
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1021.webp",
+    "sha256": "7681b4bb068a82899552d719df40dea8f8d795f871854bba1b87951e53ff6883"
+  },
+  {
+    "id": "b09-xmm-paper1022",
+    "source": "formal-7.webp",
+    "box": [
+      551,
+      1252,
+      638,
+      1339
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1022.webp",
+    "sha256": "6c7f6e04f37c20ac24b0315ea8527039dac394ed5b11150e1c8a90ed7c7a0d1f"
+  },
+  {
+    "id": "b09-xmm-paper1023",
+    "source": "formal-7.webp",
+    "box": [
+      638,
+      1252,
+      725,
+      1339
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1023.webp",
+    "sha256": "c0fb75595073bbb5c96cc59561749bb04e81edbecdb1dac73f06d09e48eb410c"
+  },
+  {
+    "id": "b09-xmm-paper1024",
+    "source": "formal-7.webp",
+    "box": [
+      32,
+      1338,
+      119,
+      1425
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1024.webp",
+    "sha256": "43091c9b44ba9520af9d6cf3fc7c5ad15f90250db795724860dde7b287f14d54"
+  },
+  {
+    "id": "b09-xmm-paper1025",
+    "source": "formal-7.webp",
+    "box": [
+      118,
+      1338,
+      205,
+      1425
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1025.webp",
+    "sha256": "c8a36b337529fecc72ddc28b134626e628680bd5e00d3fcf35f7803d6090b474"
+  },
+  {
+    "id": "b09-xmm-paper1026",
+    "source": "formal-7.webp",
+    "box": [
+      205,
+      1338,
+      292,
+      1425
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1026.webp",
+    "sha256": "261b0ea143b091afb2c89e8eabdcb62901f5134a5a5cb51bb1261b3339f023da"
+  },
+  {
+    "id": "b09-xmm-paper1027",
+    "source": "formal-7.webp",
+    "box": [
+      292,
+      1338,
+      379,
+      1425
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1027.webp",
+    "sha256": "6f54ea77633830fb84e9de1d47db94629cfb25d1483974674f40de42aab491dd"
+  },
+  {
+    "id": "b09-xmm-paper1028",
+    "source": "formal-7.webp",
+    "box": [
+      378,
+      1338,
+      465,
+      1425
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1028.webp",
+    "sha256": "f7559100e7f659d99b7a0f57d142f6ec7b24e2c9c850bc9de262549343da2da2"
+  },
+  {
+    "id": "b09-xmm-paper1029",
+    "source": "formal-7.webp",
+    "box": [
+      464,
+      1338,
+      551,
+      1425
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1029.webp",
+    "sha256": "dfc4ebbe5bb65536525742f5a7735bfa1ccf40fdbc6ec7cd039e1555986c0794"
+  },
+  {
+    "id": "b09-xmm-paper1030",
+    "source": "formal-7.webp",
+    "box": [
+      551,
+      1338,
+      638,
+      1425
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1030.webp",
+    "sha256": "876847b1f6181c679b7e7366a31bc01b59ef82ed4b5d661b0d7d1d190c7a2f8d"
+  },
+  {
+    "id": "b09-xmm-paper1031",
+    "source": "formal-7.webp",
+    "box": [
+      638,
+      1338,
+      725,
+      1425
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1031.webp",
+    "sha256": "fce1ee7a67aa11499979c65c1facce73ebe52280414d8d80f16677031226e33a"
+  },
+  {
+    "id": "b09-xmm-plush0",
+    "source": "formal-8.webp",
+    "box": [
+      303,
+      4,
+      431,
+      159
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush0.webp",
+    "sha256": "44303286539e641a24c39ccfac133c77792ee7b11be1072a7f727c4278228ffa"
+  },
+  {
+    "id": "b09-xmm-plush1",
+    "source": "formal-8.webp",
+    "box": [
+      427,
+      4,
+      555,
+      159
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush1.webp",
+    "sha256": "16a280bb7b93bd674c06303b634663b654cdc80d6d9900454d946058f80e7d63"
+  },
+  {
+    "id": "b09-xmm-plush2",
+    "source": "formal-8.webp",
+    "box": [
+      551,
+      4,
+      679,
+      159
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush2.webp",
+    "sha256": "cdf338652620274b91a90261ba83c0d6e66f850e132a312349a7aa9bcae567b2"
+  },
+  {
+    "id": "b09-xmm-plush3",
+    "source": "formal-8.webp",
+    "box": [
+      675,
+      4,
+      803,
+      159
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush3.webp",
+    "sha256": "84b4a43df38b197c35b7be1cf5e5307ea0a610b4ef12dc05ca25c431f5fe70ef"
+  },
+  {
+    "id": "b09-xmm-plush4",
+    "source": "formal-8.webp",
+    "box": [
+      799,
+      4,
+      927,
+      159
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush4.webp",
+    "sha256": "e6875832a6f002ae9a639db229b9682ab067d5bc2a3a3962deba9e5430ce0da3"
+  },
+  {
+    "id": "b09-xmm-plush5",
+    "source": "formal-8.webp",
+    "box": [
+      923,
+      4,
+      1051,
+      159
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush5.webp",
+    "sha256": "af9abd610edb9977ed987f72b4f62027d3a532eb13d3780371092450fe536a71"
+  },
+  {
+    "id": "b09-xmm-plush6",
+    "source": "formal-8.webp",
+    "box": [
+      303,
+      167,
+      431,
+      322
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush6.webp",
+    "sha256": "ba42cb2ea216eb756eccdb342bd3c46de58c34a4c3f27367391cf4dc0c04d57d"
+  },
+  {
+    "id": "b09-xmm-plush7",
+    "source": "formal-8.webp",
+    "box": [
+      427,
+      167,
+      555,
+      322
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush7.webp",
+    "sha256": "03ce17e7e80f06b71998a84ba843c1cb52d84910cc8e9a160a9145005a920452"
+  },
+  {
+    "id": "b09-xmm-plush8",
+    "source": "formal-8.webp",
+    "box": [
+      551,
+      167,
+      679,
+      322
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush8.webp",
+    "sha256": "6823d3e65cc70fc61a25a9451c1a3d088bfce3d3e7edb659b9c043bc5b6a1217"
+  },
+  {
+    "id": "b09-xmm-plush9",
+    "source": "formal-8.webp",
+    "box": [
+      675,
+      167,
+      803,
+      322
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush9.webp",
+    "sha256": "2eba7d54851c0fa41f24ccff63e81a2bd21e31d0488ad917edb730404ad80065"
+  },
+  {
+    "id": "b09-xmm-plush10",
+    "source": "formal-8.webp",
+    "box": [
+      799,
+      167,
+      927,
+      322
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush10.webp",
+    "sha256": "4f81b198ff230f27ef2c09b4acdecf2b139c667e91371c65e2b1e132a767fc12"
+  },
+  {
+    "id": "b09-xmm-plush11",
+    "source": "formal-8.webp",
+    "box": [
+      923,
+      167,
+      1051,
+      322
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-plush11.webp",
+    "sha256": "07312320f4ead0467b9e89b6c443b70ad54ee2b25044dbfa1300d8e7486d1e85"
+  },
+  {
+    "id": "b09-xmm-stamp0",
+    "source": "formal-8.webp",
+    "box": [
+      49,
+      807,
+      248,
+      994
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp0.webp",
+    "sha256": "206ba99bec0576f33de9e30cb5bb21b2863e5d88429d8149aff8c12b4e79ebb4"
+  },
+  {
+    "id": "b09-xmm-stamp1",
+    "source": "formal-8.webp",
+    "box": [
+      250,
+      807,
+      449,
+      994
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp1.webp",
+    "sha256": "bd3474b731491d0aa0ebe8435550ebbb73f04d76e223da64cf6abfff5d9c5ffb"
+  },
+  {
+    "id": "b09-xmm-stamp2",
+    "source": "formal-8.webp",
+    "box": [
+      451,
+      807,
+      650,
+      994
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp2.webp",
+    "sha256": "c49d5525c85d792e2214e2683d3db7603ddf8a98f88653ce7bf31f7f96c80dfb"
+  },
+  {
+    "id": "b09-xmm-stamp3",
+    "source": "formal-8.webp",
+    "box": [
+      652,
+      807,
+      851,
+      994
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp3.webp",
+    "sha256": "bd09d33d893053cc41fd6fb96ed39e084e6740c27089bdda85f6968e09290e65"
+  },
+  {
+    "id": "b09-xmm-stamp4",
+    "source": "formal-8.webp",
+    "box": [
+      853,
+      807,
+      1052,
+      994
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp4.webp",
+    "sha256": "234065cba2305ba8449016ba54bc40828c8d0fe7ad4e3af406aea11c5d634148"
+  },
+  {
+    "id": "b09-xmm-stamp5",
+    "source": "formal-8.webp",
+    "box": [
+      49,
+      992,
+      248,
+      1179
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp5.webp",
+    "sha256": "f7bc2f158ee9abfac900933c608104bec53b802b9061e3915c2858ef20b441af"
+  },
+  {
+    "id": "b09-xmm-stamp6",
+    "source": "formal-8.webp",
+    "box": [
+      250,
+      992,
+      449,
+      1179
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp6.webp",
+    "sha256": "cce678369f23d7f1842a7d0fca3b55dfb3493463e8f9415b5aaa10b3496557e3"
+  },
+  {
+    "id": "b09-xmm-stamp7",
+    "source": "formal-8.webp",
+    "box": [
+      451,
+      992,
+      650,
+      1179
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp7.webp",
+    "sha256": "3cf0aeaca13bdc039805b3b243ff59928863932d268a53dd11aefdb37389fd5a"
+  },
+  {
+    "id": "b09-xmm-stamp8",
+    "source": "formal-8.webp",
+    "box": [
+      652,
+      992,
+      851,
+      1179
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp8.webp",
+    "sha256": "1afb8c46e7f9e0502305056811f9ae7ed1bf647307afef61240fd5d2c7f9c139"
+  },
+  {
+    "id": "b09-xmm-stamp9",
+    "source": "formal-8.webp",
+    "box": [
+      853,
+      992,
+      1052,
+      1179
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp9.webp",
+    "sha256": "b67eeaa5f58af900e501eab787c5a6dbf92219cfabdd105ce0cf2c92185e1606"
+  },
+  {
+    "id": "b09-xmm-stamp10",
+    "source": "formal-8.webp",
+    "box": [
+      650,
+      1171,
+      850,
+      1350
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp10.webp",
+    "sha256": "eb45e97889bbd9b8e09d91a42781ff438ef11804d58f8e3234ee6527b24ded66"
+  },
+  {
+    "id": "b09-xmm-stamp11",
+    "source": "formal-8.webp",
+    "box": [
+      852,
+      1171,
+      1052,
+      1350
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-stamp11.webp",
+    "sha256": "3862a33e136972de8cd96a380f2ca1283f2be13e8c8e0191e4be98bcaf6ec08e"
+  },
+  {
+    "id": "b09-xmm-badge75-0",
+    "source": "menu-2.webp",
+    "box": [
+      543,
+      651,
+      630,
+      743
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge75-0.webp",
+    "sha256": "a00940d13bff7ddbe1dfe273793210318ff6c785c927cc42a8c5a7f042fc852b"
+  },
+  {
+    "id": "b09-xmm-badge75-1",
+    "source": "menu-2.webp",
+    "box": [
+      632,
+      651,
+      721,
+      743
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge75-1.webp",
+    "sha256": "a60f8d62386d21f4731def584faa00ed22ea7d1cef7187147ae056c1fa19f306"
+  },
+  {
+    "id": "b09-xmm-badge75-2",
+    "source": "menu-2.webp",
+    "box": [
+      733,
+      651,
+      822,
+      743
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge75-2.webp",
+    "sha256": "a5d0003911931f1215e53dd82312ca240320a9ce81665b910291852415c344b9"
+  },
+  {
+    "id": "b09-xmm-badge75-3",
+    "source": "menu-2.webp",
+    "box": [
+      830,
+      651,
+      920,
+      743
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge75-3.webp",
+    "sha256": "aba18bc0a30ac2867c5683052c512408680df2f6eefcadd20a05f67e4611378c"
+  },
+  {
+    "id": "b09-xmm-badge75-4",
+    "source": "menu-2.webp",
+    "box": [
+      543,
+      746,
+      632,
+      839
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge75-4.webp",
+    "sha256": "58429897d578756bc9450a74de6f858ddeb4d5e6186c77b332707d37d98580d5"
+  },
+  {
+    "id": "b09-xmm-badge75-5",
+    "source": "menu-2.webp",
+    "box": [
+      641,
+      746,
+      732,
+      839
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge75-5.webp",
+    "sha256": "e10db843dcbb249e88631926089293ed9e1d1b0db9a0da66b488f6f1f5a92b69"
+  },
+  {
+    "id": "b09-xmm-badge75-6",
+    "source": "menu-2.webp",
+    "box": [
+      738,
+      746,
+      830,
+      839
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-badge75-6.webp",
+    "sha256": "5e15efba9a5a5fcbbb9773cba337f520b7c38eb64f0d9bb3eb8e55cbc1204cb6"
+  },
+  {
+    "id": "b09-xmm-soft0",
+    "source": "menu-2.webp",
+    "box": [
+      516,
+      318,
+      577,
+      380
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft0.webp",
+    "sha256": "b340bdc6a9e7c689d3ff1cc51816b42b65c0542a0a5fab23239a5b79bb5a051e"
+  },
+  {
+    "id": "b09-xmm-soft1",
+    "source": "menu-2.webp",
+    "box": [
+      576,
+      318,
+      637,
+      380
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft1.webp",
+    "sha256": "7de080ac3d421aa2345a0b4af2e0a51f2336293962718b1566aec9f0dc2a9200"
+  },
+  {
+    "id": "b09-xmm-soft2",
+    "source": "menu-2.webp",
+    "box": [
+      637,
+      318,
+      698,
+      380
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft2.webp",
+    "sha256": "1c800018721eb890735ff4c57fa318918900d686612981c504a253c3e87716f8"
+  },
+  {
+    "id": "b09-xmm-soft3",
+    "source": "menu-2.webp",
+    "box": [
+      698,
+      318,
+      759,
+      380
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft3.webp",
+    "sha256": "bb12a7f4aa38cb8d221b3950050c430752eb16cf915e176554e8e85e481a78ae"
+  },
+  {
+    "id": "b09-xmm-soft4",
+    "source": "menu-2.webp",
+    "box": [
+      758,
+      318,
+      819,
+      380
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft4.webp",
+    "sha256": "4a45a47c2b4cbf4ddb3cf186c54c4035acddc057d7683dec1aefc5dff3207006"
+  },
+  {
+    "id": "b09-xmm-soft5",
+    "source": "menu-2.webp",
+    "box": [
+      818,
+      318,
+      879,
+      380
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft5.webp",
+    "sha256": "00c444aaa76b3b075a86a31ea20cb834b2d2a21e61cbc93e9d4ecd7e7e0a7a7b"
+  },
+  {
+    "id": "b09-xmm-soft6",
+    "source": "menu-2.webp",
+    "box": [
+      879,
+      318,
+      940,
+      380
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft6.webp",
+    "sha256": "23cd7849dd2b4ab59142d3d52c1eef84414501bf973dd213d2e3c4b750f65bf2"
+  },
+  {
+    "id": "b09-xmm-soft7",
+    "source": "menu-2.webp",
+    "box": [
+      940,
+      318,
+      1001,
+      380
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft7.webp",
+    "sha256": "bf6b452d31075d011392a7d166765872e9be060e2cb0f1f3cada7adfbc8557a2"
+  },
+  {
+    "id": "b09-xmm-soft8",
+    "source": "menu-2.webp",
+    "box": [
+      516,
+      380,
+      577,
+      442
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft8.webp",
+    "sha256": "ca64647bb8498dfcc5c61e3de17a4eaf3cfbbfe53a97110bd66ac84d0d768870"
+  },
+  {
+    "id": "b09-xmm-soft9",
+    "source": "menu-2.webp",
+    "box": [
+      576,
+      380,
+      637,
+      442
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft9.webp",
+    "sha256": "48b68c628bf3baaa9faa218fd76505a707b166c093d37f92a1009421f28c405f"
+  },
+  {
+    "id": "b09-xmm-soft10",
+    "source": "menu-2.webp",
+    "box": [
+      637,
+      380,
+      698,
+      442
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft10.webp",
+    "sha256": "f2cfc0ba5694acb3bd2e386ccf3a08d5f96635c9cda78b2969b3386540e60f8e"
+  },
+  {
+    "id": "b09-xmm-soft11",
+    "source": "menu-2.webp",
+    "box": [
+      698,
+      380,
+      759,
+      442
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft11.webp",
+    "sha256": "eeedcfc26f550ecd6289c468cfac0e0a229a867747e58ae2b905116503366d78"
+  },
+  {
+    "id": "b09-xmm-soft12",
+    "source": "menu-2.webp",
+    "box": [
+      758,
+      380,
+      819,
+      442
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft12.webp",
+    "sha256": "c1599c283e733a43a8c53706fc4c4654597e44b7e69c995093e2c64ab814be7f"
+  },
+  {
+    "id": "b09-xmm-soft13",
+    "source": "menu-2.webp",
+    "box": [
+      818,
+      380,
+      879,
+      442
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft13.webp",
+    "sha256": "d78a18e6d63c378db705425fe4e1f977c682bbf0c743662814e8ddab57dd8a71"
+  },
+  {
+    "id": "b09-xmm-soft14",
+    "source": "menu-2.webp",
+    "box": [
+      879,
+      380,
+      940,
+      442
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft14.webp",
+    "sha256": "d272af534ca7e3adf7fcac7dd540083b9414ec1c9ac2fd1af22bd1691f60e456"
+  },
+  {
+    "id": "b09-xmm-soft15",
+    "source": "menu-2.webp",
+    "box": [
+      940,
+      380,
+      1001,
+      442
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft15.webp",
+    "sha256": "0acfacb2e27d9a06dc8c65065f8899e10a2eb7e10369c5d0db53f52712f2ec07"
+  },
+  {
+    "id": "b09-xmm-soft16",
+    "source": "menu-2.webp",
+    "box": [
+      516,
+      441,
+      577,
+      503
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft16.webp",
+    "sha256": "13cfaca52b73f28b13fc0eb2de8aba743d8bfa26e3ab87864a431af7c076ae4c"
+  },
+  {
+    "id": "b09-xmm-soft17",
+    "source": "menu-2.webp",
+    "box": [
+      576,
+      441,
+      637,
+      503
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft17.webp",
+    "sha256": "3af18e200cc277c3c0a789a3cae66ffe8c2f11acaee693051b5457795e29c58c"
+  },
+  {
+    "id": "b09-xmm-soft18",
+    "source": "menu-2.webp",
+    "box": [
+      637,
+      441,
+      698,
+      503
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft18.webp",
+    "sha256": "04e9ee71d9b1b3ed7bb912b78f206f150f23e0d0f6fc163ccef695060897664c"
+  },
+  {
+    "id": "b09-xmm-soft19",
+    "source": "menu-2.webp",
+    "box": [
+      698,
+      441,
+      759,
+      503
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft19.webp",
+    "sha256": "57cb0b890a20cc20cf3f20391d67873d9d1e9bf3266aa838b1a70658cdee2a57"
+  },
+  {
+    "id": "b09-xmm-soft20",
+    "source": "menu-2.webp",
+    "box": [
+      758,
+      441,
+      819,
+      503
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft20.webp",
+    "sha256": "2e55929182863026c572f43bc4a2021fc8dde3a1804879fca201d25f131b9079"
+  },
+  {
+    "id": "b09-xmm-soft21",
+    "source": "menu-2.webp",
+    "box": [
+      818,
+      441,
+      879,
+      503
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft21.webp",
+    "sha256": "5b9bfacebf84e93e7efcc850ba043f13650a5b4421481e87490301b2ff25745b"
+  },
+  {
+    "id": "b09-xmm-soft22",
+    "source": "menu-2.webp",
+    "box": [
+      879,
+      441,
+      940,
+      503
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft22.webp",
+    "sha256": "9071b4d96e5ef23855c6755b9e5be5bb7c6a24f3d4f4d42d15a3fc8d7f1838f2"
+  },
+  {
+    "id": "b09-xmm-soft23",
+    "source": "menu-2.webp",
+    "box": [
+      940,
+      441,
+      1001,
+      503
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft23.webp",
+    "sha256": "dbe154107aa85bf738a2750110e32a15c669f15ab5a1b3997b22f5ecc2a30d46"
+  },
+  {
+    "id": "b09-xmm-soft24",
+    "source": "menu-2.webp",
+    "box": [
+      516,
+      502,
+      577,
+      564
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft24.webp",
+    "sha256": "0b6aa1f6ec16c3ef9267667de0b25eddbc71937b3abc62e72bbb727f5b49870b"
+  },
+  {
+    "id": "b09-xmm-soft25",
+    "source": "menu-2.webp",
+    "box": [
+      576,
+      502,
+      637,
+      564
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft25.webp",
+    "sha256": "6cba84f2c422de13030a627019fb27bfc4c92fc75eadcf66e07c4e2b17b1f73a"
+  },
+  {
+    "id": "b09-xmm-soft26",
+    "source": "menu-2.webp",
+    "box": [
+      637,
+      502,
+      698,
+      564
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft26.webp",
+    "sha256": "1930ae5731fef3dfc840cbb6950838b148c8c21b4383d7b23c995352549bb7a9"
+  },
+  {
+    "id": "b09-xmm-soft27",
+    "source": "menu-2.webp",
+    "box": [
+      698,
+      502,
+      759,
+      564
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft27.webp",
+    "sha256": "05f7e0ca3c779297f0999f88a9120dd5d5dd6f59b163d138982c9e14f1539c86"
+  },
+  {
+    "id": "b09-xmm-soft28",
+    "source": "menu-2.webp",
+    "box": [
+      758,
+      502,
+      819,
+      564
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft28.webp",
+    "sha256": "0e6d0c51af996b26bca4f000431a933c68343999c8bcf0e2b20243488b89cb6d"
+  },
+  {
+    "id": "b09-xmm-soft29",
+    "source": "menu-2.webp",
+    "box": [
+      818,
+      502,
+      879,
+      564
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft29.webp",
+    "sha256": "de1216e0c78a56065e9212e466f0b19d286c883b30f5e7251b2c9a0bbe6df816"
+  },
+  {
+    "id": "b09-xmm-soft30",
+    "source": "menu-2.webp",
+    "box": [
+      879,
+      502,
+      940,
+      564
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft30.webp",
+    "sha256": "8e1c5c96a809465b8f4356124d1bbcdc6e965b8bd6958a30456ff149acb87f28"
+  },
+  {
+    "id": "b09-xmm-soft31",
+    "source": "menu-2.webp",
+    "box": [
+      940,
+      502,
+      1001,
+      564
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft31.webp",
+    "sha256": "cf69f4e09a8cf3e594fb20420a51d83bf30a199c5dad35d3eed06776f34ae33d"
+  },
+  {
+    "id": "b09-xmm-soft32",
+    "source": "menu-2.webp",
+    "box": [
+      516,
+      560,
+      579,
+      625
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-soft32.webp",
+    "sha256": "ea8588da899b435ac3d161faa6559016f98a408130c3db52c08d187604e720d7"
+  },
+  {
+    "id": "b09-xmm-paper140",
+    "source": "formal-9.webp",
+    "box": [
+      304,
+      33,
+      494,
+      223
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper140.webp",
+    "sha256": "7f5668dc5c85aa41c26f01d8690168acae305d36160f7369a38f85f33baef8ab"
+  },
+  {
+    "id": "b09-xmm-paper141",
+    "source": "formal-9.webp",
+    "box": [
+      493,
+      33,
+      683,
+      223
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper141.webp",
+    "sha256": "316db7cd99cbd7655112107c0e891508d6711b87aa82a70d64420d9ae65cb4b8"
+  },
+  {
+    "id": "b09-xmm-paper142",
+    "source": "formal-9.webp",
+    "box": [
+      682,
+      33,
+      872,
+      223
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper142.webp",
+    "sha256": "ae6e03cc969ba80a569526379f627446d8f1de4f206ea76f948aeaac6077eef7"
+  },
+  {
+    "id": "b09-xmm-paper143",
+    "source": "formal-9.webp",
+    "box": [
+      871,
+      33,
+      1061,
+      223
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper143.webp",
+    "sha256": "a7e1b70da050c5f11aa05dc64d0b13c49b33d159dd16b0be0cebdacb7261404d"
+  },
+  {
+    "id": "b09-xmm-paper144",
+    "source": "formal-9.webp",
+    "box": [
+      304,
+      223,
+      494,
+      413
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper144.webp",
+    "sha256": "c556e323e140ba33a010de1d31087b5c07d1e911733fe2b3e22475ec21f8880a"
+  },
+  {
+    "id": "b09-xmm-paper145",
+    "source": "formal-9.webp",
+    "box": [
+      493,
+      223,
+      683,
+      413
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper145.webp",
+    "sha256": "61d2496abbcff815aa9825b10f088efeefeba55e1777b7e6411422c102f6fb53"
+  },
+  {
+    "id": "b09-xmm-paper146",
+    "source": "formal-9.webp",
+    "box": [
+      682,
+      223,
+      872,
+      413
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper146.webp",
+    "sha256": "4322f3e0d306fd15ea11d3b80b0e6af423f46a90eb2d7ef8526d73346a190f92"
+  },
+  {
+    "id": "b09-xmm-paper147",
+    "source": "formal-9.webp",
+    "box": [
+      871,
+      223,
+      1061,
+      413
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper147.webp",
+    "sha256": "2d52d7006cceb3fd99ec53800bd4919d1eed5e74a81d134eaccf5d530cf537f4"
+  },
+  {
+    "id": "b09-xmm-paper148",
+    "source": "formal-9.webp",
+    "box": [
+      304,
+      413,
+      494,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper148.webp",
+    "sha256": "b0ece8d5f627fd487cc61e89b66abfdb79851d5f71f774e85e2166dfd44d0739"
+  },
+  {
+    "id": "b09-xmm-paper149",
+    "source": "formal-9.webp",
+    "box": [
+      493,
+      413,
+      683,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper149.webp",
+    "sha256": "59929057c94e5c054accaa9f1b14aeeed3cb71328dfe77c3e49db31e26354efc"
+  },
+  {
+    "id": "b09-xmm-paper1410",
+    "source": "formal-9.webp",
+    "box": [
+      682,
+      413,
+      872,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1410.webp",
+    "sha256": "9d942f365b27cfdc9e61e8d5d07b2eaa9578edc623ca18ca400c9bcac1996277"
+  },
+  {
+    "id": "b09-xmm-paper1411",
+    "source": "formal-9.webp",
+    "box": [
+      871,
+      413,
+      1061,
+      603
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper1411.webp",
+    "sha256": "6d79d46f89c47e683c1fce4ab8a334823b95fe9e30ba3a771303cb28c3f0dae6"
+  },
+  {
+    "id": "b09-xmm-paper21-0",
+    "source": "menu-2.webp",
+    "box": [
+      526,
+      840,
+      606,
+      953
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-0.webp",
+    "sha256": "7343e671acd690a1e8404acbaecbcdb65e548e2d54c60b0797c4cabf5cc76869"
+  },
+  {
+    "id": "b09-xmm-paper21-1",
+    "source": "menu-2.webp",
+    "box": [
+      607,
+      840,
+      685,
+      953
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-1.webp",
+    "sha256": "922a81d8fb0486f920786477d0d0c2cc0db9ddb58b302d3ccfe21067a1a69292"
+  },
+  {
+    "id": "b09-xmm-paper21-2",
+    "source": "menu-2.webp",
+    "box": [
+      686,
+      840,
+      764,
+      953
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-2.webp",
+    "sha256": "1d94a205f640dc2a91655d97270162dc56dde9de2188942a76e727a873b51534"
+  },
+  {
+    "id": "b09-xmm-paper21-3",
+    "source": "menu-2.webp",
+    "box": [
+      765,
+      840,
+      843,
+      953
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-3.webp",
+    "sha256": "a210b10db97ebdd6dc4f900766040f6349ad1737367424d0d1b7f9f6d96d1ac1"
+  },
+  {
+    "id": "b09-xmm-paper21-4",
+    "source": "menu-2.webp",
+    "box": [
+      843,
+      840,
+      922,
+      953
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-4.webp",
+    "sha256": "632962e20a999d76161b4cac1219e0c4279233fcbd469e190d8d316e24179be4"
+  },
+  {
+    "id": "b09-xmm-paper21-5",
+    "source": "menu-2.webp",
+    "box": [
+      923,
+      840,
+      1002,
+      953
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-5.webp",
+    "sha256": "cd450c7203669c6bf55bc362fe637c351a0b0355529754a8f56c4cfd029a9d80"
+  },
+  {
+    "id": "b09-xmm-paper21-6",
+    "source": "menu-2.webp",
+    "box": [
+      526,
+      953,
+      606,
+      1068
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-6.webp",
+    "sha256": "246ad4bcfe57a2de5b5a02e8c14419b12e041469ffffa2f238b330d8ee51fbf3"
+  },
+  {
+    "id": "b09-xmm-paper21-7",
+    "source": "menu-2.webp",
+    "box": [
+      607,
+      953,
+      685,
+      1068
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-7.webp",
+    "sha256": "9b583161bb792a8f55f29a81d8e5da534752a457b507553b40c763255d535ab4"
+  },
+  {
+    "id": "b09-xmm-paper21-8",
+    "source": "menu-2.webp",
+    "box": [
+      686,
+      953,
+      764,
+      1068
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-paper21-8.webp",
+    "sha256": "a569b7e8ba99c32b9be6f08cac9b5e216e685e3f12a7c0b8137c0bcb51948134"
+  },
+  {
+    "id": "b09-xmm-clear0",
+    "source": "menu-2.webp",
+    "box": [
+      1024,
+      296,
+      1093,
+      394
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear0.webp",
+    "sha256": "96e00e97d917d793926d45b35b50e548adfb2f8bb86fce9a3cff6356ba449c22"
+  },
+  {
+    "id": "b09-xmm-clear1",
+    "source": "menu-2.webp",
+    "box": [
+      1092,
+      296,
+      1161,
+      394
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear1.webp",
+    "sha256": "ba0b57b50307801548afd240ea610ce1761ddfde77948a8dd3a75051c1c1e412"
+  },
+  {
+    "id": "b09-xmm-clear2",
+    "source": "menu-2.webp",
+    "box": [
+      1161,
+      296,
+      1230,
+      394
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear2.webp",
+    "sha256": "a9bb70db545b121d491881622c1b534b9ee283d854fae9b25d27de2c517dd60c"
+  },
+  {
+    "id": "b09-xmm-clear3",
+    "source": "menu-2.webp",
+    "box": [
+      1229,
+      296,
+      1298,
+      394
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear3.webp",
+    "sha256": "f0db55a6b4a92baff37f148422f26df68254abd9b307ff5d9ef8b597bdf83a41"
+  },
+  {
+    "id": "b09-xmm-clear4",
+    "source": "menu-2.webp",
+    "box": [
+      1298,
+      296,
+      1367,
+      394
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear4.webp",
+    "sha256": "f317281052cd281d08cf85b7711311bca2c6169941bc7f25cdc7a3e5f7b09b0e"
+  },
+  {
+    "id": "b09-xmm-clear5",
+    "source": "menu-2.webp",
+    "box": [
+      1366,
+      296,
+      1435,
+      394
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear5.webp",
+    "sha256": "272e299b41d379032196e13f133a953f580f7958345eeeac55b724a2dc9d9cb7"
+  },
+  {
+    "id": "b09-xmm-clear6",
+    "source": "menu-2.webp",
+    "box": [
+      1434,
+      296,
+      1503,
+      394
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear6.webp",
+    "sha256": "2e765e9674bad621997670ea627ff29780dfd7d2f3e4d0b3d09d5fb03f62a011"
+  },
+  {
+    "id": "b09-xmm-clear7",
+    "source": "menu-2.webp",
+    "box": [
+      1024,
+      392,
+      1093,
+      490
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear7.webp",
+    "sha256": "a7e0ebf02e626d8f8d530e8abcd4cd1d5526c6ca39cb59a89e8af9dc3f83e432"
+  },
+  {
+    "id": "b09-xmm-clear8",
+    "source": "menu-2.webp",
+    "box": [
+      1092,
+      392,
+      1161,
+      490
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear8.webp",
+    "sha256": "1add12954e006243ffa16cefe357640df19b25aebb5e9d71e90fe3cd5f47eb91"
+  },
+  {
+    "id": "b09-xmm-clear9",
+    "source": "menu-2.webp",
+    "box": [
+      1161,
+      392,
+      1230,
+      490
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear9.webp",
+    "sha256": "0d3ce63654f8ecfa07f08b7cf13a875191cd7aee54091db3f9c3033d17b026e8"
+  },
+  {
+    "id": "b09-xmm-clear10",
+    "source": "menu-2.webp",
+    "box": [
+      1229,
+      392,
+      1298,
+      490
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear10.webp",
+    "sha256": "828b6f6b6475382ad55eb0a68d5d6ce9ac482425953e004715ad91a982dee169"
+  },
+  {
+    "id": "b09-xmm-clear11",
+    "source": "menu-2.webp",
+    "box": [
+      1298,
+      392,
+      1367,
+      490
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear11.webp",
+    "sha256": "ec271967269af0f5d3310a3b0a905cb47dff9d0e992a4d512d0921511f90aa4c"
+  },
+  {
+    "id": "b09-xmm-clear12",
+    "source": "menu-2.webp",
+    "box": [
+      1366,
+      392,
+      1435,
+      490
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear12.webp",
+    "sha256": "e93d20340a7c2d969f4e9ad14b730e469a47be07ed70ba93dc305bca93e77bf5"
+  },
+  {
+    "id": "b09-xmm-clear13",
+    "source": "menu-2.webp",
+    "box": [
+      1434,
+      392,
+      1503,
+      490
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear13.webp",
+    "sha256": "b4f6886e3a80328e266ba82e242b479ebe142be331d194d1925535d3da875d4a"
+  },
+  {
+    "id": "b09-xmm-clear14",
+    "source": "menu-2.webp",
+    "box": [
+      1024,
+      488,
+      1093,
+      586
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear14.webp",
+    "sha256": "5e759784aa30e2c293f890dfe1776c1da82bb4999e9f7d160391e04b01d37a7b"
+  },
+  {
+    "id": "b09-xmm-clear15",
+    "source": "menu-2.webp",
+    "box": [
+      1092,
+      488,
+      1161,
+      586
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear15.webp",
+    "sha256": "ab67fdc5e5c9312ee9a1d36e1dc5fb5023b075fd3bfde23fb95f2d49a80656b5"
+  },
+  {
+    "id": "b09-xmm-clear16",
+    "source": "menu-2.webp",
+    "box": [
+      1161,
+      488,
+      1230,
+      586
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear16.webp",
+    "sha256": "f9a90e80a354b42ed8f19e8063ceb3b8eab51bbd2d28e5d6aa210839a1a1d4c1"
+  },
+  {
+    "id": "b09-xmm-clear17",
+    "source": "menu-2.webp",
+    "box": [
+      1229,
+      488,
+      1298,
+      586
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear17.webp",
+    "sha256": "813b52042bfc95336d584bff1709b894d81750dbeaa34fd7b3a3f564b531013c"
+  },
+  {
+    "id": "b09-xmm-clear18",
+    "source": "menu-2.webp",
+    "box": [
+      1298,
+      488,
+      1367,
+      586
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear18.webp",
+    "sha256": "96933a898e0e942ed6ebc0216ef94be6bcf80467e6a19b0a2493b03115a02233"
+  },
+  {
+    "id": "b09-xmm-clear19",
+    "source": "menu-2.webp",
+    "box": [
+      1366,
+      488,
+      1435,
+      586
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear19.webp",
+    "sha256": "b612f8e27c2fabb8c72c439b973f371f1a89c43bb6f37f1f4e9067940c82da17"
+  },
+  {
+    "id": "b09-xmm-clear20",
+    "source": "menu-2.webp",
+    "box": [
+      1434,
+      488,
+      1503,
+      586
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear20.webp",
+    "sha256": "66144d20cffc3c092ef38c589aea28e0603a9de66dca8844079751641127749f"
+  },
+  {
+    "id": "b09-xmm-clear21",
+    "source": "menu-2.webp",
+    "box": [
+      1024,
+      584,
+      1093,
+      682
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear21.webp",
+    "sha256": "2c8ccd14d336762ccd874513ceb1cc84df0d6df11079b82d8e17c2c2f002c005"
+  },
+  {
+    "id": "b09-xmm-clear22",
+    "source": "menu-2.webp",
+    "box": [
+      1092,
+      584,
+      1161,
+      682
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear22.webp",
+    "sha256": "aa22a3f92c71ab58d696c21d080f2dc500e5325267ca0fec13dc178a426c6d54"
+  },
+  {
+    "id": "b09-xmm-clear23",
+    "source": "menu-2.webp",
+    "box": [
+      1161,
+      584,
+      1230,
+      682
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear23.webp",
+    "sha256": "c43b9498b23bf92c1119238985394d308a729ff1f73228a2d7abf85112af109a"
+  },
+  {
+    "id": "b09-xmm-clear24",
+    "source": "menu-2.webp",
+    "box": [
+      1229,
+      584,
+      1298,
+      682
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear24.webp",
+    "sha256": "eb2e3f251d61c7318d23848b736791372e5bd628f5dde499d662526f18808952"
+  },
+  {
+    "id": "b09-xmm-clear25",
+    "source": "menu-2.webp",
+    "box": [
+      1298,
+      584,
+      1367,
+      682
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear25.webp",
+    "sha256": "9dfdc235c24b474e3e333235270b488fc3d126199f3f5443f5a73f87982cdaa8"
+  },
+  {
+    "id": "b09-xmm-clear26",
+    "source": "menu-2.webp",
+    "box": [
+      1366,
+      584,
+      1435,
+      682
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear26.webp",
+    "sha256": "e7a421ba27c5c687735eedecffb691fc36924d8752547ca34762fced87fc7b1f"
+  },
+  {
+    "id": "b09-xmm-clear27",
+    "source": "menu-2.webp",
+    "box": [
+      1434,
+      584,
+      1503,
+      682
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear27.webp",
+    "sha256": "774ba4285b0b3fae9b2759f5de7233514a6a8a8bad0af1590c3c54b4abf188d1"
+  },
+  {
+    "id": "b09-xmm-clear28",
+    "source": "menu-2.webp",
+    "box": [
+      1223,
+      678,
+      1295,
+      750
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-clear28.webp",
+    "sha256": "df52c62b9c3bac32c148aa8b62b7fefd38ccf5e7eab4a6178d24b8b1f3a98d61"
+  },
+  {
+    "id": "b09-xmm-swim-acrylic",
+    "source": "formal-6.webp",
+    "box": [
+      345,
+      43,
+      1020,
+      484
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-swim-acrylic.webp",
+    "sha256": "992398df7365839453b333e3f7fdc63ce30772c8faeb3984b5ca866cc4904a47"
+  },
+  {
+    "id": "b09-xmm-swim-photo",
+    "source": "formal-6.webp",
+    "box": [
+      33,
+      487,
+      259,
+      814
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-swim-photo.webp",
+    "sha256": "8baf6e4f19cf919d2a7714a8c0f856c68150268a23814d6156165c1ac4fd63d0"
+  },
+  {
+    "id": "b09-xmm-swim-clear",
+    "source": "formal-6.webp",
+    "box": [
+      594,
+      626,
+      865,
+      814
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-swim-clear.webp",
+    "sha256": "03bc5d987f444edf5f0c27b1d8c8cbb3ac9aeb46ba69e287045707c8b08878e2"
+  },
+  {
+    "id": "b09-xmm-swim-magnet",
+    "source": "formal-6.webp",
+    "box": [
+      868,
+      648,
+      1033,
+      814
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-swim-magnet.webp",
+    "sha256": "9bac50bca96960bf03ed38de7b48a244eda381202c759bbf8c04223dc37efb72"
+  },
+  {
+    "id": "b09-xmm-swim-set",
+    "source": "menu-5.webp",
+    "box": [
+      1022,
+      384,
+      1518,
+      1076
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-swim-set.webp",
+    "sha256": "fcd5004102e536beed5e8d9db0750673253621d6db4f7eeb52a3326ed52d0467"
+  },
+  {
+    "id": "b09-xmm-free-poster",
+    "source": "menu-5.webp",
+    "box": [
+      526,
+      65,
+      701,
+      316
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-free-poster.webp",
+    "sha256": "89a60b8123b77e0f6c3b13ec966ef33d320b3ff59dff3c3fd9e10ac7ed2bb03f"
+  },
+  {
+    "id": "b09-xmm-free-badge0",
+    "source": "menu-5.webp",
+    "box": [
+      714,
+      104,
+      809,
+      201
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-free-badge0.webp",
+    "sha256": "b7206c01ba3cb2b4d07ffc262ea0fd0349411655971e7a3344c9bd7a09c3e3d5"
+  },
+  {
+    "id": "b09-xmm-free-badge1",
+    "source": "menu-5.webp",
+    "box": [
+      807,
+      104,
+      903,
+      201
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-free-badge1.webp",
+    "sha256": "2489b24f31f635f6ab07cc425555b300b80139ec821dbbe585c3c92046bf02c0"
+  },
+  {
+    "id": "b09-xmm-free-badge2",
+    "source": "menu-5.webp",
+    "box": [
+      902,
+      104,
+      1000,
+      201
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-free-badge2.webp",
+    "sha256": "f07d11e0597143d23976c00f99d1cdc39470e49e09e79d2d98d5dbb98a1e86ed"
+  },
+  {
+    "id": "b09-xmm-free-badge3",
+    "source": "menu-5.webp",
+    "box": [
+      714,
+      201,
+      809,
+      295
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-free-badge3.webp",
+    "sha256": "71a064231998abd2cb520cacde05585ed0aecfa765cec0f2b5f9455755697d8d"
+  },
+  {
+    "id": "b09-xmm-free-badge4",
+    "source": "menu-5.webp",
+    "box": [
+      807,
+      201,
+      903,
+      295
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-free-badge4.webp",
+    "sha256": "e19ea480e9cd6da661c93c720c89b07dcedc1bc9bf3deb59a51efb58b4f62d62"
+  },
+  {
+    "id": "b09-xmm-free-badge5",
+    "source": "menu-5.webp",
+    "box": [
+      902,
+      201,
+      1000,
+      295
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-free-badge5.webp",
+    "sha256": "c35876de0c8233a06b707b1b579a8f62da0f3151b5e710859eb56eabaaacfa70"
+  },
+  {
+    "id": "b09-xmm-gift-sticker0",
+    "source": "menu-5.webp",
+    "box": [
+      526,
+      374,
+      585,
+      433
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker0.webp",
+    "sha256": "cd1d17291c1691f2708f64ce42412f30b99b440d502a07373cd2de1a974ea8df"
+  },
+  {
+    "id": "b09-xmm-gift-sticker1",
+    "source": "menu-5.webp",
+    "box": [
+      586,
+      374,
+      645,
+      433
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker1.webp",
+    "sha256": "e57746351be7ad9a6284757add098eeca72b9e8c2e5d13e9b04c8e08788262af"
+  },
+  {
+    "id": "b09-xmm-gift-sticker2",
+    "source": "menu-5.webp",
+    "box": [
+      645,
+      374,
+      704,
+      433
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker2.webp",
+    "sha256": "d2189412224e34179a57950437904bf409673213c4c94f158a33a8dabc7526b3"
+  },
+  {
+    "id": "b09-xmm-gift-sticker3",
+    "source": "menu-5.webp",
+    "box": [
+      526,
+      433,
+      585,
+      492
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker3.webp",
+    "sha256": "2efdca6214b101786b8da6022497a3724e3889c75ff456626445c340339c3ac2"
+  },
+  {
+    "id": "b09-xmm-gift-sticker4",
+    "source": "menu-5.webp",
+    "box": [
+      586,
+      433,
+      645,
+      492
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker4.webp",
+    "sha256": "76988f2bd39dd63cee06667d6f49e8260d92eac5793a9f47d639d07a69532bbb"
+  },
+  {
+    "id": "b09-xmm-gift-sticker5",
+    "source": "menu-5.webp",
+    "box": [
+      645,
+      433,
+      704,
+      492
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker5.webp",
+    "sha256": "231b8b28a1efd41d54379fb6a34e3d1a86b9f60f6f9b288420dcfedf2f1ce8ff"
+  },
+  {
+    "id": "b09-xmm-gift-sticker6",
+    "source": "menu-5.webp",
+    "box": [
+      526,
+      492,
+      585,
+      551
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker6.webp",
+    "sha256": "604dd7b01c25eb975c3bff63d616c26f3aad14020cf7ad3695d82bd9ce7fcfdf"
+  },
+  {
+    "id": "b09-xmm-gift-sticker7",
+    "source": "menu-5.webp",
+    "box": [
+      586,
+      492,
+      645,
+      551
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker7.webp",
+    "sha256": "2e9ae7fe3e6daf84c327fba04a51f57c19c78c4d6a09695f04e6ef97d3f0cda1"
+  },
+  {
+    "id": "b09-xmm-gift-sticker8",
+    "source": "menu-5.webp",
+    "box": [
+      645,
+      492,
+      704,
+      551
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker8.webp",
+    "sha256": "325a66a7535ea56668629ab64d093c76e93a4dbf9fae7bd45502d9ee915dfbad"
+  },
+  {
+    "id": "b09-xmm-gift-sticker9",
+    "source": "menu-5.webp",
+    "box": [
+      526,
+      551,
+      585,
+      610
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker9.webp",
+    "sha256": "547ae0dd585bc008547f82167a8f1d4f264c77ea5a1d4efeed78f02c718159c8"
+  },
+  {
+    "id": "b09-xmm-gift-sticker10",
+    "source": "menu-5.webp",
+    "box": [
+      586,
+      551,
+      645,
+      610
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker10.webp",
+    "sha256": "cd37f1f527c135b681fbbba9d96b77184ce1917fdf2db3f61ea1a7a62540388d"
+  },
+  {
+    "id": "b09-xmm-gift-sticker11",
+    "source": "menu-5.webp",
+    "box": [
+      645,
+      551,
+      704,
+      610
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-sticker11.webp",
+    "sha256": "50a75972b9f11d472b1f150f0cf06b7fb9c8752069fe4bb022acdeefefecbdd9"
+  },
+  {
+    "id": "b09-xmm-gift-postcard0",
+    "source": "menu-5.webp",
+    "box": [
+      711,
+      392,
+      783,
+      502
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-postcard0.webp",
+    "sha256": "fbee107a2c71ac4880d575ec7defd9e3827840a501df9c0976585fc8ae238cbd"
+  },
+  {
+    "id": "b09-xmm-gift-postcard1",
+    "source": "menu-5.webp",
+    "box": [
+      783,
+      392,
+      860,
+      502
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-postcard1.webp",
+    "sha256": "7462923648d9c2a9b8cdd59bda7850e3754e9919b444b2c7e238890db13859d2"
+  },
+  {
+    "id": "b09-xmm-gift-postcard2",
+    "source": "menu-5.webp",
+    "box": [
+      711,
+      500,
+      783,
+      600
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-postcard2.webp",
+    "sha256": "9dd1f31e80d854b5fafe3b952dfe8149990301fdabe015769941cf6a43c7c7d9"
+  },
+  {
+    "id": "b09-xmm-gift-postcard3",
+    "source": "menu-5.webp",
+    "box": [
+      783,
+      500,
+      860,
+      600
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-postcard3.webp",
+    "sha256": "a5c5afdb61d9246a91d87aec87bb41b5135913fc532c8df421775888e94a6a80"
+  },
+  {
+    "id": "b09-xmm-gift-envelope",
+    "source": "menu-5.webp",
+    "box": [
+      877,
+      392,
+      1003,
+      598
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-envelope.webp",
+    "sha256": "0d28d98a235fa922e7841f672804be83159328bd19ac5ce50de8d3166bf6dcfa"
+  },
+  {
+    "id": "b09-xmm-gift-bag30",
+    "source": "menu-5.webp",
+    "box": [
+      541,
+      666,
+      665,
+      1010
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-bag30.webp",
+    "sha256": "f53c7107ddbc7174d6d8d02a1b6d7a4bf8a5bf6cabc30a7aec39566c3d2ceb0c"
+  },
+  {
+    "id": "b09-xmm-gift-bag60",
+    "source": "menu-5.webp",
+    "box": [
+      670,
+      855,
+      971,
+      992
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-bag60.webp",
+    "sha256": "1727ef3fb304466a747fb793fc8e8d34ecd5b4fef8192412517d11b54e675145"
+  },
+  {
+    "id": "b09-xmm-gift-pouch60-0",
+    "source": "formal-4.webp",
+    "box": [
+      426,
+      832,
+      754,
+      1411
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-pouch60-0.webp",
+    "sha256": "05ba65ea38e2d1dd8520878684d899caa553bc4559fea637bd779427944b83f7"
+  },
+  {
+    "id": "b09-xmm-gift-pouch100-0",
+    "source": "formal-5.webp",
+    "box": [
+      137,
+      218,
+      1007,
+      602
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-pouch100-0.webp",
+    "sha256": "bea2dc17ee71cf16851643a223419ff064399500cc18a5804e2141fb91af83d8"
+  },
+  {
+    "id": "b09-xmm-gift-return1",
+    "source": "menu-4.webp",
+    "box": [
+      37,
+      182,
+      410,
+      700
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-return1.webp",
+    "sha256": "f59c64f206fe3f6f148dbcff3114fbfbd3decd07c5be8ca01c464ef4498a54cd"
+  },
+  {
+    "id": "b09-xmm-gift-return2",
+    "source": "menu-4.webp",
+    "box": [
+      407,
+      184,
+      782,
+      700
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-return2.webp",
+    "sha256": "70ff71ec7e06651bbde59453eda8bcdb79ac3c4898ea00c96c5d0ff7c27afe27"
+  },
+  {
+    "id": "b09-xmm-gift-return3",
+    "source": "menu-4.webp",
+    "box": [
+      782,
+      432,
+      1046,
+      700
+    ],
+    "file": "assets/b09-xumengmeng/products/b09-xmm-gift-return3.webp",
+    "sha256": "464cb2874bb5b5d9c43eb40330d0fc179550f99f34daa75b2d873e50d65818dd"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-26",
+  "issue": "Product detail had add controls only, no decrement action",
+  "surface": "Chrome via cua_repl",
+  "origin": "http://localhost:4173/",
+  "userOriginUntouched": "http://127.0.0.1:4173/",
+  "passed": [
+    "B05 TOP SECRET FILE随机杯垫·5号: target 2→1 leaves random purchases at 2 and budget at 20 yuan",
+    "Random purchases 2→1 reduces budget to 10 yuan",
+    "Target 1→0 removes only target plan; wanted mark and random plan survive",
+    "Reload preserves the removed target, wanted mark and random purchase count 1",
+    "A removed target can be re-added at quantity 1",
+    "A03 徽章 I-1 · 艾莲: item 2→1 yields 10 yuan; 1→0 removes item",
+    "Test shopping plans and wanted marks removed through UI; empty cart shows 0 yuan; test tab closed",
+    "58 existing cart/character tests passed; syntax checks and offline build passed"
+  ],
+  "limitations": [
+    "No new mobile viewport verification performed"
+  ]
+}

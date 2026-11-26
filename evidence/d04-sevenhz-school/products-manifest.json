@@ -1,0 +1,158 @@
+[
+  {
+    "id": "d04-school-badge-0",
+    "source": "menu-4.webp",
+    "box": [
+      109,
+      245,
+      329,
+      581
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-badge-0.webp",
+    "sha256": "d0b8ba3f55832e090477be4fa55a9554516e98659b9460e4a78afad3bba48923"
+  },
+  {
+    "id": "d04-school-badge-1",
+    "source": "menu-4.webp",
+    "box": [
+      344,
+      245,
+      561,
+      581
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-badge-1.webp",
+    "sha256": "0dc395576feeaa927fcaac33f7cb8af41b3d7ee7ab9688e86200487004a44f36"
+  },
+  {
+    "id": "d04-school-badge-2",
+    "source": "menu-4.webp",
+    "box": [
+      577,
+      246,
+      793,
+      582
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-badge-2.webp",
+    "sha256": "3bc0a93982733d39df4be9254979d408630e6365fc7efb17765b16f94337510f"
+  },
+  {
+    "id": "d04-school-mahjong-0",
+    "source": "menu-5.webp",
+    "box": [
+      140,
+      232,
+      320,
+      604
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-mahjong-0.webp",
+    "sha256": "e34aac04defa4f7e38986858bab68713e09d39456ded3a72c62b4993c1d3764b"
+  },
+  {
+    "id": "d04-school-mahjong-1",
+    "source": "menu-5.webp",
+    "box": [
+      364,
+      232,
+      545,
+      604
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-mahjong-1.webp",
+    "sha256": "5c8bbe3054922bf97044cbaaa2673be447bf430ee00668ad326372450915df0d"
+  },
+  {
+    "id": "d04-school-mahjong-2",
+    "source": "menu-5.webp",
+    "box": [
+      588,
+      232,
+      770,
+      604
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-mahjong-2.webp",
+    "sha256": "b5bbb885f4c27a4496dea8683e3c3bf92de28073e6d8b824ff683a6908e3029d"
+  },
+  {
+    "id": "d04-school-ticket",
+    "source": "menu-6.webp",
+    "box": [
+      149,
+      212,
+      758,
+      637
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-ticket.webp",
+    "sha256": "f954f947a6afb0e0fc760b4a85ddb1d1c99166fcf502fa265648226f4f94f0e3"
+  },
+  {
+    "id": "d04-school-shikishi",
+    "source": "menu-7.webp",
+    "box": [
+      87,
+      216,
+      819,
+      610
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-shikishi.webp",
+    "sha256": "6b0f47dccfe90a6778104c9946a1b522eea7983eba934030c0d3a01de4d750bd"
+  },
+  {
+    "id": "d04-school-charm-0",
+    "source": "menu-8.webp",
+    "box": [
+      122,
+      284,
+      345,
+      534
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-charm-0.webp",
+    "sha256": "26f49fa2087ab38b3bc19936e54abf5cc72c1c6e6d4cac7939634c18ef21a649"
+  },
+  {
+    "id": "d04-school-charm-1",
+    "source": "menu-8.webp",
+    "box": [
+      350,
+      284,
+      560,
+      536
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-charm-1.webp",
+    "sha256": "7c6df5d6b4583f201a3b95c1dd0db03799afbb4705514e2cb096efcfe2da16b1"
+  },
+  {
+    "id": "d04-school-charm-2",
+    "source": "menu-8.webp",
+    "box": [
+      566,
+      284,
+      778,
+      534
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-charm-2.webp",
+    "sha256": "a6f58445987f082598ab7a00dd5ee98827b18048d53f4be62df97441b9e02877"
+  },
+  {
+    "id": "d04-school-gift-costume",
+    "source": "menu-9.webp",
+    "box": [
+      104,
+      282,
+      439,
+      530
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-gift-costume.webp",
+    "sha256": "6acd3a61bb37319ba0cba971e35a1526d7738e0a9752a3eb5bc4386c8d04e8db"
+  },
+  {
+    "id": "d04-school-gift-beads",
+    "source": "menu-9.webp",
+    "box": [
+      456,
+      282,
+      791,
+      530
+    ],
+    "file": "assets/d04-sevenhz-school/products/d04-school-gift-beads.webp",
+    "sha256": "9872ba2b4c82d6623953892be762313f95e6c4bc601dc508cbbaacf2dc9da785"
+  }
+]

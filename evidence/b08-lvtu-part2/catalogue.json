@@ -1,0 +1,457 @@
+{
+  "boothFacts": {
+    "number": "B08",
+    "name": "反应过来已是豪饮"
+  },
+  "unreadable": [
+    {
+      "field": "部分角色名",
+      "reason": "诶？！大狗！与裁决将至原菜单无角色文字，保留系列名，不猜测角色。"
+    }
+  ],
+  "products": [
+    {
+      "id": "b08-yan-shikishi-0",
+      "name": "天琴组·伊芙琳·亚克力色纸",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "色纸",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-shikishi-0.webp",
+        "alt": "天琴组·伊芙琳·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 188,
+        "sourceHeight": 279,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-yan-shikishi-1",
+      "name": "天琴组·耀嘉音·亚克力色纸",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "色纸",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-shikishi-1.webp",
+        "alt": "天琴组·耀嘉音·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 188,
+        "sourceHeight": 274,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-yan-polaroid-0",
+      "name": "天琴组·伊芙琳·烫色拍立得",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "拍立得",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "6.5×10cm；同一图案的烫色效果展示合并为一项。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-polaroid-0.webp",
+        "alt": "天琴组·伊芙琳·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 271,
+        "sourceHeight": 237,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-yan-polaroid-1",
+      "name": "天琴组·耀嘉音·烫色拍立得",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "拍立得",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "6.5×10cm；同一图案的烫色效果展示合并为一项。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-polaroid-1.webp",
+        "alt": "天琴组·耀嘉音·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 266,
+        "sourceHeight": 222,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-yan-badge-set-0",
+      "name": "天琴组·伊芙琳·黑白烫色双闪徽章（套组选项）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "吧唧",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "8.5×5.5cm；原图标“烫色双闪徽章套组45元”，四款按图鉴目标分别展示，不视为45元单个可售。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-badge-set-0.webp",
+        "alt": "天琴组·伊芙琳·黑白烫色双闪徽章（套组选项） · 原摊宣独立裁图",
+        "sourceWidth": 131,
+        "sourceHeight": 212,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part2",
+      "sourcePrice": null,
+      "sourcePriceLabel": "45元/四款套组",
+      "parentProductId": "b08-yan-badge-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-yan-badge-set-1",
+      "name": "天琴组·耀嘉音·黑白烫色双闪徽章（套组选项）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "吧唧",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "8.5×5.5cm；原图标“烫色双闪徽章套组45元”，四款按图鉴目标分别展示，不视为45元单个可售。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-badge-set-1.webp",
+        "alt": "天琴组·耀嘉音·黑白烫色双闪徽章（套组选项） · 原摊宣独立裁图",
+        "sourceWidth": 131,
+        "sourceHeight": 212,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part2",
+      "sourcePrice": null,
+      "sourcePriceLabel": "45元/四款套组",
+      "parentProductId": "b08-yan-badge-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-yan-badge-set-2",
+      "name": "天琴组·伊芙琳·彩色烫色双闪徽章（套组选项）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "吧唧",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "8.5×5.5cm；原图标“烫色双闪徽章套组45元”，四款按图鉴目标分别展示，不视为45元单个可售。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-badge-set-2.webp",
+        "alt": "天琴组·伊芙琳·彩色烫色双闪徽章（套组选项） · 原摊宣独立裁图",
+        "sourceWidth": 131,
+        "sourceHeight": 214,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part2",
+      "sourcePrice": null,
+      "sourcePriceLabel": "45元/四款套组",
+      "parentProductId": "b08-yan-badge-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-yan-badge-set-3",
+      "name": "天琴组·耀嘉音·彩色烫色双闪徽章（套组选项）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "吧唧",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "8.5×5.5cm；原图标“烫色双闪徽章套组45元”，四款按图鉴目标分别展示，不视为45元单个可售。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-badge-set-3.webp",
+        "alt": "天琴组·耀嘉音·彩色烫色双闪徽章（套组选项） · 原摊宣独立裁图",
+        "sourceWidth": 132,
+        "sourceHeight": 214,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part2",
+      "sourcePrice": null,
+      "sourcePriceLabel": "45元/四款套组",
+      "parentProductId": "b08-yan-badge-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-yan-lightcard-0",
+      "name": "天琴组·耀嘉音·光栅卡",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "卡片",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "10×15cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-lightcard-0.webp",
+        "alt": "天琴组·耀嘉音·光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 162,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-yan-lightcard-1",
+      "name": "天琴组·伊芙琳·光栅卡",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "卡片",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "10×15cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-lightcard-1.webp",
+        "alt": "天琴组·伊芙琳·光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 161,
+        "sourceHeight": 227,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-yan-astra-lentibadge",
+      "name": "天琴组·耀嘉音·光栅双闪徽章",
+      "sourceImage": 1,
+      "price": 15,
+      "category": "吧唧",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "4.3×7cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-astra-lentibadge.webp",
+        "alt": "天琴组·耀嘉音·光栅双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 133,
+        "sourceHeight": 210,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-yan-astra-lentishikishi",
+      "name": "天琴组·耀嘉音·光栅亚克力色纸",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "色纸",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-astra-lentishikishi.webp",
+        "alt": "天琴组·耀嘉音·光栅亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 190,
+        "sourceHeight": 279,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-yan-bigdog-badge",
+      "name": "诶？！大狗！·长条双闪徽章",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "吧唧",
+      "characters": [],
+      "note": "4×11cm；原图无角色文字，暂按系列名收录。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-bigdog-badge.webp",
+        "alt": "诶？！大狗！·长条双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 143,
+        "sourceHeight": 388,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-2.webp"
+      },
+      "sourceKey": "b08-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b08-yan-bigdog-badge"
+      }
+    },
+    {
+      "id": "b08-yan-bigdog-charm",
+      "name": "诶？！大狗！·亚克力钥匙扣",
+      "sourceImage": 2,
+      "price": 18,
+      "category": "挂件",
+      "characters": [],
+      "note": "7cm；原图无角色文字，暂按系列名收录。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-bigdog-charm.webp",
+        "alt": "诶？！大狗！·亚克力钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 287,
+        "sourceHeight": 471,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-2.webp"
+      },
+      "sourceKey": "b08-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b08-yan-bigdog-charm"
+      }
+    },
+    {
+      "id": "b08-yan-judgement-badge",
+      "name": "裁决将至！·双闪徽章",
+      "sourceImage": 2,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "58mm",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-judgement-badge.webp",
+        "alt": "裁决将至！·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 231,
+        "sourceHeight": 234,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "b08-yan-judgement-paper",
+      "name": "裁决将至！·微喷色纸",
+      "sourceImage": 2,
+      "price": 19,
+      "category": "色纸",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "14×21cm",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-judgement-paper.webp",
+        "alt": "裁决将至！·微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 322,
+        "sourceHeight": 221,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "b08-yan-judgement-acrylic",
+      "name": "裁决将至！·亚克力色纸",
+      "sourceImage": 2,
+      "price": 38,
+      "category": "色纸",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "14×21cm",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-judgement-acrylic.webp",
+        "alt": "裁决将至！·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 320,
+        "sourceHeight": 221,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "b08-yan-badge-set",
+      "name": "天琴组系列·烫色双闪徽章套组",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳",
+        "耀嘉音"
+      ],
+      "price": 45,
+      "priceCurrency": "CNY",
+      "unit": "套",
+      "creatorName": "YAN034",
+      "sourceKey": "b08-lvtu-part2",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "note": "",
+      "image": {
+        "src": "assets/b08-lvtu-part2/products/b08-yan-badge-set.webp",
+        "alt": "天琴组系列·烫色双闪徽章套组",
+        "sourceWidth": 539,
+        "sourceHeight": 219,
+        "sourcePoster": "assets/b08-lvtu-part2/menu-1.webp"
+      },
+      "saleUnit": "set",
+      "componentIds": [
+        "b08-yan-badge-set-0",
+        "b08-yan-badge-set-1",
+        "b08-yan-badge-set-2",
+        "b08-yan-badge-set-3"
+      ],
+      "saleUnitEvidence": {
+        "file": "evidence/set-sales-rereview-20261126.json",
+        "groupId": "b08-yan-badges"
+      }
+    }
+  ],
+  "counts": {
+    "products": 17,
+    "independentProductImages": 17
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

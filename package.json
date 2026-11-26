@@ -1,0 +1,20 @@
+{
+  "name": "zzz-fes-pocket",
+  "private": true,
+  "version": "0.1.0",
+  "description": "绝区零 FES 摊位与谷子图鉴：本地网页和小红书小工具双版本",
+  "repository": { "type": "git", "url": "https://github.com/dolls-lab/zzz-fes.git" },
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "build": "node scripts/build.mjs",
+    "build:xhs": "node scripts/build-xhs.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:xhs": "node --test tests/xhs-package-check.mjs",
+    "check": "node --check dist/app.js && node --check dist/data.js && node --check dist/characters.js && node --check dist/factions.js && node --check dist/product-types.js && node --check dist/product-notes.js && node --check scripts/build.mjs"
+  },
+  "devDependencies": {
+    "acorn": "^8.15.0",
+    "esbuild": "^0.25.12"
+  }
+}

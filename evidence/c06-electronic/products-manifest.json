@@ -1,0 +1,1942 @@
+[
+  {
+    "productId": "c06-electronic-p1-bagel-gacha-1",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 124,
+      "y": 302,
+      "width": 160,
+      "height": 134
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-1.webp",
+    "dimensions": {
+      "width": 160,
+      "height": 134
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-bagel-gacha-2",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 292,
+      "y": 301,
+      "width": 155,
+      "height": 134
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-2.webp",
+    "dimensions": {
+      "width": 155,
+      "height": 134
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-bagel-gacha-3",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 458,
+      "y": 302,
+      "width": 160,
+      "height": 132
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-3.webp",
+    "dimensions": {
+      "width": 160,
+      "height": 132
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-bagel-gacha-4",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 121,
+      "y": 445,
+      "width": 166,
+      "height": 115
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-4.webp",
+    "dimensions": {
+      "width": 166,
+      "height": 115
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-bagel-gacha-5",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 287,
+      "y": 434,
+      "width": 162,
+      "height": 122
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-5.webp",
+    "dimensions": {
+      "width": 162,
+      "height": 122
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-bagel-gacha-6",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 458,
+      "y": 431,
+      "width": 163,
+      "height": 131
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-6.webp",
+    "dimensions": {
+      "width": 163,
+      "height": 131
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-tissue-box",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 682,
+      "y": 361,
+      "width": 260,
+      "height": 178
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-tissue-box.webp",
+    "dimensions": {
+      "width": 260,
+      "height": 178
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-zero-board",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 125,
+      "y": 730,
+      "width": 202,
+      "height": 295
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-zero-board.webp",
+    "dimensions": {
+      "width": 202,
+      "height": 295
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-monsoon-badge",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 610,
+      "y": 730,
+      "width": 147,
+      "height": 148
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-monsoon-badge.webp",
+    "dimensions": {
+      "width": 147,
+      "height": 148
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-monsoon-board",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 609,
+      "y": 895,
+      "width": 199,
+      "height": 136
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-monsoon-board.webp",
+    "dimensions": {
+      "width": 199,
+      "height": 136
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-coffee-postcard",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 129,
+      "y": 1144,
+      "width": 155,
+      "height": 228
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-coffee-postcard.webp",
+    "dimensions": {
+      "width": 155,
+      "height": 228
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-coffee-card",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 337,
+      "y": 1182,
+      "width": 125,
+      "height": 191
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-coffee-card.webp",
+    "dimensions": {
+      "width": 125,
+      "height": 191
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-coffee-board",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 608,
+      "y": 1143,
+      "width": 154,
+      "height": 230
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-coffee-board.webp",
+    "dimensions": {
+      "width": 154,
+      "height": 230
+    }
+  },
+  {
+    "productId": "c06-electronic-p1-coffee-clear",
+    "source": "evidence/c06-electronic/menu-1.webp",
+    "sourcePoster": "assets/c06-electronic/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 802,
+      "y": 1144,
+      "width": 156,
+      "height": 229
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p1-coffee-clear.webp",
+    "dimensions": {
+      "width": 156,
+      "height": 229
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-sunna-bag",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 118,
+      "y": 305,
+      "width": 252,
+      "height": 177
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-sunna-bag.webp",
+    "dimensions": {
+      "width": 252,
+      "height": 177
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-sunna-stamps",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 598,
+      "y": 306,
+      "width": 178,
+      "height": 176
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-sunna-stamps.webp",
+    "dimensions": {
+      "width": 178,
+      "height": 176
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-sunna-felt",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 800,
+      "y": 308,
+      "width": 161,
+      "height": 177
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-sunna-felt.webp",
+    "dimensions": {
+      "width": 161,
+      "height": 177
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-vampire-animals",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 131,
+      "y": 594,
+      "width": 152,
+      "height": 112
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-vampire-animals.webp",
+    "dimensions": {
+      "width": 152,
+      "height": 112
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-divine-board-1",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 113,
+      "y": 821,
+      "width": 126,
+      "height": 124
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-divine-board-1.webp",
+    "dimensions": {
+      "width": 126,
+      "height": 124
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-divine-coaster-1",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 112,
+      "y": 963,
+      "width": 112,
+      "height": 110
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-divine-coaster-1.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 110
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-divine-board-2",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 247,
+      "y": 820,
+      "width": 125,
+      "height": 125
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-divine-board-2.webp",
+    "dimensions": {
+      "width": 125,
+      "height": 125
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-divine-coaster-2",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 248,
+      "y": 965,
+      "width": 116,
+      "height": 109
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-divine-coaster-2.webp",
+    "dimensions": {
+      "width": 116,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-phaethon-file",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 124,
+      "y": 1195,
+      "width": 252,
+      "height": 198
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-phaethon-file.webp",
+    "dimensions": {
+      "width": 252,
+      "height": 198
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-badge-1",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 596,
+      "y": 646,
+      "width": 116,
+      "height": 116
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-badge-1.webp",
+    "dimensions": {
+      "width": 116,
+      "height": 116
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-badge-2",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 716,
+      "y": 647,
+      "width": 118,
+      "height": 118
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-badge-2.webp",
+    "dimensions": {
+      "width": 118,
+      "height": 118
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-badge-3",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 837,
+      "y": 647,
+      "width": 120,
+      "height": 118
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-badge-3.webp",
+    "dimensions": {
+      "width": 120,
+      "height": 118
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-badge-4",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 595,
+      "y": 768,
+      "width": 120,
+      "height": 121
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-badge-4.webp",
+    "dimensions": {
+      "width": 120,
+      "height": 121
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-badge-5",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 716,
+      "y": 772,
+      "width": 120,
+      "height": 120
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-badge-5.webp",
+    "dimensions": {
+      "width": 120,
+      "height": 120
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-card-1",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 604,
+      "y": 917,
+      "width": 112,
+      "height": 111
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-card-1.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 111
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-card-2",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 724,
+      "y": 917,
+      "width": 112,
+      "height": 110
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-card-2.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 110
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-charm-1",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 604,
+      "y": 1049,
+      "width": 136,
+      "height": 180
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-charm-1.webp",
+    "dimensions": {
+      "width": 136,
+      "height": 180
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-charm-2",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 734,
+      "y": 1049,
+      "width": 132,
+      "height": 185
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-charm-2.webp",
+    "dimensions": {
+      "width": 132,
+      "height": 185
+    }
+  },
+  {
+    "productId": "c06-electronic-p2-suit-charm-3",
+    "source": "evidence/c06-electronic/menu-2.webp",
+    "sourcePoster": "assets/c06-electronic/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 609,
+      "y": 1216,
+      "width": 144,
+      "height": 175
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p2-suit-charm-3.webp",
+    "dimensions": {
+      "width": 144,
+      "height": 175
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-lyra-animals",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 129,
+      "y": 293,
+      "width": 150,
+      "height": 118
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-lyra-animals.webp",
+    "dimensions": {
+      "width": 150,
+      "height": 118
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-redemption-badge",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 124,
+      "y": 503,
+      "width": 143,
+      "height": 205
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-redemption-badge.webp",
+    "dimensions": {
+      "width": 143,
+      "height": 205
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-redemption-postcard",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 295,
+      "y": 517,
+      "width": 186,
+      "height": 183
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-redemption-postcard.webp",
+    "dimensions": {
+      "width": 186,
+      "height": 183
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-redemption-board",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 113,
+      "y": 759,
+      "width": 177,
+      "height": 178
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-redemption-board.webp",
+    "dimensions": {
+      "width": 177,
+      "height": 178
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-redemption-gem",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 332,
+      "y": 752,
+      "width": 130,
+      "height": 186
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-redemption-gem.webp",
+    "dimensions": {
+      "width": 130,
+      "height": 186
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-id-photo-set",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 117,
+      "y": 1087,
+      "width": 195,
+      "height": 283
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-id-photo-set.webp",
+    "dimensions": {
+      "width": 195,
+      "height": 283
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-work-pass-pair",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 366,
+      "y": 1077,
+      "width": 88,
+      "height": 293
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-work-pass-pair.webp",
+    "dimensions": {
+      "width": 88,
+      "height": 293
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-bw-badge-pair",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 603,
+      "y": 310,
+      "width": 341,
+      "height": 166
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-bw-badge-pair.webp",
+    "dimensions": {
+      "width": 341,
+      "height": 166
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-bw-card-pair",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 603,
+      "y": 529,
+      "width": 358,
+      "height": 126
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-bw-card-pair.webp",
+    "dimensions": {
+      "width": 358,
+      "height": 126
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-chill-stand",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 592,
+      "y": 816,
+      "width": 209,
+      "height": 258
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-chill-stand.webp",
+    "dimensions": {
+      "width": 209,
+      "height": 258
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-chill-card-pair",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 847,
+      "y": 825,
+      "width": 81,
+      "height": 243
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-chill-card-pair.webp",
+    "dimensions": {
+      "width": 81,
+      "height": 243
+    }
+  },
+  {
+    "productId": "c06-electronic-p3-chill-postcard-pair",
+    "source": "evidence/c06-electronic/menu-3.webp",
+    "sourcePoster": "assets/c06-electronic/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 615,
+      "y": 1122,
+      "width": 191,
+      "height": 278
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p3-chill-postcard-pair.webp",
+    "dimensions": {
+      "width": 191,
+      "height": 278
+    }
+  },
+  {
+    "productId": "c06-electronic-p4-band-postcard",
+    "source": "evidence/c06-electronic/menu-4.webp",
+    "sourcePoster": "assets/c06-electronic/menu-4.webp",
+    "sourceDimensions": {
+      "width": 681,
+      "height": 949
+    },
+    "crop": {
+      "x": 116,
+      "y": 147,
+      "width": 296,
+      "height": 420
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p4-band-postcard.webp",
+    "dimensions": {
+      "width": 296,
+      "height": 420
+    }
+  },
+  {
+    "productId": "c06-electronic-p4-band-blanket",
+    "source": "evidence/c06-electronic/menu-4.webp",
+    "sourcePoster": "assets/c06-electronic/menu-4.webp",
+    "sourceDimensions": {
+      "width": 681,
+      "height": 949
+    },
+    "crop": {
+      "x": 116,
+      "y": 147,
+      "width": 296,
+      "height": 420
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p4-band-blanket.webp",
+    "dimensions": {
+      "width": 296,
+      "height": 420
+    }
+  },
+  {
+    "productId": "c06-electronic-p4-band-cd",
+    "source": "evidence/c06-electronic/menu-4.webp",
+    "sourcePoster": "assets/c06-electronic/menu-4.webp",
+    "sourceDimensions": {
+      "width": 681,
+      "height": 949
+    },
+    "crop": {
+      "x": 120,
+      "y": 588,
+      "width": 292,
+      "height": 292
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p4-band-cd.webp",
+    "dimensions": {
+      "width": 292,
+      "height": 292
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-summer-postcard",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 125,
+      "y": 307,
+      "width": 153,
+      "height": 223
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-summer-postcard.webp",
+    "dimensions": {
+      "width": 153,
+      "height": 223
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-summer-board",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 125,
+      "y": 307,
+      "width": 153,
+      "height": 223
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-summer-board.webp",
+    "dimensions": {
+      "width": 153,
+      "height": 223
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-summer-hanging",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 125,
+      "y": 307,
+      "width": 153,
+      "height": 223
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-summer-hanging.webp",
+    "dimensions": {
+      "width": 153,
+      "height": 223
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-summer-lenticular",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 333,
+      "y": 347,
+      "width": 132,
+      "height": 183
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-summer-lenticular.webp",
+    "dimensions": {
+      "width": 132,
+      "height": 183
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-school-nameclips",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 121,
+      "y": 739,
+      "width": 155,
+      "height": 164
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-school-nameclips.webp",
+    "dimensions": {
+      "width": 155,
+      "height": 164
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-school-cards",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 320,
+      "y": 780,
+      "width": 160,
+      "height": 121
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-school-cards.webp",
+    "dimensions": {
+      "width": 160,
+      "height": 121
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-school-postcards",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 119,
+      "y": 974,
+      "width": 246,
+      "height": 174
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-school-postcards.webp",
+    "dimensions": {
+      "width": 246,
+      "height": 174
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-fridge-1",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 599,
+      "y": 307,
+      "width": 89,
+      "height": 85
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-fridge-1.webp",
+    "dimensions": {
+      "width": 89,
+      "height": 85
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-fridge-2",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 691,
+      "y": 310,
+      "width": 83,
+      "height": 87
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-fridge-2.webp",
+    "dimensions": {
+      "width": 83,
+      "height": 87
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-fridge-3",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 777,
+      "y": 308,
+      "width": 78,
+      "height": 88
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-fridge-3.webp",
+    "dimensions": {
+      "width": 78,
+      "height": 88
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-fridge-4",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 855,
+      "y": 313,
+      "width": 92,
+      "height": 85
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-fridge-4.webp",
+    "dimensions": {
+      "width": 92,
+      "height": 85
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-fridge-5",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 602,
+      "y": 397,
+      "width": 90,
+      "height": 88
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-fridge-5.webp",
+    "dimensions": {
+      "width": 90,
+      "height": 88
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-fridge-6",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 690,
+      "y": 392,
+      "width": 84,
+      "height": 92
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-fridge-6.webp",
+    "dimensions": {
+      "width": 84,
+      "height": 92
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-fridge-7",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 775,
+      "y": 395,
+      "width": 83,
+      "height": 91
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-fridge-7.webp",
+    "dimensions": {
+      "width": 83,
+      "height": 91
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-fridge-8",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 862,
+      "y": 397,
+      "width": 89,
+      "height": 88
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-fridge-8.webp",
+    "dimensions": {
+      "width": 89,
+      "height": 88
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-wave",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 604,
+      "y": 545,
+      "width": 134,
+      "height": 129
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-wave.webp",
+    "dimensions": {
+      "width": 134,
+      "height": 129
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-year-halloween",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 810,
+      "y": 532,
+      "width": 129,
+      "height": 146
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-year-halloween.webp",
+    "dimensions": {
+      "width": 129,
+      "height": 146
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-spotlight-clear",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 118,
+      "y": 1265,
+      "width": 194,
+      "height": 131
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-spotlight-clear.webp",
+    "dimensions": {
+      "width": 194,
+      "height": 131
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-spotlight-board",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 603,
+      "y": 828,
+      "width": 282,
+      "height": 192
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-spotlight-board.webp",
+    "dimensions": {
+      "width": 282,
+      "height": 192
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-spotlight-brick",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 599,
+      "y": 1071,
+      "width": 278,
+      "height": 134
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-spotlight-brick.webp",
+    "dimensions": {
+      "width": 278,
+      "height": 134
+    }
+  },
+  {
+    "productId": "c06-electronic-p5-spotlight-postcard",
+    "source": "evidence/c06-electronic/menu-5.webp",
+    "sourcePoster": "assets/c06-electronic/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 602,
+      "y": 1261,
+      "width": 202,
+      "height": 137
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p5-spotlight-postcard.webp",
+    "dimensions": {
+      "width": 202,
+      "height": 137
+    }
+  },
+  {
+    "productId": "c06-electronic-p6-gift-stickers",
+    "source": "evidence/c06-electronic/menu-6.webp",
+    "sourcePoster": "assets/c06-electronic/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 142,
+      "y": 345,
+      "width": 787,
+      "height": 129
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p6-gift-stickers.webp",
+    "dimensions": {
+      "width": 787,
+      "height": 129
+    }
+  },
+  {
+    "productId": "c06-electronic-p6-gift-random-card-1",
+    "source": "evidence/c06-electronic/menu-6.webp",
+    "sourcePoster": "assets/c06-electronic/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 125,
+      "y": 698,
+      "width": 195,
+      "height": 204
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p6-gift-random-card-1.webp",
+    "dimensions": {
+      "width": 195,
+      "height": 204
+    }
+  },
+  {
+    "productId": "c06-electronic-p6-gift-random-card-2",
+    "source": "evidence/c06-electronic/menu-6.webp",
+    "sourcePoster": "assets/c06-electronic/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 278,
+      "y": 756,
+      "width": 193,
+      "height": 200
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p6-gift-random-card-2.webp",
+    "dimensions": {
+      "width": 193,
+      "height": 200
+    }
+  },
+  {
+    "productId": "c06-electronic-p6-gift-bag",
+    "source": "evidence/c06-electronic/menu-6.webp",
+    "sourcePoster": "assets/c06-electronic/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 622,
+      "y": 694,
+      "width": 334,
+      "height": 283
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p6-gift-bag.webp",
+    "dimensions": {
+      "width": 334,
+      "height": 283
+    }
+  },
+  {
+    "productId": "c06-electronic-p6-gift-card-pair",
+    "source": "evidence/c06-electronic/menu-6.webp",
+    "sourcePoster": "assets/c06-electronic/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 132,
+      "y": 1188,
+      "width": 340,
+      "height": 179
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p6-gift-card-pair.webp",
+    "dimensions": {
+      "width": 340,
+      "height": 179
+    }
+  },
+  {
+    "productId": "c06-electronic-p6-gift-sketch",
+    "source": "evidence/c06-electronic/menu-6.webp",
+    "sourcePoster": "assets/c06-electronic/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 643,
+      "y": 1211,
+      "width": 281,
+      "height": 144
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p6-gift-sketch.webp",
+    "dimensions": {
+      "width": 281,
+      "height": 144
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-postcard",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 128,
+      "y": 302,
+      "width": 135,
+      "height": 200
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-postcard.webp",
+    "dimensions": {
+      "width": 135,
+      "height": 200
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-card",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 337,
+      "y": 323,
+      "width": 114,
+      "height": 177
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-card.webp",
+    "dimensions": {
+      "width": 114,
+      "height": 177
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-coaster",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 112,
+      "y": 560,
+      "width": 188,
+      "height": 188
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-coaster.webp",
+    "dimensions": {
+      "width": 188,
+      "height": 188
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-board",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 335,
+      "y": 556,
+      "width": 136,
+      "height": 194
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-board.webp",
+    "dimensions": {
+      "width": 136,
+      "height": 194
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-sticker-set",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 594,
+      "y": 305,
+      "width": 224,
+      "height": 430
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-sticker-set.webp",
+    "dimensions": {
+      "width": 224,
+      "height": 430
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-fridge-1",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 843,
+      "y": 309,
+      "width": 104,
+      "height": 97
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-fridge-1.webp",
+    "dimensions": {
+      "width": 104,
+      "height": 97
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-fridge-2",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 844,
+      "y": 418,
+      "width": 111,
+      "height": 103
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-fridge-2.webp",
+    "dimensions": {
+      "width": 111,
+      "height": 103
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-fridge-3",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 844,
+      "y": 520,
+      "width": 114,
+      "height": 100
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-fridge-3.webp",
+    "dimensions": {
+      "width": 114,
+      "height": 100
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-fridge-4",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 844,
+      "y": 634,
+      "width": 111,
+      "height": 93
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-fridge-4.webp",
+    "dimensions": {
+      "width": 111,
+      "height": 93
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-charm",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 593,
+      "y": 789,
+      "width": 171,
+      "height": 190
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-charm.webp",
+    "dimensions": {
+      "width": 171,
+      "height": 190
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-thick-1",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 786,
+      "y": 789,
+      "width": 101,
+      "height": 113
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-thick-1.webp",
+    "dimensions": {
+      "width": 101,
+      "height": 113
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-thick-2",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 845,
+      "y": 869,
+      "width": 112,
+      "height": 101
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-thick-2.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 101
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-fan-1",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 120,
+      "y": 918,
+      "width": 133,
+      "height": 227
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-fan-1.webp",
+    "dimensions": {
+      "width": 133,
+      "height": 227
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-fan-2",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 241,
+      "y": 918,
+      "width": 123,
+      "height": 228
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-fan-2.webp",
+    "dimensions": {
+      "width": 123,
+      "height": 228
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-fan-3",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 353,
+      "y": 918,
+      "width": 130,
+      "height": 225
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-fan-3.webp",
+    "dimensions": {
+      "width": 130,
+      "height": 225
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-towel-set",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 125,
+      "y": 1205,
+      "width": 349,
+      "height": 113
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-towel-set.webp",
+    "dimensions": {
+      "width": 349,
+      "height": 113
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-ceramic-1",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 126,
+      "y": 1207,
+      "width": 110,
+      "height": 109
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-ceramic-1.webp",
+    "dimensions": {
+      "width": 110,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-ceramic-2",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 243,
+      "y": 1207,
+      "width": 110,
+      "height": 109
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-ceramic-2.webp",
+    "dimensions": {
+      "width": 110,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-ceramic-3",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 364,
+      "y": 1207,
+      "width": 110,
+      "height": 109
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-ceramic-3.webp",
+    "dimensions": {
+      "width": 110,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-purse-1",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 600,
+      "y": 1117,
+      "width": 234,
+      "height": 99
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-purse-1.webp",
+    "dimensions": {
+      "width": 234,
+      "height": 99
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-purse-2",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 600,
+      "y": 1212,
+      "width": 234,
+      "height": 96
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-purse-2.webp",
+    "dimensions": {
+      "width": 234,
+      "height": 96
+    }
+  },
+  {
+    "productId": "c06-electronic-p7-angels-purse-3",
+    "source": "evidence/c06-electronic/menu-7.webp",
+    "sourcePoster": "assets/c06-electronic/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 600,
+      "y": 1305,
+      "width": 234,
+      "height": 97
+    },
+    "output": "dist/assets/c06-electronic/products/c06-electronic-p7-angels-purse-3.webp",
+    "dimensions": {
+      "width": 234,
+      "height": 97
+    }
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "productId": "c02-kawaii-act-stamp",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 141,
+      "y": 361,
+      "width": 159,
+      "height": 151
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-stamp.webp",
+    "dimensions": {
+      "width": 159,
+      "height": 151
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-free-card-phaethon",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 61,
+      "y": 516,
+      "width": 241,
+      "height": 135
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-free-card-phaethon.webp",
+    "dimensions": {
+      "width": 241,
+      "height": 135
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-free-card-bangboo",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 62,
+      "y": 647,
+      "width": 239,
+      "height": 141
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-free-card-bangboo.webp",
+    "dimensions": {
+      "width": 239,
+      "height": 141
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-related-card-1",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 331,
+      "y": 411,
+      "width": 165,
+      "height": 209
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-1.webp",
+    "dimensions": {
+      "width": 165,
+      "height": 209
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-related-card-2",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 471,
+      "y": 359,
+      "width": 150,
+      "height": 112
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-2.webp",
+    "dimensions": {
+      "width": 150,
+      "height": 112
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-related-card-3",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 472,
+      "y": 445,
+      "width": 151,
+      "height": 116
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-3.webp",
+    "dimensions": {
+      "width": 151,
+      "height": 116
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-related-card-4",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 501,
+      "y": 542,
+      "width": 121,
+      "height": 108
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-4.webp",
+    "dimensions": {
+      "width": 121,
+      "height": 108
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-related-card-5",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 339,
+      "y": 609,
+      "width": 220,
+      "height": 159
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-5.webp",
+    "dimensions": {
+      "width": 220,
+      "height": 159
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-related-card-6",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 385,
+      "y": 723,
+      "width": 82,
+      "height": 129
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-6.webp",
+    "dimensions": {
+      "width": 82,
+      "height": 129
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-related-card-7",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 462,
+      "y": 714,
+      "width": 77,
+      "height": 123
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-7.webp",
+    "dimensions": {
+      "width": 77,
+      "height": 123
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-related-card-8",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 527,
+      "y": 719,
+      "width": 93,
+      "height": 123
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-8.webp",
+    "dimensions": {
+      "width": 93,
+      "height": 123
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-gift-bag-angels-remiel",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 640,
+      "y": 382,
+      "width": 343,
+      "height": 184
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-gift-bag-angels-remiel.webp",
+    "dimensions": {
+      "width": 343,
+      "height": 184
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-gift-bag-phaethon",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 645,
+      "y": 628,
+      "width": 307,
+      "height": 205
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-gift-bag-phaethon.webp",
+    "dimensions": {
+      "width": 307,
+      "height": 205
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-pixel-draw",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 1005,
+      "y": 350,
+      "width": 461,
+      "height": 375
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-pixel-draw.webp",
+    "dimensions": {
+      "width": 461,
+      "height": 375
+    }
+  },
+  {
+    "productId": "c02-kawaii-act-pixel-set-sketch",
+    "source": "evidence/c02-kawaii-activities/menu-1.webp",
+    "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1515,
+      "height": 1080
+    },
+    "crop": {
+      "x": 1005,
+      "y": 350,
+      "width": 461,
+      "height": 375
+    },
+    "output": "dist/assets/c02-kawaii-activities/products/c02-kawaii-act-pixel-set-sketch.webp",
+    "dimensions": {
+      "width": 461,
+      "height": 375
+    }
+  }
+]

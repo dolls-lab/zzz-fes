@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-25",
+  "readOnlyResearch": true,
+  "a02": "已在小红书以甲板下的鸽子窝 绝区零fes做一次聚焦查询，未见摊主原帖；合集仅提供B站名字，不能据此填小红书号。",
+  "d03": "两作者主页已查，现有两参展帖无video，只有海报。待后续商品菜单。",
+  "d08": "主页参展动画帖未见商品菜单；哈米伦 绝区零 摊宣聚焦搜索未见相关菜单。",
+  "b08Correction": "KKR在旅涂剧社B08第三弹中明确属于B08，原合集归B07已从collection-state中修正。",
+  "videoMenus": {
+    "b05-wuwanwu": "menu-original.mp4 + frame-01..13.png，每0.5秒；选03/05/07/09/11/13为6页，可从原视频精确抽帧。",
+    "a06-maomaotou": "menu-original.mp4 + frame-01..07.png，01封面02-07商品完整高分辨率菜单。",
+    "c02-kawaii": "menu-original.mp4 + frame-01..19.png，每秒，agent c06_catalogue处理。"
+  },
+  "unassignedSavedCatalogues": [],
+  "agentQueues": {},
+  "rootCompletedSinceCheckpoint": [
+    "a09-shangxue:7",
+    "b01-qiyueshu:30",
+    "b01-goukong:18",
+    "b03-lingshan:93"
+  ],
+  "uiCheck": "evidence/ui-check-2026-11-26.json",
+  "genericCropTool": "scripts/crop-reviewed-catalogue.py reads crop-spec.json",
+  "localPreview": "http://127.0.0.1:4173/ Python server exec session 67261",
+  "uiTab": "Chrome user preview at 127.0.0.1; isolated validation tab at localhost",
+  "rootNext": "本轮已交付可用版本。后续补充仅针对新出现的A02/D03/D06/D08菜单、尚缺合摊作者原帖及未确认角色，不重复已录入菜单。",
+  "currentProgress": {
+    "date": "2026-11-26",
+    "booths": 36,
+    "menuBooths": 32,
+    "entries": 4217,
+    "independentImages": 4203,
+    "originalImages": 335,
+    "pendingMenus": [
+      "A02",
+      "D03",
+      "D06",
+      "D08"
+    ],
+    "remainingLocalMenuWork": "已下载菜单全部首轮合入；角色与满赠校验完成，仍有明确标注的未识别图/未公开图",
+    "preview": "http://127.0.0.1:4173/",
+    "serverSession": 67261,
+    "aliasGroups": 35,
+    "withCharacterLabels": 3322,
+    "withoutCharacterLabels": 895,
+    "testsPassed": 58
+  },
+  "browserCheck": "2026-11-26：Chrome CUA已验证购物预算、满赠、刷新持久化、角色别名同结果、11号保留、多人角色筛选；用户127.0.0.1数据未操作。",
+  "otherPlatformSearch": "2026-11-25/26：A02 多组精确名称/摊位号检索仅出现无关WF合作，未找到本届一手菜单；D03/D06/D08搜索未补到商品菜单。D08 B站参展动画有索引，正文确认参展但打开返回412。未将新闻对ONANA的旧描述覆盖本人澄清帖。",
+  "deliveryReport": "evidence/delivery-check.json",
+  "offlinePackageReport": "evidence/offline-package-check.json"
+}

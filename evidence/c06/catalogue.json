@@ -1,0 +1,2191 @@
+{
+  "boothFacts": {
+    "number": "C06",
+    "zone": "C",
+    "name": "AA贝果专业空洞拾遗",
+    "event": "绝区零 2026 FES",
+    "attendance": "正文写明三日都在",
+    "dates": [],
+    "creator": {
+      "name": "-saske-",
+      "xhsId": "26482798234",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5cde662b000000001002afb9",
+      "verifiedAt": "2026-11-25"
+    },
+    "collaborators": [
+      {
+        "name": "电子罐头",
+        "xhsId": "",
+        "note": "正文明确拼摊，未核实对方小红书号"
+      }
+    ],
+    "shopName": "West Coast",
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+    "sourceImageCount": 16,
+    "note": "图中摊名和摊位号反复明确出现；本帖未明确写具体活动日期，dates 留空。"
+  },
+  "products": [
+    {
+      "id": "c06-p2-diffraction-pair",
+      "name": "哲铃衍射卡·一对",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 168,
+      "unit": "对",
+      "note": "原图为一对销售；宣传语为看舞台有奇效。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/c06/products/c06-p2-diffraction-pair.webp",
+        "alt": "哲铃衍射卡·一对（原帖局部）",
+        "sourceWidth": 760,
+        "sourceHeight": 565,
+        "sourcePoster": "assets/c06/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-p2-shikishi-1",
+      "name": "手绘签绘·图示款1",
+      "category": "签绘",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 360,
+      "unit": "",
+      "note": "预制签绘，可现场挑选后 to 签；总量有限、每日可能限量。此为原帖展示款，实时库存未确认。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/c06/products/c06-p2-shikishi-1.webp",
+        "alt": "手绘签绘·图示款1（原帖局部）",
+        "sourceWidth": 270,
+        "sourceHeight": 272,
+        "sourcePoster": "assets/c06/menu-2.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-p2-shikishi-1"
+      }
+    },
+    {
+      "id": "c06-p2-shikishi-2",
+      "name": "手绘签绘·图示款2",
+      "category": "签绘",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 360,
+      "unit": "",
+      "note": "预制签绘，可现场挑选后 to 签；总量有限、每日可能限量。此为原帖展示款，实时库存未确认。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/c06/products/c06-p2-shikishi-2.webp",
+        "alt": "手绘签绘·图示款2（原帖局部）",
+        "sourceWidth": 262,
+        "sourceHeight": 270,
+        "sourcePoster": "assets/c06/menu-2.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-p2-shikishi-2"
+      }
+    },
+    {
+      "id": "c06-p2-shikishi-3",
+      "name": "手绘签绘·图示款3",
+      "category": "签绘",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 360,
+      "unit": "",
+      "note": "预制签绘，可现场挑选后 to 签；总量有限、每日可能限量。此为原帖展示款，实时库存未确认。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/c06/products/c06-p2-shikishi-3.webp",
+        "alt": "手绘签绘·图示款3（原帖局部）",
+        "sourceWidth": 267,
+        "sourceHeight": 270,
+        "sourcePoster": "assets/c06/menu-2.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-p2-shikishi-3"
+      }
+    },
+    {
+      "id": "c06-p2-shikishi-4",
+      "name": "手绘签绘·图示款4",
+      "category": "签绘",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 360,
+      "unit": "",
+      "note": "预制签绘，可现场挑选后 to 签；总量有限、每日可能限量。此为原帖展示款，实时库存未确认。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/c06/products/c06-p2-shikishi-4.webp",
+        "alt": "手绘签绘·图示款4（原帖局部）",
+        "sourceWidth": 270,
+        "sourceHeight": 263,
+        "sourcePoster": "assets/c06/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-p2-shikishi-5",
+      "name": "手绘签绘·图示款5",
+      "category": "签绘",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "price": 360,
+      "unit": "",
+      "note": "预制签绘，可现场挑选后 to 签；总量有限、每日可能限量。此为原帖展示款，实时库存未确认。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/c06/products/c06-p2-shikishi-5.webp",
+        "alt": "手绘签绘·图示款5（原帖局部）",
+        "sourceWidth": 260,
+        "sourceHeight": 263,
+        "sourcePoster": "assets/c06/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-p2-shikishi-6",
+      "name": "手绘签绘·图示款6",
+      "category": "签绘",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 360,
+      "unit": "",
+      "note": "预制签绘，可现场挑选后 to 签；总量有限、每日可能限量。此为原帖展示款，实时库存未确认。原帖价签遮挡右下局部，保留原样。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/c06/products/c06-p2-shikishi-6.webp",
+        "alt": "手绘签绘·图示款6（原帖局部）",
+        "sourceWidth": 267,
+        "sourceHeight": 263,
+        "sourcePoster": "assets/c06/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-p3-gacha-single",
+      "name": "贝果计划！亚克力扭蛋·单抽",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "挽昼"
+      ],
+      "price": 6,
+      "unit": "发",
+      "note": "4.5cm 实色板亚克力挂件；随机抽取，六款展示图不代表可以自选。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/c06/products/c06-p3-gacha-single.webp",
+        "alt": "贝果计划！亚克力扭蛋·单抽（原帖局部）",
+        "sourceWidth": 965,
+        "sourceHeight": 1201,
+        "sourcePoster": "assets/c06/menu-3.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-p3-gacha-single"
+      }
+    },
+    {
+      "id": "c06-p3-gacha-box",
+      "name": "贝果计划！亚克力扭蛋·端盒",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "挽昼"
+      ],
+      "price": 36,
+      "unit": "端盒",
+      "note": "4.5cm 实色板亚克力挂件；原图标 36 元端盒，具体装盒及重复规则未另写。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/c06/products/c06-p3-gacha-box.webp",
+        "alt": "贝果计划！亚克力扭蛋·端盒（原帖局部）",
+        "sourceWidth": 965,
+        "sourceHeight": 1201,
+        "sourcePoster": "assets/c06/menu-3.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-p3-gacha-box"
+      }
+    },
+    {
+      "id": "c06-p4-tissue-box",
+      "name": "超级大红爆爆爆！皮质抽纸盒",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "挽昼"
+      ],
+      "price": 29,
+      "unit": "",
+      "note": "195×115×130mm，PVC 软皮。",
+      "sourceImage": 4,
+      "image": {
+        "src": "assets/c06/products/c06-p4-tissue-box.webp",
+        "alt": "超级大红爆爆爆！皮质抽纸盒（原帖局部）",
+        "sourceWidth": 855,
+        "sourceHeight": 579,
+        "sourcePoster": "assets/c06/menu-4.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-p4-tissue-box"
+      }
+    },
+    {
+      "id": "c06-p5-blanket",
+      "name": "乐队PA挽昼毛毯",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "price": 37,
+      "unit": "",
+      "note": "1×0.7m，单层法兰绒毛毯。",
+      "sourceImage": 5,
+      "image": {
+        "src": "assets/c06/products/c06-p5-blanket.webp",
+        "alt": "乐队PA挽昼毛毯（原帖局部）",
+        "sourceWidth": 783,
+        "sourceHeight": 984,
+        "sourcePoster": "assets/c06/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-p5-silver-postcard",
+      "name": "乐队PA挽昼·触感银明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "price": 8,
+      "unit": "",
+      "note": "14×10cm，双面。",
+      "sourceImage": 5,
+      "image": {
+        "src": "assets/c06/products/c06-p5-silver-postcard.webp",
+        "alt": "乐队PA挽昼·触感银明信片（原帖局部）",
+        "sourceWidth": 416,
+        "sourceHeight": 518,
+        "sourcePoster": "assets/c06/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-p6-mini-album",
+      "name": "乐队PA挽昼 mini 专辑",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "price": 26,
+      "unit": "",
+      "note": "12×12cm；图示为覆镭射膜亚克力光盘和初代挽昼背卡；不推定为可播放唱片。",
+      "sourceImage": 6,
+      "image": {
+        "src": "assets/c06/products/c06-p6-mini-album.webp",
+        "alt": "乐队PA挽昼 mini 专辑（原帖局部）",
+        "sourceWidth": 727,
+        "sourceHeight": 1096,
+        "sourcePoster": "assets/c06/menu-6.webp"
+      }
+    },
+    {
+      "id": "c06-p7-accordion-folder",
+      "name": "法厄同 A4 风琴包",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 28,
+      "unit": "",
+      "note": "8 层，可装文件、试卷、谷子等；原图清仓价 28 元，划线价 35 元。",
+      "sourceImage": 7,
+      "image": {
+        "src": "assets/c06/products/c06-p7-accordion-folder.webp",
+        "alt": "法厄同 A4 风琴包（原帖局部）",
+        "sourceWidth": 856,
+        "sourceHeight": 715,
+        "sourcePoster": "assets/c06/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-p7-investigation-board",
+      "name": "新艾利都刑侦档案·反光色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 25,
+      "unit": "",
+      "note": "亚克力双闪色纸，21×14cm；右侧小图为反光效果大致模拟，未另建商品。",
+      "sourceImage": 7,
+      "image": {
+        "src": "assets/c06/products/c06-p7-investigation-board.webp",
+        "alt": "新艾利都刑侦档案·反光色纸（原帖局部）",
+        "sourceWidth": 478,
+        "sourceHeight": 705,
+        "sourcePoster": "assets/c06/menu-7.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-p7-investigation-board"
+      }
+    },
+    {
+      "id": "c06-p8-monsoon-board",
+      "name": "季候风·双闪亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 24,
+      "unit": "",
+      "note": "21×14cm，拉丝银葱。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-monsoon-board.webp",
+        "alt": "季候风·双闪亚克力色纸（原帖局部）",
+        "sourceWidth": 641,
+        "sourceHeight": 442,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-monsoon-badge",
+      "name": "季候风·双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 16,
+      "unit": "",
+      "note": "75mm，拉丝银葱。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-monsoon-badge.webp",
+        "alt": "季候风·双闪吧唧（原帖局部）",
+        "sourceWidth": 296,
+        "sourceHeight": 304,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-badge-1",
+      "name": "西装派对·双闪吧唧·法厄同款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 16,
+      "unit": "",
+      "note": "75mm，素面镭射。角色按原图可确认部分填写；未确认角色保留图示款。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-badge-1.webp",
+        "alt": "西装派对·双闪吧唧·法厄同款（原帖局部）",
+        "sourceWidth": 314,
+        "sourceHeight": 321,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-badge-2",
+      "name": "西装派对·双闪吧唧·简·杜款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 16,
+      "unit": "",
+      "note": "75mm，素面镭射。角色按原图可确认部分填写；未确认角色保留图示款。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-badge-2.webp",
+        "alt": "西装派对·双闪吧唧·简·杜款（原帖局部）",
+        "sourceWidth": 314,
+        "sourceHeight": 321,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-badge-3",
+      "name": "西装派对·双闪吧唧·图示银发款（角色待确认）",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 16,
+      "unit": "",
+      "note": "75mm，素面镭射。角色按原图可确认部分填写；未确认角色保留图示款。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-badge-3.webp",
+        "alt": "西装派对·双闪吧唧·图示银发款（角色待确认）（原帖局部）",
+        "sourceWidth": 317,
+        "sourceHeight": 320,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-badge-4",
+      "name": "西装派对·双闪吧唧·星见雅款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 16,
+      "unit": "",
+      "note": "75mm，素面镭射。角色按原图可确认部分填写；未确认角色保留图示款。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-badge-4.webp",
+        "alt": "西装派对·双闪吧唧·星见雅款（原帖局部）",
+        "sourceWidth": 315,
+        "sourceHeight": 319,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-badge-5",
+      "name": "西装派对·双闪吧唧·浅羽悠真款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 16,
+      "unit": "",
+      "note": "75mm，素面镭射。角色按原图可确认部分填写；未确认角色保留图示款。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-badge-5.webp",
+        "alt": "西装派对·双闪吧唧·浅羽悠真款（原帖局部）",
+        "sourceWidth": 312,
+        "sourceHeight": 321,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-charm-1",
+      "name": "西装派对·彩窗挂件·星见雅款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 15,
+      "unit": "",
+      "note": "裁图聚焦挂件板体；连接链和其他挂件在原图中交叠，完整陈列可查看来源图。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-charm-1.webp",
+        "alt": "西装派对·彩窗挂件·星见雅款（原帖局部）",
+        "sourceWidth": 250,
+        "sourceHeight": 258,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-charm-2",
+      "name": "西装派对·彩窗挂件·浅羽悠真款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 15,
+      "unit": "",
+      "note": "裁图聚焦挂件板体；连接链和其他挂件在原图中交叠，完整陈列可查看来源图。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-charm-2.webp",
+        "alt": "西装派对·彩窗挂件·浅羽悠真款（原帖局部）",
+        "sourceWidth": 252,
+        "sourceHeight": 260,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-charm-3",
+      "name": "西装派对·彩窗挂件·简·杜款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 15,
+      "unit": "",
+      "note": "裁图聚焦挂件板体；连接链和其他挂件在原图中交叠，完整陈列可查看来源图。",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-charm-3.webp",
+        "alt": "西装派对·彩窗挂件·简·杜款（原帖局部）",
+        "sourceWidth": 252,
+        "sourceHeight": 263,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-card-pair",
+      "name": "西装派对·逆向方卡·天琴组款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 5,
+      "unit": "",
+      "note": "",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-card-pair.webp",
+        "alt": "西装派对·逆向方卡·天琴组款（原帖局部）",
+        "sourceWidth": 253,
+        "sourceHeight": 260,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p8-suit-card-miyabi",
+      "name": "西装派对·逆向方卡·星见雅款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 5,
+      "unit": "",
+      "note": "",
+      "sourceImage": 8,
+      "image": {
+        "src": "assets/c06/products/c06-p8-suit-card-miyabi.webp",
+        "alt": "西装派对·逆向方卡·星见雅款（原帖局部）",
+        "sourceWidth": 253,
+        "sourceHeight": 260,
+        "sourcePoster": "assets/c06/menu-8.webp"
+      }
+    },
+    {
+      "id": "c06-p9-angels-board",
+      "name": "ANGELS! 色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-angels-board.webp",
+        "alt": "ANGELS! 色纸（原帖局部）",
+        "sourceWidth": 418,
+        "sourceHeight": 527,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-angels-acrylic-coaster",
+      "name": "ANGELS! 亚克力杯垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 15,
+      "unit": "",
+      "note": "",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-angels-acrylic-coaster.webp",
+        "alt": "ANGELS! 亚克力杯垫（原帖局部）",
+        "sourceWidth": 258,
+        "sourceHeight": 257,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-angels-postcard",
+      "name": "ANGELS! 明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 6,
+      "unit": "",
+      "note": "",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-angels-postcard.webp",
+        "alt": "ANGELS! 明信片（原帖局部）",
+        "sourceWidth": 322,
+        "sourceHeight": 416,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-angels-card",
+      "name": "ANGELS! 小卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 3,
+      "unit": "",
+      "note": "",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-angels-card.webp",
+        "alt": "ANGELS! 小卡（原帖局部）",
+        "sourceWidth": 201,
+        "sourceHeight": 270,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-heart-fan-1",
+      "name": "爱心小王扇·南宫羽款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 8,
+      "unit": "把",
+      "note": "原帖三把扇面相邻重叠，裁图保留各自可见部分。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-heart-fan-1.webp",
+        "alt": "爱心小王扇·南宫羽款（原帖局部）",
+        "sourceWidth": 217,
+        "sourceHeight": 300,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-heart-fan-2",
+      "name": "爱心小王扇·千夏款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 8,
+      "unit": "把",
+      "note": "原帖三把扇面相邻重叠，裁图保留各自可见部分。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-heart-fan-2.webp",
+        "alt": "爱心小王扇·千夏款（原帖局部）",
+        "sourceWidth": 212,
+        "sourceHeight": 298,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-heart-fan-3",
+      "name": "爱心小王扇·爱芮款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 8,
+      "unit": "把",
+      "note": "原帖三把扇面相邻重叠，裁图保留各自可见部分。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-heart-fan-3.webp",
+        "alt": "爱心小王扇·爱芮款（原帖局部）",
+        "sourceWidth": 215,
+        "sourceHeight": 300,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-towel-set",
+      "name": "小毛巾·套组",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "套",
+      "note": "原图标 10 元/套并展示三幅图案；套内数量未另列文字。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-towel-set.webp",
+        "alt": "小毛巾·套组（原帖局部）",
+        "sourceWidth": 602,
+        "sourceHeight": 190,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-ceramic-coaster-1",
+      "name": "陶瓷杯垫·南宫羽款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "与小毛巾共用原帖图案展示，材质以本品名称为准。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-ceramic-coaster-1.webp",
+        "alt": "陶瓷杯垫·南宫羽款（原帖局部）",
+        "sourceWidth": 191,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-ceramic-coaster-2",
+      "name": "陶瓷杯垫·千夏款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "与小毛巾共用原帖图案展示，材质以本品名称为准。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-ceramic-coaster-2.webp",
+        "alt": "陶瓷杯垫·千夏款（原帖局部）",
+        "sourceWidth": 190,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-ceramic-coaster-3",
+      "name": "陶瓷杯垫·爱芮款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "与小毛巾共用原帖图案展示，材质以本品名称为准。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-ceramic-coaster-3.webp",
+        "alt": "陶瓷杯垫·爱芮款（原帖局部）",
+        "sourceWidth": 191,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-coin-purse-1",
+      "name": "挂脖零钱包·千夏款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 22,
+      "unit": "把",
+      "note": "原图单位写作把；裁图聚焦包体，长挂绳可查看来源图。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-coin-purse-1.webp",
+        "alt": "挂脖零钱包·千夏款（原帖局部）",
+        "sourceWidth": 280,
+        "sourceHeight": 212,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-coin-purse-2",
+      "name": "挂脖零钱包·爱芮款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 22,
+      "unit": "把",
+      "note": "原图单位写作把；裁图聚焦包体，长挂绳可查看来源图。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-coin-purse-2.webp",
+        "alt": "挂脖零钱包·爱芮款（原帖局部）",
+        "sourceWidth": 284,
+        "sourceHeight": 218,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p9-coin-purse-3",
+      "name": "挂脖零钱包·南宫羽款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 22,
+      "unit": "把",
+      "note": "原图单位写作把；裁图聚焦包体，长挂绳可查看来源图。",
+      "sourceImage": 9,
+      "image": {
+        "src": "assets/c06/products/c06-p9-coin-purse-3.webp",
+        "alt": "挂脖零钱包·南宫羽款（原帖局部）",
+        "sourceWidth": 281,
+        "sourceHeight": 216,
+        "sourcePoster": "assets/c06/menu-9.webp"
+      }
+    },
+    {
+      "id": "c06-p10-sunna-bag",
+      "name": "SUNNA 杜邦袋",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 36,
+      "unit": "个",
+      "note": "尺寸标 32×40，未标单位；原帖两幅袋图未写正反面或独立款式，不拆成两个可单买款。",
+      "sourceImage": 10,
+      "image": {
+        "src": "assets/c06/products/c06-p10-sunna-bag.webp",
+        "alt": "SUNNA 杜邦袋（原帖局部）",
+        "sourceWidth": 582,
+        "sourceHeight": 438,
+        "sourcePoster": "assets/c06/menu-10.webp"
+      }
+    },
+    {
+      "id": "c06-p10-stamp-set",
+      "name": "四联印章",
+      "category": "印章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 25,
+      "unit": "套",
+      "note": "",
+      "sourceImage": 10,
+      "image": {
+        "src": "assets/c06/products/c06-p10-stamp-set.webp",
+        "alt": "四联印章（原帖局部）",
+        "sourceWidth": 387,
+        "sourceHeight": 386,
+        "sourcePoster": "assets/c06/menu-10.webp"
+      }
+    },
+    {
+      "id": "c06-p10-felt-set",
+      "name": "毛毡垫·套组",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 18,
+      "unit": "套",
+      "note": "",
+      "sourceImage": 10,
+      "image": {
+        "src": "assets/c06/products/c06-p10-felt-set.webp",
+        "alt": "毛毡垫·套组（原帖局部）",
+        "sourceWidth": 365,
+        "sourceHeight": 365,
+        "sourcePoster": "assets/c06/menu-10.webp"
+      }
+    },
+    {
+      "id": "c06-p10-animal-left",
+      "name": "小动物厚立·左图双人款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原图左下系列标题的第二字待确认，暂用位置和图示区分；完整标题见来源图。",
+      "sourceImage": 10,
+      "image": {
+        "src": "assets/c06/products/c06-p10-animal-left.webp",
+        "alt": "小动物厚立·左图双人款（原帖局部）",
+        "sourceWidth": 415,
+        "sourceHeight": 325,
+        "sourcePoster": "assets/c06/menu-10.webp"
+      }
+    },
+    {
+      "id": "c06-p10-animal-lyra",
+      "name": "天琴组小动物厚立",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "",
+      "sourceImage": 10,
+      "image": {
+        "src": "assets/c06/products/c06-p10-animal-lyra.webp",
+        "alt": "天琴组小动物厚立（原帖局部）",
+        "sourceWidth": 410,
+        "sourceHeight": 320,
+        "sourcePoster": "assets/c06/menu-10.webp"
+      }
+    },
+    {
+      "id": "c06-p11-sticker-transfer-1",
+      "name": "贴纸＋转印贴套组·千夏款",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": null,
+      "unit": "套",
+      "note": "原帖按角色展示图案，套内具体张数未另列文字。",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-sticker-transfer-1.webp",
+        "alt": "贴纸＋转印贴套组·千夏款（原帖局部）",
+        "sourceWidth": 347,
+        "sourceHeight": 226,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "sourcePrice": 15,
+      "parentProductId": "c06-electronic-p7-angels-sticker-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "c06-p11-sticker-transfer-2",
+      "name": "贴纸＋转印贴套组·爱芮款",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": null,
+      "unit": "套",
+      "note": "原帖按角色展示图案，套内具体张数未另列文字。",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-sticker-transfer-2.webp",
+        "alt": "贴纸＋转印贴套组·爱芮款（原帖局部）",
+        "sourceWidth": 344,
+        "sourceHeight": 224,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "sourcePrice": 15,
+      "parentProductId": "c06-electronic-p7-angels-sticker-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "c06-p11-sticker-transfer-3",
+      "name": "贴纸＋转印贴套组·南宫羽款",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": null,
+      "unit": "套",
+      "note": "原帖按角色展示图案，套内具体张数未另列文字。",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-sticker-transfer-3.webp",
+        "alt": "贴纸＋转印贴套组·南宫羽款（原帖局部）",
+        "sourceWidth": 347,
+        "sourceHeight": 224,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      },
+      "sourceKey": "c06",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+      "creatorName": "-saske-",
+      "sourcePrice": 15,
+      "parentProductId": "c06-electronic-p7-angels-sticker-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "c06-p11-fridge-magnet-1",
+      "name": "冰箱贴·千夏款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-fridge-magnet-1.webp",
+        "alt": "冰箱贴·千夏款（原帖局部）",
+        "sourceWidth": 145,
+        "sourceHeight": 121,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-fridge-magnet-2",
+      "name": "冰箱贴·爱芮款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-fridge-magnet-2.webp",
+        "alt": "冰箱贴·爱芮款（原帖局部）",
+        "sourceWidth": 152,
+        "sourceHeight": 126,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-fridge-magnet-3",
+      "name": "冰箱贴·粉黑小动物款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-fridge-magnet-3.webp",
+        "alt": "冰箱贴·粉黑小动物款（原帖局部）",
+        "sourceWidth": 139,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-fridge-magnet-4",
+      "name": "冰箱贴·南宫羽款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-fridge-magnet-4.webp",
+        "alt": "冰箱贴·南宫羽款（原帖局部）",
+        "sourceWidth": 141,
+        "sourceHeight": 122,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-sunna-charm",
+      "name": "千夏图案挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-sunna-charm.webp",
+        "alt": "千夏图案挂件（原帖局部）",
+        "sourceWidth": 368,
+        "sourceHeight": 367,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-stand-nangong",
+      "name": "厚立·南宫羽款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-stand-nangong.webp",
+        "alt": "厚立·南宫羽款（原帖局部）",
+        "sourceWidth": 263,
+        "sourceHeight": 248,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-stand-animal",
+      "name": "厚立·粉黑小动物款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 10,
+      "unit": "",
+      "note": "原图未标该动物形态的角色名称。",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-stand-animal.webp",
+        "alt": "厚立·粉黑小动物款（原帖局部）",
+        "sourceWidth": 223,
+        "sourceHeight": 259,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-portrait-board-1",
+      "name": "亚克力色纸·艾莲款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 22,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-portrait-board-1.webp",
+        "alt": "亚克力色纸·艾莲款（原帖局部）",
+        "sourceWidth": 279,
+        "sourceHeight": 275,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-portrait-board-2",
+      "name": "亚克力色纸·星见雅款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 22,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-portrait-board-2.webp",
+        "alt": "亚克力色纸·星见雅款（原帖局部）",
+        "sourceWidth": 280,
+        "sourceHeight": 274,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-laser-coaster-1",
+      "name": "镭射杯垫·艾莲款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 8,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-laser-coaster-1.webp",
+        "alt": "镭射杯垫·艾莲款（原帖局部）",
+        "sourceWidth": 242,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p11-laser-coaster-2",
+      "name": "镭射杯垫·星见雅款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 8,
+      "unit": "",
+      "note": "",
+      "sourceImage": 11,
+      "image": {
+        "src": "assets/c06/products/c06-p11-laser-coaster-2.webp",
+        "alt": "镭射杯垫·星见雅款（原帖局部）",
+        "sourceWidth": 243,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/c06/menu-11.webp"
+      }
+    },
+    {
+      "id": "c06-p12-redemption-badge",
+      "name": "THE REDEMPTION·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 15,
+      "unit": "",
+      "note": "",
+      "sourceImage": 12,
+      "image": {
+        "src": "assets/c06/products/c06-p12-redemption-badge.webp",
+        "alt": "THE REDEMPTION·双闪徽章（原帖局部）",
+        "sourceWidth": 321,
+        "sourceHeight": 453,
+        "sourcePoster": "assets/c06/menu-12.webp"
+      }
+    },
+    {
+      "id": "c06-p12-redemption-postcard",
+      "name": "THE REDEMPTION·触感银明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 8,
+      "unit": "",
+      "note": "原图同一区域两面展示，不拆为两个独立商品。",
+      "sourceImage": 12,
+      "image": {
+        "src": "assets/c06/products/c06-p12-redemption-postcard.webp",
+        "alt": "THE REDEMPTION·触感银明信片（原帖局部）",
+        "sourceWidth": 446,
+        "sourceHeight": 546,
+        "sourcePoster": "assets/c06/menu-12.webp"
+      }
+    },
+    {
+      "id": "c06-p12-redemption-board",
+      "name": "THE REDEMPTION·色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 16,
+      "unit": "",
+      "note": "",
+      "sourceImage": 12,
+      "image": {
+        "src": "assets/c06/products/c06-p12-redemption-board.webp",
+        "alt": "THE REDEMPTION·色纸（原帖局部）",
+        "sourceWidth": 394,
+        "sourceHeight": 390,
+        "sourcePoster": "assets/c06/menu-12.webp"
+      }
+    },
+    {
+      "id": "c06-p12-redemption-gem",
+      "name": "THE REDEMPTION·宝石亚克力",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 15,
+      "unit": "",
+      "note": "",
+      "sourceImage": 12,
+      "image": {
+        "src": "assets/c06/products/c06-p12-redemption-gem.webp",
+        "alt": "THE REDEMPTION·宝石亚克力（原帖局部）",
+        "sourceWidth": 279,
+        "sourceHeight": 405,
+        "sourcePoster": "assets/c06/menu-12.webp"
+      }
+    },
+    {
+      "id": "c06-p13-chill-stand",
+      "name": "CHILL DAY·立牌",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 25,
+      "unit": "",
+      "note": "",
+      "sourceImage": 13,
+      "image": {
+        "src": "assets/c06/products/c06-p13-chill-stand.webp",
+        "alt": "CHILL DAY·立牌（原帖局部）",
+        "sourceWidth": 451,
+        "sourceHeight": 559,
+        "sourcePoster": "assets/c06/menu-13.webp"
+      }
+    },
+    {
+      "id": "c06-p13-chill-postcard",
+      "name": "CHILL DAY·明信片一对",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 10,
+      "unit": "对",
+      "note": "两个人物各自两面展示。",
+      "sourceImage": 13,
+      "image": {
+        "src": "assets/c06/products/c06-p13-chill-postcard.webp",
+        "alt": "CHILL DAY·明信片一对（原帖局部）",
+        "sourceWidth": 409,
+        "sourceHeight": 600,
+        "sourcePoster": "assets/c06/menu-13.webp"
+      }
+    },
+    {
+      "id": "c06-p13-chill-card",
+      "name": "CHILL DAY·小卡一对",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 5,
+      "unit": "对",
+      "note": "",
+      "sourceImage": 13,
+      "image": {
+        "src": "assets/c06/products/c06-p13-chill-card.webp",
+        "alt": "CHILL DAY·小卡一对（原帖局部）",
+        "sourceWidth": 358,
+        "sourceHeight": 263,
+        "sourcePoster": "assets/c06/menu-13.webp"
+      }
+    },
+    {
+      "id": "c06-p13-monochrome-badge",
+      "name": "天琴组·触感膜烫色吧唧一对",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 30,
+      "unit": "对",
+      "note": "",
+      "sourceImage": 13,
+      "image": {
+        "src": "assets/c06/products/c06-p13-monochrome-badge.webp",
+        "alt": "天琴组·触感膜烫色吧唧一对（原帖局部）",
+        "sourceWidth": 391,
+        "sourceHeight": 190,
+        "sourcePoster": "assets/c06/menu-13.webp"
+      }
+    },
+    {
+      "id": "c06-p13-monochrome-pvc",
+      "name": "天琴组·PVC 透卡一对",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 10,
+      "unit": "对",
+      "note": "",
+      "sourceImage": 13,
+      "image": {
+        "src": "assets/c06/products/c06-p13-monochrome-pvc.webp",
+        "alt": "天琴组·PVC 透卡一对（原帖局部）",
+        "sourceWidth": 427,
+        "sourceHeight": 153,
+        "sourcePoster": "assets/c06/menu-13.webp"
+      }
+    },
+    {
+      "id": "c06-p13-staff-pass",
+      "name": "天琴组·工牌一对",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "对",
+      "note": "",
+      "sourceImage": 13,
+      "image": {
+        "src": "assets/c06/products/c06-p13-staff-pass.webp",
+        "alt": "天琴组·工牌一对（原帖局部）",
+        "sourceWidth": 367,
+        "sourceHeight": 331,
+        "sourcePoster": "assets/c06/menu-13.webp"
+      }
+    },
+    {
+      "id": "c06-p13-id-photo-set",
+      "name": "天琴组·证件照套组",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 15,
+      "unit": "套",
+      "note": "原图四张证件照排版合为一套，未单独定价。",
+      "sourceImage": 13,
+      "image": {
+        "src": "assets/c06/products/c06-p13-id-photo-set.webp",
+        "alt": "天琴组·证件照套组（原帖局部）",
+        "sourceWidth": 516,
+        "sourceHeight": 741,
+        "sourcePoster": "assets/c06/menu-13.webp"
+      }
+    },
+    {
+      "id": "c06-p14-stage-board",
+      "name": "SHINING ERIDU·亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 25,
+      "unit": "",
+      "note": "陈列中与左上透卡略有重叠，保留原图可见内容。",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-stage-board.webp",
+        "alt": "SHINING ERIDU·亚克力色纸（原帖局部）",
+        "sourceWidth": 688,
+        "sourceHeight": 526,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-stage-pvc",
+      "name": "SHINING ERIDU·烫色 PVC 透卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 8,
+      "unit": "",
+      "note": "原帖展示图右下部分被前方色纸遮挡。",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-stage-pvc.webp",
+        "alt": "SHINING ERIDU·烫色 PVC 透卡（原帖局部）",
+        "sourceWidth": 396,
+        "sourceHeight": 314,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-stage-postcard",
+      "name": "SHINING ERIDU·逆向明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 8,
+      "unit": "",
+      "note": "",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-stage-postcard.webp",
+        "alt": "SHINING ERIDU·逆向明信片（原帖局部）",
+        "sourceWidth": 505,
+        "sourceHeight": 386,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-stage-brick",
+      "name": "SHINING ERIDU·亚克力砖",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 35,
+      "unit": "",
+      "note": "原图展示厚度和双面图；作为一件商品保留。",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-stage-brick.webp",
+        "alt": "SHINING ERIDU·亚克力砖（原帖局部）",
+        "sourceWidth": 523,
+        "sourceHeight": 337,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-school-holder",
+      "name": "AFTER SCHOOL·名片夹一对",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "对",
+      "note": "原帖注明少量余量；实时余量待摊主确认。",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-school-holder.webp",
+        "alt": "AFTER SCHOOL·名片夹一对（原帖局部）",
+        "sourceWidth": 343,
+        "sourceHeight": 355,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-school-postcards",
+      "name": "AFTER SCHOOL·明信片一对",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 10,
+      "unit": "对",
+      "note": "",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-school-postcards.webp",
+        "alt": "AFTER SCHOOL·明信片一对（原帖局部）",
+        "sourceWidth": 536,
+        "sourceHeight": 384,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-school-cards",
+      "name": "AFTER SCHOOL·小卡一对",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 5,
+      "unit": "对",
+      "note": "",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-school-cards.webp",
+        "alt": "AFTER SCHOOL·小卡一对（原帖局部）",
+        "sourceWidth": 355,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-white-dress-silver",
+      "name": "天琴组白衣图案·触感银明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 8,
+      "unit": "",
+      "note": "该组四种材质共用原帖同一图案展示，原帖未提供各材质独立实物照片。",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-white-dress-silver.webp",
+        "alt": "天琴组白衣图案·触感银明信片（原帖局部）",
+        "sourceWidth": 217,
+        "sourceHeight": 296,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-white-dress-lenticular",
+      "name": "天琴组白衣图案·光栅卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 8,
+      "unit": "",
+      "note": "该组四种材质共用原帖同一图案展示，原帖未提供各材质独立实物照片。",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-white-dress-lenticular.webp",
+        "alt": "天琴组白衣图案·光栅卡（原帖局部）",
+        "sourceWidth": 217,
+        "sourceHeight": 296,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-white-dress-board",
+      "name": "天琴组白衣图案·亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 25,
+      "unit": "",
+      "note": "该组四种材质共用原帖同一图案展示，原帖未提供各材质独立实物照片。",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-white-dress-board.webp",
+        "alt": "天琴组白衣图案·亚克力色纸（原帖局部）",
+        "sourceWidth": 217,
+        "sourceHeight": 296,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p14-white-dress-hanging",
+      "name": "天琴组白衣图案·挂画",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 45,
+      "unit": "",
+      "note": "该组四种材质共用原帖同一图案展示，原帖未提供各材质独立实物照片。",
+      "sourceImage": 14,
+      "image": {
+        "src": "assets/c06/products/c06-p14-white-dress-hanging.webp",
+        "alt": "天琴组白衣图案·挂画（原帖局部）",
+        "sourceWidth": 217,
+        "sourceHeight": 296,
+        "sourcePoster": "assets/c06/menu-14.webp"
+      }
+    },
+    {
+      "id": "c06-p15-wood-magnet-1",
+      "name": "天琴组木制冰箱贴·图示款1",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原帖注明少量余量；款名按原图从左到右、从上到下编号，不推定具体主题名称。",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-wood-magnet-1.webp",
+        "alt": "天琴组木制冰箱贴·图示款1（原帖局部）",
+        "sourceWidth": 209,
+        "sourceHeight": 201,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-wood-magnet-2",
+      "name": "天琴组木制冰箱贴·图示款2",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原帖注明少量余量；款名按原图从左到右、从上到下编号，不推定具体主题名称。",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-wood-magnet-2.webp",
+        "alt": "天琴组木制冰箱贴·图示款2（原帖局部）",
+        "sourceWidth": 195,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-wood-magnet-3",
+      "name": "天琴组木制冰箱贴·图示款3",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原帖注明少量余量；款名按原图从左到右、从上到下编号，不推定具体主题名称。",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-wood-magnet-3.webp",
+        "alt": "天琴组木制冰箱贴·图示款3（原帖局部）",
+        "sourceWidth": 186,
+        "sourceHeight": 206,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-wood-magnet-4",
+      "name": "天琴组木制冰箱贴·图示款4",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原帖注明少量余量；款名按原图从左到右、从上到下编号，不推定具体主题名称。",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-wood-magnet-4.webp",
+        "alt": "天琴组木制冰箱贴·图示款4（原帖局部）",
+        "sourceWidth": 207,
+        "sourceHeight": 202,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-wood-magnet-5",
+      "name": "天琴组木制冰箱贴·图示款5",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原帖注明少量余量；款名按原图从左到右、从上到下编号，不推定具体主题名称。",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-wood-magnet-5.webp",
+        "alt": "天琴组木制冰箱贴·图示款5（原帖局部）",
+        "sourceWidth": 207,
+        "sourceHeight": 195,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-wood-magnet-6",
+      "name": "天琴组木制冰箱贴·图示款6",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原帖注明少量余量；款名按原图从左到右、从上到下编号，不推定具体主题名称。",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-wood-magnet-6.webp",
+        "alt": "天琴组木制冰箱贴·图示款6（原帖局部）",
+        "sourceWidth": 202,
+        "sourceHeight": 206,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-wood-magnet-7",
+      "name": "天琴组木制冰箱贴·图示款7",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原帖注明少量余量；款名按原图从左到右、从上到下编号，不推定具体主题名称。",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-wood-magnet-7.webp",
+        "alt": "天琴组木制冰箱贴·图示款7（原帖局部）",
+        "sourceWidth": 203,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-wood-magnet-8",
+      "name": "天琴组木制冰箱贴·图示款8",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "原帖注明少量余量；款名按原图从左到右、从上到下编号，不推定具体主题名称。",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-wood-magnet-8.webp",
+        "alt": "天琴组木制冰箱贴·图示款8（原帖局部）",
+        "sourceWidth": 197,
+        "sourceHeight": 200,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-water-acrylic",
+      "name": "天琴组·水波纹亚克力",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "",
+      "note": "",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-water-acrylic.webp",
+        "alt": "天琴组·水波纹亚克力（原帖局部）",
+        "sourceWidth": 317,
+        "sourceHeight": 303,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-halloween-stand",
+      "name": "天琴组·万圣立牌",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 18,
+      "unit": "",
+      "note": "",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-halloween-stand.webp",
+        "alt": "天琴组·万圣立牌（原帖局部）",
+        "sourceWidth": 302,
+        "sourceHeight": 316,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-coffee-card",
+      "name": "A COFFEE APART·小卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 3,
+      "unit": "",
+      "note": "",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-coffee-card.webp",
+        "alt": "A COFFEE APART·小卡（原帖局部）",
+        "sourceWidth": 219,
+        "sourceHeight": 349,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-coffee-board",
+      "name": "A COFFEE APART·无边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 22,
+      "unit": "",
+      "note": "",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-coffee-board.webp",
+        "alt": "A COFFEE APART·无边色纸（原帖局部）",
+        "sourceWidth": 275,
+        "sourceHeight": 416,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-coffee-postcard",
+      "name": "A COFFEE APART·明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 6,
+      "unit": "",
+      "note": "",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-coffee-postcard.webp",
+        "alt": "A COFFEE APART·明信片（原帖局部）",
+        "sourceWidth": 275,
+        "sourceHeight": 410,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p15-coffee-transparent",
+      "name": "A COFFEE APART·亚克力透卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": 15,
+      "unit": "",
+      "note": "",
+      "sourceImage": 15,
+      "image": {
+        "src": "assets/c06/products/c06-p15-coffee-transparent.webp",
+        "alt": "A COFFEE APART·亚克力透卡（原帖局部）",
+        "sourceWidth": 276,
+        "sourceHeight": 411,
+        "sourcePoster": "assets/c06/menu-15.webp"
+      }
+    },
+    {
+      "id": "c06-p16-gift-stickers",
+      "name": "蕾米埃尔贴纸包·满赠",
+      "category": "贴纸",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "",
+      "note": "摊位购入任意制品满 52 元赠；52 元为消费门槛，并非贴纸售价。图示六枚作为贴纸包保留。",
+      "sourceImage": 16,
+      "image": {
+        "src": "assets/c06/products/c06-p16-gift-stickers.webp",
+        "alt": "蕾米埃尔贴纸包·满赠（原帖局部）",
+        "sourceWidth": 789,
+        "sourceHeight": 474,
+        "sourcePoster": "assets/c06/menu-16.webp"
+      }
+    },
+    {
+      "id": "c06-p16-gift-diffraction",
+      "name": "哲铃衍射卡·随机一款满赠",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": null,
+      "unit": "",
+      "note": "摊位购入任意制品满 88 元赠，哲/铃随机一款；88 元为消费门槛，并非售价。不能自选或推定两款都得。",
+      "sourceImage": 16,
+      "image": {
+        "src": "assets/c06/products/c06-p16-gift-diffraction.webp",
+        "alt": "哲铃衍射卡·随机一款满赠（原帖局部）",
+        "sourceWidth": 761,
+        "sourceHeight": 557,
+        "sourcePoster": "assets/c06/menu-16.webp"
+      }
+    },
+    {
+      "id": "c06-p16-gift-paperbag",
+      "name": "天琴座白卡纸袋·满赠",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "price": null,
+      "unit": "",
+      "note": "摊位购入任意制品满 98 元赠；98 元为消费门槛，并非纸袋售价。是否叠加领取不同门槛赠品，原图未说明。",
+      "sourceImage": 16,
+      "image": {
+        "src": "assets/c06/products/c06-p16-gift-paperbag.webp",
+        "alt": "天琴座白卡纸袋·满赠（原帖局部）",
+        "sourceWidth": 605,
+        "sourceHeight": 526,
+        "sourcePoster": "assets/c06/menu-16.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "sourceImage": 8,
+      "field": "西装派对双闪吧唧第三款角色",
+      "note": "银发角色姓名未可靠确认，以图示银发款保留。"
+    },
+    {
+      "sourceImage": 10,
+      "field": "左下小动物厚立系列名",
+      "note": "标题第二字未可靠确认，以左图双人款保留；价 12 元可读。"
+    },
+    {
+      "sourceImage": 10,
+      "field": "杜邦袋两图的关系",
+      "note": "未标明正反面或独立款式，合为一个条目，未推定可分选。"
+    },
+    {
+      "sourceImage": 2,
+      "field": "签绘部分角色",
+      "note": "没有可靠的角色文字标签者不填角色；右下签绘局部被价格贴纸遮挡。"
+    },
+    {
+      "sourceImage": 16,
+      "field": "满赠叠加规则",
+      "note": "只可确认 52/88/98 元门槛，未说明是否可累计领取。"
+    }
+  ],
+  "counts": {
+    "originalImages": 16,
+    "products": 99,
+    "saleProducts": 96,
+    "giftProducts": 3
+  },
+  "extractionNote": "按原帖单品、图示款、成对、套组和随机购买方式建立条目。无独立实物图的不同材质使用同一原帖图案的真实裁图并注明。没有生成或补绘图片。",
+  "checkedAt": "2026-11-25"
+}

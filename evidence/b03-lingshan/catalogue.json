@@ -1,0 +1,2053 @@
+{
+  "boothFacts": {
+    "number": "B03",
+    "name": "翎山重工 & 世界遗忘我",
+    "displayNameNote": "以同摊作者组合展示；菜单只单列社团翎山重工，正式摊名未单列。"
+  },
+  "unreadable": [
+    {
+      "field": "character_names",
+      "reason": "新风尚/街角等栏目部分微小角色字无法可靠辨认，使用图示款号；不猜新角色姓名。"
+    }
+  ],
+  "products": [
+    {
+      "id": "b03-ls-net-badge-1",
+      "name": "绳网精选·双闪透色吧唧·紫发款",
+      "category": "徽章",
+      "price": 15,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "note": "",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-badge-1.webp",
+        "alt": "绳网精选·双闪透色吧唧·紫发款 · 原摊宣独立裁图",
+        "sourceWidth": 76,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "薇薇安"
+      ]
+    },
+    {
+      "id": "b03-ls-net-badge-2",
+      "name": "绳网精选·双闪透色吧唧·白发红衣款",
+      "category": "徽章",
+      "price": 15,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "note": "",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-badge-2.webp",
+        "alt": "绳网精选·双闪透色吧唧·白发红衣款 · 原摊宣独立裁图",
+        "sourceWidth": 76,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "叶瞬光"
+      ]
+    },
+    {
+      "id": "b03-ls-net-badge-3",
+      "name": "绳网精选·双闪透色吧唧·莱特",
+      "category": "徽章",
+      "price": 15,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-badge-3.webp",
+        "alt": "绳网精选·双闪透色吧唧·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 76,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-badge-4",
+      "name": "绳网精选·双闪透色吧唧·浅羽悠真",
+      "category": "徽章",
+      "price": 15,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-badge-4.webp",
+        "alt": "绳网精选·双闪透色吧唧·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 76,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-badge-5",
+      "name": "绳网精选·双闪透色吧唧·蕾米埃尔",
+      "category": "徽章",
+      "price": 15,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-badge-5.webp",
+        "alt": "绳网精选·双闪透色吧唧·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 76,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-photo-1",
+      "name": "绳网精选·透色UV拍立得·白发红衣款",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "note": "",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-photo-1.webp",
+        "alt": "绳网精选·透色UV拍立得·白发红衣款 · 原摊宣独立裁图",
+        "sourceWidth": 71,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "叶瞬光"
+      ]
+    },
+    {
+      "id": "b03-ls-net-photo-2",
+      "name": "绳网精选·透色UV拍立得·紫发款",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "note": "",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-photo-2.webp",
+        "alt": "绳网精选·透色UV拍立得·紫发款 · 原摊宣独立裁图",
+        "sourceWidth": 71,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "薇薇安"
+      ]
+    },
+    {
+      "id": "b03-ls-net-photo-3",
+      "name": "绳网精选·透色UV拍立得·蕾米埃尔",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-photo-3.webp",
+        "alt": "绳网精选·透色UV拍立得·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 71,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-photo-4",
+      "name": "绳网精选·透色UV拍立得·莱特",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-photo-4.webp",
+        "alt": "绳网精选·透色UV拍立得·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 71,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-photo-5",
+      "name": "绳网精选·透色UV拍立得·浅羽悠真",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-photo-5.webp",
+        "alt": "绳网精选·透色UV拍立得·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 71,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-postcard-1",
+      "name": "绳网精选·触感银明信片·白发红衣款",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "note": "",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-postcard-1.webp",
+        "alt": "绳网精选·触感银明信片·白发红衣款 · 原摊宣独立裁图",
+        "sourceWidth": 60,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "叶瞬光"
+      ]
+    },
+    {
+      "id": "b03-ls-net-postcard-2",
+      "name": "绳网精选·触感银明信片·紫发款",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "note": "",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-postcard-2.webp",
+        "alt": "绳网精选·触感银明信片·紫发款 · 原摊宣独立裁图",
+        "sourceWidth": 60,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "薇薇安"
+      ]
+    },
+    {
+      "id": "b03-ls-net-postcard-3",
+      "name": "绳网精选·触感银明信片·蕾米埃尔",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-postcard-3.webp",
+        "alt": "绳网精选·触感银明信片·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 60,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-postcard-4",
+      "name": "绳网精选·触感银明信片·莱特",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-postcard-4.webp",
+        "alt": "绳网精选·触感银明信片·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 60,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-postcard-5",
+      "name": "绳网精选·触感银明信片·浅羽悠真",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-postcard-5.webp",
+        "alt": "绳网精选·触感银明信片·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 60,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-stand-1",
+      "name": "绳网精选·亚克力立牌·白发红衣款",
+      "category": "立牌",
+      "price": 35,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "note": "",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-stand-1.webp",
+        "alt": "绳网精选·亚克力立牌·白发红衣款 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "叶瞬光"
+      ]
+    },
+    {
+      "id": "b03-ls-net-stand-2",
+      "name": "绳网精选·亚克力立牌·紫发款",
+      "category": "立牌",
+      "price": 35,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "note": "",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-stand-2.webp",
+        "alt": "绳网精选·亚克力立牌·紫发款 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "薇薇安"
+      ]
+    },
+    {
+      "id": "b03-ls-net-stand-3",
+      "name": "绳网精选·亚克力立牌·蕾米埃尔",
+      "category": "立牌",
+      "price": 35,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-stand-3.webp",
+        "alt": "绳网精选·亚克力立牌·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-stand-4",
+      "name": "绳网精选·亚克力立牌·莱特",
+      "category": "立牌",
+      "price": 35,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-stand-4.webp",
+        "alt": "绳网精选·亚克力立牌·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-net-stand-5",
+      "name": "绳网精选·亚克力立牌·浅羽悠真",
+      "category": "立牌",
+      "price": 35,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-net-stand-5.webp",
+        "alt": "绳网精选·亚克力立牌·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-white-tin",
+      "name": "在白昼到来之前·艺术微喷装饰画",
+      "category": "装饰画",
+      "price": 28,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "note": "原菜单工艺小字待核；保留明确售价与原图。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-white-tin.webp",
+        "alt": "在白昼到来之前·艺术微喷装饰画 · 原摊宣独立裁图",
+        "sourceWidth": 86,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ]
+    },
+    {
+      "id": "b03-ls-white-acrylic",
+      "name": "在白昼到来之前·双面奶宝石亚克力",
+      "category": "挂件",
+      "price": 28,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-white-acrylic.webp",
+        "alt": "在白昼到来之前·双面奶宝石亚克力 · 原摊宣独立裁图",
+        "sourceWidth": 86,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-white-postcard",
+      "name": "在白昼到来之前·触感银明信片",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-white-postcard.webp",
+        "alt": "在白昼到来之前·触感银明信片 · 原摊宣独立裁图",
+        "sourceWidth": 84,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-white-badge",
+      "name": "在白昼到来之前·双闪透色吧唧",
+      "category": "徽章",
+      "price": 16,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-white-badge.webp",
+        "alt": "在白昼到来之前·双闪透色吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 82,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-rosca-photo",
+      "name": "在罗斯凯利法的一天·触感银拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-rosca-photo.webp",
+        "alt": "在罗斯凯利法的一天·触感银拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 84,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-energy-photo",
+      "name": "节能主义·透色UV拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-energy-photo.webp",
+        "alt": "节能主义·透色UV拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 77,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "艾莲"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-wing-photo",
+      "name": "流羽·触感银拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-wing-photo.webp",
+        "alt": "流羽·触感银拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 142,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-badge-1",
+      "name": "新风尚·双闪吧唧·款01",
+      "category": "徽章",
+      "price": 12,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-badge-1.webp",
+        "alt": "新风尚·双闪吧唧·款01 · 原摊宣独立裁图",
+        "sourceWidth": 88,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "千夏"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-badge-2",
+      "name": "新风尚·双闪吧唧·款02",
+      "category": "徽章",
+      "price": 12,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-badge-2.webp",
+        "alt": "新风尚·双闪吧唧·款02 · 原摊宣独立裁图",
+        "sourceWidth": 88,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-badge-3",
+      "name": "新风尚·双闪吧唧·款03",
+      "category": "徽章",
+      "price": 12,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-badge-3.webp",
+        "alt": "新风尚·双闪吧唧·款03 · 原摊宣独立裁图",
+        "sourceWidth": 88,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-badge-4",
+      "name": "新风尚·双闪吧唧·款04",
+      "category": "徽章",
+      "price": 12,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-badge-4.webp",
+        "alt": "新风尚·双闪吧唧·款04 · 原摊宣独立裁图",
+        "sourceWidth": 88,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "雨果"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-badge-5",
+      "name": "新风尚·双闪吧唧·款05",
+      "category": "徽章",
+      "price": 12,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-badge-5.webp",
+        "alt": "新风尚·双闪吧唧·款05 · 原摊宣独立裁图",
+        "sourceWidth": 88,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-postcard-1",
+      "name": "新风尚·触感银明信片·款01",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-postcard-1.webp",
+        "alt": "新风尚·触感银明信片·款01 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-postcard-2",
+      "name": "新风尚·触感银明信片·款02",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-postcard-2.webp",
+        "alt": "新风尚·触感银明信片·款02 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-postcard-3",
+      "name": "新风尚·触感银明信片·款03",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-postcard-3.webp",
+        "alt": "新风尚·触感银明信片·款03 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-postcard-4",
+      "name": "新风尚·触感银明信片·款04",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-postcard-4.webp",
+        "alt": "新风尚·触感银明信片·款04 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "雨果"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-postcard-5",
+      "name": "新风尚·触感银明信片·款05",
+      "category": "明信片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-postcard-5.webp",
+        "alt": "新风尚·触感银明信片·款05 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "千夏"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-photo-1",
+      "name": "新风尚·透色UV拍立得·款01",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-photo-1.webp",
+        "alt": "新风尚·透色UV拍立得·款01 · 原摊宣独立裁图",
+        "sourceWidth": 73,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-photo-2",
+      "name": "新风尚·透色UV拍立得·款02",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-photo-2.webp",
+        "alt": "新风尚·透色UV拍立得·款02 · 原摊宣独立裁图",
+        "sourceWidth": 73,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-photo-3",
+      "name": "新风尚·透色UV拍立得·款03",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-photo-3.webp",
+        "alt": "新风尚·透色UV拍立得·款03 · 原摊宣独立裁图",
+        "sourceWidth": 73,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-photo-4",
+      "name": "新风尚·透色UV拍立得·款04",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-photo-4.webp",
+        "alt": "新风尚·透色UV拍立得·款04 · 原摊宣独立裁图",
+        "sourceWidth": 73,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "雨果"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-fashion-photo-5",
+      "name": "新风尚·透色UV拍立得·款05",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-fashion-photo-5.webp",
+        "alt": "新风尚·透色UV拍立得·款05 · 原摊宣独立裁图",
+        "sourceWidth": 73,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "千夏"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-badge-1",
+      "name": "街角与空洞之间·双闪吧唧·款01",
+      "category": "徽章",
+      "price": 13,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-badge-1.webp",
+        "alt": "街角与空洞之间·双闪吧唧·款01 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "艾莲"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-badge-2",
+      "name": "街角与空洞之间·双闪吧唧·款02",
+      "category": "徽章",
+      "price": 13,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-badge-2.webp",
+        "alt": "街角与空洞之间·双闪吧唧·款02 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "星见雅"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-badge-3",
+      "name": "街角与空洞之间·双闪吧唧·款03",
+      "category": "徽章",
+      "price": 13,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-badge-3.webp",
+        "alt": "街角与空洞之间·双闪吧唧·款03 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-badge-4",
+      "name": "街角与空洞之间·双闪吧唧·款04",
+      "category": "徽章",
+      "price": 13,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-badge-4.webp",
+        "alt": "街角与空洞之间·双闪吧唧·款04 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "雨果"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-badge-5",
+      "name": "街角与空洞之间·双闪吧唧·款05",
+      "category": "徽章",
+      "price": 13,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-badge-5.webp",
+        "alt": "街角与空洞之间·双闪吧唧·款05 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱特"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-photo-1",
+      "name": "街角与空洞之间·透色UV拍立得·款01",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-photo-1.webp",
+        "alt": "街角与空洞之间·透色UV拍立得·款01 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 104,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "艾莲"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-photo-2",
+      "name": "街角与空洞之间·透色UV拍立得·款02",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-photo-2.webp",
+        "alt": "街角与空洞之间·透色UV拍立得·款02 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 104,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "星见雅"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-photo-3",
+      "name": "街角与空洞之间·透色UV拍立得·款03",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-photo-3.webp",
+        "alt": "街角与空洞之间·透色UV拍立得·款03 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 104,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-photo-4",
+      "name": "街角与空洞之间·透色UV拍立得·款04",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-photo-4.webp",
+        "alt": "街角与空洞之间·透色UV拍立得·款04 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 104,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "雨果"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-street-photo-5",
+      "name": "街角与空洞之间·透色UV拍立得·款05",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-street-photo-5.webp",
+        "alt": "街角与空洞之间·透色UV拍立得·款05 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 104,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱特"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-tv-magnet-1",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·款01",
+      "category": "生活用品",
+      "price": 40,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-tv-magnet-1.webp",
+        "alt": "小电视的独家频道·PVC软胶冰箱贴·款01 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-tv-magnet-2",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·款02",
+      "category": "生活用品",
+      "price": 40,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-tv-magnet-2.webp",
+        "alt": "小电视的独家频道·PVC软胶冰箱贴·款02 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "艾莲"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-tv-magnet-3",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·款03",
+      "category": "生活用品",
+      "price": 40,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-tv-magnet-3.webp",
+        "alt": "小电视的独家频道·PVC软胶冰箱贴·款03 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-tv-magnet-4",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·款04",
+      "category": "生活用品",
+      "price": 40,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-tv-magnet-4.webp",
+        "alt": "小电视的独家频道·PVC软胶冰箱贴·款04 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "星见雅"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-tv-magnet-5",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·款05",
+      "category": "生活用品",
+      "price": 40,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-tv-magnet-5.webp",
+        "alt": "小电视的独家频道·PVC软胶冰箱贴·款05 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-rhapsody-photo",
+      "name": "狩猎狂想曲·逆向拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-rhapsody-photo.webp",
+        "alt": "狩猎狂想曲·逆向拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 81,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": "",
+      "sourceKey": "b03-lingshan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b03-ls-rhapsody-photo"
+      }
+    },
+    {
+      "id": "b03-ls-rhapsody-mahjong",
+      "name": "狩猎狂想曲·亚克力麻将",
+      "category": "摆件",
+      "price": 26,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-rhapsody-mahjong.webp",
+        "alt": "狩猎狂想曲·亚克力麻将 · 原摊宣独立裁图",
+        "sourceWidth": 107,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": "",
+      "sourceKey": "b03-lingshan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b03-ls-rhapsody-mahjong"
+      }
+    },
+    {
+      "id": "b03-ls-quiet-ticket",
+      "name": "静狩·触感银镭射票",
+      "category": "卡片",
+      "price": 7,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "note": "同一票券的正反面一并保留。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-quiet-ticket.webp",
+        "alt": "静狩·触感银镭射票 · 原摊宣独立裁图",
+        "sourceWidth": 155,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ]
+    },
+    {
+      "id": "b03-ls-quiet-thermo",
+      "name": "静狩·温感卡",
+      "category": "卡片",
+      "price": 8,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "note": "温感前后效果一并保留。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-quiet-thermo.webp",
+        "alt": "静狩·温感卡 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ]
+    },
+    {
+      "id": "b03-ls-quiet-photo",
+      "name": "静狩·触感银拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 1,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-quiet-photo.webp",
+        "alt": "静狩·触感银拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 80,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b03-lingshan/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-work-photo-lycaon",
+      "name": "工作时间·透色UV拍立得·莱卡恩",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "同款正反面合并为一项。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-work-photo-lycaon.webp",
+        "alt": "工作时间·透色UV拍立得·莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-work-photo-ellen",
+      "name": "工作时间·透色UV拍立得·艾莲",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "同款正反面合并为一项。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-work-photo-ellen.webp",
+        "alt": "工作时间·透色UV拍立得·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 152,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-work-badge-ellen",
+      "name": "工作时间·双闪吧唧·艾莲",
+      "category": "徽章",
+      "price": 12,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "个",
+      "characters": [
+        "艾莲"
+      ],
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-work-badge-ellen.webp",
+        "alt": "工作时间·双闪吧唧·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 104,
+        "sourceHeight": 103,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "note": ""
+    },
+    {
+      "id": "b03-ls-work-badge-lycaon",
+      "name": "工作时间·双闪吧唧·莱卡恩",
+      "category": "徽章",
+      "price": 12,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "个",
+      "characters": [
+        "莱卡恩"
+      ],
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-work-badge-lycaon.webp",
+        "alt": "工作时间·双闪吧唧·莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 98,
+        "sourceHeight": 103,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "note": ""
+    },
+    {
+      "id": "b03-ls-work-ticket-lycaon",
+      "name": "工作时间·哑膜镭射方卡·莱卡恩",
+      "category": "卡片",
+      "price": 6,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "同款正反面合并为一项。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-work-ticket-lycaon.webp",
+        "alt": "工作时间·哑膜镭射方卡·莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 204,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-work-ticket-ellen",
+      "name": "工作时间·哑膜镭射方卡·艾莲",
+      "category": "卡片",
+      "price": 6,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "同款正反面合并为一项。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-work-ticket-ellen.webp",
+        "alt": "工作时间·哑膜镭射方卡·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 202,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-mini-top-1",
+      "name": "萌物鉴赏室·哑膜UV小卡·薇薇安",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-top-1.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-top-2",
+      "name": "萌物鉴赏室·哑膜UV小卡·雨果",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-top-2.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-top-3",
+      "name": "萌物鉴赏室·哑膜UV小卡·浅羽悠真",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-top-3.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-top-4",
+      "name": "萌物鉴赏室·哑膜UV小卡·莱特",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-top-4.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-top-5",
+      "name": "萌物鉴赏室·哑膜UV小卡·铃",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-top-5.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·铃 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-top-6",
+      "name": "萌物鉴赏室·哑膜UV小卡·哲",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-top-6.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·哲 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-bottom-1",
+      "name": "萌物鉴赏室·哑膜UV小卡·莱卡恩",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-bottom-1.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-bottom-2",
+      "name": "萌物鉴赏室·哑膜UV小卡·艾莲",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-bottom-2.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-bottom-3",
+      "name": "萌物鉴赏室·哑膜UV小卡·星见雅",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-bottom-3.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-bottom-4",
+      "name": "萌物鉴赏室·哑膜UV小卡·蕾米埃尔",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-bottom-4.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-bottom-5",
+      "name": "萌物鉴赏室·哑膜UV小卡·红发兽耳款",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-bottom-5.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·红发兽耳款 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-mini-bottom-6",
+      "name": "萌物鉴赏室·哑膜UV小卡·叶瞬光",
+      "category": "卡片",
+      "price": 3,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-mini-bottom-6.webp",
+        "alt": "萌物鉴赏室·哑膜UV小卡·叶瞬光 · 原摊宣独立裁图",
+        "sourceWidth": 69,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-camellia-scroll",
+      "name": "银庭花信·挂画",
+      "category": "海报／挂画",
+      "price": 30,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-camellia-scroll.webp",
+        "alt": "银庭花信·挂画 · 原摊宣独立裁图",
+        "sourceWidth": 81,
+        "sourceHeight": 119,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": "",
+      "sourceKey": "b03-lingshan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b03-ls-camellia-scroll"
+      }
+    },
+    {
+      "id": "b03-ls-camellia-photo",
+      "name": "银庭花信·透色UV拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-camellia-photo.webp",
+        "alt": "银庭花信·透色UV拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 77,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [],
+      "note": "",
+      "sourceKey": "b03-lingshan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b03-ls-camellia-photo"
+      }
+    },
+    {
+      "id": "b03-ls-dog-badge",
+      "name": "犬类饲养手册·罐头吧唧",
+      "category": "徽章",
+      "price": 15,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "个",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-dog-badge.webp",
+        "alt": "犬类饲养手册·罐头吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 108,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-dog-photo",
+      "name": "犬类饲养手册·透色UV拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-dog-photo.webp",
+        "alt": "犬类饲养手册·透色UV拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": ""
+    },
+    {
+      "id": "b03-ls-beast-ticket",
+      "name": "困兽·触感银镭射票",
+      "category": "卡片",
+      "price": 7,
+      "sourceImage": 2,
+      "acquisition": "sale",
+      "unit": "张",
+      "note": "正反面一并展示，按原菜单单张售价。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-beast-ticket.webp",
+        "alt": "困兽·触感银镭射票 · 原摊宣独立裁图",
+        "sourceWidth": 154,
+        "sourceHeight": 119,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "雨果"
+      ]
+    },
+    {
+      "id": "b03-ls-gift-stamp",
+      "name": "透色邮票·满25随机赠",
+      "category": "卡片",
+      "price": null,
+      "sourceImage": 2,
+      "acquisition": "gift",
+      "unit": "张",
+      "note": "购入满25元赠随机一款透色邮票一张，可叠加；数量有限先到先得。不承诺自选图示款。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-gift-stamp.webp",
+        "alt": "透色邮票·满25随机赠 · 原摊宣独立裁图",
+        "sourceWidth": 681,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "哲",
+        "铃",
+        "薇薇安",
+        "蕾米埃尔",
+        "星见雅",
+        "雨果",
+        "莱特",
+        "狛野真斗",
+        "艾莲",
+        "浅羽悠真",
+        "叶瞬光",
+        "莱卡恩"
+      ],
+      "sourceKey": "b03-lingshan",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b03-ls-gift-stamp"
+      }
+    },
+    {
+      "id": "b03-ls-gift-card",
+      "name": "透卡·满66随机赠",
+      "category": "透卡",
+      "price": null,
+      "sourceImage": 2,
+      "acquisition": "gift",
+      "unit": "张",
+      "note": "购入满66元赠随机一款式透卡一张，可叠加；数量有限先到先得。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-gift-card.webp",
+        "alt": "透卡·满66随机赠 · 原摊宣独立裁图",
+        "sourceWidth": 326,
+        "sourceHeight": 137,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工",
+      "characters": [
+        "蕾米埃尔",
+        "星见雅"
+      ]
+    },
+    {
+      "id": "b03-ls-gift-bag",
+      "name": "星见雅纸袋·满88赠",
+      "category": "包袋",
+      "price": null,
+      "sourceImage": 2,
+      "acquisition": "gift",
+      "unit": "个",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "购入满88元赠星见雅纸袋一个；数量有限先到先得。前后面为同一纸袋。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-gift-bag.webp",
+        "alt": "星见雅纸袋·满88赠 · 原摊宣独立裁图",
+        "sourceWidth": 249,
+        "sourceHeight": 197,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-free-lycaon",
+      "name": "触感银小卡·莱卡恩",
+      "category": "卡片",
+      "price": null,
+      "sourceImage": 2,
+      "acquisition": "free",
+      "unit": "张",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "到摊即可领取，每款每人限领1。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-free-lycaon.webp",
+        "alt": "触感银小卡·莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 79,
+        "sourceHeight": 122,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-free-seth",
+      "name": "赛维里安小卡",
+      "category": "卡片",
+      "price": null,
+      "sourceImage": 2,
+      "acquisition": "free",
+      "unit": "张",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "到摊即可领取，每款每人限领1。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-free-seth.webp",
+        "alt": "赛维里安小卡 · 原摊宣独立裁图",
+        "sourceWidth": 83,
+        "sourceHeight": 122,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-free-wise",
+      "name": "哲爷冷方压岁款",
+      "category": "卡片",
+      "price": null,
+      "sourceImage": 2,
+      "acquisition": "free",
+      "unit": "张",
+      "characters": [
+        "哲"
+      ],
+      "note": "到摊即可领取，每款每人限领1。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-free-wise.webp",
+        "alt": "哲爷冷方压岁款 · 原摊宣独立裁图",
+        "sourceWidth": 108,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-free-belle",
+      "name": "铃爷冷方压岁款",
+      "category": "卡片",
+      "price": null,
+      "sourceImage": 2,
+      "acquisition": "free",
+      "unit": "张",
+      "characters": [
+        "铃"
+      ],
+      "note": "到摊即可领取，每款每人限领1。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-free-belle.webp",
+        "alt": "铃爷冷方压岁款 · 原摊宣独立裁图",
+        "sourceWidth": 112,
+        "sourceHeight": 113,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    },
+    {
+      "id": "b03-ls-free-three",
+      "name": "三挽昼贴纸",
+      "category": "贴纸",
+      "price": null,
+      "sourceImage": 2,
+      "acquisition": "free",
+      "unit": "张",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "到摊即可领取，每款每人限领1。",
+      "image": {
+        "src": "assets/b03-lingshan/products/b03-ls-free-three.webp",
+        "alt": "三挽昼贴纸 · 原摊宣独立裁图",
+        "sourceWidth": 127,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/b03-lingshan/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+      "creatorName": "翎山重工"
+    }
+  ],
+  "counts": {
+    "products": 93,
+    "independentProductImages": 93
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

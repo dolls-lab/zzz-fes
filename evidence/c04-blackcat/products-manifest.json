@@ -1,0 +1,625 @@
+{
+  "records": [
+    {
+      "id": "c04-bc-thick-acrylic-white-ears",
+      "productId": "c04-bc-thick-acrylic-white-ears",
+      "source": "evidence/c04-blackcat/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 211,
+        "y": 199,
+        "width": 293,
+        "height": 338
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-thick-acrylic-white-ears.webp",
+      "outputSize": [
+        293,
+        338
+      ],
+      "sourceSha256": "8d15a3fcc23540b1a2c8e448b44e235302957a60f02e91a07ae6db94c090f3ee",
+      "outputSha256": "7252923ec7857cbd86ac2c4eb8daf007282271b2eafa1ff56e6459887b2e0ce7",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-foil-card-white-ears",
+      "productId": "c04-bc-foil-card-white-ears",
+      "source": "evidence/c04-blackcat/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 286,
+        "y": 185,
+        "width": 231,
+        "height": 358
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-foil-card-white-ears.webp",
+      "outputSize": [
+        231,
+        358
+      ],
+      "sourceSha256": "53262d019ee0b1a2b66fdcf04563686569af55679b87212ef67f670a56c7e6b6",
+      "outputSha256": "3e297f36b7bb24370f0373eec22bc224345353cc21c49b60122b234bdb26944c",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-thick-acrylic-green-glasses",
+      "productId": "c04-bc-thick-acrylic-green-glasses",
+      "source": "evidence/c04-blackcat/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 565,
+        "y": 266,
+        "width": 306,
+        "height": 270
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-thick-acrylic-green-glasses.webp",
+      "outputSize": [
+        306,
+        270
+      ],
+      "sourceSha256": "8d15a3fcc23540b1a2c8e448b44e235302957a60f02e91a07ae6db94c090f3ee",
+      "outputSha256": "0ebdc8070cc158b59ba69edc8eef5eb11306317bbcacca626dd3eb0ffac153a9",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-foil-card-green-glasses",
+      "productId": "c04-bc-foil-card-green-glasses",
+      "source": "evidence/c04-blackcat/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 435,
+        "y": 565,
+        "width": 228,
+        "height": 358
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-foil-card-green-glasses.webp",
+      "outputSize": [
+        228,
+        358
+      ],
+      "sourceSha256": "53262d019ee0b1a2b66fdcf04563686569af55679b87212ef67f670a56c7e6b6",
+      "outputSha256": "731750249dc8b3a43a3c7009deb147e7f14d68efd55b585bc5aca0eb1a40e089",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-thick-acrylic-remielle",
+      "productId": "c04-bc-thick-acrylic-remielle",
+      "source": "evidence/c04-blackcat/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 80,
+        "y": 559,
+        "width": 300,
+        "height": 328
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-thick-acrylic-remielle.webp",
+      "outputSize": [
+        300,
+        328
+      ],
+      "sourceSha256": "8d15a3fcc23540b1a2c8e448b44e235302957a60f02e91a07ae6db94c090f3ee",
+      "outputSha256": "2f2152878049050ae2934e7444bf1a5a51ee6b38316a7a559f80d021d302c14a",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-foil-card-remielle",
+      "productId": "c04-bc-foil-card-remielle",
+      "source": "evidence/c04-blackcat/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 558,
+        "y": 185,
+        "width": 231,
+        "height": 358
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-foil-card-remielle.webp",
+      "outputSize": [
+        231,
+        358
+      ],
+      "sourceSha256": "53262d019ee0b1a2b66fdcf04563686569af55679b87212ef67f670a56c7e6b6",
+      "outputSha256": "8f900a4f3d38553c6f94e96566bd36388e949fb18cea28dd37bf44dbbb69cbd9",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-thick-acrylic-cissia",
+      "productId": "c04-bc-thick-acrylic-cissia",
+      "source": "evidence/c04-blackcat/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 408,
+        "y": 562,
+        "width": 282,
+        "height": 326
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-thick-acrylic-cissia.webp",
+      "outputSize": [
+        282,
+        326
+      ],
+      "sourceSha256": "8d15a3fcc23540b1a2c8e448b44e235302957a60f02e91a07ae6db94c090f3ee",
+      "outputSha256": "8eed1902e4e19d21112c0e868a248bedd8ed21181e66c899f74d5dd4e2273c15",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-foil-card-cissia",
+      "productId": "c04-bc-foil-card-cissia",
+      "source": "evidence/c04-blackcat/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 160,
+        "y": 559,
+        "width": 232,
+        "height": 359
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-foil-card-cissia.webp",
+      "outputSize": [
+        232,
+        359
+      ],
+      "sourceSha256": "53262d019ee0b1a2b66fdcf04563686569af55679b87212ef67f670a56c7e6b6",
+      "outputSha256": "5311652a73029f922990f26d9c64b42fa2aad82407439e6fc3f182403fa720c6",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-thick-acrylic-green-ears",
+      "productId": "c04-bc-thick-acrylic-green-ears",
+      "source": "evidence/c04-blackcat/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 720,
+        "y": 549,
+        "width": 281,
+        "height": 329
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-thick-acrylic-green-ears.webp",
+      "outputSize": [
+        281,
+        329
+      ],
+      "sourceSha256": "8d15a3fcc23540b1a2c8e448b44e235302957a60f02e91a07ae6db94c090f3ee",
+      "outputSha256": "2f9adc20d316ea47c4d0b75cb20a422593def1ffa302b16832f7f931766831ac",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-foil-card-green-ears",
+      "productId": "c04-bc-foil-card-green-ears",
+      "source": "evidence/c04-blackcat/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 705,
+        "y": 559,
+        "width": 232,
+        "height": 359
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-foil-card-green-ears.webp",
+      "outputSize": [
+        232,
+        359
+      ],
+      "sourceSha256": "53262d019ee0b1a2b66fdcf04563686569af55679b87212ef67f670a56c7e6b6",
+      "outputSha256": "f55fbad3bcb9c89d8fe9645736280b3e810e610516902935e55b8346b7c0a46b",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-glitter-sticker-pack",
+      "productId": "c04-bc-glitter-sticker-pack",
+      "source": "evidence/c04-blackcat/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 87,
+        "y": 195,
+        "width": 901,
+        "height": 660
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-glitter-sticker-pack.webp",
+      "outputSize": [
+        901,
+        660
+      ],
+      "sourceSha256": "c9aa13f4e262d8f9b6ac7bb4193a782fd323e66f9a58eeee6b99264aba950892",
+      "outputSha256": "e48b6794ad4059a7cb3cd6a734169ed1dd2c8bf8e077528a64f00131dd775faf",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-foil-card-set",
+      "productId": "c04-bc-foil-card-set",
+      "source": "evidence/c04-blackcat/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 160,
+        "y": 185,
+        "width": 777,
+        "height": 739
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-foil-card-set.webp",
+      "outputSize": [
+        777,
+        739
+      ],
+      "sourceSha256": "53262d019ee0b1a2b66fdcf04563686569af55679b87212ef67f670a56c7e6b6",
+      "outputSha256": "e39b92749fc554e2e935d9920d288beca8c45acfddf7bef251fc2afcc2024bda",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-remielle",
+      "productId": "c04-bc-acrylic-shikishi-remielle",
+      "source": "evidence/c04-blackcat/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 141,
+        "y": 251,
+        "width": 228,
+        "height": 342
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-acrylic-shikishi-remielle.webp",
+      "outputSize": [
+        228,
+        342
+      ],
+      "sourceSha256": "307296539814548375a3cdabe0b710a51e3db1329d227f9c818e1d803e6c38f3",
+      "outputSha256": "0fbddb4142831bb7aca0d2a5bdbb43720cc73925324de40f7b15faea54bee0b6",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-purple-hair",
+      "productId": "c04-bc-acrylic-shikishi-purple-hair",
+      "source": "evidence/c04-blackcat/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 435,
+        "y": 246,
+        "width": 229,
+        "height": 348
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-acrylic-shikishi-purple-hair.webp",
+      "outputSize": [
+        229,
+        348
+      ],
+      "sourceSha256": "307296539814548375a3cdabe0b710a51e3db1329d227f9c818e1d803e6c38f3",
+      "outputSha256": "e9e5270546bc402025dbfc3b517af05b407cefcf28e09c0d9604184c7d37cc2f",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-cissia",
+      "productId": "c04-bc-acrylic-shikishi-cissia",
+      "source": "evidence/c04-blackcat/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 722,
+        "y": 269,
+        "width": 219,
+        "height": 321
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-acrylic-shikishi-cissia.webp",
+      "outputSize": [
+        219,
+        321
+      ],
+      "sourceSha256": "307296539814548375a3cdabe0b710a51e3db1329d227f9c818e1d803e6c38f3",
+      "outputSha256": "9f8c36055155101a1c241f42cf8d1ff59fc34829e4ee1a47cb1445de2b255efb",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-white-ears",
+      "productId": "c04-bc-acrylic-shikishi-white-ears",
+      "source": "evidence/c04-blackcat/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 272,
+        "y": 609,
+        "width": 220,
+        "height": 332
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-acrylic-shikishi-white-ears.webp",
+      "outputSize": [
+        220,
+        332
+      ],
+      "sourceSha256": "307296539814548375a3cdabe0b710a51e3db1329d227f9c818e1d803e6c38f3",
+      "outputSha256": "633481fa3ecc2260344566b4cc98e35b021e16fc2d783cb3d5c71f7264adee49",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-green-glasses",
+      "productId": "c04-bc-acrylic-shikishi-green-glasses",
+      "source": "evidence/c04-blackcat/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 568,
+        "y": 601,
+        "width": 236,
+        "height": 345
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-acrylic-shikishi-green-glasses.webp",
+      "outputSize": [
+        236,
+        345
+      ],
+      "sourceSha256": "307296539814548375a3cdabe0b710a51e3db1329d227f9c818e1d803e6c38f3",
+      "outputSha256": "b165239207a73eb55486d5c9e6beeb89dd25c0521babb6f9f76f0d8f4aa80449",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-remielle-seated-stand",
+      "productId": "c04-bc-remielle-seated-stand",
+      "source": "evidence/c04-blackcat/menu-6.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 115,
+        "y": 105,
+        "width": 813,
+        "height": 860
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-remielle-seated-stand.webp",
+      "outputSize": [
+        813,
+        860
+      ],
+      "sourceSha256": "7d21f6912d4cb5caf54d9893abb795b4935b00f6be6106ae0a5011e1d76c0169",
+      "outputSha256": "4ea1301396cdfbf29d4be2143d40c24adeac0f447ce05d38bd830521778f5162",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-pet-sticker-pack",
+      "productId": "c04-bc-pet-sticker-pack",
+      "source": "evidence/c04-blackcat/menu-2.webp",
+      "sourceSize": [
+        1527,
+        1080
+      ],
+      "crop": {
+        "x": 817,
+        "y": 752,
+        "width": 158,
+        "height": 208
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-pet-sticker-pack.webp",
+      "outputSize": [
+        158,
+        208
+      ],
+      "sourceSha256": "5069d8fc581c0bb48caba0f9c681f2b05896a8ae6eedd10693f562828cf0d459",
+      "outputSha256": "74b285ff02547ecbe928bab260357c59b2fe7c76d48a7345efa09de943af4f8b",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-small-card-set",
+      "productId": "c04-bc-small-card-set",
+      "source": "evidence/c04-blackcat/menu-2.webp",
+      "sourceSize": [
+        1527,
+        1080
+      ],
+      "crop": {
+        "x": 1176,
+        "y": 301,
+        "width": 201,
+        "height": 178
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-small-card-set.webp",
+      "outputSize": [
+        201,
+        178
+      ],
+      "sourceSha256": "5069d8fc581c0bb48caba0f9c681f2b05896a8ae6eedd10693f562828cf0d459",
+      "outputSha256": "fe49fb20ef75ca9c7ab47a3935d820da2793a3988d1537bb6d98b117b3e07009",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-instax-set",
+      "productId": "c04-bc-instax-set",
+      "source": "evidence/c04-blackcat/menu-2.webp",
+      "sourceSize": [
+        1527,
+        1080
+      ],
+      "crop": {
+        "x": 1074,
+        "y": 575,
+        "width": 169,
+        "height": 124
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-instax-set.webp",
+      "outputSize": [
+        169,
+        124
+      ],
+      "sourceSha256": "5069d8fc581c0bb48caba0f9c681f2b05896a8ae6eedd10693f562828cf0d459",
+      "outputSha256": "e46a20bae5df462733a272db413e5511722aa19e2c682b7c5e4c6905f8337a72",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-checkin-stick-check",
+      "productId": "c04-bc-checkin-stick-check",
+      "source": "evidence/c04-blackcat/menu-2.webp",
+      "sourceSize": [
+        1527,
+        1080
+      ],
+      "crop": {
+        "x": 1293,
+        "y": 580,
+        "width": 102,
+        "height": 154
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-checkin-stick-check.webp",
+      "outputSize": [
+        102,
+        154
+      ],
+      "sourceSha256": "5069d8fc581c0bb48caba0f9c681f2b05896a8ae6eedd10693f562828cf0d459",
+      "outputSha256": "785a63eb2fc844f892c6315b1097e38b0087a6737d100aa24805f51e26c5c023",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-checkin-stick-cross",
+      "productId": "c04-bc-checkin-stick-cross",
+      "source": "evidence/c04-blackcat/menu-2.webp",
+      "sourceSize": [
+        1527,
+        1080
+      ],
+      "crop": {
+        "x": 1368,
+        "y": 569,
+        "width": 71,
+        "height": 165
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-checkin-stick-cross.webp",
+      "outputSize": [
+        71,
+        165
+      ],
+      "sourceSha256": "5069d8fc581c0bb48caba0f9c681f2b05896a8ae6eedd10693f562828cf0d459",
+      "outputSha256": "08dbf981cfb306cfda5d985be9006fa80a3ca40935708a5e4d8bec608c93c5b6",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-checkin-stick-plain",
+      "productId": "c04-bc-checkin-stick-plain",
+      "source": "evidence/c04-blackcat/menu-2.webp",
+      "sourceSize": [
+        1527,
+        1080
+      ],
+      "crop": {
+        "x": 1430,
+        "y": 573,
+        "width": 72,
+        "height": 160
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-checkin-stick-plain.webp",
+      "outputSize": [
+        72,
+        160
+      ],
+      "sourceSha256": "5069d8fc581c0bb48caba0f9c681f2b05896a8ae6eedd10693f562828cf0d459",
+      "outputSha256": "680f1737b821d38514be318fc0ed04eb583a2fcbd53d4d83b11500cf09e25e54",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-clear-card-single",
+      "productId": "c04-bc-clear-card-single",
+      "source": "evidence/c04-blackcat/menu-2.webp",
+      "sourceSize": [
+        1527,
+        1080
+      ],
+      "crop": {
+        "x": 1119,
+        "y": 780,
+        "width": 160,
+        "height": 108
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-clear-card-single.webp",
+      "outputSize": [
+        160,
+        108
+      ],
+      "sourceSha256": "5069d8fc581c0bb48caba0f9c681f2b05896a8ae6eedd10693f562828cf0d459",
+      "outputSha256": "348597b76c8742a6fc68a841fc25b9ca4a0fb060751f4e8be38a5c34d92f359f",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-clear-card-group",
+      "productId": "c04-bc-clear-card-group",
+      "source": "evidence/c04-blackcat/menu-2.webp",
+      "sourceSize": [
+        1527,
+        1080
+      ],
+      "crop": {
+        "x": 1283,
+        "y": 780,
+        "width": 166,
+        "height": 108
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-clear-card-group.webp",
+      "outputSize": [
+        166,
+        108
+      ],
+      "sourceSha256": "5069d8fc581c0bb48caba0f9c681f2b05896a8ae6eedd10693f562828cf0d459",
+      "outputSha256": "0aa42a159c64126bdc331b8975835efc4e1e4b7b1592f8518e5b6282a138e16e",
+      "pixelMatch": true
+    },
+    {
+      "id": "c04-bc-square-card-gift-set",
+      "productId": "c04-bc-square-card-gift-set",
+      "source": "evidence/c04-blackcat/menu-7.webp",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": {
+        "x": 155,
+        "y": 331,
+        "width": 824,
+        "height": 613
+      },
+      "output": "dist/assets/c04-blackcat/products/c04-bc-square-card-gift-set.webp",
+      "outputSize": [
+        824,
+        613
+      ],
+      "sourceSha256": "222b497e6a9b271145f6e168166d01ec2415416b7fe866c0b7d0d33eb7c3d5f2",
+      "outputSha256": "981567f4567540573a2313aba89f7d35817d0d698f0c46465861044edcb89b63",
+      "pixelMatch": true
+    }
+  ]
+}

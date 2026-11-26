@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import { readFile, mkdtemp, writeFile, rm, copyFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { connect, serve } from './cdp-helper.mjs';
+import { booths } from '../dist/data.js';
+
+const root = new URL('../', import.meta.url).pathname;
+const key = 'zzz-fes-pocket-guide-v1';
+const c = await connect();
+const E = c.evaluate;
+let server;
+const temp = await mkdtemp(join(tmpdir(), 'zzz-fes-empty-qa-'));
+const checks = [];
+const check = (name, condition) => { assert.ok(condition, name); checks.push(name); console.log(`PASS ${name}`); };
+try {
+  await c.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
+  await c.send('Page.navigate', { url: new URL('../minitool/index.html', import.meta.url).href });
+  await c.until("document.querySelectorAll('.area-button').length === 6");
+  await E(`localStorage.removeItem(${JSON.stringify(key)})`);
+  await c.send('Page.reload', { ignoreCache: true });
+  await c.until("document.querySelectorAll('.area-button').length === 6");
+  check('Offline single HTML loads catalog and controls', await E(`document.querySelectorAll('.booth-card').length === ${booths.length} && document.querySelectorAll('script[src],link[rel=stylesheet]').length===0`));
+  await E("document.querySelector('.favorite-button').click()");
+  await c.send('Page.reload', { ignoreCache:true }); await c.until("document.querySelectorAll('.area-button').length===6");
+  check('Offline file favorite persists across reload', await E("document.getElementById('favorite-count').textContent === '1'"));
+  await E("document.querySelector('.card-title-button').click()");
+  check('Public source link is visible and safely targets HTTPS evidence', await E("[...document.querySelectorAll('.detail-links a')].some(a=>a.href.startsWith('https://www.sina.cn/') && a.rel.includes('noopener'))"));
+  await E("document.querySelector('[data-close=booth-dialog]').click()");
+  await E(`localStorage.removeItem(${JSON.stringify(key)})`);
+  for (const name of ['index.html','style.css','app.js']) await copyFile(join(root,'dist',name), join(temp,name));
+  await writeFile(join(temp,'data.js'), "export const eventInfo={title:'QA 空数据',status:'待核实',coverageNote:'空数据测试，不包含真实摊位'};export const booths=[];");
+  server = await serve(temp);
+  await c.send('Page.navigate',{url:'http://127.0.0.1:4174/'}); await c.until("document.querySelectorAll('.area-button').length===6");
+  check('Empty catalog displays truthful call to add or search without fabricated rows', await E("document.querySelectorAll('.booth-card').length===0 && !document.getElementById('empty-state').hidden && document.getElementById('empty-state').textContent.includes('当前还没有已核实') && document.querySelector('#empty-state a').href.startsWith('https://www.xiaohongshu.com/')"));
+  const patch = await c.send('Page.addScriptToEvaluateOnNewDocument', { source: "Storage.prototype.getItem=function(){throw new DOMException('Blocked','SecurityError')};Storage.prototype.setItem=function(){throw new DOMException('Blocked','SecurityError')}" });
+  await c.send('Page.reload',{ignoreCache:true}); await c.until("document.querySelectorAll('.area-button').length===6");
+  check('Blocked local storage shows preservation warning', await E("!document.getElementById('storage-warning').hidden && document.getElementById('storage-warning').textContent.includes('暂不覆盖旧资料')"));
+  await E("document.getElementById('open-add').click();document.querySelector('#add-form [name=name]').value='QA 临时内存摊位';document.getElementById('add-form').requestSubmit()");
+  check('When storage is blocked, current-page editing still works', await E("document.querySelectorAll('.booth-card').length===1 && document.getElementById('favorite-count').textContent==='1'"));
+  await c.send('Page.removeScriptToEvaluateOnNewDocument', { identifier: patch.identifier });
+  const errors = c.events.filter(e=>e.method==='Runtime.exceptionThrown');
+  check('Offline, empty and blocked-storage scenarios have no uncaught errors', errors.length===0);
+  console.log(JSON.stringify({passed:checks.length},null,2));
+} finally { c.close(); if(server)server.close(); await rm(temp,{recursive:true,force:true}); }

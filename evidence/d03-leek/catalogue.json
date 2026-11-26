@@ -1,0 +1,19 @@
+{
+  "boothFacts": {
+    "number": "D03",
+    "name": "海棠韭号",
+    "creator": {
+      "name": "一万根韭菜",
+      "xhsId": "117338620",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5b3ad6dcf7e8b97142d161d5"
+    }
+  },
+  "status": "awaiting_product_menu",
+  "products": [],
+  "unreadable": [
+    {
+      "field": "products_and_prices",
+      "reason": "已核实作者本人参展公告；未见可核实的逐款商品菜单或价格。保留原帖和原图，等待进一步菜单。"
+    }
+  ]
+}

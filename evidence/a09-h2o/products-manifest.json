@@ -1,0 +1,218 @@
+[
+  {
+    "id": "a09-h2o-stick",
+    "source": "menu-2.webp",
+    "box": [
+      550,
+      299,
+      901,
+      823
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-stick.webp",
+    "sha256": "6d1b986166cee9c20992bcfa43c3ca0cda0348f1cb37a3039102ef46c7566933"
+  },
+  {
+    "id": "a09-h2o-gift20",
+    "source": "menu-2.webp",
+    "box": [
+      588,
+      1112,
+      876,
+      1400
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-gift20.webp",
+    "sha256": "33459c7d5c1038eee8524d7fcdfff3b06a10810f7bf83da90b67235ac4ffdf0f"
+  },
+  {
+    "id": "a09-h2o-gift60",
+    "source": "menu-2.webp",
+    "box": [
+      555,
+      1723,
+      967,
+      2166
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-gift60.webp",
+    "sha256": "664074028d3616262d74475878816eebb8592d444f64e93ce7e75e1386ad3b92"
+  },
+  {
+    "id": "a09-h2o-cafe1",
+    "source": "menu-3.webp",
+    "box": [
+      100,
+      465,
+      651,
+      893
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-cafe1.webp",
+    "sha256": "28c8677522a72def8ef060e77356f8305ba3d18f8695bfa6aab3daf7ed94efab"
+  },
+  {
+    "id": "a09-h2o-cafe2",
+    "source": "menu-3.webp",
+    "box": [
+      392,
+      947,
+      928,
+      1361
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-cafe2.webp",
+    "sha256": "4d8a7dd9275cf08f4369c8da5c4efd9de6f53be853a57df281f4446dfd949f1b"
+  },
+  {
+    "id": "a09-h2o-cafe3",
+    "source": "menu-3.webp",
+    "box": [
+      119,
+      1390,
+      652,
+      1806
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-cafe3.webp",
+    "sha256": "b36c7f4d3eecb8c9e10b6bd6d1f2253c144dae08fc00b479b7fe301415383ec3"
+  },
+  {
+    "id": "a09-h2o-cafe4",
+    "source": "menu-3.webp",
+    "box": [
+      420,
+      1867,
+      950,
+      2281
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-cafe4.webp",
+    "sha256": "d222df1a9e1e623f8f714c5c6a9305e375d9dbcfd10d301c0ecba9837347457a"
+  },
+  {
+    "id": "a09-h2o-cafe-set",
+    "source": "menu-3.webp",
+    "box": [
+      100,
+      465,
+      950,
+      2281
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-cafe-set.webp",
+    "sha256": "e64c8baeb27b0636a4a2a6ceaaeccc8c8026b424e8b8ae3641905b3e1a7e721c"
+  },
+  {
+    "id": "a09-h2o-leisure-card",
+    "source": "menu-4.webp",
+    "box": [
+      471,
+      303,
+      996,
+      736
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-leisure-card.webp",
+    "sha256": "73c12c8b9195100459985f48277aaea4949ad50f6818b750c2a6dbe1c7ef1d28"
+  },
+  {
+    "id": "a09-h2o-leisure-brick",
+    "source": "menu-4.webp",
+    "box": [
+      494,
+      812,
+      906,
+      1077
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-leisure-brick.webp",
+    "sha256": "261d7b499ff44332a44a389ca6704cdf71563999204d79fc2918033f8b674717"
+  },
+  {
+    "id": "a09-h2o-blood-card",
+    "source": "menu-4.webp",
+    "box": [
+      468,
+      1391,
+      995,
+      1856
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-blood-card.webp",
+    "sha256": "d591a7a6a194ed3ada39462f05194b89b8cf0f0f0b0989f6d55b3201bcf1da9a"
+  },
+  {
+    "id": "a09-h2o-blood-shikishi",
+    "source": "menu-4.webp",
+    "box": [
+      494,
+      1939,
+      904,
+      2244
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-blood-shikishi.webp",
+    "sha256": "0842bf8933ae3280371eaac757f6293f917a0e3b1989cfbe37a5f7df38f51874"
+  },
+  {
+    "id": "a09-h2o-chocolate",
+    "source": "menu-5.webp",
+    "box": [
+      470,
+      313,
+      1004,
+      764
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-chocolate.webp",
+    "sha256": "94f32ecf02e9bdc5ee5732b1481dfd88aaf436789cb5da1fa52f361538ab0da3"
+  },
+  {
+    "id": "a09-h2o-end-card",
+    "source": "menu-5.webp",
+    "box": [
+      473,
+      1100,
+      1022,
+      1565
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-end-card.webp",
+    "sha256": "9b4740687b26880945e05be4d738b076caf56587547c607a64c740b4269a977b"
+  },
+  {
+    "id": "a09-h2o-end-shikishi",
+    "source": "menu-5.webp",
+    "box": [
+      533,
+      1656,
+      891,
+      2170
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-end-shikishi.webp",
+    "sha256": "d522ec2c3eb6a7497e34de76be3aab37755a9e510ca70c9dba36f16edfaf266e"
+  },
+  {
+    "id": "a09-h2o-arrival",
+    "source": "menu-6.webp",
+    "box": [
+      518,
+      344,
+      898,
+      636
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-arrival.webp",
+    "sha256": "2304bb27392f2b25b5bbcf0f7609b1b76b9c1f5b10ca31b1d45cda18ce13c29a"
+  },
+  {
+    "id": "a09-h2o-crow",
+    "source": "menu-6.webp",
+    "box": [
+      441,
+      1068,
+      1005,
+      1530
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-crow.webp",
+    "sha256": "ad2d589c7a3e1e0b28b41a2f66a1375b7d5b3774c99282300c177f5de26b4a88"
+  },
+  {
+    "id": "a09-h2o-spirit",
+    "source": "menu-6.webp",
+    "box": [
+      445,
+      1719,
+      1005,
+      2197
+    ],
+    "file": "assets/a09-h2o/products/a09-h2o-spirit.webp",
+    "sha256": "d8c0675402f5516227e9ba263a8f013db090357a19f8fecb1fcf5cc9e730c409"
+  }
+]

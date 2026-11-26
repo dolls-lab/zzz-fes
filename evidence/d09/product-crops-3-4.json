@@ -1,0 +1,470 @@
+[
+  {
+    "productId": "d09-menu3-epoxy-charm-1",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "角色·滴胶挂件 · 铃款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 173,
+      "y": 123,
+      "width": 155,
+      "height": 168
+    }
+  },
+  {
+    "productId": "d09-menu3-epoxy-charm-2",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "角色·滴胶挂件 · 蕾米埃尔·白款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 238,
+      "y": 256,
+      "width": 195,
+      "height": 140
+    }
+  },
+  {
+    "productId": "d09-menu3-epoxy-charm-3",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "角色·滴胶挂件 · 蕾米埃尔·黑款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 334,
+      "y": 127,
+      "width": 161,
+      "height": 156
+    }
+  },
+  {
+    "productId": "d09-menu3-umbrella",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "邦布晴雨伞（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 607,
+      "y": 117,
+      "width": 285,
+      "height": 271
+    }
+  },
+  {
+    "productId": "d09-menu3-jane-blinds",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "简·杜 亚克力百叶窗（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 171,
+      "y": 617,
+      "width": 313,
+      "height": 189
+    }
+  },
+  {
+    "productId": "d09-menu3-remi-mirror-badge-1",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "蕾米镜面徽章 · 夕款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 590,
+      "y": 603,
+      "width": 157,
+      "height": 157
+    }
+  },
+  {
+    "productId": "d09-menu3-remi-mirror-badge-2",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "蕾米镜面徽章 · 曙款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 752,
+      "y": 602,
+      "width": 160,
+      "height": 158
+    }
+  },
+  {
+    "productId": "d09-menu3-severian-postcard",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "赛维里安水敏明信片（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 172,
+      "y": 1069,
+      "width": 308,
+      "height": 225
+    }
+  },
+  {
+    "productId": "d09-menu3-mousepad-1",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "邦布系列 异形鼠标垫 · 加班布款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 637,
+      "y": 1055,
+      "width": 217,
+      "height": 257
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-1",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "没有这样的邦布系列 异形抱枕 · 叶瞬光叼花款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 171,
+      "y": 1537,
+      "width": 158,
+      "height": 180
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-2",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "没有这样的邦布系列 异形抱枕 · 叶瞬光献花款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 329,
+      "y": 1538,
+      "width": 151,
+      "height": 180
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-3",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "没有这样的邦布系列 异形抱枕 · 星见雅款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 482,
+      "y": 1535,
+      "width": 129,
+      "height": 182
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-4",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "没有这样的邦布系列 异形抱枕 · 仪玄款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 604,
+      "y": 1542,
+      "width": 134,
+      "height": 175
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-5",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "没有这样的邦布系列 异形抱枕 · 菲欧妮款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 736,
+      "y": 1540,
+      "width": 179,
+      "height": 178
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-1",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 诺姆款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 202,
+      "y": 1988,
+      "width": 116,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-2",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 希格莉德款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 322,
+      "y": 1988,
+      "width": 108,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-3",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 星徽·比利款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 432,
+      "y": 1988,
+      "width": 107,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-4",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 邦布款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 540,
+      "y": 1988,
+      "width": 110,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-5",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 爱芮款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 650,
+      "y": 1988,
+      "width": 112,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-6",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 希希芙款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 762,
+      "y": 1988,
+      "width": 115,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-7",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 维琳娜款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 200,
+      "y": 2133,
+      "width": 116,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-8",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 千夏款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 318,
+      "y": 2133,
+      "width": 112,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-9",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 普罗米娅款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 430,
+      "y": 2133,
+      "width": 111,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-10",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 南宫羽款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 541,
+      "y": 2133,
+      "width": 110,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-11",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 蕾米埃尔款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 652,
+      "y": 2133,
+      "width": 110,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-12",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会角色厚亚克力摆件 · 伊埃斯款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 762,
+      "y": 2133,
+      "width": 116,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-badge-set",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "生日会鱼眼吧唧套组（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 164,
+      "y": 2481,
+      "width": 323,
+      "height": 205
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-1",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "角色手偶系列 · 浅羽悠真款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 616,
+      "y": 2442,
+      "width": 88,
+      "height": 120
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-2",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "角色手偶系列 · 安比款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 708,
+      "y": 2442,
+      "width": 84,
+      "height": 120
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-3",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "角色手偶系列 · 耀嘉音款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 796,
+      "y": 2442,
+      "width": 92,
+      "height": 120
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-4",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "角色手偶系列 · 艾莲款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 616,
+      "y": 2584,
+      "width": 90,
+      "height": 132
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-5",
+    "src": "assets/d09/menu-3.webp",
+    "alt": "角色手偶系列 · 星见雅款（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 3015,
+    "crop": {
+      "x": 706,
+      "y": 2577,
+      "width": 98,
+      "height": 139
+    }
+  },
+  {
+    "productId": "2026-kv-poster",
+    "src": "assets/d09/menu-4.webp",
+    "alt": "2026生日会 KV 海报（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 2865,
+    "crop": {
+      "x": 172,
+      "y": 731,
+      "width": 384,
+      "height": 305
+    }
+  },
+  {
+    "productId": "countdown-card",
+    "src": "assets/d09/menu-4.webp",
+    "alt": "倒计时圆角方卡（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 2865,
+    "crop": {
+      "x": 597,
+      "y": 731,
+      "width": 306,
+      "height": 305
+    }
+  },
+  {
+    "productId": "character-stamp",
+    "src": "assets/d09/menu-4.webp",
+    "alt": "角色棋子立牌印章（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 2865,
+    "crop": {
+      "x": 193,
+      "y": 1163,
+      "width": 693,
+      "height": 447
+    }
+  },
+  {
+    "productId": "movie-card",
+    "src": "assets/d09/menu-4.webp",
+    "alt": "随机款式电影花絮卡（摊宣原图局部）",
+    "sourceWidth": 1080,
+    "sourceHeight": 2865,
+    "crop": {
+      "x": 138,
+      "y": 2008,
+      "width": 802,
+      "height": 450
+    }
+  }
+]

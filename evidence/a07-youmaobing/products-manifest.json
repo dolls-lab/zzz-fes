@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "a07-youmaobing-animal-01-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      99,
+      319,
+      177,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-01-magnet.webp",
+    "sha256": "2444d9b54ab2e858e9151e2d1167773881a01aedefec97645f2cdd055eb9bad5"
+  },
+  {
+    "id": "a07-youmaobing-animal-01-thick",
+    "source": "menu-3.webp",
+    "box": [
+      99,
+      319,
+      177,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-01-thick.webp",
+    "sha256": "2444d9b54ab2e858e9151e2d1167773881a01aedefec97645f2cdd055eb9bad5"
+  },
+  {
+    "id": "a07-youmaobing-animal-02-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      177,
+      319,
+      255,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-02-magnet.webp",
+    "sha256": "a796a7b95e7df6ad6e99d4b6863a7938095b7fd3ea14fd2006bac331ac6310fb"
+  },
+  {
+    "id": "a07-youmaobing-animal-02-thick",
+    "source": "menu-3.webp",
+    "box": [
+      177,
+      319,
+      255,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-02-thick.webp",
+    "sha256": "a796a7b95e7df6ad6e99d4b6863a7938095b7fd3ea14fd2006bac331ac6310fb"
+  },
+  {
+    "id": "a07-youmaobing-animal-03-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      255,
+      319,
+      333,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-03-magnet.webp",
+    "sha256": "52fbfadad3ef6e7a89bee8eba87ca76f72f6b540e81bdccaaf774bd2dcbfe5ed"
+  },
+  {
+    "id": "a07-youmaobing-animal-03-thick",
+    "source": "menu-3.webp",
+    "box": [
+      255,
+      319,
+      333,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-03-thick.webp",
+    "sha256": "52fbfadad3ef6e7a89bee8eba87ca76f72f6b540e81bdccaaf774bd2dcbfe5ed"
+  },
+  {
+    "id": "a07-youmaobing-animal-04-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      333,
+      319,
+      411,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-04-magnet.webp",
+    "sha256": "1360003c805f4616640e164243c8464e0f484ca1bd74af778e87b98d68a46689"
+  },
+  {
+    "id": "a07-youmaobing-animal-04-thick",
+    "source": "menu-3.webp",
+    "box": [
+      333,
+      319,
+      411,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-04-thick.webp",
+    "sha256": "1360003c805f4616640e164243c8464e0f484ca1bd74af778e87b98d68a46689"
+  },
+  {
+    "id": "a07-youmaobing-animal-05-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      319,
+      489,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-05-magnet.webp",
+    "sha256": "839d6e5e45ae0b7120edf4ff72ba6f08c205a77e349d747bf104dcc19847fe64"
+  },
+  {
+    "id": "a07-youmaobing-animal-05-thick",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      319,
+      489,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-05-thick.webp",
+    "sha256": "839d6e5e45ae0b7120edf4ff72ba6f08c205a77e349d747bf104dcc19847fe64"
+  },
+  {
+    "id": "a07-youmaobing-animal-06-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      489,
+      319,
+      567,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-06-magnet.webp",
+    "sha256": "ce259bae2258c049a8f2d4638796794e64ef91a6cd9d080adbe1a7f3db099d5f"
+  },
+  {
+    "id": "a07-youmaobing-animal-06-thick",
+    "source": "menu-3.webp",
+    "box": [
+      489,
+      319,
+      567,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-06-thick.webp",
+    "sha256": "ce259bae2258c049a8f2d4638796794e64ef91a6cd9d080adbe1a7f3db099d5f"
+  },
+  {
+    "id": "a07-youmaobing-animal-07-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      567,
+      319,
+      645,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-07-magnet.webp",
+    "sha256": "23ab50baf8ef5b5404cf2972e1324eec52f096ed642d40646e86378301c085e0"
+  },
+  {
+    "id": "a07-youmaobing-animal-07-thick",
+    "source": "menu-3.webp",
+    "box": [
+      567,
+      319,
+      645,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-07-thick.webp",
+    "sha256": "23ab50baf8ef5b5404cf2972e1324eec52f096ed642d40646e86378301c085e0"
+  },
+  {
+    "id": "a07-youmaobing-animal-08-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      645,
+      319,
+      723,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-08-magnet.webp",
+    "sha256": "ba93df0246c67ddc547308a0d0e9bfa33b421ca42246f813ec17566199ea747a"
+  },
+  {
+    "id": "a07-youmaobing-animal-08-thick",
+    "source": "menu-3.webp",
+    "box": [
+      645,
+      319,
+      723,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-08-thick.webp",
+    "sha256": "ba93df0246c67ddc547308a0d0e9bfa33b421ca42246f813ec17566199ea747a"
+  },
+  {
+    "id": "a07-youmaobing-animal-09-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      723,
+      319,
+      801,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-09-magnet.webp",
+    "sha256": "6eb75328256d20db594bc59324af64d0d4d1155c990e8a0b4422af9ddc13c44e"
+  },
+  {
+    "id": "a07-youmaobing-animal-09-thick",
+    "source": "menu-3.webp",
+    "box": [
+      723,
+      319,
+      801,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-09-thick.webp",
+    "sha256": "6eb75328256d20db594bc59324af64d0d4d1155c990e8a0b4422af9ddc13c44e"
+  },
+  {
+    "id": "a07-youmaobing-animal-10-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      801,
+      319,
+      879,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-10-magnet.webp",
+    "sha256": "2ac5b99302386c5b00d6354b8eb36685b9108035b03eccfdbea7d1328ee8e6c5"
+  },
+  {
+    "id": "a07-youmaobing-animal-10-thick",
+    "source": "menu-3.webp",
+    "box": [
+      801,
+      319,
+      879,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-10-thick.webp",
+    "sha256": "2ac5b99302386c5b00d6354b8eb36685b9108035b03eccfdbea7d1328ee8e6c5"
+  },
+  {
+    "id": "a07-youmaobing-animal-11-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      879,
+      319,
+      957,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-11-magnet.webp",
+    "sha256": "4956ba45e0166f33883c3e1bf51c0c8c8d1582be030d8ee1c8ba6d4183a44471"
+  },
+  {
+    "id": "a07-youmaobing-animal-11-thick",
+    "source": "menu-3.webp",
+    "box": [
+      879,
+      319,
+      957,
+      414
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-11-thick.webp",
+    "sha256": "4956ba45e0166f33883c3e1bf51c0c8c8d1582be030d8ee1c8ba6d4183a44471"
+  },
+  {
+    "id": "a07-youmaobing-animal-12-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      99,
+      434,
+      177,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-12-magnet.webp",
+    "sha256": "935d6628534f550426d3e642f9a3529f62e8fd6bb5ed7c369f74c91cd0cdd352"
+  },
+  {
+    "id": "a07-youmaobing-animal-12-thick",
+    "source": "menu-3.webp",
+    "box": [
+      99,
+      434,
+      177,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-12-thick.webp",
+    "sha256": "935d6628534f550426d3e642f9a3529f62e8fd6bb5ed7c369f74c91cd0cdd352"
+  },
+  {
+    "id": "a07-youmaobing-animal-13-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      177,
+      434,
+      255,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-13-magnet.webp",
+    "sha256": "900a7293f9aa6f2e9026bab41b25663687a3195cc132f5bb43a8ecd16c755f9a"
+  },
+  {
+    "id": "a07-youmaobing-animal-13-thick",
+    "source": "menu-3.webp",
+    "box": [
+      177,
+      434,
+      255,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-13-thick.webp",
+    "sha256": "900a7293f9aa6f2e9026bab41b25663687a3195cc132f5bb43a8ecd16c755f9a"
+  },
+  {
+    "id": "a07-youmaobing-animal-14-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      255,
+      434,
+      333,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-14-magnet.webp",
+    "sha256": "087885f2ec9aa283d185762e8a986b3c82dc4867e45c0e3ee4944f8d9ba7437a"
+  },
+  {
+    "id": "a07-youmaobing-animal-14-thick",
+    "source": "menu-3.webp",
+    "box": [
+      255,
+      434,
+      333,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-14-thick.webp",
+    "sha256": "087885f2ec9aa283d185762e8a986b3c82dc4867e45c0e3ee4944f8d9ba7437a"
+  },
+  {
+    "id": "a07-youmaobing-animal-15-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      333,
+      434,
+      411,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-15-magnet.webp",
+    "sha256": "e8caa5c63d1bbe2eae4fbd4b44140eabd385b5872fc658d2fd44380b35c5b1fc"
+  },
+  {
+    "id": "a07-youmaobing-animal-15-thick",
+    "source": "menu-3.webp",
+    "box": [
+      333,
+      434,
+      411,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-15-thick.webp",
+    "sha256": "e8caa5c63d1bbe2eae4fbd4b44140eabd385b5872fc658d2fd44380b35c5b1fc"
+  },
+  {
+    "id": "a07-youmaobing-animal-16-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      434,
+      489,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-16-magnet.webp",
+    "sha256": "1523b701be1ecc3c7525a9e59a70522d60dbc4a059a7afec7ec2510eab95cccf"
+  },
+  {
+    "id": "a07-youmaobing-animal-16-thick",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      434,
+      489,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-16-thick.webp",
+    "sha256": "1523b701be1ecc3c7525a9e59a70522d60dbc4a059a7afec7ec2510eab95cccf"
+  },
+  {
+    "id": "a07-youmaobing-animal-17-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      489,
+      434,
+      567,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-17-magnet.webp",
+    "sha256": "e62ff000342876e648822ccc0694f959cc545989777ba2aa4a450b37a4af29aa"
+  },
+  {
+    "id": "a07-youmaobing-animal-17-thick",
+    "source": "menu-3.webp",
+    "box": [
+      489,
+      434,
+      567,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-17-thick.webp",
+    "sha256": "e62ff000342876e648822ccc0694f959cc545989777ba2aa4a450b37a4af29aa"
+  },
+  {
+    "id": "a07-youmaobing-animal-18-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      567,
+      434,
+      645,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-18-magnet.webp",
+    "sha256": "ffadebdabd62fb99f64c18a5cbd254c3d447fad8be0d279391f01122c0012e6f"
+  },
+  {
+    "id": "a07-youmaobing-animal-18-thick",
+    "source": "menu-3.webp",
+    "box": [
+      567,
+      434,
+      645,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-18-thick.webp",
+    "sha256": "ffadebdabd62fb99f64c18a5cbd254c3d447fad8be0d279391f01122c0012e6f"
+  },
+  {
+    "id": "a07-youmaobing-animal-19-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      645,
+      434,
+      723,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-19-magnet.webp",
+    "sha256": "730238bf282520ae8b3047af4221c9947e61324f0d57b4119154eab4d8bf721d"
+  },
+  {
+    "id": "a07-youmaobing-animal-19-thick",
+    "source": "menu-3.webp",
+    "box": [
+      645,
+      434,
+      723,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-19-thick.webp",
+    "sha256": "730238bf282520ae8b3047af4221c9947e61324f0d57b4119154eab4d8bf721d"
+  },
+  {
+    "id": "a07-youmaobing-animal-20-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      723,
+      434,
+      801,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-20-magnet.webp",
+    "sha256": "c20da9f37cfd7cd01323b458c7d437c51c711bcb9b532ebcaf67ad189fe84c63"
+  },
+  {
+    "id": "a07-youmaobing-animal-20-thick",
+    "source": "menu-3.webp",
+    "box": [
+      723,
+      434,
+      801,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-20-thick.webp",
+    "sha256": "c20da9f37cfd7cd01323b458c7d437c51c711bcb9b532ebcaf67ad189fe84c63"
+  },
+  {
+    "id": "a07-youmaobing-animal-21-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      801,
+      434,
+      879,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-21-magnet.webp",
+    "sha256": "1ea840160087fb46edeeeca7af6c26878533ff6520d5afaf64b40eb7991399a2"
+  },
+  {
+    "id": "a07-youmaobing-animal-21-thick",
+    "source": "menu-3.webp",
+    "box": [
+      801,
+      434,
+      879,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-21-thick.webp",
+    "sha256": "1ea840160087fb46edeeeca7af6c26878533ff6520d5afaf64b40eb7991399a2"
+  },
+  {
+    "id": "a07-youmaobing-animal-22-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      879,
+      434,
+      957,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-22-magnet.webp",
+    "sha256": "d744f648c394b52eb4622cc9413db348a030353a643335bd14887f26d9708ed2"
+  },
+  {
+    "id": "a07-youmaobing-animal-22-thick",
+    "source": "menu-3.webp",
+    "box": [
+      879,
+      434,
+      957,
+      526
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-22-thick.webp",
+    "sha256": "d744f648c394b52eb4622cc9413db348a030353a643335bd14887f26d9708ed2"
+  },
+  {
+    "id": "a07-youmaobing-animal-23-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      99,
+      539,
+      177,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-23-magnet.webp",
+    "sha256": "46a248162123eec62b73ab307ffcc89dbeddbc2934a27197f9f852880ee81c7c"
+  },
+  {
+    "id": "a07-youmaobing-animal-23-thick",
+    "source": "menu-3.webp",
+    "box": [
+      99,
+      539,
+      177,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-23-thick.webp",
+    "sha256": "46a248162123eec62b73ab307ffcc89dbeddbc2934a27197f9f852880ee81c7c"
+  },
+  {
+    "id": "a07-youmaobing-animal-24-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      177,
+      539,
+      255,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-24-magnet.webp",
+    "sha256": "23f53b759d8173333941dc1f91f9ae047c5788f5748d974a022f1d5a08d7e8bb"
+  },
+  {
+    "id": "a07-youmaobing-animal-24-thick",
+    "source": "menu-3.webp",
+    "box": [
+      177,
+      539,
+      255,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-24-thick.webp",
+    "sha256": "23f53b759d8173333941dc1f91f9ae047c5788f5748d974a022f1d5a08d7e8bb"
+  },
+  {
+    "id": "a07-youmaobing-animal-25-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      255,
+      539,
+      333,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-25-magnet.webp",
+    "sha256": "f02db7cea8a9d72e3b70121280d4623ff269e1b83f4b601277ecddf6470e173f"
+  },
+  {
+    "id": "a07-youmaobing-animal-25-thick",
+    "source": "menu-3.webp",
+    "box": [
+      255,
+      539,
+      333,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-25-thick.webp",
+    "sha256": "f02db7cea8a9d72e3b70121280d4623ff269e1b83f4b601277ecddf6470e173f"
+  },
+  {
+    "id": "a07-youmaobing-animal-26-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      333,
+      539,
+      411,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-26-magnet.webp",
+    "sha256": "0cffc6c508020f6d05c031b52a0b315544d24f4ef3c62357df019b550b34582d"
+  },
+  {
+    "id": "a07-youmaobing-animal-26-thick",
+    "source": "menu-3.webp",
+    "box": [
+      333,
+      539,
+      411,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-26-thick.webp",
+    "sha256": "0cffc6c508020f6d05c031b52a0b315544d24f4ef3c62357df019b550b34582d"
+  },
+  {
+    "id": "a07-youmaobing-animal-27-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      539,
+      489,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-27-magnet.webp",
+    "sha256": "b63f0c9970459416171c5c9f8992c34748311a25d4695c48abc4240a702d63fa"
+  },
+  {
+    "id": "a07-youmaobing-animal-27-thick",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      539,
+      489,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-27-thick.webp",
+    "sha256": "b63f0c9970459416171c5c9f8992c34748311a25d4695c48abc4240a702d63fa"
+  },
+  {
+    "id": "a07-youmaobing-animal-28-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      489,
+      539,
+      567,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-28-magnet.webp",
+    "sha256": "18face590fde57f91a90daac109555be87de30ff6fcff6e5c2caf522121c577c"
+  },
+  {
+    "id": "a07-youmaobing-animal-28-thick",
+    "source": "menu-3.webp",
+    "box": [
+      489,
+      539,
+      567,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-28-thick.webp",
+    "sha256": "18face590fde57f91a90daac109555be87de30ff6fcff6e5c2caf522121c577c"
+  },
+  {
+    "id": "a07-youmaobing-animal-29-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      567,
+      539,
+      645,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-29-magnet.webp",
+    "sha256": "2d2a3a45a184156424721d0403c0a33491f1929ba45b6c55f8ced33139ac01fb"
+  },
+  {
+    "id": "a07-youmaobing-animal-29-thick",
+    "source": "menu-3.webp",
+    "box": [
+      567,
+      539,
+      645,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-29-thick.webp",
+    "sha256": "2d2a3a45a184156424721d0403c0a33491f1929ba45b6c55f8ced33139ac01fb"
+  },
+  {
+    "id": "a07-youmaobing-animal-30-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      645,
+      539,
+      723,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-30-magnet.webp",
+    "sha256": "e7e23fb6e56df26bed2c2e3dbfeb17eda1407be0b0009e6321b7bbd25cd6a571"
+  },
+  {
+    "id": "a07-youmaobing-animal-30-thick",
+    "source": "menu-3.webp",
+    "box": [
+      645,
+      539,
+      723,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-30-thick.webp",
+    "sha256": "e7e23fb6e56df26bed2c2e3dbfeb17eda1407be0b0009e6321b7bbd25cd6a571"
+  },
+  {
+    "id": "a07-youmaobing-animal-31-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      723,
+      539,
+      801,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-31-magnet.webp",
+    "sha256": "0fffb3bb4aef81e876bcb63fcce7a1395783f700cb679f0e311fddc9bbf7fffc"
+  },
+  {
+    "id": "a07-youmaobing-animal-31-thick",
+    "source": "menu-3.webp",
+    "box": [
+      723,
+      539,
+      801,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-31-thick.webp",
+    "sha256": "0fffb3bb4aef81e876bcb63fcce7a1395783f700cb679f0e311fddc9bbf7fffc"
+  },
+  {
+    "id": "a07-youmaobing-animal-32-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      801,
+      539,
+      879,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-32-magnet.webp",
+    "sha256": "56bdd4e6544d98ede743f512334adae3dd16439e877baaaccc6ab4cbb3a40a6c"
+  },
+  {
+    "id": "a07-youmaobing-animal-32-thick",
+    "source": "menu-3.webp",
+    "box": [
+      801,
+      539,
+      879,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-32-thick.webp",
+    "sha256": "56bdd4e6544d98ede743f512334adae3dd16439e877baaaccc6ab4cbb3a40a6c"
+  },
+  {
+    "id": "a07-youmaobing-animal-33-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      879,
+      539,
+      957,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-33-magnet.webp",
+    "sha256": "8ed3343c642e44aff829961bd46081ca7647a034b370b9e52b361a8a6f2f5a73"
+  },
+  {
+    "id": "a07-youmaobing-animal-33-thick",
+    "source": "menu-3.webp",
+    "box": [
+      879,
+      539,
+      957,
+      626
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-33-thick.webp",
+    "sha256": "8ed3343c642e44aff829961bd46081ca7647a034b370b9e52b361a8a6f2f5a73"
+  },
+  {
+    "id": "a07-youmaobing-animal-34-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      99,
+      642,
+      177,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-34-magnet.webp",
+    "sha256": "404ea29f871e8e600a7b1ba39d61475c910dfb74c37820f4257a04a801d4b33c"
+  },
+  {
+    "id": "a07-youmaobing-animal-34-thick",
+    "source": "menu-3.webp",
+    "box": [
+      99,
+      642,
+      177,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-34-thick.webp",
+    "sha256": "404ea29f871e8e600a7b1ba39d61475c910dfb74c37820f4257a04a801d4b33c"
+  },
+  {
+    "id": "a07-youmaobing-animal-35-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      177,
+      642,
+      255,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-35-magnet.webp",
+    "sha256": "2ed745546e17d976af7e944a323ef75d84986dc1da6a732aafd370d19938b388"
+  },
+  {
+    "id": "a07-youmaobing-animal-35-thick",
+    "source": "menu-3.webp",
+    "box": [
+      177,
+      642,
+      255,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-35-thick.webp",
+    "sha256": "2ed745546e17d976af7e944a323ef75d84986dc1da6a732aafd370d19938b388"
+  },
+  {
+    "id": "a07-youmaobing-animal-36-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      255,
+      642,
+      333,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-36-magnet.webp",
+    "sha256": "5b9dcc38e81f9db97c133cfee0f53247f3d0f63b9bb6a08c5e4aa306acadda1a"
+  },
+  {
+    "id": "a07-youmaobing-animal-36-thick",
+    "source": "menu-3.webp",
+    "box": [
+      255,
+      642,
+      333,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-36-thick.webp",
+    "sha256": "5b9dcc38e81f9db97c133cfee0f53247f3d0f63b9bb6a08c5e4aa306acadda1a"
+  },
+  {
+    "id": "a07-youmaobing-animal-37-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      333,
+      642,
+      411,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-37-magnet.webp",
+    "sha256": "4dea4218d7c4cec1ea8c4a1879c68df0d3088dcedb864100d20ec3d57c306619"
+  },
+  {
+    "id": "a07-youmaobing-animal-37-thick",
+    "source": "menu-3.webp",
+    "box": [
+      333,
+      642,
+      411,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-37-thick.webp",
+    "sha256": "4dea4218d7c4cec1ea8c4a1879c68df0d3088dcedb864100d20ec3d57c306619"
+  },
+  {
+    "id": "a07-youmaobing-animal-38-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      642,
+      489,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-38-magnet.webp",
+    "sha256": "f624f5ed5ff43fde0553f9cf50d9a2c2715074b69af7babc740397fb5f892347"
+  },
+  {
+    "id": "a07-youmaobing-animal-38-thick",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      642,
+      489,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-38-thick.webp",
+    "sha256": "f624f5ed5ff43fde0553f9cf50d9a2c2715074b69af7babc740397fb5f892347"
+  },
+  {
+    "id": "a07-youmaobing-animal-39-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      489,
+      642,
+      567,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-39-magnet.webp",
+    "sha256": "5b605679b2b87e7c67b9cee0907c4b1d411472ebdf6dfdbe4decb3d2de2b06f5"
+  },
+  {
+    "id": "a07-youmaobing-animal-39-thick",
+    "source": "menu-3.webp",
+    "box": [
+      489,
+      642,
+      567,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-39-thick.webp",
+    "sha256": "5b605679b2b87e7c67b9cee0907c4b1d411472ebdf6dfdbe4decb3d2de2b06f5"
+  },
+  {
+    "id": "a07-youmaobing-animal-40-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      567,
+      642,
+      645,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-40-magnet.webp",
+    "sha256": "b273d904197f57ab2bfc59ef0a1b35bf5179f61e7800b9c5f962ee8e7fdeb325"
+  },
+  {
+    "id": "a07-youmaobing-animal-40-thick",
+    "source": "menu-3.webp",
+    "box": [
+      567,
+      642,
+      645,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-40-thick.webp",
+    "sha256": "b273d904197f57ab2bfc59ef0a1b35bf5179f61e7800b9c5f962ee8e7fdeb325"
+  },
+  {
+    "id": "a07-youmaobing-animal-41-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      723,
+      642,
+      801,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-41-magnet.webp",
+    "sha256": "0c20d5bb65cf347a74b51414a778fd62c598129d457ad1338ef2fbc595a3cc37"
+  },
+  {
+    "id": "a07-youmaobing-animal-41-thick",
+    "source": "menu-3.webp",
+    "box": [
+      723,
+      642,
+      801,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-41-thick.webp",
+    "sha256": "0c20d5bb65cf347a74b51414a778fd62c598129d457ad1338ef2fbc595a3cc37"
+  },
+  {
+    "id": "a07-youmaobing-animal-42-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      801,
+      642,
+      879,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-42-magnet.webp",
+    "sha256": "2da5d0830b1f0914dc47f1f6f320648c34b8e2eeb6feddc26f953c0bdfd7e02b"
+  },
+  {
+    "id": "a07-youmaobing-animal-42-thick",
+    "source": "menu-3.webp",
+    "box": [
+      801,
+      642,
+      879,
+      728
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-42-thick.webp",
+    "sha256": "2da5d0830b1f0914dc47f1f6f320648c34b8e2eeb6feddc26f953c0bdfd7e02b"
+  },
+  {
+    "id": "a07-youmaobing-animal-43-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      199,
+      747,
+      277,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-43-magnet.webp",
+    "sha256": "625711628f84cea5f2258ab78051d9fe7b256120fed6245cc06567dffc947a0f"
+  },
+  {
+    "id": "a07-youmaobing-animal-43-thick",
+    "source": "menu-3.webp",
+    "box": [
+      199,
+      747,
+      277,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-43-thick.webp",
+    "sha256": "625711628f84cea5f2258ab78051d9fe7b256120fed6245cc06567dffc947a0f"
+  },
+  {
+    "id": "a07-youmaobing-animal-44-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      277,
+      747,
+      355,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-44-magnet.webp",
+    "sha256": "9516d8e32f4e55ba4d7dab85f3c97d93a7634f1282cdb33c86a49d76e99fbb2d"
+  },
+  {
+    "id": "a07-youmaobing-animal-44-thick",
+    "source": "menu-3.webp",
+    "box": [
+      277,
+      747,
+      355,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-44-thick.webp",
+    "sha256": "9516d8e32f4e55ba4d7dab85f3c97d93a7634f1282cdb33c86a49d76e99fbb2d"
+  },
+  {
+    "id": "a07-youmaobing-animal-45-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      355,
+      747,
+      433,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-45-magnet.webp",
+    "sha256": "0c857245529fcf195526a1f40bd322bb22fa2085e71d152a893bc6419b51dd54"
+  },
+  {
+    "id": "a07-youmaobing-animal-45-thick",
+    "source": "menu-3.webp",
+    "box": [
+      355,
+      747,
+      433,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-45-thick.webp",
+    "sha256": "0c857245529fcf195526a1f40bd322bb22fa2085e71d152a893bc6419b51dd54"
+  },
+  {
+    "id": "a07-youmaobing-animal-46-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      433,
+      747,
+      511,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-46-magnet.webp",
+    "sha256": "837545db819cb5fd0a71e686bb23acb9eb73e206279382523d9e46e06e869158"
+  },
+  {
+    "id": "a07-youmaobing-animal-46-thick",
+    "source": "menu-3.webp",
+    "box": [
+      433,
+      747,
+      511,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-46-thick.webp",
+    "sha256": "837545db819cb5fd0a71e686bb23acb9eb73e206279382523d9e46e06e869158"
+  },
+  {
+    "id": "a07-youmaobing-animal-47-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      511,
+      747,
+      589,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-47-magnet.webp",
+    "sha256": "38d0e730aa3aef12c32d81783d88eddc3047ceee6de903c3b9bff39b8f413f30"
+  },
+  {
+    "id": "a07-youmaobing-animal-47-thick",
+    "source": "menu-3.webp",
+    "box": [
+      511,
+      747,
+      589,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-47-thick.webp",
+    "sha256": "38d0e730aa3aef12c32d81783d88eddc3047ceee6de903c3b9bff39b8f413f30"
+  },
+  {
+    "id": "a07-youmaobing-animal-48-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      589,
+      747,
+      667,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-48-magnet.webp",
+    "sha256": "295db7a86d11104925ff335a6475b3f5561964d9e3e0dde246e66e3591190e53"
+  },
+  {
+    "id": "a07-youmaobing-animal-48-thick",
+    "source": "menu-3.webp",
+    "box": [
+      589,
+      747,
+      667,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-48-thick.webp",
+    "sha256": "295db7a86d11104925ff335a6475b3f5561964d9e3e0dde246e66e3591190e53"
+  },
+  {
+    "id": "a07-youmaobing-animal-49-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      667,
+      747,
+      745,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-49-magnet.webp",
+    "sha256": "edc0f822cdc54f503c9518724f9d57aaf25f8157647bd933edeb12fdbf728c9a"
+  },
+  {
+    "id": "a07-youmaobing-animal-49-thick",
+    "source": "menu-3.webp",
+    "box": [
+      667,
+      747,
+      745,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-49-thick.webp",
+    "sha256": "edc0f822cdc54f503c9518724f9d57aaf25f8157647bd933edeb12fdbf728c9a"
+  },
+  {
+    "id": "a07-youmaobing-animal-50-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      745,
+      747,
+      823,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-50-magnet.webp",
+    "sha256": "0c37a0834a30690dab14421ecb397854a495ba7fa0f984a72ad805846bf1bf5c"
+  },
+  {
+    "id": "a07-youmaobing-animal-50-thick",
+    "source": "menu-3.webp",
+    "box": [
+      745,
+      747,
+      823,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-50-thick.webp",
+    "sha256": "0c37a0834a30690dab14421ecb397854a495ba7fa0f984a72ad805846bf1bf5c"
+  },
+  {
+    "id": "a07-youmaobing-animal-51-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      823,
+      747,
+      901,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-51-magnet.webp",
+    "sha256": "5e2b62beef8b82c0f534dad138a36480b86feec587c129e691a465327a45e937"
+  },
+  {
+    "id": "a07-youmaobing-animal-51-thick",
+    "source": "menu-3.webp",
+    "box": [
+      823,
+      747,
+      901,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-51-thick.webp",
+    "sha256": "5e2b62beef8b82c0f534dad138a36480b86feec587c129e691a465327a45e937"
+  },
+  {
+    "id": "a07-youmaobing-animal-52-magnet",
+    "source": "menu-3.webp",
+    "box": [
+      901,
+      747,
+      979,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-52-magnet.webp",
+    "sha256": "7fe034e80e8e44eb2b2db031a9e6e17bd94bc36cc71712af5caafa71611fdb28"
+  },
+  {
+    "id": "a07-youmaobing-animal-52-thick",
+    "source": "menu-3.webp",
+    "box": [
+      901,
+      747,
+      979,
+      833
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-animal-52-thick.webp",
+    "sha256": "7fe034e80e8e44eb2b2db031a9e6e17bd94bc36cc71712af5caafa71611fdb28"
+  },
+  {
+    "id": "a07-youmaobing-feather-stand-1",
+    "source": "menu-3.webp",
+    "box": [
+      88,
+      951,
+      209,
+      1137
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-stand-1.webp",
+    "sha256": "141edfaa03421658a7be26906963be191e21a1e1e9de0734ad58cf6eb9b6dae2"
+  },
+  {
+    "id": "a07-youmaobing-feather-board-1",
+    "source": "menu-3.webp",
+    "box": [
+      355,
+      959,
+      470,
+      1135
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-board-1.webp",
+    "sha256": "121deb257dc17e93ffe490084632c8da42f08d2edde278f4bc1b2a11df9cb9ab"
+  },
+  {
+    "id": "a07-youmaobing-feather-badge-1",
+    "source": "menu-3.webp",
+    "box": [
+      767,
+      941,
+      861,
+      1059
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-badge-1.webp",
+    "sha256": "ed183350a46aca3a881a93fcf2fe00fe15e0c32e68fe8ac28867c10bbe1eaa5b"
+  },
+  {
+    "id": "a07-youmaobing-feather-card-1",
+    "source": "menu-3.webp",
+    "box": [
+      596,
+      944,
+      663,
+      1140
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-card-1.webp",
+    "sha256": "407c272ca0bc3b781da035a219d327be5b5d1f4957e59a4def9393f1903b1835"
+  },
+  {
+    "id": "a07-youmaobing-feather-stand-2",
+    "source": "menu-3.webp",
+    "box": [
+      211,
+      951,
+      327,
+      1138
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-stand-2.webp",
+    "sha256": "947a7d321bcd9d647a837ee6046451e2c96a7050855bd8645407efd5f3764545"
+  },
+  {
+    "id": "a07-youmaobing-feather-board-2",
+    "source": "menu-3.webp",
+    "box": [
+      473,
+      960,
+      588,
+      1136
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-board-2.webp",
+    "sha256": "c317e04b7029c9e6486b8827bd1ef6f31f31bb280a213e7601c8a00d375bcd4f"
+  },
+  {
+    "id": "a07-youmaobing-feather-badge-2",
+    "source": "menu-3.webp",
+    "box": [
+      860,
+      941,
+      950,
+      1059
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-badge-2.webp",
+    "sha256": "00d1d8a7979dec156d0892d335c98a9690913c92f28bf9f6b14d913bb24404c6"
+  },
+  {
+    "id": "a07-youmaobing-feather-card-2",
+    "source": "menu-3.webp",
+    "box": [
+      663,
+      944,
+      733,
+      1140
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-card-2.webp",
+    "sha256": "cdfa806684abfc4863a15f4b744029873dfde0ef56ecd7e2e9783bca1741dc7c"
+  },
+  {
+    "id": "a07-youmaobing-feather-pair-stand",
+    "source": "menu-3.webp",
+    "box": [
+      88,
+      951,
+      327,
+      1138
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-pair-stand.webp",
+    "sha256": "28a78eab5d7a43c1c3c0136f9415783187ff7bbe45fae5e76d99b901ef12ccdb"
+  },
+  {
+    "id": "a07-youmaobing-feather-pair-board",
+    "source": "menu-3.webp",
+    "box": [
+      355,
+      959,
+      588,
+      1136
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-pair-board.webp",
+    "sha256": "4138da6efe3341d11b38cd5f7be9c0ba65b7520a684e1668c65c26f008118a11"
+  },
+  {
+    "id": "a07-youmaobing-feather-pair-badge",
+    "source": "menu-3.webp",
+    "box": [
+      767,
+      941,
+      950,
+      1059
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-pair-badge.webp",
+    "sha256": "c159a25f61c2e686a9d67ae3ec1c9488af12d8490fc5b285d23ecca197d29137"
+  },
+  {
+    "id": "a07-youmaobing-feather-pair-card",
+    "source": "menu-3.webp",
+    "box": [
+      596,
+      944,
+      733,
+      1140
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-feather-pair-card.webp",
+    "sha256": "bd97ffda99ce3ae2d61f00d605709ba22dafafcd524707db99bf3e717dc620c3"
+  },
+  {
+    "id": "a07-youmaobing-fall-board",
+    "source": "menu-3.webp",
+    "box": [
+      84,
+      1203,
+      203,
+      1374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-fall-board.webp",
+    "sha256": "741c4e007c6aa21efa165a36f722d12eeeb46c2ff01e12a78390b94c50525a2b"
+  },
+  {
+    "id": "a07-youmaobing-fall-stand",
+    "source": "menu-3.webp",
+    "box": [
+      205,
+      1195,
+      395,
+      1377
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-fall-stand.webp",
+    "sha256": "1073c6c1a5b3d33274842d40492dc7250fe3d959d0df45be360c7fdf562ae013"
+  },
+  {
+    "id": "a07-youmaobing-summer-board",
+    "source": "menu-3.webp",
+    "box": [
+      437,
+      1203,
+      558,
+      1373
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-summer-board.webp",
+    "sha256": "e2d865bb56fb78a8432451487dde942a55ebb81b8d2947666cb9f245b022d0de"
+  },
+  {
+    "id": "a07-youmaobing-summer-stand",
+    "source": "menu-3.webp",
+    "box": [
+      594,
+      1205,
+      727,
+      1369
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-summer-stand.webp",
+    "sha256": "d0fd5809a40c86d68cfbee2975ca69557fcb2a567a8802e0c474a43dd35e059c"
+  },
+  {
+    "id": "a07-youmaobing-trio-stand",
+    "source": "menu-8.webp",
+    "box": [
+      4,
+      247,
+      1073,
+      1352
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-trio-stand.webp",
+    "sha256": "b171712331110956726318a8a20a3ddb53de186f957be5baf39299296f409aff"
+  },
+  {
+    "id": "a07-youmaobing-gift-bag",
+    "source": "menu-4.webp",
+    "box": [
+      153,
+      184,
+      291,
+      501
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-bag.webp",
+    "sha256": "0b535f5b3980e7c196f799911c8f7b82c7602ce968a6074e2eda1644e964404b"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-01",
+    "source": "menu-4.webp",
+    "box": [
+      312,
+      176,
+      394,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-01.webp",
+    "sha256": "4ad1e8bccf6cfc979743252a642b48b06fa5f698e3d42c598893e1ced196a398"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-01",
+    "source": "menu-4.webp",
+    "box": [
+      312,
+      176,
+      394,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-01.webp",
+    "sha256": "4ad1e8bccf6cfc979743252a642b48b06fa5f698e3d42c598893e1ced196a398"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-02",
+    "source": "menu-4.webp",
+    "box": [
+      395,
+      176,
+      477,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-02.webp",
+    "sha256": "b01feae113dd9f8f4d8edde7a2c67e236064781e9c485219bb2fbb7bc5c6b579"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-02",
+    "source": "menu-4.webp",
+    "box": [
+      395,
+      176,
+      477,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-02.webp",
+    "sha256": "b01feae113dd9f8f4d8edde7a2c67e236064781e9c485219bb2fbb7bc5c6b579"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-03",
+    "source": "menu-4.webp",
+    "box": [
+      478,
+      176,
+      560,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-03.webp",
+    "sha256": "5a274f780084adb40d3e841090c6b83326f4dbcae8f8566381bf8247fd7195c8"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-03",
+    "source": "menu-4.webp",
+    "box": [
+      478,
+      176,
+      560,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-03.webp",
+    "sha256": "5a274f780084adb40d3e841090c6b83326f4dbcae8f8566381bf8247fd7195c8"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-04",
+    "source": "menu-4.webp",
+    "box": [
+      561,
+      176,
+      643,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-04.webp",
+    "sha256": "fd714f2ced3004baa3f34acac810ffbc75762b70ffb8c296efb268407ec94ae0"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-04",
+    "source": "menu-4.webp",
+    "box": [
+      561,
+      176,
+      643,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-04.webp",
+    "sha256": "fd714f2ced3004baa3f34acac810ffbc75762b70ffb8c296efb268407ec94ae0"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-05",
+    "source": "menu-4.webp",
+    "box": [
+      644,
+      176,
+      726,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-05.webp",
+    "sha256": "138bb496e50963ac026daaaadd1fe7dcce2526bc4feb1d3f695dd9df94b2a004"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-05",
+    "source": "menu-4.webp",
+    "box": [
+      644,
+      176,
+      726,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-05.webp",
+    "sha256": "138bb496e50963ac026daaaadd1fe7dcce2526bc4feb1d3f695dd9df94b2a004"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-06",
+    "source": "menu-4.webp",
+    "box": [
+      727,
+      176,
+      809,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-06.webp",
+    "sha256": "608692090ddf92df2ab3b51abe9413a5f1100bb731c0e62f60dce273220fbdd9"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-06",
+    "source": "menu-4.webp",
+    "box": [
+      727,
+      176,
+      809,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-06.webp",
+    "sha256": "608692090ddf92df2ab3b51abe9413a5f1100bb731c0e62f60dce273220fbdd9"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-07",
+    "source": "menu-4.webp",
+    "box": [
+      810,
+      176,
+      892,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-07.webp",
+    "sha256": "79ba4352e278ae0d68085f0a76bccb492b37514f9e4355a3280729f760a5d495"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-07",
+    "source": "menu-4.webp",
+    "box": [
+      810,
+      176,
+      892,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-07.webp",
+    "sha256": "79ba4352e278ae0d68085f0a76bccb492b37514f9e4355a3280729f760a5d495"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-08",
+    "source": "menu-4.webp",
+    "box": [
+      893,
+      176,
+      975,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-08.webp",
+    "sha256": "6e11d22fbe5802e0e86caa55d4acaed3af79822909a639257b6fd4a1a4200995"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-08",
+    "source": "menu-4.webp",
+    "box": [
+      893,
+      176,
+      975,
+      275
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-08.webp",
+    "sha256": "6e11d22fbe5802e0e86caa55d4acaed3af79822909a639257b6fd4a1a4200995"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-09",
+    "source": "menu-4.webp",
+    "box": [
+      312,
+      277,
+      394,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-09.webp",
+    "sha256": "57459c422aff26a802cdecbfd1f7eebe777f72f2a3c37c319d08872a6b268edd"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-09",
+    "source": "menu-4.webp",
+    "box": [
+      312,
+      277,
+      394,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-09.webp",
+    "sha256": "57459c422aff26a802cdecbfd1f7eebe777f72f2a3c37c319d08872a6b268edd"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-10",
+    "source": "menu-4.webp",
+    "box": [
+      395,
+      277,
+      477,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-10.webp",
+    "sha256": "0d9a972f1297153054076918ad87b014cf7179dc83222acf139548111f8dedcc"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-10",
+    "source": "menu-4.webp",
+    "box": [
+      395,
+      277,
+      477,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-10.webp",
+    "sha256": "0d9a972f1297153054076918ad87b014cf7179dc83222acf139548111f8dedcc"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-11",
+    "source": "menu-4.webp",
+    "box": [
+      478,
+      277,
+      560,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-11.webp",
+    "sha256": "6b11cb3cc5e11a5479234fbaba4e7184cbf075642305e9b4ad2463affdf45aee"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-11",
+    "source": "menu-4.webp",
+    "box": [
+      478,
+      277,
+      560,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-11.webp",
+    "sha256": "6b11cb3cc5e11a5479234fbaba4e7184cbf075642305e9b4ad2463affdf45aee"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-12",
+    "source": "menu-4.webp",
+    "box": [
+      561,
+      277,
+      643,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-12.webp",
+    "sha256": "b0a326915722963728984613e83afc8454f625c396b31a1f1d58aae533b502b7"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-12",
+    "source": "menu-4.webp",
+    "box": [
+      561,
+      277,
+      643,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-12.webp",
+    "sha256": "b0a326915722963728984613e83afc8454f625c396b31a1f1d58aae533b502b7"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-13",
+    "source": "menu-4.webp",
+    "box": [
+      644,
+      277,
+      726,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-13.webp",
+    "sha256": "7081d8f8d304c9f8d0b2ca5a0d79246b249f4ee134b82e80039df9d69170b9ab"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-13",
+    "source": "menu-4.webp",
+    "box": [
+      644,
+      277,
+      726,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-13.webp",
+    "sha256": "7081d8f8d304c9f8d0b2ca5a0d79246b249f4ee134b82e80039df9d69170b9ab"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-14",
+    "source": "menu-4.webp",
+    "box": [
+      727,
+      277,
+      809,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-14.webp",
+    "sha256": "7b598289b061b1936b43a9bd3ba716bfc3106eddb82969b5ea1dce5ef665bc93"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-14",
+    "source": "menu-4.webp",
+    "box": [
+      727,
+      277,
+      809,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-14.webp",
+    "sha256": "7b598289b061b1936b43a9bd3ba716bfc3106eddb82969b5ea1dce5ef665bc93"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-15",
+    "source": "menu-4.webp",
+    "box": [
+      810,
+      277,
+      892,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-15.webp",
+    "sha256": "f1be85aa446e03cac5ee0a7fde4c1f0880e2e0cc1a82947fdf78a1063b9ae841"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-15",
+    "source": "menu-4.webp",
+    "box": [
+      810,
+      277,
+      892,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-15.webp",
+    "sha256": "f1be85aa446e03cac5ee0a7fde4c1f0880e2e0cc1a82947fdf78a1063b9ae841"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-16",
+    "source": "menu-4.webp",
+    "box": [
+      893,
+      277,
+      975,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-16.webp",
+    "sha256": "7b8b838c79078fe02e351a7d10bd0a90f33922f5ba80585757ad5fd1af7a8e88"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-16",
+    "source": "menu-4.webp",
+    "box": [
+      893,
+      277,
+      975,
+      374
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-16.webp",
+    "sha256": "7b8b838c79078fe02e351a7d10bd0a90f33922f5ba80585757ad5fd1af7a8e88"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-17",
+    "source": "menu-4.webp",
+    "box": [
+      312,
+      376,
+      394,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-17.webp",
+    "sha256": "70106b1320a5bb7df14979be893641318204d08cc02ea99becef540cb478dd41"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-17",
+    "source": "menu-4.webp",
+    "box": [
+      312,
+      376,
+      394,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-17.webp",
+    "sha256": "70106b1320a5bb7df14979be893641318204d08cc02ea99becef540cb478dd41"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-18",
+    "source": "menu-4.webp",
+    "box": [
+      395,
+      376,
+      477,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-18.webp",
+    "sha256": "6305ef6fd6522b186918e4dc1baf66c4accfe13927b7d7c9870919670648e538"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-18",
+    "source": "menu-4.webp",
+    "box": [
+      395,
+      376,
+      477,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-18.webp",
+    "sha256": "6305ef6fd6522b186918e4dc1baf66c4accfe13927b7d7c9870919670648e538"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-19",
+    "source": "menu-4.webp",
+    "box": [
+      478,
+      376,
+      560,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-19.webp",
+    "sha256": "ec160acf3c62355497281bbcc7e23689dd68bc3000d2812d49e28757d4027eb2"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-19",
+    "source": "menu-4.webp",
+    "box": [
+      478,
+      376,
+      560,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-19.webp",
+    "sha256": "ec160acf3c62355497281bbcc7e23689dd68bc3000d2812d49e28757d4027eb2"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-20",
+    "source": "menu-4.webp",
+    "box": [
+      561,
+      376,
+      643,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-20.webp",
+    "sha256": "ab90adcf402c978912507ff5731ecdfff23bcd6e2cb90a90c92410a88c7890b3"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-20",
+    "source": "menu-4.webp",
+    "box": [
+      561,
+      376,
+      643,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-20.webp",
+    "sha256": "ab90adcf402c978912507ff5731ecdfff23bcd6e2cb90a90c92410a88c7890b3"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-21",
+    "source": "menu-4.webp",
+    "box": [
+      644,
+      376,
+      726,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-21.webp",
+    "sha256": "90379addf64f2812c409840807d1532e82e52e743fbf8a88b93882f650e9b1dd"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-21",
+    "source": "menu-4.webp",
+    "box": [
+      644,
+      376,
+      726,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-21.webp",
+    "sha256": "90379addf64f2812c409840807d1532e82e52e743fbf8a88b93882f650e9b1dd"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-22",
+    "source": "menu-4.webp",
+    "box": [
+      727,
+      376,
+      809,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-22.webp",
+    "sha256": "58a4b6ab7f08e5ea2ac738708bc64123c590aa83294abfc295989a4afa3715aa"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-22",
+    "source": "menu-4.webp",
+    "box": [
+      727,
+      376,
+      809,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-22.webp",
+    "sha256": "58a4b6ab7f08e5ea2ac738708bc64123c590aa83294abfc295989a4afa3715aa"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-23",
+    "source": "menu-4.webp",
+    "box": [
+      810,
+      376,
+      892,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-23.webp",
+    "sha256": "a66ece12185ff00fa6b64e0b88f003f4036d728758c0962d5fe2ba7b3f0ca409"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-23",
+    "source": "menu-4.webp",
+    "box": [
+      810,
+      376,
+      892,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-23.webp",
+    "sha256": "a66ece12185ff00fa6b64e0b88f003f4036d728758c0962d5fe2ba7b3f0ca409"
+  },
+  {
+    "id": "a07-youmaobing-gift-mat-24",
+    "source": "menu-4.webp",
+    "box": [
+      893,
+      376,
+      975,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-gift-mat-24.webp",
+    "sha256": "035ab6b909c57c77c4bf36c73bfddf027a7d2a580445bacaef5837c9058bf6ed"
+  },
+  {
+    "id": "a07-youmaobing-addon-mat-24",
+    "source": "menu-4.webp",
+    "box": [
+      893,
+      376,
+      975,
+      478
+    ],
+    "file": "assets/a07-youmaobing/products/a07-youmaobing-addon-mat-24.webp",
+    "sha256": "035ab6b909c57c77c4bf36c73bfddf027a7d2a580445bacaef5837c9058bf6ed"
+  }
+]

@@ -1,0 +1,9 @@
+/* Container capsule clearance and older WebView fallbacks. */
+body { padding-top: 46px; padding-top: calc(46px + var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); padding-bottom: 20px; padding-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)); }
+.xhs-text-dialog { width: calc(100vw - 28px); max-width: 640px; max-height: calc(100vh - 100px); }
+.xhs-text-dialog textarea { font-size: 14px; user-select: text; -webkit-user-select: text; }
+.xhs-text-dialog h2 { font-size: 18px; }
+.xhs-text-dialog .dialog-actions { position: sticky; bottom: 0; background: #fff; padding: 12px 0 0; }
+dialog.xhs-fallback-dialog { display: none; }
+dialog.xhs-fallback-dialog[open] { display: block; position: fixed; z-index: 100; top: 54px; bottom: 20px; margin: auto; overflow: auto; box-shadow: 0 0 0 100vmax #17232499; }
+@media(max-width:580px) { .site-header { padding-top: 12px; } }

@@ -1,0 +1,201 @@
+{
+  "sourceType": "用户提供笔记中已登录内置浏览器观察到的摊宣原图",
+  "sourceFiles": ["menu-3.webp", "menu-4.webp"],
+  "method": "视觉读取原图；局部放大复核徽章和厚亚克力摆件文字",
+  "productGroupCount": 10,
+  "distinctPurchasableOptionCount": 32,
+  "giftRuleCount": 3,
+  "products": [
+    {
+      "id": "d09-menu3-epoxy-charm",
+      "title": "角色·滴胶挂件",
+      "price": 15,
+      "currency": "CNY",
+      "unit": "个",
+      "variants": [
+        {"name": "铃款", "character": "铃"},
+        {"name": "蕾米埃尔·白款", "character": "蕾米埃尔"},
+        {"name": "蕾米埃尔·黑款", "character": "蕾米埃尔"}
+      ],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-umbrella",
+      "title": "邦布晴雨伞",
+      "price": 72,
+      "currency": "CNY",
+      "unit": "把",
+      "variants": [],
+      "explicitCharacters": ["邦布"],
+      "notes": ["伞面各邦布没有文字标签，不凭图案补充具体角色名。"],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-jane-blinds",
+      "title": "简·杜 亚克力百叶窗",
+      "price": 45,
+      "currency": "CNY",
+      "unit": "个",
+      "variants": [],
+      "explicitCharacters": ["简·杜"],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-remi-mirror-badge",
+      "title": "蕾米镜面徽章",
+      "price": 20,
+      "currency": "CNY",
+      "unit": "个",
+      "variants": [
+        {"name": "夕款", "characterLabelInTitle": "蕾米"},
+        {"name": "曙款", "characterLabelInTitle": "蕾米"}
+      ],
+      "notes": ["角色标题使用简称“蕾米”；第二款标签为“曙款”。"],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-severian-postcard",
+      "title": "赛维里安水敏明信片",
+      "price": 12,
+      "currency": "CNY",
+      "unit": "张",
+      "variants": [],
+      "explicitCharacters": ["赛维里安"],
+      "notes": ["两幅展示图没有标注两种独立款式，不按两个商品计数。"],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-mousepad",
+      "title": "邦布系列 异形鼠标垫",
+      "price": 25,
+      "currency": "CNY",
+      "unit": "个",
+      "variants": [{"name": "加班布款", "character": "加班布"}],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-shaped-pillow",
+      "title": "没有这样的邦布系列 异形抱枕",
+      "price": 50,
+      "currency": "CNY",
+      "unit": "个",
+      "variants": [
+        {"name": "叶瞬光叼花款", "character": "叶瞬光"},
+        {"name": "叶瞬光献花款", "character": "叶瞬光"},
+        {"name": "星见雅款", "character": "星见雅"},
+        {"name": "仪玄款", "character": "仪玄"},
+        {"name": "菲欧妮款", "character": "菲欧妮"}
+      ],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-birthday-acrylic",
+      "title": "生日会角色厚亚克力摆件",
+      "price": 10,
+      "currency": "CNY",
+      "unit": "个",
+      "variants": [
+        {"name": "诺姆款", "character": "诺姆"},
+        {"name": "希格莉德款", "character": "希格莉德"},
+        {"name": "星徽·比利款", "character": "星徽·比利"},
+        {"name": "邦布款", "character": "邦布"},
+        {"name": "爱芮款", "character": "爱芮"},
+        {"name": "希希芙款", "character": "希希芙"},
+        {"name": "维琳娜款", "character": "维琳娜"},
+        {"name": "千夏款", "character": "千夏"},
+        {"name": "普罗米娅款", "character": "普罗米娅"},
+        {"name": "南宫羽款", "character": "南宫羽"},
+        {"name": "蕾米埃尔款", "character": "蕾米埃尔"},
+        {"name": "伊埃斯款", "character": "伊埃斯"}
+      ],
+      "notes": ["按上排从左到右、下排从左到右顺序转录。"],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-birthday-badge-set",
+      "title": "生日会鱼眼吧唧套组",
+      "price": 28,
+      "currency": "CNY",
+      "unit": "套",
+      "variants": [],
+      "explicitCharacters": [],
+      "notes": ["没有按小图形象补充未标注的角色名称。"],
+      "sourceFile": "menu-3.webp"
+    },
+    {
+      "id": "d09-menu3-hand-puppet",
+      "title": "角色手偶系列",
+      "price": 108,
+      "currency": "CNY",
+      "unit": "个",
+      "variants": [
+        {"name": "浅羽悠真款", "character": "浅羽悠真"},
+        {"name": "安比款", "character": "安比"},
+        {"name": "耀嘉音款", "character": "耀嘉音"},
+        {"name": "艾莲款", "character": "艾莲"},
+        {"name": "星见雅款", "character": "星见雅"}
+      ],
+      "sourceFile": "menu-3.webp"
+    }
+  ],
+  "giftRules": [
+    {
+      "id": "d09-menu4-spend100",
+      "kind": "purchase_threshold_gift",
+      "sourceFile": "menu-4.webp",
+      "minimumSpendCNY": 100,
+      "condition": "摊位购物满100元",
+      "rewards": [
+        {"name": "2026生日会KV海报", "quantity": 1},
+        {"name": "倒计时圆角方卡", "quantity": 1}
+      ],
+      "availability": "满赠赠完即止",
+      "notes": ["原图写“满100元”，没有写“每满100元”；不推断可循环叠加。"]
+    },
+    {
+      "id": "d09-menu4-spend150",
+      "kind": "purchase_threshold_gift",
+      "sourceFile": "menu-4.webp",
+      "minimumSpendCNY": 150,
+      "condition": "摊位购物满150元",
+      "rewards": [
+        {"name": "2026生日会KV海报", "quantity": 1},
+        {"name": "倒计时圆角方卡", "quantity": 1},
+        {"name": "角色棋子立牌印章", "quantity": 1}
+      ],
+      "availability": "满赠赠完即止",
+      "notes": [
+        "150元档本身列出以上三项；没有证据说明还叠加领取100元档。",
+        "角色棋子立牌印章展示4个角色图案但没有文字款名，不凭图案转录角色，不推断可自选或随机。"
+      ]
+    },
+    {
+      "id": "d09-menu4-photo-checkin",
+      "kind": "social_checkin_gift",
+      "sourceFile": "menu-4.webp",
+      "condition": "拍摄3张摊位及周边返图发布在任一社交平台，关注并@邦布帮账号",
+      "requiredPhotoCount": 3,
+      "requiredFollowAccountName": "邦布帮",
+      "requiredMentionAccountName": "邦布帮",
+      "rewards": [{"name": "随机款式电影花絮卡", "quantity": 1, "random": true}],
+      "perPersonLimit": 1,
+      "notes": [
+        "原图未给出此活动需消费的门槛，不附加购买条件。",
+        "展示5种电影花絮卡图案但没有文字款名，不凭画面补充角色列表。"
+      ]
+    }
+  ],
+  "unreadableFields": [],
+  "cautions": [
+    "商品和赠品严格分开；满赠奖励不设为0元在售制品。",
+    "角色名均取自标题或款式文字，没有根据插图猜额外角色。",
+    "价格为原图标示，不表述为实时库存或当前销售保证。"
+  ],
+  "easyToMisread": [
+    "蕾米镜面徽章：夕款、曙款",
+    "赛维里安水敏明信片：水敏，不是水纹",
+    "生日会角色厚亚克力摆件：星徽·比利、希希芙、维琳娜、普罗米娅",
+    "没有这样的邦布系列 异形抱枕：叶瞬光叼花款、叶瞬光献花款",
+    "生日会鱼眼吧唧套组：28元/套；角色手偶系列：108元/个"
+  ]
+}

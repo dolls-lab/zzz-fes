@@ -1,0 +1,901 @@
+{
+  "records": [
+    {
+      "id": "c07-via-heart-set",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-3.webp",
+      "crop": {
+        "x": 105,
+        "y": 87,
+        "width": 868,
+        "height": 887
+      },
+      "output": "dist/assets/c07-via/products/c07-via-heart-set.webp",
+      "sourceSize": [
+        1080,
+        1785
+      ],
+      "outputSize": [
+        868,
+        887
+      ],
+      "sourceSha256": "225b519c54aced7a838329db006119e1d3b8e3ca1850ac5ab1433c51d9778073",
+      "outputSha256": "7094484f82ac36aa7f5f002576d1720bb9967eeabd119a312a8040ce753500ac",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-heart-crystal-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-4.webp",
+      "crop": {
+        "x": 212,
+        "y": 72,
+        "width": 182,
+        "height": 375
+      },
+      "output": "dist/assets/c07-via/products/c07-via-heart-crystal-badge.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        182,
+        375
+      ],
+      "sourceSha256": "b9f6633b9c33afe2757d5895be447ea4eab9c61ae9795dfb311eb9962cb454d1",
+      "outputSha256": "677f0f910c2fcdd4b6530f6aa1e935f1e831de754092a2c2bab397da9ac22fd2",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-heart-ticket",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-4.webp",
+      "crop": {
+        "x": 648,
+        "y": 541,
+        "width": 374,
+        "height": 341
+      },
+      "output": "dist/assets/c07-via/products/c07-via-heart-ticket.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        374,
+        341
+      ],
+      "sourceSha256": "b9f6633b9c33afe2757d5895be447ea4eab9c61ae9795dfb311eb9962cb454d1",
+      "outputSha256": "6624376e55e077c8a0c050c810fa62abc01bc923a41a82308cd72e2ff2ac3a9b",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-heart-stand",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-4.webp",
+      "crop": {
+        "x": 39,
+        "y": 945,
+        "width": 598,
+        "height": 605
+      },
+      "output": "dist/assets/c07-via/products/c07-via-heart-stand.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        598,
+        605
+      ],
+      "sourceSha256": "b9f6633b9c33afe2757d5895be447ea4eab9c61ae9795dfb311eb9962cb454d1",
+      "outputSha256": "0643850e9cf66f1c78bdc31a08ccfe0abf8324f5102152b1aa1ade28046b1461",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-heart-brick",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-4.webp",
+      "crop": {
+        "x": 721,
+        "y": 1706,
+        "width": 252,
+        "height": 439
+      },
+      "output": "dist/assets/c07-via/products/c07-via-heart-brick.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        252,
+        439
+      ],
+      "sourceSha256": "b9f6633b9c33afe2757d5895be447ea4eab9c61ae9795dfb311eb9962cb454d1",
+      "outputSha256": "d1b2378c6f2e3cefd9b8e69f4091ef8753de0c0ddd87480a0b063953c98eb753",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-heart-tarot",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-4.webp",
+      "crop": {
+        "x": 73,
+        "y": 2296,
+        "width": 516,
+        "height": 587
+      },
+      "output": "dist/assets/c07-via/products/c07-via-heart-tarot.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        516,
+        587
+      ],
+      "sourceSha256": "b9f6633b9c33afe2757d5895be447ea4eab9c61ae9795dfb311eb9962cb454d1",
+      "outputSha256": "4aca3be16321c51c78e5b5b4ff9bdd049b7b37f8866abccceef6ff1867f73688",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-heart-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-4.webp",
+      "crop": {
+        "x": 682,
+        "y": 3112,
+        "width": 299,
+        "height": 435
+      },
+      "output": "dist/assets/c07-via/products/c07-via-heart-shikishi.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        299,
+        435
+      ],
+      "sourceSha256": "b9f6633b9c33afe2757d5895be447ea4eab9c61ae9795dfb311eb9962cb454d1",
+      "outputSha256": "3bb95b2029bb5562a5430f976a9bab379df85fbaabdbdfab53bbe4fffb8cf6f3",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-angel-square-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-5.webp",
+      "crop": {
+        "x": 181,
+        "y": 75,
+        "width": 231,
+        "height": 370
+      },
+      "output": "dist/assets/c07-via/products/c07-via-angel-square-badge.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        231,
+        370
+      ],
+      "sourceSha256": "c15cd1e4f74d0b492d167855459bc2f8202ef51519651175c2dedf06648803a3",
+      "outputSha256": "c384d1080605cfe50320ffd5e29a42a04388439c02a548d9fc0696a219543904",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-angel-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-5.webp",
+      "crop": {
+        "x": 539,
+        "y": 642,
+        "width": 525,
+        "height": 395
+      },
+      "output": "dist/assets/c07-via/products/c07-via-angel-postcard.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        525,
+        395
+      ],
+      "sourceSha256": "c15cd1e4f74d0b492d167855459bc2f8202ef51519651175c2dedf06648803a3",
+      "outputSha256": "826b65a5fda355a1368bd22734c37b25b2e198b3138cea16811e5d6a14ded4bc",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-angel-brick",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-5.webp",
+      "crop": {
+        "x": 144,
+        "y": 1243,
+        "width": 289,
+        "height": 446
+      },
+      "output": "dist/assets/c07-via/products/c07-via-angel-brick.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        289,
+        446
+      ],
+      "sourceSha256": "c15cd1e4f74d0b492d167855459bc2f8202ef51519651175c2dedf06648803a3",
+      "outputSha256": "1e395791ff25d5dfce910007a8e06869a609e8dfe29c6ba4eddc8f23a8e6cc85",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-angel-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-5.webp",
+      "crop": {
+        "x": 663,
+        "y": 1995,
+        "width": 269,
+        "height": 434
+      },
+      "output": "dist/assets/c07-via/products/c07-via-angel-shikishi.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        269,
+        434
+      ],
+      "sourceSha256": "c15cd1e4f74d0b492d167855459bc2f8202ef51519651175c2dedf06648803a3",
+      "outputSha256": "22b8af49e92d93cf0f6e58a15bdbfe7efe5daad8e1e3bc65f4c793c974f32c26",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-angel-wide-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-5.webp",
+      "crop": {
+        "x": 111,
+        "y": 2752,
+        "width": 406,
+        "height": 266
+      },
+      "output": "dist/assets/c07-via/products/c07-via-angel-wide-badge.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        406,
+        266
+      ],
+      "sourceSha256": "c15cd1e4f74d0b492d167855459bc2f8202ef51519651175c2dedf06648803a3",
+      "outputSha256": "d8ac2b58f19c6e5827d5bb7f2d93e2d3270fb0e1bf2d7f50b97becbb76b9f603",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-angel-wide-brick",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-5.webp",
+      "crop": {
+        "x": 479,
+        "y": 3378,
+        "width": 568,
+        "height": 331
+      },
+      "output": "dist/assets/c07-via/products/c07-via-angel-wide-brick.webp",
+      "sourceSize": [
+        1080,
+        4035
+      ],
+      "outputSize": [
+        568,
+        331
+      ],
+      "sourceSha256": "c15cd1e4f74d0b492d167855459bc2f8202ef51519651175c2dedf06648803a3",
+      "outputSha256": "946a395b8d7538823f7cbd8a013d1b7301e2c8f567474913580a48974e965e2f",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-yeshunguang-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-6.webp",
+      "crop": {
+        "x": 144,
+        "y": 92,
+        "width": 327,
+        "height": 328
+      },
+      "output": "dist/assets/c07-via/products/c07-via-yeshunguang-badge.webp",
+      "sourceSize": [
+        1080,
+        2242
+      ],
+      "outputSize": [
+        327,
+        328
+      ],
+      "sourceSha256": "4e85d6d26ba0806b2d567c04b29a3789dda8fba671f1caaaf5b295c16a889dbc",
+      "outputSha256": "fb61edb0378e793770ee04748b2ee137df16a38dda1dd81ca6d4fb77a559b65c",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-yeshunguang-ticket",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-6.webp",
+      "crop": {
+        "x": 568,
+        "y": 669,
+        "width": 472,
+        "height": 459
+      },
+      "output": "dist/assets/c07-via/products/c07-via-yeshunguang-ticket.webp",
+      "sourceSize": [
+        1080,
+        2242
+      ],
+      "outputSize": [
+        472,
+        459
+      ],
+      "sourceSha256": "4e85d6d26ba0806b2d567c04b29a3789dda8fba671f1caaaf5b295c16a889dbc",
+      "outputSha256": "3334a380f700f62c4f3c42954c7eb3a2df858984597a1d2313bf3de71bb26e9d",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-yeshunguang-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-6.webp",
+      "crop": {
+        "x": 104,
+        "y": 1275,
+        "width": 349,
+        "height": 515
+      },
+      "output": "dist/assets/c07-via/products/c07-via-yeshunguang-shikishi.webp",
+      "sourceSize": [
+        1080,
+        2242
+      ],
+      "outputSize": [
+        349,
+        515
+      ],
+      "sourceSha256": "4e85d6d26ba0806b2d567c04b29a3789dda8fba671f1caaaf5b295c16a889dbc",
+      "outputSha256": "86dcc4791e4ee24f073044302603dcb1ec846c90ea82be6b795fcf2842bc9f4e",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-free-coated-remielle",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 211,
+        "y": 255,
+        "width": 174,
+        "height": 290
+      },
+      "output": "dist/assets/c07-via/products/c07-via-free-coated-remielle.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        174,
+        290
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "56bc4fd2c4bd747b2d1ca9a1d8d83f339e49db65659e92fcd7395a8fe5a10978",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-free-coated-yeshunguang",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 418,
+        "y": 255,
+        "width": 175,
+        "height": 290
+      },
+      "output": "dist/assets/c07-via/products/c07-via-free-coated-yeshunguang.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        175,
+        290
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "8d9c6334417610b7561cd5a69f6aac2899ff761aee6e01e381199c159a21e134",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-free-instax-1",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 74,
+        "y": 633,
+        "width": 206,
+        "height": 289
+      },
+      "output": "dist/assets/c07-via/products/c07-via-free-instax-1.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        206,
+        289
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "fc4b9bdbe2b4062f7f48cdececdc1efa0fd12a5fe84c29c82d96100e6d45b6bc",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-free-instax-2",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 300,
+        "y": 633,
+        "width": 205,
+        "height": 289
+      },
+      "output": "dist/assets/c07-via/products/c07-via-free-instax-2.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        205,
+        289
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "1f74a4310c37369edcd6dbd073c073bba01d5d559e83936c33b3c388afc25c72",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-free-instax-3",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 525,
+        "y": 633,
+        "width": 207,
+        "height": 289
+      },
+      "output": "dist/assets/c07-via/products/c07-via-free-instax-3.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        207,
+        289
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "8f3b623996f87b54c717386b71e35b40b428b33b16e5b544869636d5f3058a41",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-round",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 158,
+        "y": 1254,
+        "width": 207,
+        "height": 205
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-round.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        207,
+        205
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "60d10db0869779c8deb672244c1ed3515537c88b58d10b55d1300b3c80d5d741",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-butterfly",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 379,
+        "y": 1253,
+        "width": 259,
+        "height": 203
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-butterfly.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        259,
+        203
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "906e760110de2495d0bbf865920763fcb0e6c9565a5e3db31fe62a06b97869f9",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-harumasa",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 133,
+        "y": 1470,
+        "width": 165,
+        "height": 120
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-harumasa.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        165,
+        120
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "35152f19c906bfa6bd3a3c39727313882dbea97a53334bad2efd9afa0c6e5be5",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-hugo-small",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 133,
+        "y": 1594,
+        "width": 165,
+        "height": 121
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-hugo-small.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        165,
+        121
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "07cf9e7830236f25fd1fb71eb54b4d8a225dbce8898ee7af9ae1803d2a630c31",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-severian",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 315,
+        "y": 1470,
+        "width": 170,
+        "height": 245
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-severian.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        170,
+        245
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "3a5ef25c6a94cdd91cdbbd7565e874a16127f4e0e2bf6b5ca441996270f1c101",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-hugo",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 504,
+        "y": 1470,
+        "width": 169,
+        "height": 245
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-hugo.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        169,
+        245
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "07bdeea8be377adf5c688a13f0921972b6dffe6b6b4761f90c9b9f1de02f3997",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-alexandrina",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 127,
+        "y": 1728,
+        "width": 242,
+        "height": 243
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-alexandrina.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        242,
+        243
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "5388dc6058c5ecc22c48f8f6143231f2cde5487e097b41f05237129a72a60f9b",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-genderbend-black",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 390,
+        "y": 1728,
+        "width": 132,
+        "height": 245
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-genderbend-black.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        132,
+        245
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "5baf4f8b47de84a80869aa8f83d146ff8a94abdfc40adb6bd53baf963a4b6fe9",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-exchange-genderbend-blond",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 542,
+        "y": 1728,
+        "width": 132,
+        "height": 245
+      },
+      "output": "dist/assets/c07-via/products/c07-via-exchange-genderbend-blond.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        132,
+        245
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "cb96a2b4c7b6d7db06a3fbd6cfa9bed5af64aad18d05754d0893e2e805f53f63",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-lace-stamp-gift",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 229,
+        "y": 2303,
+        "width": 143,
+        "height": 207
+      },
+      "output": "dist/assets/c07-via/products/c07-via-lace-stamp-gift.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        143,
+        207
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "080277535d26438f50b1f4ee95451a63b609138cd4dbd5027cbb1420f8e227ae",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-gold-stamp-target-severian-blue",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 81,
+        "y": 2694,
+        "width": 205,
+        "height": 206
+      },
+      "output": "dist/assets/c07-via/products/c07-via-gold-stamp-target-severian-blue.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        205,
+        206
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "77fcdfbae25c50b67be5aed13bd6d9b7f17df931eb6ae54ff96ce5258c79e09f",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-gold-stamp-target-remielle-pink",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 302,
+        "y": 2694,
+        "width": 205,
+        "height": 206
+      },
+      "output": "dist/assets/c07-via/products/c07-via-gold-stamp-target-remielle-pink.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        205,
+        206
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "7332c91d23413ecc63f9f335d584eb05dab5dabd4363363595258c2cde98fd67",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-gold-stamp-target-mockingbird",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 521,
+        "y": 2694,
+        "width": 205,
+        "height": 206
+      },
+      "output": "dist/assets/c07-via/products/c07-via-gold-stamp-target-mockingbird.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        205,
+        206
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "ae1ebb390ce3607e0e807b801c04e59d57a30688af084f0177926c430cf7e5ef",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-gold-stamp-target-severian-chibi",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 81,
+        "y": 2934,
+        "width": 205,
+        "height": 207
+      },
+      "output": "dist/assets/c07-via/products/c07-via-gold-stamp-target-severian-chibi.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        205,
+        207
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "5e08311585d030a33e00ca15ba6db9514a5f7834a53a8ba9a66cd5f00ef2ff24",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-gold-stamp-target-remielle-chibi",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 302,
+        "y": 2934,
+        "width": 205,
+        "height": 207
+      },
+      "output": "dist/assets/c07-via/products/c07-via-gold-stamp-target-remielle-chibi.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        205,
+        207
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "ac7dd56e03f98bba02f142701aa2da3fac7b7143521c8fc6532b507c58c3f85c",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-male-bag-gift",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 153,
+        "y": 3338,
+        "width": 510,
+        "height": 408
+      },
+      "output": "dist/assets/c07-via/products/c07-via-male-bag-gift.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        510,
+        408
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "6630cd4e8248b78c81957d756a4f915c540d4fc7364a674aba59dff964d57bb7",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-remielle-bag-gift",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 140,
+        "y": 4082,
+        "width": 525,
+        "height": 360
+      },
+      "output": "dist/assets/c07-via/products/c07-via-remielle-bag-gift.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        525,
+        360
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "8bb138fdf261906c7cf98a350c5e02d965f9ed13e231a6d2e0b6df82baba2316",
+      "pixelMatch": true
+    },
+    {
+      "id": "c07-via-remielle-bag-sale",
+      "kind": "exact_crop",
+      "source": "evidence/c07-via/menu-2.webp",
+      "crop": {
+        "x": 140,
+        "y": 4082,
+        "width": 525,
+        "height": 360
+      },
+      "output": "dist/assets/c07-via/products/c07-via-remielle-bag-sale.webp",
+      "sourceSize": [
+        800,
+        5237
+      ],
+      "outputSize": [
+        525,
+        360
+      ],
+      "sourceSha256": "f47bf1f93000085d992a85874d52cbfc1df88335b8c8e510968a867b0994a5ff",
+      "outputSha256": "8bb138fdf261906c7cf98a350c5e02d965f9ed13e231a6d2e0b6df82baba2316",
+      "pixelMatch": true
+    }
+  ]
+}

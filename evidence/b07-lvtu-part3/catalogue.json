@@ -1,0 +1,948 @@
+{
+  "boothFacts": {
+    "number": "B07",
+    "name": "旅涂剧社"
+  },
+  "unreadable": [
+    {
+      "field": "names",
+      "reason": "部分原图只印英文角色名，保留原文；未确认的红角长发钥匙扣只写外观。"
+    }
+  ],
+  "products": [
+    {
+      "id": "b07-lxae-crimson-badge0",
+      "name": "鲜血邀约·CLARET·小椭圆双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-crimson-badge0.webp",
+        "alt": "鲜血邀约·CLARET·小椭圆双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 215,
+        "sourceHeight": 301,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-crimson-badge1",
+      "name": "鲜血邀约·ROXY·小椭圆双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-crimson-badge1.webp",
+        "alt": "鲜血邀约·ROXY·小椭圆双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 211,
+        "sourceHeight": 305,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-crimson-key0",
+      "name": "鲜血邀约·CLARET·亚克力钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET"
+      ],
+      "note": "7cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-crimson-key0.webp",
+        "alt": "鲜血邀约·CLARET·亚克力钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 244,
+        "sourceHeight": 391,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-crimson-key1",
+      "name": "鲜血邀约·ROXY·亚克力钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "note": "7cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-crimson-key1.webp",
+        "alt": "鲜血邀约·ROXY·亚克力钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 257,
+        "sourceHeight": 427,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-crimson-stand",
+      "name": "鲜血邀约双人亚克力立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET",
+        "ROXY"
+      ],
+      "note": "15.5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-crimson-stand.webp",
+        "alt": "鲜血邀约双人亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 310,
+        "sourceHeight": 414,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-shikishi0",
+      "name": "亚克力色纸·仪玄",
+      "sourceImage": 2,
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "15×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-shikishi0.webp",
+        "alt": "亚克力色纸·仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 470,
+        "sourceHeight": 313,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-shikishi1",
+      "name": "亚克力色纸·爱丽丝＆浮波柚叶",
+      "sourceImage": 2,
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "note": "15×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-shikishi1.webp",
+        "alt": "亚克力色纸·爱丽丝＆浮波柚叶 · 原摊宣独立裁图",
+        "sourceWidth": 469,
+        "sourceHeight": 318,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-shikishi2",
+      "name": "亚克力色纸·雨果",
+      "sourceImage": 2,
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "note": "15×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-shikishi2.webp",
+        "alt": "亚克力色纸·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 337,
+        "sourceHeight": 497,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-candy-badge",
+      "name": "糖果系列·KRAMPIS·吧唧",
+      "sourceImage": 3,
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "8cm双闪",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-candy-badge.webp",
+        "alt": "糖果系列·KRAMPIS·吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 290,
+        "sourceHeight": 284,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-candy-key",
+      "name": "糖果系列·KRAMPIS·钥匙扣",
+      "sourceImage": 3,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "7cm亚克力",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-candy-key.webp",
+        "alt": "糖果系列·KRAMPIS·钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 286,
+        "sourceHeight": 373,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-candy-stand",
+      "name": "糖果系列·KRAMPIS·立牌",
+      "sourceImage": 3,
+      "price": 28,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "12cm亚克力",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-candy-stand.webp",
+        "alt": "糖果系列·KRAMPIS·立牌 · 原摊宣独立裁图",
+        "sourceWidth": 281,
+        "sourceHeight": 277,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-candy-paper",
+      "name": "糖果系列·KRAMPIS·色纸",
+      "sourceImage": 3,
+      "price": 19,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "15cm纸质",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-candy-paper.webp",
+        "alt": "糖果系列·KRAMPIS·色纸 · 原摊宣独立裁图",
+        "sourceWidth": 284,
+        "sourceHeight": 280,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-candy-acrylic",
+      "name": "糖果系列·KRAMPIS·色纸",
+      "sourceImage": 3,
+      "price": 28,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "15cm亚克力",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-candy-acrylic.webp",
+        "alt": "糖果系列·KRAMPIS·色纸 · 原摊宣独立裁图",
+        "sourceWidth": 285,
+        "sourceHeight": 281,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-ring0",
+      "name": "星环誓约·珠光明信片",
+      "sourceImage": 4,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "蕾米埃尔"
+      ],
+      "note": "明信片10×15cm；色纸14×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-ring0.webp",
+        "alt": "星环誓约·珠光明信片 · 原摊宣独立裁图",
+        "sourceWidth": 222,
+        "sourceHeight": 329,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-ring1",
+      "name": "星环誓约·纸质色纸",
+      "sourceImage": 4,
+      "price": 19,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "蕾米埃尔"
+      ],
+      "note": "明信片10×15cm；色纸14×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-ring1.webp",
+        "alt": "星环誓约·纸质色纸 · 原摊宣独立裁图",
+        "sourceWidth": 227,
+        "sourceHeight": 333,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-ring2",
+      "name": "星环誓约·亚克力色纸",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "蕾米埃尔"
+      ],
+      "note": "明信片10×15cm；色纸14×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-ring2.webp",
+        "alt": "星环誓约·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 230,
+        "sourceHeight": 335,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-halloween",
+      "name": "万圣天使·菲欧妮双插立牌",
+      "sourceImage": 4,
+      "price": 28,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "13cm亚克力。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-halloween.webp",
+        "alt": "万圣天使·菲欧妮双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 354,
+        "sourceHeight": 327,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key0",
+      "name": "软萌Q版亚克力钥匙扣·蕾米埃尔",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key0.webp",
+        "alt": "软萌Q版亚克力钥匙扣·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 214,
+        "sourceHeight": 331,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key1",
+      "name": "软萌Q版亚克力钥匙扣·CLARET",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key1.webp",
+        "alt": "软萌Q版亚克力钥匙扣·CLARET · 原摊宣独立裁图",
+        "sourceWidth": 197,
+        "sourceHeight": 330,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key2",
+      "name": "软萌Q版亚克力钥匙扣·ROXY",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key2.webp",
+        "alt": "软萌Q版亚克力钥匙扣·ROXY · 原摊宣独立裁图",
+        "sourceWidth": 140,
+        "sourceHeight": 329,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key3",
+      "name": "软萌Q版亚克力钥匙扣·薇薇安",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key3.webp",
+        "alt": "软萌Q版亚克力钥匙扣·薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 162,
+        "sourceHeight": 240,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key4",
+      "name": "软萌Q版亚克力钥匙扣·雨果",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key4.webp",
+        "alt": "软萌Q版亚克力钥匙扣·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 176,
+        "sourceHeight": 247,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key5",
+      "name": "软萌Q版亚克力钥匙扣·星见雅",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key5.webp",
+        "alt": "软萌Q版亚克力钥匙扣·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 198,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key6",
+      "name": "软萌Q版亚克力钥匙扣·仪玄",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key6.webp",
+        "alt": "软萌Q版亚克力钥匙扣·仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 202,
+        "sourceHeight": 244,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key7",
+      "name": "软萌Q版亚克力钥匙扣·浮波柚叶",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp",
+        "alt": "软萌Q版亚克力钥匙扣·浮波柚叶 · 原摊宣独立裁图",
+        "sourceWidth": 199,
+        "sourceHeight": 240,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key8",
+      "name": "软萌Q版亚克力钥匙扣·Lucia",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "Lucia"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key8.webp",
+        "alt": "软萌Q版亚克力钥匙扣·Lucia · 原摊宣独立裁图",
+        "sourceWidth": 204,
+        "sourceHeight": 244,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key9",
+      "name": "软萌Q版亚克力钥匙扣·Orphie",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "Orphie"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key9.webp",
+        "alt": "软萌Q版亚克力钥匙扣·Orphie · 原摊宣独立裁图",
+        "sourceWidth": 188,
+        "sourceHeight": 244,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key10",
+      "name": "软萌Q版亚克力钥匙扣·橘福福",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key10.webp",
+        "alt": "软萌Q版亚克力钥匙扣·橘福福 · 原摊宣独立裁图",
+        "sourceWidth": 172,
+        "sourceHeight": 241,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key11",
+      "name": "软萌Q版亚克力钥匙扣·红角长发款",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key11.webp",
+        "alt": "软萌Q版亚克力钥匙扣·红角长发款 · 原摊宣独立裁图",
+        "sourceWidth": 191,
+        "sourceHeight": 258,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key12",
+      "name": "软萌Q版亚克力钥匙扣·浅羽悠真",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key12.webp",
+        "alt": "软萌Q版亚克力钥匙扣·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 259,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key13",
+      "name": "软萌Q版亚克力钥匙扣·Yidhari",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "Yidhari"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key13.webp",
+        "alt": "软萌Q版亚克力钥匙扣·Yidhari · 原摊宣独立裁图",
+        "sourceWidth": 241,
+        "sourceHeight": 251,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-key14",
+      "name": "软萌Q版亚克力钥匙扣·SEED",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "SEED"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key14.webp",
+        "alt": "软萌Q版亚克力钥匙扣·SEED · 原摊宣独立裁图",
+        "sourceWidth": 139,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-stand0",
+      "name": "软萌Q版厚亚克力立牌·蕾米埃尔",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-stand0.webp",
+        "alt": "软萌Q版厚亚克力立牌·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 234,
+        "sourceHeight": 232,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-stand1",
+      "name": "软萌Q版厚亚克力立牌·CLARET",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-stand1.webp",
+        "alt": "软萌Q版厚亚克力立牌·CLARET · 原摊宣独立裁图",
+        "sourceWidth": 241,
+        "sourceHeight": 235,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-stand2",
+      "name": "软萌Q版厚亚克力立牌·ROXY",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-stand2.webp",
+        "alt": "软萌Q版厚亚克力立牌·ROXY · 原摊宣独立裁图",
+        "sourceWidth": 176,
+        "sourceHeight": 234,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-brick0",
+      "name": "软萌Q版亚克力砖·橘福福",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-brick0.webp",
+        "alt": "软萌Q版亚克力砖·橘福福 · 原摊宣独立裁图",
+        "sourceWidth": 211,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-brick1",
+      "name": "软萌Q版亚克力砖·Orphie",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "Orphie"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-brick1.webp",
+        "alt": "软萌Q版亚克力砖·Orphie · 原摊宣独立裁图",
+        "sourceWidth": 212,
+        "sourceHeight": 208,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-brick2",
+      "name": "软萌Q版亚克力砖·爱丽丝",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-brick2.webp",
+        "alt": "软萌Q版亚克力砖·爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 209,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-brick3",
+      "name": "软萌Q版亚克力砖·浮波柚叶",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-brick3.webp",
+        "alt": "软萌Q版亚克力砖·浮波柚叶 · 原摊宣独立裁图",
+        "sourceWidth": 213,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-brick4",
+      "name": "软萌Q版亚克力砖·星见雅",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-brick4.webp",
+        "alt": "软萌Q版亚克力砖·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 213,
+        "sourceHeight": 209,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-brick5",
+      "name": "软萌Q版亚克力砖·SEED",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "SEED"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-brick5.webp",
+        "alt": "软萌Q版亚克力砖·SEED · 原摊宣独立裁图",
+        "sourceWidth": 213,
+        "sourceHeight": 209,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-lxae-q-brick6",
+      "name": "软萌Q版亚克力砖·Lucia",
+      "sourceImage": 6,
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "Lucia"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part3/products/b07-lxae-q-brick6.webp",
+        "alt": "软萌Q版亚克力砖·Lucia · 原摊宣独立裁图",
+        "sourceWidth": 213,
+        "sourceHeight": 209,
+        "sourcePoster": "assets/b07-lvtu-part3/menu-6.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 42,
+    "independentProductImages": 42
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

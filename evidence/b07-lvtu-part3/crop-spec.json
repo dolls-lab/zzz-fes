@@ -1,0 +1,857 @@
+{
+  "boothFacts": {
+    "number": "B07",
+    "name": "旅涂剧社"
+  },
+  "products": [
+    {
+      "id": "b07-lxae-crimson-badge0",
+      "name": "鲜血邀约·CLARET·小椭圆双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        67,
+        321,
+        282,
+        622
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-crimson-badge1",
+      "name": "鲜血邀约·ROXY·小椭圆双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        294,
+        315,
+        505,
+        620
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-crimson-key0",
+      "name": "鲜血邀约·CLARET·亚克力钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        523,
+        230,
+        767,
+        621
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET"
+      ],
+      "note": "7cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-crimson-key1",
+      "name": "鲜血邀约·ROXY·亚克力钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        757,
+        197,
+        1014,
+        624
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "note": "7cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-crimson-stand",
+      "name": "鲜血邀约双人亚克力立牌",
+      "sourceImage": 1,
+      "box": [
+        378,
+        658,
+        688,
+        1072
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET",
+        "ROXY"
+      ],
+      "note": "15.5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-shikishi0",
+      "name": "亚克力色纸·仪玄",
+      "sourceImage": 2,
+      "box": [
+        102,
+        327,
+        572,
+        640
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "15×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-shikishi1",
+      "name": "亚克力色纸·爱丽丝＆浮波柚叶",
+      "sourceImage": 2,
+      "box": [
+        102,
+        642,
+        571,
+        960
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "note": "15×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-shikishi2",
+      "name": "亚克力色纸·雨果",
+      "sourceImage": 2,
+      "box": [
+        650,
+        404,
+        987,
+        901
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "note": "15×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-candy-badge",
+      "name": "糖果系列·KRAMPIS·吧唧",
+      "sourceImage": 3,
+      "box": [
+        185,
+        262,
+        475,
+        546
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "8cm双闪",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-candy-key",
+      "name": "糖果系列·KRAMPIS·钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        576,
+        174,
+        862,
+        547
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "7cm亚克力",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-candy-stand",
+      "name": "糖果系列·KRAMPIS·立牌",
+      "sourceImage": 3,
+      "box": [
+        60,
+        658,
+        341,
+        935
+      ],
+      "price": 28,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "12cm亚克力",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-candy-paper",
+      "name": "糖果系列·KRAMPIS·色纸",
+      "sourceImage": 3,
+      "box": [
+        394,
+        655,
+        678,
+        935
+      ],
+      "price": 19,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "15cm纸质",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-candy-acrylic",
+      "name": "糖果系列·KRAMPIS·色纸",
+      "sourceImage": 3,
+      "box": [
+        720,
+        655,
+        1005,
+        936
+      ],
+      "price": 28,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPIS"
+      ],
+      "note": "15cm亚克力",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-ring0",
+      "name": "星环誓约·珠光明信片",
+      "sourceImage": 4,
+      "box": [
+        148,
+        228,
+        370,
+        557
+      ],
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "蕾米埃尔"
+      ],
+      "note": "明信片10×15cm；色纸14×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-ring1",
+      "name": "星环誓约·纸质色纸",
+      "sourceImage": 4,
+      "box": [
+        415,
+        226,
+        642,
+        559
+      ],
+      "price": 19,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "蕾米埃尔"
+      ],
+      "note": "明信片10×15cm；色纸14×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-ring2",
+      "name": "星环誓约·亚克力色纸",
+      "sourceImage": 4,
+      "box": [
+        690,
+        225,
+        920,
+        560
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "蕾米埃尔"
+      ],
+      "note": "明信片10×15cm；色纸14×21cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-halloween",
+      "name": "万圣天使·菲欧妮双插立牌",
+      "sourceImage": 4,
+      "box": [
+        362,
+        705,
+        716,
+        1032
+      ],
+      "price": 28,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "13cm亚克力。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key0",
+      "name": "软萌Q版亚克力钥匙扣·蕾米埃尔",
+      "sourceImage": 5,
+      "box": [
+        222,
+        139,
+        436,
+        470
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key1",
+      "name": "软萌Q版亚克力钥匙扣·CLARET",
+      "sourceImage": 5,
+      "box": [
+        439,
+        137,
+        636,
+        467
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key2",
+      "name": "软萌Q版亚克力钥匙扣·ROXY",
+      "sourceImage": 5,
+      "box": [
+        661,
+        137,
+        801,
+        466
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key3",
+      "name": "软萌Q版亚克力钥匙扣·薇薇安",
+      "sourceImage": 5,
+      "box": [
+        166,
+        444,
+        328,
+        684
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key4",
+      "name": "软萌Q版亚克力钥匙扣·雨果",
+      "sourceImage": 5,
+      "box": [
+        345,
+        439,
+        521,
+        686
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key5",
+      "name": "软萌Q版亚克力钥匙扣·星见雅",
+      "sourceImage": 5,
+      "box": [
+        523,
+        439,
+        721,
+        688
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key6",
+      "name": "软萌Q版亚克力钥匙扣·仪玄",
+      "sourceImage": 5,
+      "box": [
+        720,
+        439,
+        922,
+        683
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key7",
+      "name": "软萌Q版亚克力钥匙扣·浮波柚叶",
+      "sourceImage": 5,
+      "box": [
+        237,
+        580,
+        436,
+        820
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key8",
+      "name": "软萌Q版亚克力钥匙扣·Lucia",
+      "sourceImage": 5,
+      "box": [
+        428,
+        582,
+        632,
+        826
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "Lucia"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key9",
+      "name": "软萌Q版亚克力钥匙扣·Orphie",
+      "sourceImage": 5,
+      "box": [
+        623,
+        580,
+        811,
+        824
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "Orphie"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key10",
+      "name": "软萌Q版亚克力钥匙扣·橘福福",
+      "sourceImage": 5,
+      "box": [
+        822,
+        580,
+        994,
+        821
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key11",
+      "name": "软萌Q版亚克力钥匙扣·红角长发款",
+      "sourceImage": 5,
+      "box": [
+        117,
+        766,
+        308,
+        1024
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key12",
+      "name": "软萌Q版亚克力钥匙扣·浅羽悠真",
+      "sourceImage": 5,
+      "box": [
+        326,
+        767,
+        510,
+        1026
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key13",
+      "name": "软萌Q版亚克力钥匙扣·Yidhari",
+      "sourceImage": 5,
+      "box": [
+        515,
+        774,
+        756,
+        1025
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "Yidhari"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-key14",
+      "name": "软萌Q版亚克力钥匙扣·SEED",
+      "sourceImage": 5,
+      "box": [
+        784,
+        770,
+        923,
+        1025
+      ],
+      "price": 18,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "SEED"
+      ],
+      "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-stand0",
+      "name": "软萌Q版厚亚克力立牌·蕾米埃尔",
+      "sourceImage": 6,
+      "box": [
+        201,
+        258,
+        435,
+        490
+      ],
+      "price": 18,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-stand1",
+      "name": "软萌Q版厚亚克力立牌·CLARET",
+      "sourceImage": 6,
+      "box": [
+        447,
+        257,
+        688,
+        492
+      ],
+      "price": 18,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "CLARET"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-stand2",
+      "name": "软萌Q版厚亚克力立牌·ROXY",
+      "sourceImage": 6,
+      "box": [
+        708,
+        256,
+        884,
+        490
+      ],
+      "price": 18,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-brick0",
+      "name": "软萌Q版亚克力砖·橘福福",
+      "sourceImage": 6,
+      "box": [
+        107,
+        566,
+        318,
+        773
+      ],
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-brick1",
+      "name": "软萌Q版亚克力砖·Orphie",
+      "sourceImage": 6,
+      "box": [
+        329,
+        565,
+        541,
+        773
+      ],
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "Orphie"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-brick2",
+      "name": "软萌Q版亚克力砖·爱丽丝",
+      "sourceImage": 6,
+      "box": [
+        551,
+        566,
+        760,
+        773
+      ],
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-brick3",
+      "name": "软萌Q版亚克力砖·浮波柚叶",
+      "sourceImage": 6,
+      "box": [
+        773,
+        566,
+        986,
+        773
+      ],
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-brick4",
+      "name": "软萌Q版亚克力砖·星见雅",
+      "sourceImage": 6,
+      "box": [
+        219,
+        786,
+        432,
+        995
+      ],
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-brick5",
+      "name": "软萌Q版亚克力砖·SEED",
+      "sourceImage": 6,
+      "box": [
+        442,
+        786,
+        655,
+        995
+      ],
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "SEED"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    },
+    {
+      "id": "b07-lxae-q-brick6",
+      "name": "软萌Q版亚克力砖·Lucia",
+      "sourceImage": 6,
+      "box": [
+        663,
+        786,
+        876,
+        995
+      ],
+      "price": 18,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "Lucia"
+      ],
+      "note": "5cm。",
+      "unit": "个",
+      "creatorName": "LxAE_owo"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "names",
+      "reason": "部分原图只印英文角色名，保留原文；未确认的红角长发钥匙扣只写外观。"
+    }
+  ]
+}

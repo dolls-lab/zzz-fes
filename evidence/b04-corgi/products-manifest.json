@@ -1,0 +1,124 @@
+{
+  "records": [
+    {
+      "id": "b04-corgi-announcement-1",
+      "kind": "unchanged_original",
+      "source": "evidence/b04-corgi/menu-1.webp",
+      "output": "dist/assets/b04-corgi/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        1080,
+        1440
+      ],
+      "sourceSha256": "69885726cd1e403c41502685628ac4dcbb8b5c1eaddc4a25076b17fb739d3fa9",
+      "outputSha256": "69885726cd1e403c41502685628ac4dcbb8b5c1eaddc4a25076b17fb739d3fa9",
+      "byteMatch": true
+    },
+    {
+      "id": "b04-corgi-announcement-2",
+      "kind": "unchanged_original",
+      "source": "evidence/b04-corgi/menu-2.webp",
+      "output": "dist/assets/b04-corgi/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        1080,
+        1440
+      ],
+      "sourceSha256": "bce22e04a2a6f40b7626193e21ab1432ad4aecbac0fc790f75fdcb18cf124004",
+      "outputSha256": "bce22e04a2a6f40b7626193e21ab1432ad4aecbac0fc790f75fdcb18cf124004",
+      "byteMatch": true
+    },
+    {
+      "id": "b04-corgi-announcement-3",
+      "kind": "unchanged_original",
+      "source": "evidence/b04-corgi/menu-3.webp",
+      "output": "dist/assets/b04-corgi/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        1080,
+        1440
+      ],
+      "sourceSha256": "427d1725900afc2580beab8600e77d57a71816a8b35e8dda8be4beac471ded41",
+      "outputSha256": "427d1725900afc2580beab8600e77d57a71816a8b35e8dda8be4beac471ded41",
+      "byteMatch": true
+    },
+    {
+      "id": "b04-corgi-announcement-4",
+      "kind": "unchanged_original",
+      "source": "evidence/b04-corgi/menu-4.webp",
+      "output": "dist/assets/b04-corgi/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        1080,
+        1440
+      ],
+      "sourceSha256": "f05721837247faabc0b30a80cc88f77338673f054aa5be0cd05620f51036dca3",
+      "outputSha256": "f05721837247faabc0b30a80cc88f77338673f054aa5be0cd05620f51036dca3",
+      "byteMatch": true
+    },
+    {
+      "id": "b04-corgi-announcement-5",
+      "kind": "unchanged_original",
+      "source": "evidence/b04-corgi/menu-5.webp",
+      "output": "dist/assets/b04-corgi/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        1080,
+        1440
+      ],
+      "sourceSha256": "ab7b5ffa7ce9e0895cc0a698931521518d5516f0f3b50efa6094709a0cde330c",
+      "outputSha256": "ab7b5ffa7ce9e0895cc0a698931521518d5516f0f3b50efa6094709a0cde330c",
+      "byteMatch": true
+    },
+    {
+      "id": "b04-corgi-announcement-6",
+      "kind": "unchanged_original",
+      "source": "evidence/b04-corgi/menu-6.webp",
+      "output": "dist/assets/b04-corgi/menu-6.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        1080,
+        1440
+      ],
+      "sourceSha256": "b9d9a54af21478b190439bfe329acff5f78edad5e2ad5efb7f072897379a0956",
+      "outputSha256": "b9d9a54af21478b190439bfe329acff5f78edad5e2ad5efb7f072897379a0956",
+      "byteMatch": true
+    },
+    {
+      "id": "b04-corgi-announcement-7",
+      "kind": "unchanged_original",
+      "source": "evidence/b04-corgi/menu-7.webp",
+      "output": "dist/assets/b04-corgi/menu-7.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        1080,
+        1440
+      ],
+      "sourceSha256": "5995b825b1a87d9d31f34af9ba0f71c3f7d3bd8e2990e5cc443cc446b2d019ac",
+      "outputSha256": "5995b825b1a87d9d31f34af9ba0f71c3f7d3bd8e2990e5cc443cc446b2d019ac",
+      "byteMatch": true
+    }
+  ],
+  "productCrops": []
+}

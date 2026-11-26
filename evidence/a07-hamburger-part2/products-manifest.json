@@ -1,0 +1,590 @@
+[
+  {
+    "id": "a07-hamburger-angels-badge",
+    "source": "menu-2.webp",
+    "box": [
+      102,
+      176,
+      203,
+      288
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-badge.webp",
+    "sha256": "db93694f1b18e2497bfff5fca4e44a79e88d7c30cd98bc683566f8e1d036a102"
+  },
+  {
+    "id": "a07-hamburger-angels-wallcloth",
+    "source": "menu-2.webp",
+    "box": [
+      207,
+      168,
+      484,
+      301
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-wallcloth.webp",
+    "sha256": "c415a0026c4787df757ad619a9c87f9913ce3e4c21bb6ae6de0bc597f28625c1"
+  },
+  {
+    "id": "a07-hamburger-angels-sticker-pack",
+    "source": "menu-2.webp",
+    "box": [
+      509,
+      176,
+      662,
+      307
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-sticker-pack.webp",
+    "sha256": "f2831375e6c2201f9afa94ae5a50ddc52df9e5ccbf7d5165d86eab163841c2fa"
+  },
+  {
+    "id": "a07-hamburger-angels-stand-1",
+    "source": "menu-2.webp",
+    "box": [
+      704,
+      168,
+      797,
+      305
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-stand-1.webp",
+    "sha256": "867f5c02e1ff52132b40e988671b2c0eb7ba897d0ac31abab35c657e5b8c2cab"
+  },
+  {
+    "id": "a07-hamburger-angels-magnet-1",
+    "source": "menu-2.webp",
+    "box": [
+      329,
+      356,
+      427,
+      453
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-magnet-1.webp",
+    "sha256": "15f353be52144096308c68190b62f48f7903a468f3b6ce636a5cf95b18520c01"
+  },
+  {
+    "id": "a07-hamburger-angels-stand-2",
+    "source": "menu-2.webp",
+    "box": [
+      804,
+      167,
+      901,
+      305
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-stand-2.webp",
+    "sha256": "170e85e6d054f89f52ab490e3a0bd0b324e9fe96f5912bbeda9d6c598491e102"
+  },
+  {
+    "id": "a07-hamburger-angels-magnet-2",
+    "source": "menu-2.webp",
+    "box": [
+      285,
+      435,
+      385,
+      532
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-magnet-2.webp",
+    "sha256": "c67ba9728ea16f43eda7cd2431731c34c1abc5375fe818a19006a5ccbf35a836"
+  },
+  {
+    "id": "a07-hamburger-angels-stand-3",
+    "source": "menu-2.webp",
+    "box": [
+      905,
+      167,
+      1005,
+      307
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-stand-3.webp",
+    "sha256": "9ba7dc4747867e3fc7195177da4ec6fb56a2132351212637117eed413989e39a"
+  },
+  {
+    "id": "a07-hamburger-angels-magnet-3",
+    "source": "menu-2.webp",
+    "box": [
+      387,
+      431,
+      487,
+      533
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-magnet-3.webp",
+    "sha256": "ae3c6829f1bbfd054e3599a3a769b15428e63657f0faa2cf1940236b93bb5329"
+  },
+  {
+    "id": "a07-hamburger-angels-transfer",
+    "source": "menu-2.webp",
+    "box": [
+      107,
+      351,
+      255,
+      535
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-transfer.webp",
+    "sha256": "20040b03cc0ae45bcf325e680a708c63c7137acfbcbbcb70a3d3560ec6156f96"
+  },
+  {
+    "id": "a07-hamburger-angels-porcelain-cards",
+    "source": "menu-2.webp",
+    "box": [
+      515,
+      350,
+      757,
+      525
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-porcelain-cards.webp",
+    "sha256": "a2622ee5abded1fecb59622acf94fc3374f8ef0e3537d93c086b440fc3ffbb8e"
+  },
+  {
+    "id": "a07-hamburger-angels-egg-badges",
+    "source": "menu-2.webp",
+    "box": [
+      775,
+      381,
+      983,
+      495
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-angels-egg-badges.webp",
+    "sha256": "61609166f99e90ce0850fbcc8e652503bc3099dd81407a4f44e60482accd7d0a"
+  },
+  {
+    "id": "a07-hamburger-trio-hot-card",
+    "source": "menu-2.webp",
+    "box": [
+      110,
+      583,
+      206,
+      718
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-trio-hot-card.webp",
+    "sha256": "86d7b2f020860fa3e8a1092bac120237d3baf0749496840552986a68ae79f855"
+  },
+  {
+    "id": "a07-hamburger-trio-stick-1",
+    "source": "menu-2.webp",
+    "box": [
+      202,
+      610,
+      313,
+      718
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-trio-stick-1.webp",
+    "sha256": "d02b364fd28b346e80d405a2d5de19200b4dec5e2747c69736c3b3f1c925f4c7"
+  },
+  {
+    "id": "a07-hamburger-trio-stick-2",
+    "source": "menu-2.webp",
+    "box": [
+      307,
+      592,
+      408,
+      713
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-trio-stick-2.webp",
+    "sha256": "d0ac6846bc0e359107cf9ebf5aa103c3263a6aec91985dd5b9092df65b4de795"
+  },
+  {
+    "id": "a07-hamburger-trio-stick-3",
+    "source": "menu-2.webp",
+    "box": [
+      399,
+      571,
+      558,
+      648
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-trio-stick-3.webp",
+    "sha256": "a3ba68c1166f37c4f909c72437afd0ab8e1991839ac5b1d4df35759a07694c43"
+  },
+  {
+    "id": "a07-hamburger-milk-coaster-1",
+    "source": "menu-2.webp",
+    "box": [
+      575,
+      587,
+      664,
+      663
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-milk-coaster-1.webp",
+    "sha256": "ba3dac10140896b8ae2cedf45be85ed3fd470bef9c2d5124ddf40113ee0cb392"
+  },
+  {
+    "id": "a07-hamburger-milk-stand-1",
+    "source": "menu-2.webp",
+    "box": [
+      526,
+      660,
+      614,
+      729
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-milk-stand-1.webp",
+    "sha256": "39310eb1ee1ac1a129f75e1f146512ec075caaee6305245d2759d480c986e6d8"
+  },
+  {
+    "id": "a07-hamburger-milk-coaster-2",
+    "source": "menu-2.webp",
+    "box": [
+      665,
+      586,
+      756,
+      665
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-milk-coaster-2.webp",
+    "sha256": "6ae9cfd79f9fe74db517cc863b02256c8853c3c034c7e8c6b22f7680f3e1008b"
+  },
+  {
+    "id": "a07-hamburger-milk-stand-2",
+    "source": "menu-2.webp",
+    "box": [
+      634,
+      660,
+      714,
+      730
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-milk-stand-2.webp",
+    "sha256": "3be4cb3fe9d31b2afe9d101cd3fdc7e243ea444dce00a0fad480e4e3959e720a"
+  },
+  {
+    "id": "a07-hamburger-milk-stamp-set",
+    "source": "menu-2.webp",
+    "box": [
+      790,
+      590,
+      924,
+      693
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-milk-stamp-set.webp",
+    "sha256": "dea06f736ce64e97d17b81faba47b87e6c53bbb5d55e61dcb558b84ed8cb2364"
+  },
+  {
+    "id": "a07-hamburger-vampire-cd-card",
+    "source": "menu-2.webp",
+    "box": [
+      91,
+      797,
+      245,
+      913
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-vampire-cd-card.webp",
+    "sha256": "0d1c3f5c995e6136394a64df67a7f15454756d2eadf04c0142d1417ddf4caa26"
+  },
+  {
+    "id": "a07-hamburger-card-holder",
+    "source": "menu-2.webp",
+    "box": [
+      283,
+      789,
+      419,
+      918
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-card-holder.webp",
+    "sha256": "645a2c6da5adc04c990b3e0e4f6d6371bb0d410322b68266f301c4d596da06fa"
+  },
+  {
+    "id": "a07-hamburger-manager-card-1",
+    "source": "menu-3.webp",
+    "box": [
+      454,
+      1014,
+      781,
+      1435
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-manager-card-1.webp",
+    "sha256": "17e094b105b35bb84433ba617ee984f45802a6adb88212918eb91a4c479aa87c"
+  },
+  {
+    "id": "a07-hamburger-manager-card-2",
+    "source": "menu-3.webp",
+    "box": [
+      741,
+      978,
+      1068,
+      1399
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-manager-card-2.webp",
+    "sha256": "64e68ef1d12af5bdb17b831cd0a2cbae6ed298eb9bd1c8fa1977912bf6d361c6"
+  },
+  {
+    "id": "a07-hamburger-calydon-cards",
+    "source": "menu-5.webp",
+    "box": [
+      21,
+      852,
+      995,
+      1425
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-calydon-cards.webp",
+    "sha256": "e1fb5dbea102879660c02cadf01b51653a9fcbc2600df0f7ef54e6f218e49fd5"
+  },
+  {
+    "id": "a07-hamburger-green-mini-badge",
+    "source": "menu-2.webp",
+    "box": [
+      834,
+      742,
+      932,
+      839
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-green-mini-badge.webp",
+    "sha256": "0551d9827f68d32ef9bc45afe9dbff05b14b3793ba8fe7278cc4f5d44313714e"
+  },
+  {
+    "id": "a07-hamburger-piper-badge",
+    "source": "menu-5.webp",
+    "box": [
+      132,
+      67,
+      391,
+      446
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-piper-badge.webp",
+    "sha256": "a896557835f422720dcf2f248443b3ee272bfc20b4ee63d448ab5eff5c73aeb5"
+  },
+  {
+    "id": "a07-hamburger-piper-card",
+    "source": "menu-5.webp",
+    "box": [
+      480,
+      353,
+      1080,
+      896
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-piper-card.webp",
+    "sha256": "57fae30355cff27e57d186aad8f1cfcb4b64eb237b976bbd248ff69616b985f8"
+  },
+  {
+    "id": "a07-hamburger-phaethon-thick-1",
+    "source": "menu-4.webp",
+    "box": [
+      30,
+      51,
+      379,
+      337
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-thick-1.webp",
+    "sha256": "b196020a4a5add7df7e0a31e6758f0c9927cb5b7de4cc011c1f0fbcae31e39d0"
+  },
+  {
+    "id": "a07-hamburger-phaethon-thick-2",
+    "source": "menu-4.webp",
+    "box": [
+      397,
+      68,
+      737,
+      336
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-thick-2.webp",
+    "sha256": "5684d41bf235e9e11cb4d13c2768b91021f417db2087bb5d7d8e6527a47c1140"
+  },
+  {
+    "id": "a07-hamburger-phaethon-stickers",
+    "source": "menu-4.webp",
+    "box": [
+      73,
+      522,
+      601,
+      931
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-stickers.webp",
+    "sha256": "9810d85f14969612c9bf7bf910b96f5817c3a9031b6f687c09bb75984923c249"
+  },
+  {
+    "id": "a07-hamburger-phaethon-fan",
+    "source": "menu-4.webp",
+    "box": [
+      595,
+      309,
+      1078,
+      1014
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-fan.webp",
+    "sha256": "04b7db958b50d6bfd163a960341e2fea03a812a28da6a04b6a52eebab18543a7"
+  },
+  {
+    "id": "a07-hamburger-phaethon-cd",
+    "source": "menu-4.webp",
+    "box": [
+      227,
+      1053,
+      1078,
+      1395
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-cd.webp",
+    "sha256": "d74cbf6850dff6319ab9e97cee96c63eba4df47ba3ba788ae0658cfb3014b759"
+  },
+  {
+    "id": "a07-hamburger-concert-stand",
+    "source": "menu-3.webp",
+    "box": [
+      551,
+      338,
+      1078,
+      652
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-concert-stand.webp",
+    "sha256": "2b5091b6905078f64cda25ecb46a744d9db8fd09117258865d0504a372aa25a9"
+  },
+  {
+    "id": "a07-hamburger-concert-stamps",
+    "source": "menu-3.webp",
+    "box": [
+      60,
+      679,
+      513,
+      994
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-concert-stamps.webp",
+    "sha256": "bbab6640ecfb9a1f58df19576396d6249a91e79b18cf9d937f113244091e39c0"
+  },
+  {
+    "id": "a07-hamburger-fione-badge",
+    "source": "menu-8.webp",
+    "box": [
+      558,
+      1183,
+      657,
+      1333
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-fione-badge.webp",
+    "sha256": "69f7b131313ae33e56b859217409d0fbab43b6bc7905a0c3f2918f73c2c124fb"
+  },
+  {
+    "id": "a07-hamburger-fione-tag",
+    "source": "menu-8.webp",
+    "box": [
+      668,
+      1192,
+      745,
+      1316
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-fione-tag.webp",
+    "sha256": "4c37b64877a0bb4338e8645041aa27c3b1f255f5460072eabade13719c60c6b7"
+  },
+  {
+    "id": "a07-hamburger-fione-syringe",
+    "source": "menu-8.webp",
+    "box": [
+      757,
+      1184,
+      871,
+      1331
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-fione-syringe.webp",
+    "sha256": "abfbb735ec434a8271d4bf715ee461d0d882b454ad454efe723679a8e76a2f50"
+  },
+  {
+    "id": "a07-hamburger-fione-capsule",
+    "source": "menu-8.webp",
+    "box": [
+      872,
+      1203,
+      1001,
+      1319
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-fione-capsule.webp",
+    "sha256": "24b6a50c79298bd00ace0845ec684e3871b3c283e308d89ed11c2ece1eb3188c"
+  },
+  {
+    "id": "a07-hamburger-gift-follow-card",
+    "source": "menu-2.webp",
+    "box": [
+      101,
+      1132,
+      206,
+      1249
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-follow-card.webp",
+    "sha256": "10db9f1e07cac0e00f3a88f5609a128ba39dabda5c991437a4cf2f25fd9878c3"
+  },
+  {
+    "id": "a07-hamburger-gift-cupsleeve-1",
+    "source": "menu-2.webp",
+    "box": [
+      213,
+      1132,
+      350,
+      1189
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cupsleeve-1.webp",
+    "sha256": "36c08db95af0e532f4c9f4e90306717cf1a9306f6e9e5d90baede47784e44803"
+  },
+  {
+    "id": "a07-hamburger-gift-cupsleeve-2",
+    "source": "menu-2.webp",
+    "box": [
+      211,
+      1193,
+      350,
+      1255
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cupsleeve-2.webp",
+    "sha256": "89c3da55d8e8b97aad41a4677c5d2b6bc46beddb5c075abd31bd98e62aa54595"
+  },
+  {
+    "id": "a07-hamburger-gift-cards-1",
+    "source": "menu-2.webp",
+    "box": [
+      379,
+      1106,
+      578,
+      1177
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cards-1.webp",
+    "sha256": "b0d4e44b5bba16f997a9d0797ea0fbfcdf5245d16242a2035beb1e6016287706"
+  },
+  {
+    "id": "a07-hamburger-gift-cards-2",
+    "source": "menu-2.webp",
+    "box": [
+      404,
+      1171,
+      608,
+      1247
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cards-2.webp",
+    "sha256": "b3123a701583963084ab60e7bf167f349d79ce581af1e293b26dcf392c1fa767"
+  },
+  {
+    "id": "a07-hamburger-gift-cards-3",
+    "source": "menu-2.webp",
+    "box": [
+      381,
+      1243,
+      577,
+      1313
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cards-3.webp",
+    "sha256": "41180cc4efe219f2ee48355facabf69e3f0371725851bcf8164b68000e677c78"
+  },
+  {
+    "id": "a07-hamburger-gift-bag",
+    "source": "menu-2.webp",
+    "box": [
+      612,
+      1115,
+      819,
+      1311
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-bag.webp",
+    "sha256": "47a2d8341a8b528368deccce3f64c6fa113ed989d905d83522463f282d1cf9e4"
+  },
+  {
+    "id": "a07-hamburger-gift-stamps",
+    "source": "menu-2.webp",
+    "box": [
+      846,
+      1105,
+      977,
+      1189
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-stamps.webp",
+    "sha256": "e923499db7c09b20442ee60a92aa37796793c690d1007ab24f7e5785c7ed1387"
+  },
+  {
+    "id": "a07-hamburger-gift-sketch",
+    "source": "menu-2.webp",
+    "box": [
+      847,
+      1217,
+      979,
+      1314
+    ],
+    "file": "assets/a07-hamburger-part2/products/a07-hamburger-gift-sketch.webp",
+    "sha256": "23f4f8d6ffdb27b16fa12dfe532f48aa02009d2cd621521aeabc371802f70b0a"
+  }
+]

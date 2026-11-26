@@ -1,0 +1,3168 @@
+{
+  "boothFacts": {
+    "number": "A03",
+    "name": "四色绮想&淬火红茶馆"
+  },
+  "unreadable": [
+    {
+      "field": "menu_counts",
+      "reason": "原图挂件标题28款但只展示26款；桌垫称5款但展示3款；鼠标垫称10款但展示12款。仅收录有明确图案的商品。"
+    },
+    {
+      "field": "badge_size",
+      "reason": "徽章图左列标58mm，右列上部旁标58mm、下部旁标75mm，按图中分区记录。"
+    }
+  ],
+  "products": [
+    {
+      "id": "a03-4c-badge-1",
+      "name": "徽章 I-1 · 艾莲",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-1.webp",
+        "alt": "徽章 I-1 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 142,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-2",
+      "name": "徽章 I-2 · 艾莲",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-2.webp",
+        "alt": "徽章 I-2 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-3",
+      "name": "徽章 I-3 · 艾莲",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-3.webp",
+        "alt": "徽章 I-3 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-4",
+      "name": "徽章 I-4 · 艾莲",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-4.webp",
+        "alt": "徽章 I-4 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-5",
+      "name": "徽章 I-5 · 艾莲",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-5.webp",
+        "alt": "徽章 I-5 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-6",
+      "name": "徽章 I-6 · 简",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-6.webp",
+        "alt": "徽章 I-6 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 148,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-7",
+      "name": "徽章 I-7 · 简",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-7.webp",
+        "alt": "徽章 I-7 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 148,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-8",
+      "name": "徽章 I-8 · 简",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-8.webp",
+        "alt": "徽章 I-8 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 146,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-9",
+      "name": "徽章 I-9 · 简",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-9.webp",
+        "alt": "徽章 I-9 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 146,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-10",
+      "name": "徽章 I-10 · 简",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-10.webp",
+        "alt": "徽章 I-10 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 146,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-11",
+      "name": "徽章 I-11 · 仪玄",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-11.webp",
+        "alt": "徽章 I-11 · 仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 142,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-12",
+      "name": "徽章 I-12 · 仪玄",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-12.webp",
+        "alt": "徽章 I-12 · 仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-13",
+      "name": "徽章 I-13 · 仪玄",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-13.webp",
+        "alt": "徽章 I-13 · 仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-14",
+      "name": "徽章 I-14 · 仪玄",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-14.webp",
+        "alt": "徽章 I-14 · 仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-15",
+      "name": "徽章 I-15 · 仪玄",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-15.webp",
+        "alt": "徽章 I-15 · 仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-16",
+      "name": "徽章 I-16 · 浮波柚叶",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-16.webp",
+        "alt": "徽章 I-16 · 浮波柚叶 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-17",
+      "name": "徽章 I-17 · 爱丽丝",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-17.webp",
+        "alt": "徽章 I-17 · 爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-18",
+      "name": "徽章 I-18 · 莱特",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-18.webp",
+        "alt": "徽章 I-18 · 莱特 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 146,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-19",
+      "name": "徽章 I-19 · 铃",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-19.webp",
+        "alt": "徽章 I-19 · 铃 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 146,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-20",
+      "name": "徽章 I-20 · 哲",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-20.webp",
+        "alt": "徽章 I-20 · 哲 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 146,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-21",
+      "name": "徽章 I-21 · 星见雅",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-21.webp",
+        "alt": "徽章 I-21 · 星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 146,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-22",
+      "name": "徽章 I-22 · 月城柳",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-22.webp",
+        "alt": "徽章 I-22 · 月城柳 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-23",
+      "name": "徽章 I-23 · 浅羽悠真",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-23.webp",
+        "alt": "徽章 I-23 · 浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 147,
+        "sourceHeight": 150,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-24",
+      "name": "徽章 I-24 · 苍角",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "苍角"
+      ],
+      "note": "58mm，高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-24.webp",
+        "alt": "徽章 I-24 · 苍角 · 原摊宣独立裁图",
+        "sourceWidth": 152,
+        "sourceHeight": 150,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-25",
+      "name": "徽章 I-25 · 鲨鱼布",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "鲨鱼布"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-25.webp",
+        "alt": "徽章 I-25 · 鲨鱼布 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-26",
+      "name": "徽章 I-26 · 巴特勒",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "巴特勒"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-26.webp",
+        "alt": "徽章 I-26 · 巴特勒 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-27",
+      "name": "徽章 I-27 · 朱鸢",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "朱鸢"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-27.webp",
+        "alt": "徽章 I-27 · 朱鸢 · 原摊宣独立裁图",
+        "sourceWidth": 147,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-28",
+      "name": "徽章 I-28 · 青衣",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "青衣"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-28.webp",
+        "alt": "徽章 I-28 · 青衣 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-29",
+      "name": "徽章 I-29 · 维琳娜",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-29.webp",
+        "alt": "徽章 I-29 · 维琳娜 · 原摊宣独立裁图",
+        "sourceWidth": 147,
+        "sourceHeight": 142,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-30",
+      "name": "徽章 I-30 · 维琳娜",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-30.webp",
+        "alt": "徽章 I-30 · 维琳娜 · 原摊宣独立裁图",
+        "sourceWidth": 147,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-31",
+      "name": "徽章 I-31 · 维琳娜",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-31.webp",
+        "alt": "徽章 I-31 · 维琳娜 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-32",
+      "name": "徽章 I-32 · 普罗米娅",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-32.webp",
+        "alt": "徽章 I-32 · 普罗米娅 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 142,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-33",
+      "name": "徽章 I-33 · 普罗米娅",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-33.webp",
+        "alt": "徽章 I-33 · 普罗米娅 · 原摊宣独立裁图",
+        "sourceWidth": 147,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-34",
+      "name": "徽章 I-34 · 普罗米娅",
+      "sourceImage": 2,
+      "price": 10,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-34.webp",
+        "alt": "徽章 I-34 · 普罗米娅 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-35",
+      "name": "徽章 I-35 · 浮波柚叶＆爱丽丝",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-35.webp",
+        "alt": "徽章 I-35 · 浮波柚叶＆爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 185,
+        "sourceHeight": 174,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-36",
+      "name": "徽章 I-36 · 雨果",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-36.webp",
+        "alt": "徽章 I-36 · 雨果 · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 144,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-37",
+      "name": "徽章 I-37 · 莱卡恩",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-37.webp",
+        "alt": "徽章 I-37 · 莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 151,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-38",
+      "name": "徽章 I-38 · 薇薇安",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-38.webp",
+        "alt": "徽章 I-38 · 薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-39",
+      "name": "徽章 I-39 · 仪玄",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-39.webp",
+        "alt": "徽章 I-39 · 仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 147,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-40",
+      "name": "徽章 I-40 · 星见雅",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+      "unit": "枚",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-40.webp",
+        "alt": "徽章 I-40 · 星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 151,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-set-ellen",
+      "name": "徽章套组·I-1～5 艾莲",
+      "sourceImage": 2,
+      "price": 40,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "按套售卖，套内单款也另列。对空六课示意图编号I-21～25但注明4枚入，按实际四个图案记录。",
+      "unit": "套",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-set-ellen.webp",
+        "alt": "徽章套组·I-1～5 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 652,
+        "sourceHeight": 263,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-set-jane",
+      "name": "徽章套组·I-6～10 简",
+      "sourceImage": 2,
+      "price": 40,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "按套售卖，套内单款也另列。对空六课示意图编号I-21～25但注明4枚入，按实际四个图案记录。",
+      "unit": "套",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-set-jane.webp",
+        "alt": "徽章套组·I-6～10 简 · 原摊宣独立裁图",
+        "sourceWidth": 652,
+        "sourceHeight": 258,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-set-yixuan",
+      "name": "徽章套组·I-11～15 仪玄",
+      "sourceImage": 2,
+      "price": 40,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "按套售卖，套内单款也另列。对空六课示意图编号I-21～25但注明4枚入，按实际四个图案记录。",
+      "unit": "套",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-set-yixuan.webp",
+        "alt": "徽章套组·I-11～15 仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 651,
+        "sourceHeight": 263,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-set-summer",
+      "name": "徽章套组·I-16～20 夏日",
+      "sourceImage": 2,
+      "price": 40,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "按套售卖，套内单款也另列。对空六课示意图编号I-21～25但注明4枚入，按实际四个图案记录。",
+      "unit": "套",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-set-summer.webp",
+        "alt": "徽章套组·I-16～20 夏日 · 原摊宣独立裁图",
+        "sourceWidth": 651,
+        "sourceHeight": 259,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-badge-set-hos6",
+      "name": "徽章套组·对空六课四枚",
+      "sourceImage": 2,
+      "price": 30,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "按套售卖，套内单款也另列。对空六课示意图编号I-21～25但注明4枚入，按实际四个图案记录。",
+      "unit": "套",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-badge-set-hos6.webp",
+        "alt": "徽章套组·对空六课四枚 · 原摊宣独立裁图",
+        "sourceWidth": 651,
+        "sourceHeight": 276,
+        "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-1",
+      "name": "明信片 A-1 · 仪玄＆星见雅",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄",
+        "星见雅"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-1.webp",
+        "alt": "明信片 A-1 · 仪玄＆星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 219,
+        "sourceHeight": 150,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-2",
+      "name": "明信片 A-2 · Summer ZZZ",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-2.webp",
+        "alt": "明信片 A-2 · Summer ZZZ · 原摊宣独立裁图",
+        "sourceWidth": 219,
+        "sourceHeight": 151,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-3",
+      "name": "明信片 A-3 · 艾莲",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-3.webp",
+        "alt": "明信片 A-3 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-4",
+      "name": "明信片 A-4 · 雨果＆莱卡恩",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "莱卡恩"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-4.webp",
+        "alt": "明信片 A-4 · 雨果＆莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-5",
+      "name": "明信片 A-5 · 薇薇安",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-5.webp",
+        "alt": "明信片 A-5 · 薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-6",
+      "name": "明信片 A-6 · 朱鸢＆青衣",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "朱鸢",
+        "青衣"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-6.webp",
+        "alt": "明信片 A-6 · 朱鸢＆青衣 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-7",
+      "name": "明信片 A-7 · 简",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-7.webp",
+        "alt": "明信片 A-7 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-8",
+      "name": "明信片 A-8 · 星见雅",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-8.webp",
+        "alt": "明信片 A-8 · 星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-9",
+      "name": "明信片 A-9 · 浅羽悠真",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-9.webp",
+        "alt": "明信片 A-9 · 浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-10",
+      "name": "明信片 A-10 · 月城柳",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-10.webp",
+        "alt": "明信片 A-10 · 月城柳 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-11",
+      "name": "明信片 A-11 · 苍角",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "苍角"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-11.webp",
+        "alt": "明信片 A-11 · 苍角 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-12",
+      "name": "明信片 A-12 · 浮波柚叶＆爱丽丝",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "note": "100×155mm，超感纸。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-12.webp",
+        "alt": "明信片 A-12 · 浮波柚叶＆爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-postcard-set",
+      "name": "竖版明信片 A-3～12 十张套组",
+      "sourceImage": 3,
+      "price": 30,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲",
+        "雨果",
+        "莱卡恩",
+        "薇薇安",
+        "朱鸢",
+        "青衣",
+        "简·杜",
+        "星见雅",
+        "浅羽悠真",
+        "月城柳",
+        "苍角",
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "note": "",
+      "unit": "套",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-postcard-set.webp",
+        "alt": "竖版明信片 A-3～12 十张套组 · 原摊宣独立裁图",
+        "sourceWidth": 761,
+        "sourceHeight": 494,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-1",
+      "name": "拍立得 B-01 · 艾莲",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-1.webp",
+        "alt": "拍立得 B-01 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-2",
+      "name": "拍立得 B-02 · 莱卡恩",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-2.webp",
+        "alt": "拍立得 B-02 · 莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-3",
+      "name": "拍立得 B-03 · 雨果",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-3.webp",
+        "alt": "拍立得 B-03 · 雨果 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-4",
+      "name": "拍立得 B-04 · 薇薇安",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-4.webp",
+        "alt": "拍立得 B-04 · 薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-5",
+      "name": "拍立得 B-05 · 浮波柚叶＆爱丽丝",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-5.webp",
+        "alt": "拍立得 B-05 · 浮波柚叶＆爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-6",
+      "name": "拍立得 B-06 · 浮波柚叶",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-6.webp",
+        "alt": "拍立得 B-06 · 浮波柚叶 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-7",
+      "name": "拍立得 B-07 · 仪玄·A",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-7.webp",
+        "alt": "拍立得 B-07 · 仪玄·A · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-8",
+      "name": "拍立得 B-08 · 仪玄·B",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-8.webp",
+        "alt": "拍立得 B-08 · 仪玄·B · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-9",
+      "name": "拍立得 B-09 · 星见雅",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-9.webp",
+        "alt": "拍立得 B-09 · 星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-10",
+      "name": "拍立得 B-10 · 月城柳",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-10.webp",
+        "alt": "拍立得 B-10 · 月城柳 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-11",
+      "name": "拍立得 B-11 · 浅羽悠真",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-11.webp",
+        "alt": "拍立得 B-11 · 浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-12",
+      "name": "拍立得 B-12 · 苍角",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "苍角"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-12.webp",
+        "alt": "拍立得 B-12 · 苍角 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-13",
+      "name": "拍立得 B-13 · 简",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-13.webp",
+        "alt": "拍立得 B-13 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-14",
+      "name": "拍立得 B-14 · 朱鸢",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "朱鸢"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-14.webp",
+        "alt": "拍立得 B-14 · 朱鸢 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-15",
+      "name": "拍立得 B-15 · 青衣",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "青衣"
+      ],
+      "note": "76×120mm，铜版卡，双面光膜局部磨砂。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-15.webp",
+        "alt": "拍立得 B-15 · 青衣 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-polaroid-set",
+      "name": "拍立得 B-1～15 十五张套组",
+      "sourceImage": 3,
+      "price": 40,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲",
+        "雨果",
+        "莱卡恩",
+        "薇薇安",
+        "朱鸢",
+        "青衣",
+        "简·杜",
+        "星见雅",
+        "浅羽悠真",
+        "月城柳",
+        "苍角",
+        "浮波柚叶",
+        "爱丽丝",
+        "仪玄"
+      ],
+      "note": "",
+      "unit": "套",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-polaroid-set.webp",
+        "alt": "拍立得 B-1～15 十五张套组 · 原摊宣独立裁图",
+        "sourceWidth": 997,
+        "sourceHeight": 432,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-1",
+      "name": "亚克力透卡挂件 C-1 · 维琳娜A",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-1.webp",
+        "alt": "亚克力透卡挂件 C-1 · 维琳娜A · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-2",
+      "name": "亚克力透卡挂件 C-2 · 维琳娜B",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-2.webp",
+        "alt": "亚克力透卡挂件 C-2 · 维琳娜B · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-3",
+      "name": "亚克力透卡挂件 C-3 · 普罗米娅A",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-3.webp",
+        "alt": "亚克力透卡挂件 C-3 · 普罗米娅A · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-4",
+      "name": "亚克力透卡挂件 C-4 · 普罗米娅B",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-4.webp",
+        "alt": "亚克力透卡挂件 C-4 · 普罗米娅B · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-5",
+      "name": "亚克力透卡挂件 C-5 · 仪玄A",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-5.webp",
+        "alt": "亚克力透卡挂件 C-5 · 仪玄A · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-6",
+      "name": "亚克力透卡挂件 C-6 · 仪玄B",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-6.webp",
+        "alt": "亚克力透卡挂件 C-6 · 仪玄B · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-7",
+      "name": "亚克力透卡挂件 C-7 · 仪玄C",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-7.webp",
+        "alt": "亚克力透卡挂件 C-7 · 仪玄C · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-8",
+      "name": "亚克力透卡挂件 C-8 · 仪玄D",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-8.webp",
+        "alt": "亚克力透卡挂件 C-8 · 仪玄D · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-9",
+      "name": "亚克力透卡挂件 C-9 · 简A",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-9.webp",
+        "alt": "亚克力透卡挂件 C-9 · 简A · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-10",
+      "name": "亚克力透卡挂件 C-10 · 简B",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-10.webp",
+        "alt": "亚克力透卡挂件 C-10 · 简B · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-11",
+      "name": "亚克力透卡挂件 C-11 · 简C",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-11.webp",
+        "alt": "亚克力透卡挂件 C-11 · 简C · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-12",
+      "name": "亚克力透卡挂件 C-12 · 简D",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-12.webp",
+        "alt": "亚克力透卡挂件 C-12 · 简D · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-13",
+      "name": "亚克力透卡挂件 C-13 · 艾莲A",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-13.webp",
+        "alt": "亚克力透卡挂件 C-13 · 艾莲A · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-14",
+      "name": "亚克力透卡挂件 C-14 · 艾莲B",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-14.webp",
+        "alt": "亚克力透卡挂件 C-14 · 艾莲B · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-15",
+      "name": "亚克力透卡挂件 C-15 · 艾莲C",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-15.webp",
+        "alt": "亚克力透卡挂件 C-15 · 艾莲C · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-16",
+      "name": "亚克力透卡挂件 C-16 · 艾莲D",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-16.webp",
+        "alt": "亚克力透卡挂件 C-16 · 艾莲D · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-17",
+      "name": "亚克力透卡挂件 C-17 · 莱卡恩",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-17.webp",
+        "alt": "亚克力透卡挂件 C-17 · 莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-18",
+      "name": "亚克力透卡挂件 C-18 · 雨果",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-18.webp",
+        "alt": "亚克力透卡挂件 C-18 · 雨果 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-19",
+      "name": "亚克力透卡挂件 C-19 · 薇薇安",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-19.webp",
+        "alt": "亚克力透卡挂件 C-19 · 薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-20",
+      "name": "亚克力透卡挂件 C-20 · 苍角",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "苍角"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-20.webp",
+        "alt": "亚克力透卡挂件 C-20 · 苍角 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-21",
+      "name": "亚克力透卡挂件 C-21 · 浅羽悠真",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-21.webp",
+        "alt": "亚克力透卡挂件 C-21 · 浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-22",
+      "name": "亚克力透卡挂件 C-22 · 月城柳",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-22.webp",
+        "alt": "亚克力透卡挂件 C-22 · 月城柳 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-23",
+      "name": "亚克力透卡挂件 C-23 · 星见雅A",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-23.webp",
+        "alt": "亚克力透卡挂件 C-23 · 星见雅A · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-24",
+      "name": "亚克力透卡挂件 C-24 · 星见雅B",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-24.webp",
+        "alt": "亚克力透卡挂件 C-24 · 星见雅B · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-25",
+      "name": "亚克力透卡挂件 C-25 · 浮波柚叶",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-25.webp",
+        "alt": "亚克力透卡挂件 C-25 · 浮波柚叶 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-pendant-26",
+      "name": "亚克力透卡挂件 C-26 · 铃",
+      "sourceImage": 4,
+      "price": 30,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "note": "70×100mm，双层双面差分，黑色珠链。菜单标题称28款，实际展示编号1～26；仅收录可见26款。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-pendant-26.webp",
+        "alt": "亚克力透卡挂件 C-26 · 铃 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-deskmat-1",
+      "name": "桌垫 D-1 · 仪玄＆星见雅",
+      "sourceImage": 4,
+      "price": 60,
+      "category": "桌垫",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄",
+        "星见雅"
+      ],
+      "note": "300×600×2mm，橡胶底布面。标题称5款，实际只展示3款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-deskmat-1.webp",
+        "alt": "桌垫 D-1 · 仪玄＆星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 330,
+        "sourceHeight": 168,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-deskmat-2",
+      "name": "桌垫 D-2 · 夏日",
+      "sourceImage": 4,
+      "price": 60,
+      "category": "桌垫",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "note": "300×600×2mm，橡胶底布面。标题称5款，实际只展示3款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-deskmat-2.webp",
+        "alt": "桌垫 D-2 · 夏日 · 原摊宣独立裁图",
+        "sourceWidth": 328,
+        "sourceHeight": 168,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-deskmat-3",
+      "name": "桌垫 D-3 · 艾莲",
+      "sourceImage": 4,
+      "price": 60,
+      "category": "桌垫",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "300×600×2mm，橡胶底布面。标题称5款，实际只展示3款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-deskmat-3.webp",
+        "alt": "桌垫 D-3 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 327,
+        "sourceHeight": 168,
+        "sourcePoster": "assets/a03-4cfantasy/menu-4.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-1",
+      "name": "鼠标垫 E-01 · 星见雅",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-1.webp",
+        "alt": "鼠标垫 E-01 · 星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-2",
+      "name": "鼠标垫 E-02 · 月城柳",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-2.webp",
+        "alt": "鼠标垫 E-02 · 月城柳 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-3",
+      "name": "鼠标垫 E-03 · 浅羽悠真",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-3.webp",
+        "alt": "鼠标垫 E-03 · 浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-4",
+      "name": "鼠标垫 E-04 · 苍角",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "苍角"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-4.webp",
+        "alt": "鼠标垫 E-04 · 苍角 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-5",
+      "name": "鼠标垫 E-05 · 朱鸢＆青衣",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "朱鸢",
+        "青衣"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-5.webp",
+        "alt": "鼠标垫 E-05 · 朱鸢＆青衣 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-6",
+      "name": "鼠标垫 E-06 · 简",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-6.webp",
+        "alt": "鼠标垫 E-06 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-7",
+      "name": "鼠标垫 E-07 · 艾莲",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-7.webp",
+        "alt": "鼠标垫 E-07 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-8",
+      "name": "鼠标垫 E-08 · 薇薇安",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-8.webp",
+        "alt": "鼠标垫 E-08 · 薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-9",
+      "name": "鼠标垫 E-09 · 雨果＆莱卡恩",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "莱卡恩"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-9.webp",
+        "alt": "鼠标垫 E-09 · 雨果＆莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-10",
+      "name": "鼠标垫 E-10 · 浮波柚叶＆爱丽丝",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "note": "250×300×2mm，橡胶底布面。标题称10款，图示编号12款。",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-10.webp",
+        "alt": "鼠标垫 E-10 · 浮波柚叶＆爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-11",
+      "name": "鼠标垫 E-11 · 仪玄＆星见雅",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄",
+        "星见雅"
+      ],
+      "note": "",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-11.webp",
+        "alt": "鼠标垫 E-11 · 仪玄＆星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 189,
+        "sourceHeight": 160,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-mousepad-12",
+      "name": "鼠标垫 E-12 · 夏日",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "note": "",
+      "unit": "张",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-mousepad-12.webp",
+        "alt": "鼠标垫 E-12 · 夏日 · 原摊宣独立裁图",
+        "sourceWidth": 189,
+        "sourceHeight": 159,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-stand-1",
+      "name": "双面亚克力立牌 F-1 · 维琳娜",
+      "sourceImage": 5,
+      "price": 70,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "底座35×100mm。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-stand-1.webp",
+        "alt": "双面亚克力立牌 F-1 · 维琳娜 · 原摊宣独立裁图",
+        "sourceWidth": 303,
+        "sourceHeight": 337,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-stand-2",
+      "name": "双面亚克力立牌 F-2 · 简",
+      "sourceImage": 5,
+      "price": 60,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "底座35×100mm。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-stand-2.webp",
+        "alt": "双面亚克力立牌 F-2 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 201,
+        "sourceHeight": 319,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-stand-3",
+      "name": "双面亚克力立牌 F-3 · 仪玄A",
+      "sourceImage": 5,
+      "price": 60,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "底座35×100mm。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-stand-3.webp",
+        "alt": "双面亚克力立牌 F-3 · 仪玄A · 原摊宣独立裁图",
+        "sourceWidth": 221,
+        "sourceHeight": 335,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-stand-4",
+      "name": "双面亚克力立牌 F-4 · 仪玄B",
+      "sourceImage": 5,
+      "price": 50,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "底座35×100mm。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-stand-4.webp",
+        "alt": "双面亚克力立牌 F-4 · 仪玄B · 原摊宣独立裁图",
+        "sourceWidth": 225,
+        "sourceHeight": 278,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-stand-5",
+      "name": "双面亚克力立牌 F-5 · 星见雅",
+      "sourceImage": 5,
+      "price": 60,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "底座35×100mm。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-stand-5.webp",
+        "alt": "双面亚克力立牌 F-5 · 星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 233,
+        "sourceHeight": 336,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-stand-6",
+      "name": "双面亚克力立牌 F-6 · 月城柳",
+      "sourceImage": 5,
+      "price": 60,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "底座35×100mm。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-stand-6.webp",
+        "alt": "双面亚克力立牌 F-6 · 月城柳 · 原摊宣独立裁图",
+        "sourceWidth": 198,
+        "sourceHeight": 341,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-stand-7",
+      "name": "双面亚克力立牌 F-7 · 浅羽悠真",
+      "sourceImage": 5,
+      "price": 50,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "底座35×100mm。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-stand-7.webp",
+        "alt": "双面亚克力立牌 F-7 · 浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 257,
+        "sourceHeight": 256,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-stand-8",
+      "name": "双面亚克力立牌 F-8 · 苍角",
+      "sourceImage": 5,
+      "price": 50,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "苍角"
+      ],
+      "note": "底座35×100mm。",
+      "unit": "个",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-stand-8.webp",
+        "alt": "双面亚克力立牌 F-8 · 苍角 · 原摊宣独立裁图",
+        "sourceWidth": 246,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/a03-4cfantasy/menu-5.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-poster-set-1",
+      "name": "海报组 G-1 · 维琳娜",
+      "sourceImage": 6,
+      "price": 30,
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "A4，230g高光相纸，三张一组。",
+      "unit": "组",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-poster-set-1.webp",
+        "alt": "海报组 G-1 · 维琳娜 · 原摊宣独立裁图",
+        "sourceWidth": 485,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-poster-set-2",
+      "name": "海报组 G-2 · 普罗米娅",
+      "sourceImage": 6,
+      "price": 30,
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "A4，230g高光相纸，三张一组。",
+      "unit": "组",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-poster-set-2.webp",
+        "alt": "海报组 G-2 · 普罗米娅 · 原摊宣独立裁图",
+        "sourceWidth": 486,
+        "sourceHeight": 223,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-poster-set-3",
+      "name": "海报组 G-3 · 艾莲",
+      "sourceImage": 6,
+      "price": 30,
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "A4，230g高光相纸，三张一组。",
+      "unit": "组",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-poster-set-3.webp",
+        "alt": "海报组 G-3 · 艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 488,
+        "sourceHeight": 223,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-poster-set-4",
+      "name": "海报组 G-4 · 简",
+      "sourceImage": 6,
+      "price": 30,
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "A4，230g高光相纸，三张一组。",
+      "unit": "组",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-poster-set-4.webp",
+        "alt": "海报组 G-4 · 简 · 原摊宣独立裁图",
+        "sourceWidth": 488,
+        "sourceHeight": 221,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-poster-set-5",
+      "name": "海报组 G-5 · 仪玄",
+      "sourceImage": 6,
+      "price": 30,
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "A4，230g高光相纸，三张一组。",
+      "unit": "组",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-poster-set-5.webp",
+        "alt": "海报组 G-5 · 仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 488,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-1",
+      "name": "挂画·星见雅",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-1.webp",
+        "alt": "挂画·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 170,
+        "sourceHeight": 250,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-2",
+      "name": "挂画·月城柳",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-2.webp",
+        "alt": "挂画·月城柳 · 原摊宣独立裁图",
+        "sourceWidth": 171,
+        "sourceHeight": 250,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-3",
+      "name": "挂画·浅羽悠真",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-3.webp",
+        "alt": "挂画·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 173,
+        "sourceHeight": 250,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-4",
+      "name": "挂画·苍角",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "苍角"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-4.webp",
+        "alt": "挂画·苍角 · 原摊宣独立裁图",
+        "sourceWidth": 175,
+        "sourceHeight": 250,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-5",
+      "name": "挂画·薇薇安",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-5.webp",
+        "alt": "挂画·薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 183,
+        "sourceHeight": 280,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-6",
+      "name": "挂画·雨果＆莱卡恩",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "莱卡恩"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-6.webp",
+        "alt": "挂画·雨果＆莱卡恩 · 原摊宣独立裁图",
+        "sourceWidth": 182,
+        "sourceHeight": 278,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-7",
+      "name": "挂画·简",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-7.webp",
+        "alt": "挂画·简 · 原摊宣独立裁图",
+        "sourceWidth": 183,
+        "sourceHeight": 261,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-8",
+      "name": "挂画·朱鸢＆青衣",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "朱鸢",
+        "青衣"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-8.webp",
+        "alt": "挂画·朱鸢＆青衣 · 原摊宣独立裁图",
+        "sourceWidth": 183,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-scroll-9",
+      "name": "挂画·艾莲",
+      "sourceImage": 6,
+      "price": 80,
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "银雕布，铝合金挂轴。原图下排编号重复，使用图案辨识。",
+      "unit": "幅",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-scroll-9.webp",
+        "alt": "挂画·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 183,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-gift-120",
+      "name": "满120赠竖版明信片十张套组",
+      "sourceImage": 3,
+      "price": null,
+      "category": "满赠",
+      "acquisition": "gift",
+      "characters": [
+        "艾莲",
+        "雨果",
+        "莱卡恩",
+        "薇薇安",
+        "朱鸢",
+        "青衣",
+        "简·杜",
+        "星见雅",
+        "浅羽悠真",
+        "月城柳",
+        "苍角",
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "note": "FES现场单人单次消费满120元；赠A系列竖版明信片一套，共10枚。三档奖励可叠加，先购先得、赠完为止。",
+      "unit": "份",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-gift-120.webp",
+        "alt": "满120赠竖版明信片十张套组 · 原摊宣独立裁图",
+        "sourceWidth": 761,
+        "sourceHeight": 494,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-gift-240",
+      "name": "满240赠拍立得十五张套组",
+      "sourceImage": 3,
+      "price": null,
+      "category": "满赠",
+      "acquisition": "gift",
+      "characters": [
+        "艾莲",
+        "雨果",
+        "莱卡恩",
+        "薇薇安",
+        "朱鸢",
+        "青衣",
+        "简·杜",
+        "星见雅",
+        "浅羽悠真",
+        "月城柳",
+        "苍角",
+        "浮波柚叶",
+        "爱丽丝",
+        "仪玄"
+      ],
+      "note": "FES现场单人单次消费满240元；赠B系列拍立得一套，共15枚。三档奖励可叠加，先购先得、赠完为止。",
+      "unit": "份",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-gift-240.webp",
+        "alt": "满240赠拍立得十五张套组 · 原摊宣独立裁图",
+        "sourceWidth": 997,
+        "sourceHeight": 432,
+        "sourcePoster": "assets/a03-4cfantasy/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    },
+    {
+      "id": "a03-4c-gift-360",
+      "name": "满360赠艾莲挂画",
+      "sourceImage": 6,
+      "price": null,
+      "category": "满赠",
+      "acquisition": "gift",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "FES现场单人单次消费满360元；赠H-9艾莲挂画一幅。菜单挂画编号有重复，按活动说明和图案匹配。三档奖励可叠加，先购先得、赠完为止。",
+      "unit": "份",
+      "image": {
+        "src": "assets/a03-4cfantasy/products/a03-4c-gift-360.webp",
+        "alt": "满360赠艾莲挂画 · 原摊宣独立裁图",
+        "sourceWidth": 183,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/a03-4cfantasy/menu-6.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+      "creatorName": "4C-Fantasy（四色绮想）"
+    }
+  ],
+  "counts": {
+    "products": 140,
+    "independentProductImages": 140
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

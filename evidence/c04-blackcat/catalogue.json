@@ -1,0 +1,663 @@
+{
+  "boothFacts": {
+    "number": "C04",
+    "name": "今天中午吃什么",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "白面包裹小黑猫",
+      "xhsId": "27736308091",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b"
+    },
+    "coCreators": [
+      "零时钟点工"
+    ],
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+    "source": "第2张菜单顶部明确C04及今天中午吃什么；正文说明与零时钟点工合摊。"
+  },
+  "products": [
+    {
+      "id": "c04-bc-thick-acrylic-white-ears",
+      "name": "彩窗厚亚克力·白发兽耳款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "最长边7cm；1cm厚，彩窗工艺。总菜单称彩窗厚粒。",
+      "sourceImage": 1,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-thick-acrylic-white-ears.webp",
+        "alt": "彩窗厚亚克力·白发兽耳款 · 原摊宣独立裁图",
+        "sourceWidth": 293,
+        "sourceHeight": 338,
+        "sourcePoster": "assets/c04-blackcat/menu-1.webp"
+      }
+    },
+    {
+      "id": "c04-bc-foil-card-white-ears",
+      "name": "圆角烫色小卡·白发兽耳款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原图尺寸54×85，双面印，单面烫镭射银；红色区域为烫色层示意。单张6元，也可购买五张全套25元。",
+      "sourceImage": 4,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-foil-card-white-ears.webp",
+        "alt": "圆角烫色小卡·白发兽耳款 · 原摊宣独立裁图",
+        "sourceWidth": 231,
+        "sourceHeight": 358,
+        "sourcePoster": "assets/c04-blackcat/menu-4.webp"
+      }
+    },
+    {
+      "id": "c04-bc-thick-acrylic-green-glasses",
+      "name": "彩窗厚亚克力·绿发墨镜款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "最长边7cm；1cm厚，彩窗工艺。总菜单称彩窗厚粒。",
+      "sourceImage": 1,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-thick-acrylic-green-glasses.webp",
+        "alt": "彩窗厚亚克力·绿发墨镜款 · 原摊宣独立裁图",
+        "sourceWidth": 306,
+        "sourceHeight": 270,
+        "sourcePoster": "assets/c04-blackcat/menu-1.webp"
+      }
+    },
+    {
+      "id": "c04-bc-foil-card-green-glasses",
+      "name": "圆角烫色小卡·绿发墨镜款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原图尺寸54×85，双面印，单面烫镭射银；红色区域为烫色层示意。单张6元，也可购买五张全套25元。",
+      "sourceImage": 4,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-foil-card-green-glasses.webp",
+        "alt": "圆角烫色小卡·绿发墨镜款 · 原摊宣独立裁图",
+        "sourceWidth": 228,
+        "sourceHeight": 358,
+        "sourcePoster": "assets/c04-blackcat/menu-4.webp"
+      }
+    },
+    {
+      "id": "c04-bc-thick-acrylic-remielle",
+      "name": "彩窗厚亚克力·蕾米埃尔款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "最长边7cm；1cm厚，彩窗工艺。总菜单称彩窗厚粒。",
+      "sourceImage": 1,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-thick-acrylic-remielle.webp",
+        "alt": "彩窗厚亚克力·蕾米埃尔款 · 原摊宣独立裁图",
+        "sourceWidth": 300,
+        "sourceHeight": 328,
+        "sourcePoster": "assets/c04-blackcat/menu-1.webp"
+      }
+    },
+    {
+      "id": "c04-bc-foil-card-remielle",
+      "name": "圆角烫色小卡·蕾米埃尔款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原图尺寸54×85，双面印，单面烫镭射银；红色区域为烫色层示意。单张6元，也可购买五张全套25元。",
+      "sourceImage": 4,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-foil-card-remielle.webp",
+        "alt": "圆角烫色小卡·蕾米埃尔款 · 原摊宣独立裁图",
+        "sourceWidth": 231,
+        "sourceHeight": 358,
+        "sourcePoster": "assets/c04-blackcat/menu-4.webp"
+      }
+    },
+    {
+      "id": "c04-bc-thick-acrylic-cissia",
+      "name": "彩窗厚亚克力·希希芙款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "最长边7cm；1cm厚，彩窗工艺。总菜单称彩窗厚粒。",
+      "sourceImage": 1,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-thick-acrylic-cissia.webp",
+        "alt": "彩窗厚亚克力·希希芙款 · 原摊宣独立裁图",
+        "sourceWidth": 282,
+        "sourceHeight": 326,
+        "sourcePoster": "assets/c04-blackcat/menu-1.webp"
+      }
+    },
+    {
+      "id": "c04-bc-foil-card-cissia",
+      "name": "圆角烫色小卡·希希芙款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原图尺寸54×85，双面印，单面烫镭射银；红色区域为烫色层示意。单张6元，也可购买五张全套25元。",
+      "sourceImage": 4,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-foil-card-cissia.webp",
+        "alt": "圆角烫色小卡·希希芙款 · 原摊宣独立裁图",
+        "sourceWidth": 232,
+        "sourceHeight": 359,
+        "sourcePoster": "assets/c04-blackcat/menu-4.webp"
+      }
+    },
+    {
+      "id": "c04-bc-thick-acrylic-green-ears",
+      "name": "彩窗厚亚克力·绿发兽耳款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "凯撒"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "最长边7cm；1cm厚，彩窗工艺。总菜单称彩窗厚粒。",
+      "sourceImage": 1,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-thick-acrylic-green-ears.webp",
+        "alt": "彩窗厚亚克力·绿发兽耳款 · 原摊宣独立裁图",
+        "sourceWidth": 281,
+        "sourceHeight": 329,
+        "sourcePoster": "assets/c04-blackcat/menu-1.webp"
+      }
+    },
+    {
+      "id": "c04-bc-foil-card-green-ears",
+      "name": "圆角烫色小卡·绿发兽耳款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "凯撒"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原图尺寸54×85，双面印，单面烫镭射银；红色区域为烫色层示意。单张6元，也可购买五张全套25元。",
+      "sourceImage": 4,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-foil-card-green-ears.webp",
+        "alt": "圆角烫色小卡·绿发兽耳款 · 原摊宣独立裁图",
+        "sourceWidth": 232,
+        "sourceHeight": 359,
+        "sourcePoster": "assets/c04-blackcat/menu-4.webp"
+      }
+    },
+    {
+      "id": "c04-bc-glitter-sticker-pack",
+      "name": "全切闪砂贴纸包（5枚入）",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安",
+        "莱特",
+        "蕾米埃尔",
+        "希希芙",
+        "凯撒"
+      ],
+      "price": 10,
+      "unit": "包",
+      "note": "最长边6cm，含卡头；5枚入为一包，没有单枚售价。",
+      "sourceImage": 3,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-glitter-sticker-pack.webp",
+        "alt": "全切闪砂贴纸包（5枚入） · 原摊宣独立裁图",
+        "sourceWidth": 901,
+        "sourceHeight": 660,
+        "sourcePoster": "assets/c04-blackcat/menu-3.webp"
+      }
+    },
+    {
+      "id": "c04-bc-foil-card-set",
+      "name": "圆角烫色小卡全套（5张）",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安",
+        "莱特",
+        "蕾米埃尔",
+        "希希芙",
+        "凯撒"
+      ],
+      "price": 25,
+      "unit": "套",
+      "note": "5张入；双面印、单面烫镭射银。保留五款完整套组，不将25元作为单张价格。",
+      "sourceImage": 4,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-foil-card-set.webp",
+        "alt": "圆角烫色小卡全套（5张） · 原摊宣独立裁图",
+        "sourceWidth": 777,
+        "sourceHeight": 739,
+        "sourcePoster": "assets/c04-blackcat/menu-4.webp"
+      }
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-remielle",
+      "name": "透明亚克力色纸·蕾米埃尔款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "原图尺寸16×12；素面镭射包边。",
+      "sourceImage": 5,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-acrylic-shikishi-remielle.webp",
+        "alt": "透明亚克力色纸·蕾米埃尔款 · 原摊宣独立裁图",
+        "sourceWidth": 228,
+        "sourceHeight": 342,
+        "sourcePoster": "assets/c04-blackcat/menu-5.webp"
+      }
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-purple-hair",
+      "name": "透明亚克力色纸·紫发侧脸款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "凯撒"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "原图尺寸16×12；素面镭射包边。",
+      "sourceImage": 5,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-acrylic-shikishi-purple-hair.webp",
+        "alt": "透明亚克力色纸·紫发侧脸款 · 原摊宣独立裁图",
+        "sourceWidth": 229,
+        "sourceHeight": 348,
+        "sourcePoster": "assets/c04-blackcat/menu-5.webp"
+      }
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-cissia",
+      "name": "透明亚克力色纸·希希芙款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "原图尺寸16×12；素面镭射包边。",
+      "sourceImage": 5,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-acrylic-shikishi-cissia.webp",
+        "alt": "透明亚克力色纸·希希芙款 · 原摊宣独立裁图",
+        "sourceWidth": 219,
+        "sourceHeight": 321,
+        "sourcePoster": "assets/c04-blackcat/menu-5.webp"
+      }
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-white-ears",
+      "name": "透明亚克力色纸·白发兽耳款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "原图尺寸16×12；素面镭射包边。",
+      "sourceImage": 5,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-acrylic-shikishi-white-ears.webp",
+        "alt": "透明亚克力色纸·白发兽耳款 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 332,
+        "sourcePoster": "assets/c04-blackcat/menu-5.webp"
+      }
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-green-glasses",
+      "name": "透明亚克力色纸·绿发款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "原图尺寸16×12；素面镭射包边。",
+      "sourceImage": 5,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-acrylic-shikishi-green-glasses.webp",
+        "alt": "透明亚克力色纸·绿发款 · 原摊宣独立裁图",
+        "sourceWidth": 236,
+        "sourceHeight": 345,
+        "sourcePoster": "assets/c04-blackcat/menu-5.webp"
+      }
+    },
+    {
+      "id": "c04-bc-remielle-seated-stand",
+      "name": "蕾米埃尔坐姿立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 42,
+      "unit": "个",
+      "note": "原图尺寸20×18.5，两侧开口；菜单注明样机模切仅为示意图。",
+      "sourceImage": 6,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-remielle-seated-stand.webp",
+        "alt": "蕾米埃尔坐姿立牌 · 原摊宣独立裁图",
+        "sourceWidth": 813,
+        "sourceHeight": 860,
+        "sourcePoster": "assets/c04-blackcat/menu-6.webp"
+      }
+    },
+    {
+      "id": "c04-bc-pet-sticker-pack",
+      "name": "绿发角色PET贴纸包",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 15,
+      "unit": "包",
+      "note": "按PET贴纸包整体售卖；图示11个贴纸图案，原图未说明是否等同实际张数、未写单枚售价。",
+      "sourceImage": 2,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-pet-sticker-pack.webp",
+        "alt": "绿发角色PET贴纸包 · 原摊宣独立裁图",
+        "sourceWidth": 158,
+        "sourceHeight": 208,
+        "sourcePoster": "assets/c04-blackcat/menu-2.webp"
+      }
+    },
+    {
+      "id": "c04-bc-small-card-set",
+      "name": "绿发角色小卡套组（图示4张）",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 18,
+      "unit": "套",
+      "note": "总菜单标18元/套；图示4张，未列单张售价或具体尺寸。",
+      "sourceImage": 2,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-small-card-set.webp",
+        "alt": "绿发角色小卡套组（图示4张） · 原摊宣独立裁图",
+        "sourceWidth": 201,
+        "sourceHeight": 178,
+        "sourcePoster": "assets/c04-blackcat/menu-2.webp"
+      }
+    },
+    {
+      "id": "c04-bc-instax-set",
+      "name": "绿发角色拍立得套组（图示2张）",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "总菜单标12元/套；图示2张，未列单张售价。",
+      "sourceImage": 2,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-instax-set.webp",
+        "alt": "绿发角色拍立得套组（图示2张） · 原摊宣独立裁图",
+        "sourceWidth": 169,
+        "sourceHeight": 124,
+        "sourcePoster": "assets/c04-blackcat/menu-2.webp"
+      }
+    },
+    {
+      "id": "c04-bc-checkin-stick-check",
+      "name": "打卡棒·绿色对勾款",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "总菜单标10元/个，三种不同图案分别保留；角色名及具体材质尺寸未写。",
+      "sourceImage": 2,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-checkin-stick-check.webp",
+        "alt": "打卡棒·绿色对勾款 · 原摊宣独立裁图",
+        "sourceWidth": 102,
+        "sourceHeight": 154,
+        "sourcePoster": "assets/c04-blackcat/menu-2.webp"
+      }
+    },
+    {
+      "id": "c04-bc-checkin-stick-cross",
+      "name": "打卡棒·红色叉号款",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "总菜单标10元/个，三种不同图案分别保留；角色名及具体材质尺寸未写。",
+      "sourceImage": 2,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-checkin-stick-cross.webp",
+        "alt": "打卡棒·红色叉号款 · 原摊宣独立裁图",
+        "sourceWidth": 71,
+        "sourceHeight": 165,
+        "sourcePoster": "assets/c04-blackcat/menu-2.webp"
+      }
+    },
+    {
+      "id": "c04-bc-checkin-stick-plain",
+      "name": "打卡棒·站姿款",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "总菜单标10元/个，三种不同图案分别保留；角色名及具体材质尺寸未写。",
+      "sourceImage": 2,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-checkin-stick-plain.webp",
+        "alt": "打卡棒·站姿款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 160,
+        "sourcePoster": "assets/c04-blackcat/menu-2.webp"
+      }
+    },
+    {
+      "id": "c04-bc-clear-card-single",
+      "name": "亚克力透卡·绿发单人款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "总菜单标8元/张；该款为单人图案。",
+      "sourceImage": 2,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-clear-card-single.webp",
+        "alt": "亚克力透卡·绿发单人款 · 原摊宣独立裁图",
+        "sourceWidth": 160,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/c04-blackcat/menu-2.webp"
+      }
+    },
+    {
+      "id": "c04-bc-clear-card-group",
+      "name": "亚克力透卡·多人款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "凯撒",
+        "莱特",
+        "露西",
+        "派派",
+        "柏妮思"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "总菜单标8元/张；多人图案整体为同一张透卡，不拆人物。",
+      "sourceImage": 2,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-clear-card-group.webp",
+        "alt": "亚克力透卡·多人款 · 原摊宣独立裁图",
+        "sourceWidth": 166,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/c04-blackcat/menu-2.webp"
+      }
+    },
+    {
+      "id": "c04-bc-square-card-gift-set",
+      "name": "方卡套组（满30元赠品）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "赛维里安",
+        "莱特",
+        "蕾米埃尔",
+        "希希芙",
+        "凯撒"
+      ],
+      "price": null,
+      "unit": "套",
+      "note": "当摊满30元加赠方卡套组×1；图示5张，原图尺寸10×10。未说明累赠规则；不是5个可选单款。",
+      "sourceImage": 7,
+      "creatorName": "白面包裹小黑猫",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c04-blackcat/products/c04-bc-square-card-gift-set.webp",
+        "alt": "方卡套组（满30元赠品） · 原摊宣独立裁图",
+        "sourceWidth": 824,
+        "sourceHeight": 613,
+        "sourcePoster": "assets/c04-blackcat/menu-7.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "productIds": [
+        "c04-bc-thick-acrylic-white-ears",
+        "c04-bc-foil-card-white-ears",
+        "c04-bc-thick-acrylic-green-glasses",
+        "c04-bc-foil-card-green-glasses",
+        "c04-bc-thick-acrylic-green-ears",
+        "c04-bc-foil-card-green-ears",
+        "c04-bc-acrylic-shikishi-purple-hair",
+        "c04-bc-acrylic-shikishi-white-ears",
+        "c04-bc-acrylic-shikishi-green-glasses",
+        "c04-bc-pet-sticker-pack",
+        "c04-bc-small-card-set",
+        "c04-bc-instax-set",
+        "c04-bc-checkin-stick-check",
+        "c04-bc-checkin-stick-cross",
+        "c04-bc-checkin-stick-plain",
+        "c04-bc-clear-card-single",
+        "c04-bc-clear-card-group"
+      ],
+      "field": "characters",
+      "reason": "菜单未逐款标中文角色名；按清晰外观区分并独立裁图，不把不确定姓名写入角色筛选。部分小图仅在总表中出现。"
+    }
+  ],
+  "counts": {
+    "products": 27,
+    "independentProductImages": 27,
+    "sale": 26,
+    "gift": 1,
+    "free": 0,
+    "savedOriginals": 7
+  },
+  "method": "高清单品页优先，总菜单补齐其余选项；套组按售卖单位保留。27张实际裁图逐像素核对，7张原图逐字节复制。"
+}

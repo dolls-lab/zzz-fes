@@ -1,0 +1,962 @@
+[
+  {
+    "productId": "freeze-frame-postcards",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 171,
+      "y": 487,
+      "width": 312,
+      "height": 244
+    },
+    "output": "dist/assets/d09/products/freeze-frame-postcards.webp",
+    "dimensions": {
+      "width": 312,
+      "height": 244
+    }
+  },
+  {
+    "productId": "remember-light-postcards",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 611,
+      "y": 488,
+      "width": 276,
+      "height": 249
+    },
+    "output": "dist/assets/d09/products/remember-light-postcards.webp",
+    "dimensions": {
+      "width": 276,
+      "height": 249
+    }
+  },
+  {
+    "productId": "remiel-feather-card",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 264,
+      "y": 923,
+      "width": 108,
+      "height": 305
+    },
+    "output": "dist/assets/d09/products/remiel-feather-card.webp",
+    "dimensions": {
+      "width": 108,
+      "height": 305
+    }
+  },
+  {
+    "productId": "coffin-badges",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 607,
+      "y": 959,
+      "width": 281,
+      "height": 247
+    },
+    "output": "dist/assets/d09/products/coffin-badges.webp",
+    "dimensions": {
+      "width": 281,
+      "height": 247
+    }
+  },
+  {
+    "productId": "2027-calendar",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 176,
+      "y": 1416,
+      "width": 301,
+      "height": 278
+    },
+    "output": "dist/assets/d09/products/2027-calendar.webp",
+    "dimensions": {
+      "width": 301,
+      "height": 278
+    }
+  },
+  {
+    "productId": "coaster-1",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 747,
+      "y": 1432,
+      "width": 148,
+      "height": 130
+    },
+    "output": "dist/assets/d09/products/coaster-1.webp",
+    "dimensions": {
+      "width": 148,
+      "height": 130
+    }
+  },
+  {
+    "productId": "coaster-2",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 611,
+      "y": 1432,
+      "width": 143,
+      "height": 130
+    },
+    "output": "dist/assets/d09/products/coaster-2.webp",
+    "dimensions": {
+      "width": 143,
+      "height": 130
+    }
+  },
+  {
+    "productId": "coaster-3",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 679,
+      "y": 1561,
+      "width": 148,
+      "height": 133
+    },
+    "output": "dist/assets/d09/products/coaster-3.webp",
+    "dimensions": {
+      "width": 148,
+      "height": 133
+    }
+  },
+  {
+    "productId": "angels-shikishi",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 176,
+      "y": 1904,
+      "width": 303,
+      "height": 224
+    },
+    "output": "dist/assets/d09/products/angels-shikishi.webp",
+    "dimensions": {
+      "width": 303,
+      "height": 224
+    }
+  },
+  {
+    "productId": "angels-badge-card-set",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 614,
+      "y": 1904,
+      "width": 272,
+      "height": 231
+    },
+    "output": "dist/assets/d09/products/angels-badge-card-set.webp",
+    "dimensions": {
+      "width": 272,
+      "height": 231
+    }
+  },
+  {
+    "productId": "perois-belle-ticket",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 249,
+      "y": 2343,
+      "width": 153,
+      "height": 283
+    },
+    "output": "dist/assets/d09/products/perois-belle-ticket.webp",
+    "dimensions": {
+      "width": 153,
+      "height": 283
+    }
+  },
+  {
+    "productId": "eous-luggage-tag",
+    "source": "evidence/d09/menu-2.webp",
+    "sourcePoster": "assets/d09/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2728
+    },
+    "crop": {
+      "x": 617,
+      "y": 2338,
+      "width": 271,
+      "height": 272
+    },
+    "output": "dist/assets/d09/products/eous-luggage-tag.webp",
+    "dimensions": {
+      "width": 271,
+      "height": 272
+    }
+  },
+  {
+    "productId": "d09-menu3-epoxy-charm-1",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 173,
+      "y": 123,
+      "width": 155,
+      "height": 168
+    },
+    "output": "dist/assets/d09/products/d09-menu3-epoxy-charm-1.webp",
+    "dimensions": {
+      "width": 155,
+      "height": 168
+    }
+  },
+  {
+    "productId": "d09-menu3-epoxy-charm-2",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 238,
+      "y": 256,
+      "width": 195,
+      "height": 140
+    },
+    "output": "dist/assets/d09/products/d09-menu3-epoxy-charm-2.webp",
+    "dimensions": {
+      "width": 195,
+      "height": 140
+    }
+  },
+  {
+    "productId": "d09-menu3-epoxy-charm-3",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 334,
+      "y": 127,
+      "width": 161,
+      "height": 156
+    },
+    "output": "dist/assets/d09/products/d09-menu3-epoxy-charm-3.webp",
+    "dimensions": {
+      "width": 161,
+      "height": 156
+    }
+  },
+  {
+    "productId": "d09-menu3-umbrella",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 607,
+      "y": 117,
+      "width": 285,
+      "height": 271
+    },
+    "output": "dist/assets/d09/products/d09-menu3-umbrella.webp",
+    "dimensions": {
+      "width": 285,
+      "height": 271
+    }
+  },
+  {
+    "productId": "d09-menu3-jane-blinds",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 171,
+      "y": 617,
+      "width": 313,
+      "height": 189
+    },
+    "output": "dist/assets/d09/products/d09-menu3-jane-blinds.webp",
+    "dimensions": {
+      "width": 313,
+      "height": 189
+    }
+  },
+  {
+    "productId": "d09-menu3-remi-mirror-badge-1",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 590,
+      "y": 603,
+      "width": 157,
+      "height": 157
+    },
+    "output": "dist/assets/d09/products/d09-menu3-remi-mirror-badge-1.webp",
+    "dimensions": {
+      "width": 157,
+      "height": 157
+    }
+  },
+  {
+    "productId": "d09-menu3-remi-mirror-badge-2",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 752,
+      "y": 602,
+      "width": 160,
+      "height": 158
+    },
+    "output": "dist/assets/d09/products/d09-menu3-remi-mirror-badge-2.webp",
+    "dimensions": {
+      "width": 160,
+      "height": 158
+    }
+  },
+  {
+    "productId": "d09-menu3-severian-postcard",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 172,
+      "y": 1069,
+      "width": 308,
+      "height": 225
+    },
+    "output": "dist/assets/d09/products/d09-menu3-severian-postcard.webp",
+    "dimensions": {
+      "width": 308,
+      "height": 225
+    }
+  },
+  {
+    "productId": "d09-menu3-mousepad-1",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 637,
+      "y": 1055,
+      "width": 217,
+      "height": 257
+    },
+    "output": "dist/assets/d09/products/d09-menu3-mousepad-1.webp",
+    "dimensions": {
+      "width": 217,
+      "height": 257
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-1",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 171,
+      "y": 1537,
+      "width": 158,
+      "height": 180
+    },
+    "output": "dist/assets/d09/products/d09-menu3-shaped-pillow-1.webp",
+    "dimensions": {
+      "width": 158,
+      "height": 180
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-2",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 329,
+      "y": 1538,
+      "width": 151,
+      "height": 180
+    },
+    "output": "dist/assets/d09/products/d09-menu3-shaped-pillow-2.webp",
+    "dimensions": {
+      "width": 151,
+      "height": 180
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-3",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 482,
+      "y": 1535,
+      "width": 129,
+      "height": 182
+    },
+    "output": "dist/assets/d09/products/d09-menu3-shaped-pillow-3.webp",
+    "dimensions": {
+      "width": 129,
+      "height": 182
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-4",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 604,
+      "y": 1542,
+      "width": 134,
+      "height": 175
+    },
+    "output": "dist/assets/d09/products/d09-menu3-shaped-pillow-4.webp",
+    "dimensions": {
+      "width": 134,
+      "height": 175
+    }
+  },
+  {
+    "productId": "d09-menu3-shaped-pillow-5",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 736,
+      "y": 1540,
+      "width": 179,
+      "height": 178
+    },
+    "output": "dist/assets/d09/products/d09-menu3-shaped-pillow-5.webp",
+    "dimensions": {
+      "width": 179,
+      "height": 178
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-1",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 202,
+      "y": 1988,
+      "width": 116,
+      "height": 106
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-1.webp",
+    "dimensions": {
+      "width": 116,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-2",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 322,
+      "y": 1988,
+      "width": 108,
+      "height": 106
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-2.webp",
+    "dimensions": {
+      "width": 108,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-3",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 432,
+      "y": 1988,
+      "width": 107,
+      "height": 106
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-3.webp",
+    "dimensions": {
+      "width": 107,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-4",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 540,
+      "y": 1988,
+      "width": 110,
+      "height": 106
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-4.webp",
+    "dimensions": {
+      "width": 110,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-5",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 650,
+      "y": 1988,
+      "width": 112,
+      "height": 106
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-5.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-6",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 762,
+      "y": 1988,
+      "width": 115,
+      "height": 106
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-6.webp",
+    "dimensions": {
+      "width": 115,
+      "height": 106
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-7",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 200,
+      "y": 2133,
+      "width": 116,
+      "height": 102
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-7.webp",
+    "dimensions": {
+      "width": 116,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-8",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 318,
+      "y": 2133,
+      "width": 112,
+      "height": 102
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-8.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-9",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 430,
+      "y": 2133,
+      "width": 111,
+      "height": 102
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-9.webp",
+    "dimensions": {
+      "width": 111,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-10",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 541,
+      "y": 2133,
+      "width": 110,
+      "height": 102
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-10.webp",
+    "dimensions": {
+      "width": 110,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-11",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 652,
+      "y": 2133,
+      "width": 110,
+      "height": 102
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-11.webp",
+    "dimensions": {
+      "width": 110,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-acrylic-12",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 762,
+      "y": 2133,
+      "width": 116,
+      "height": 102
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-acrylic-12.webp",
+    "dimensions": {
+      "width": 116,
+      "height": 102
+    }
+  },
+  {
+    "productId": "d09-menu3-birthday-badge-set",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 164,
+      "y": 2481,
+      "width": 323,
+      "height": 205
+    },
+    "output": "dist/assets/d09/products/d09-menu3-birthday-badge-set.webp",
+    "dimensions": {
+      "width": 323,
+      "height": 205
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-1",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 616,
+      "y": 2442,
+      "width": 88,
+      "height": 120
+    },
+    "output": "dist/assets/d09/products/d09-menu3-hand-puppet-1.webp",
+    "dimensions": {
+      "width": 88,
+      "height": 120
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-2",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 708,
+      "y": 2442,
+      "width": 84,
+      "height": 120
+    },
+    "output": "dist/assets/d09/products/d09-menu3-hand-puppet-2.webp",
+    "dimensions": {
+      "width": 84,
+      "height": 120
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-3",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 796,
+      "y": 2442,
+      "width": 92,
+      "height": 120
+    },
+    "output": "dist/assets/d09/products/d09-menu3-hand-puppet-3.webp",
+    "dimensions": {
+      "width": 92,
+      "height": 120
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-4",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 616,
+      "y": 2584,
+      "width": 90,
+      "height": 132
+    },
+    "output": "dist/assets/d09/products/d09-menu3-hand-puppet-4.webp",
+    "dimensions": {
+      "width": 90,
+      "height": 132
+    }
+  },
+  {
+    "productId": "d09-menu3-hand-puppet-5",
+    "source": "evidence/d09/menu-3.webp",
+    "sourcePoster": "assets/d09/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3015
+    },
+    "crop": {
+      "x": 706,
+      "y": 2577,
+      "width": 98,
+      "height": 139
+    },
+    "output": "dist/assets/d09/products/d09-menu3-hand-puppet-5.webp",
+    "dimensions": {
+      "width": 98,
+      "height": 139
+    }
+  },
+  {
+    "productId": "2026-kv-poster",
+    "source": "evidence/d09/menu-4.webp",
+    "sourcePoster": "assets/d09/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2865
+    },
+    "crop": {
+      "x": 172,
+      "y": 731,
+      "width": 384,
+      "height": 305
+    },
+    "output": "dist/assets/d09/products/2026-kv-poster.webp",
+    "dimensions": {
+      "width": 384,
+      "height": 305
+    }
+  },
+  {
+    "productId": "countdown-card",
+    "source": "evidence/d09/menu-4.webp",
+    "sourcePoster": "assets/d09/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2865
+    },
+    "crop": {
+      "x": 597,
+      "y": 731,
+      "width": 306,
+      "height": 305
+    },
+    "output": "dist/assets/d09/products/countdown-card.webp",
+    "dimensions": {
+      "width": 306,
+      "height": 305
+    }
+  },
+  {
+    "productId": "character-stamp",
+    "source": "evidence/d09/menu-4.webp",
+    "sourcePoster": "assets/d09/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2865
+    },
+    "crop": {
+      "x": 193,
+      "y": 1163,
+      "width": 693,
+      "height": 447
+    },
+    "output": "dist/assets/d09/products/character-stamp.webp",
+    "dimensions": {
+      "width": 693,
+      "height": 447
+    }
+  },
+  {
+    "productId": "movie-card",
+    "source": "evidence/d09/menu-4.webp",
+    "sourcePoster": "assets/d09/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2865
+    },
+    "crop": {
+      "x": 138,
+      "y": 2008,
+      "width": 802,
+      "height": 450
+    },
+    "output": "dist/assets/d09/products/movie-card.webp",
+    "dimensions": {
+      "width": 802,
+      "height": 450
+    }
+  }
+]

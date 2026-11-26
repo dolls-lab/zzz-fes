@@ -1,0 +1,2118 @@
+{
+  "schemaVersion": 1,
+  "eventTitle": "绝区零 FES",
+  "updatedDate": "2026-11-26",
+  "purpose": "跨轮次继续逐摊核对的线索队列；不是已核实摊位目录。",
+  "sources": [
+    {
+      "id": "xhs-community-cd-6afefc82000000002b03a492",
+      "platform": "小红书",
+      "authorName": "芝士魚chiizu",
+      "kind": "community_compilation",
+      "isOfficial": false,
+      "url": "https://www.xiaohongshu.com/explore/6afefc82000000002b03a492?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDI-36XbXZ77OdWPqu6iGbq5A=&xsec_source=pc_feed",
+      "readDate": "2026-11-25",
+      "recordedFrom": "root 通过内置浏览器读取后提供的转录",
+      "notes": [
+        "C-D 区合集由用户整理，不是官方摊位公告。",
+        "此处 profileToken 是主页路径 token，与小红书号 xhsId 不同。"
+      ]
+    },
+    {
+      "id": "xhs-community-ab-6afef95f000000002a01e964",
+      "platform": "小红书",
+      "authorName": "芝士魚chiizu",
+      "authorXhsId": "Fis_cheese",
+      "kind": "community_compilation",
+      "isOfficial": false,
+      "url": "https://www.xiaohongshu.com/user/profile/622c28e1000000001000f57a/6afef95f000000002a01e964?xsec_token=ABHykVsuqMbR7nC9d_sa_aVUGPzjNsJAQq89N7590zJYs=&xsec_source=pc_user",
+      "readDate": "2026-11-25",
+      "recordedFrom": "内置浏览器已读A-B合集转录"
+    }
+  ],
+  "rules": [
+    "未直接核对创作者原帖前，不把合集线索写成已核实事实。",
+    "officialBoothName 保持 null，直至原帖明确正式摊名；不能把账号昵称推断为摊名。",
+    "所有 xhsId 暂留空，不以主页 token 或笔记 ID 代替。",
+    "同一摊多个创作者保留各自来源与状态；合并菜单时维持现有 booth/product IDs。",
+    "本文件仅维护队列与进度，不直接改写 dist/data.js。"
+  ],
+  "progress": {
+    "boothSlots": 36,
+    "creatorLeads": 73,
+    "profileLinks": 69,
+    "cataloguedBooths": 32,
+    "sourceFolders": 74,
+    "originalImages": 335,
+    "creatorStatuses": {
+      "catalogued_sources": 48,
+      "missing_profile_link": 4,
+      "pending_primary_verification": 19,
+      "originals_saved": 1,
+      "verified_existing": 1
+    }
+  },
+  "queue": [
+    {
+      "id": "xhs-ab-a01",
+      "area": "A",
+      "boothNumber": "A01",
+      "officialBoothName": "万谷丰登",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "万谷丰登",
+          "profileToken": "635216f7000000001901cfd1",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/635216f7000000001901cfd1",
+          "xhsId": "6786535142",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+              "title": "绝区零FES2026摊宣｜A01 万谷丰登✨",
+              "folder": "a01",
+              "savedImages": 6,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "万谷丰登",
+      "products": 263
+    },
+    {
+      "id": "xhs-ab-a02",
+      "area": "A",
+      "boothNumber": "A02",
+      "officialBoothName": "甲板下的鸽子窝",
+      "status": "pending_primary_verification",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "甲板下的鸽子窝",
+          "profileToken": "",
+          "profileUrl": "",
+          "xhsId": "",
+          "status": "missing_profile_link",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ]
+    },
+    {
+      "id": "xhs-ab-a03",
+      "area": "A",
+      "boothNumber": "A03",
+      "officialBoothName": "四色绮想&淬火红茶馆",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "淬火社同人周边",
+          "profileToken": "681cb15e000000000d008c2d",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/681cb15e000000000d008c2d",
+          "xhsId": "CuiHuoShe",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/681cb15e000000000d008c2d/6b01cf89000000002b01f3f0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TP3pcTPC9-U1KPdKC7FP1VI=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/681cb15e000000000d008c2d/6b01cf89000000002b01f3f0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TP3pcTPC9-U1KPdKC7FP1VI=&xsec_source=pc_user",
+              "title": "一份平平无奇的小菜单",
+              "folder": "a03-cuihuoshe",
+              "savedImages": 4,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "4C-Fantasy（四色绮想）",
+          "profileToken": "648ecf59000000000f0061db",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db",
+          "xhsId": "9726467399",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+              "title": "绝区零FES2026同人贩售物一览A03",
+              "folder": "a03-4cfantasy",
+              "savedImages": 6,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "四色绮想&淬火红茶馆",
+      "products": 188
+    },
+    {
+      "id": "xhs-ab-a04",
+      "area": "A",
+      "boothNumber": "A04",
+      "officialBoothName": "吼吼方薯八重奏",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "薯粉泥",
+          "profileToken": "62b1fa0d000000001b02ad51",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/62b1fa0d000000001b02ad51",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "方person也",
+          "profileToken": "641ef5cd000000001201381a",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/641ef5cd000000001201381a",
+          "xhsId": "6138737789",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+              "title": "绝区零FES完整菜单！",
+              "folder": "a04-fangperson",
+              "savedImages": 4,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "吼吼方薯八重奏",
+      "products": 156
+    },
+    {
+      "id": "xhs-ab-a05",
+      "area": "A",
+      "boothNumber": "A05",
+      "officialBoothName": "AAA萌妹批发中心",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "-凉夏-【Fes-A05】",
+          "profileToken": "58f4525050c4b4510fe4e10f",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/58f4525050c4b4510fe4e10f",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "珂珂希尔",
+          "profileToken": "5c838b2d0000000016007e05",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5c838b2d0000000016007e05",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "YUYA🐟",
+          "profileToken": "6119380700000000200296d5",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/6119380700000000200296d5",
+          "xhsId": "4223544852",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/search_result/6af26e82000000002b01ca75?xsec_token=AB0VLh0bHJaIq7-TL-TeUD_GV0dYLlSsczKV528aOw9N0=&xsec_source=",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/search_result/6af26e82000000002b01ca75?xsec_token=AB0VLh0bHJaIq7-TL-TeUD_GV0dYLlSsczKV528aOw9N0=&xsec_source=",
+              "title": "绝区零FES参展摊宣🩷🤍🖤后滑菜单",
+              "folder": "a05-yuya",
+              "savedImages": 7,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "AAA萌妹批发中心",
+      "products": 34
+    },
+    {
+      "id": "xhs-ab-a06",
+      "area": "A",
+      "boothNumber": "A06",
+      "officialBoothName": "猫猫头工作室",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "猫猫头工作室",
+          "profileToken": "662dc63e000000001c014a52",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/662dc63e000000001c014a52",
+          "xhsId": "95123565487",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/662dc63e000000001c014a52/6b0553b9000000002b026aeb?xsec_token=ABilI8RkEyDYET4YyD4-TuWV-bwWgiBbZ8Gp_Ik5vsgAQ=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/662dc63e000000001c014a52/6b0553b9000000002b026aeb?xsec_token=ABilI8RkEyDYET4YyD4-TuWV-bwWgiBbZ8Gp_Ik5vsgAQ=&xsec_source=pc_user",
+              "title": "绝区零fesA06摊宣第一弹来啦",
+              "folder": "a06-maomaotou",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "猫猫头工作室",
+      "products": 400
+    },
+    {
+      "id": "xhs-ab-a07",
+      "area": "A",
+      "boothNumber": "A07",
+      "officialBoothName": null,
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "三甜",
+          "profileToken": "6052d41300000000010026cf",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf",
+          "xhsId": "1169381319",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+              "title": "丽都一瞬vol1.绝区零FES2026首发全员向企划",
+              "folder": "a07-santian",
+              "savedImages": 3,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "有猫饼同人社",
+          "profileToken": "618c83fb0000000010006ef4",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4",
+          "xhsId": "6346339408",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+              "title": "【绝区零FES】A07 正式摊宣 附菜单实物",
+              "folder": "a07-youmaobing",
+              "savedImages": 9,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "麦O劳美味大汉堡",
+          "profileToken": "5b41af04e8ac2b78ca442c82",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82",
+          "xhsId": "639531994",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+              "title": "绝区零Fes 第二弹摊宣来啦！！",
+              "folder": "a07-hamburger-part2",
+              "savedImages": 8,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "三分甜麦麦薯饼",
+      "products": 267
+    },
+    {
+      "id": "xhs-ab-a08",
+      "area": "A",
+      "boothNumber": "A08",
+      "officialBoothName": null,
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "摩卡北北",
+          "profileToken": "67d178b1000000000d009505",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505",
+          "xhsId": "26757899131",
+          "status": "originals_saved",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+              "title": "【摩卡北北】绝区零FES制品菜单第八弹！",
+              "folder": "a08-mokabeibei-part8",
+              "savedImages": 4,
+              "catalogued": false
+            }
+          ]
+        },
+        {
+          "displayName": "仙家严选大碗茶",
+          "profileToken": "5f30176500000000010053d4",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5f30176500000000010053d4",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "摩卡北北",
+      "products": 56
+    },
+    {
+      "id": "xhs-ab-a09",
+      "area": "A",
+      "boothNumber": "A09",
+      "officialBoothName": "是悠咪的漫长假期",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "冰镇H2O",
+          "profileToken": "653521ca000000000301cb36",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36",
+          "xhsId": "3688885998",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+              "title": "~2026绝区零FES摊宣菜单~",
+              "folder": "a09-h2o",
+              "savedImages": 6,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "殇雪笙桃",
+          "profileToken": "68b3fa86000000001a00a81f",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f",
+          "xhsId": "27453062322",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+              "title": "绝区零fes滑铲成功结算！",
+              "folder": "a09-shangxue",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "歆麦why",
+          "profileToken": "66f51f65000000001d021460",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460",
+          "xhsId": "63805881037",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+              "title": "2026绝区零fes摊宣！来！",
+              "folder": "a09-xinmai",
+              "savedImages": 9,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "夜离",
+          "profileToken": "62a202790000000021026613",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613",
+          "xhsId": "5411580539",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+              "title": "a09悠真宣摊！",
+              "folder": "a09-yeli",
+              "savedImages": 7,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "是悠咪的漫长假期",
+      "products": 109
+    },
+    {
+      "id": "xhs-ab-b01",
+      "area": "B",
+      "boothNumber": "B01",
+      "officialBoothName": "空巡局",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "摸鱼的契约叔",
+          "profileToken": "63fcbda5000000001f033515",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515",
+          "xhsId": "8958733852",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/63fcbda5000000001f033515/6b06485e000000002a02f9fe?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mY55gNmgCy2XSopav2HYRQE=&xsec_source=pc_user",
+              "title": "B01 时辉工业 先导菜单",
+              "folder": "b01-qiyueshu",
+              "savedImages": 2,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "狗空不是米吹",
+          "profileToken": "63d73027000000002702aa1a",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a",
+          "xhsId": "5030799621",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+              "title": "绝区零布梦嘉年华空巡局制品菜单第一弹",
+              "folder": "b01-goukong",
+              "savedImages": 3,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "空巡局",
+      "products": 48
+    },
+    {
+      "id": "xhs-ab-b02",
+      "area": "B",
+      "boothNumber": "B02",
+      "officialBoothName": "转学生背后身份竟是！",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "德黑兰潜水灵芝",
+          "profileToken": "5b9e72fe98c11e000140fd56",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5b9e72fe98c11e000140fd56",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "雪饼不是仙贝",
+          "profileToken": "63288b100000000023024f27",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/63288b100000000023024f27",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "深海骨尾魚-",
+          "profileToken": "651955fb0000000023027695",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/651955fb0000000023027695",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "西红柿酱",
+          "profileToken": "6636e00600000000070050ba",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/6636e00600000000070050ba",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "鱼芝士",
+          "profileToken": "64e1b844000000000100d743",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/64e1b844000000000100d743",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "谙虞",
+          "profileToken": "5fc97e5900000000010095e2",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5fc97e5900000000010095e2",
+          "xhsId": "1091695108",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/search_result/6b002041000000002903ea02?xsec_token=ABbZTIyo5K4tFWAqQ5X7a1AcYE7MprlZpRy_D4-pXsNv8=&xsec_source=",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/search_result/6b002041000000002903ea02?xsec_token=ABbZTIyo5K4tFWAqQ5X7a1AcYE7MprlZpRy_D4-pXsNv8=&xsec_source=",
+              "title": "带着偷懒菜单来了",
+              "folder": "b02-anyu",
+              "savedImages": 7,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "¹今日份『%#b&■』時間。。",
+          "profileToken": "67f4834b000000000e02fe1a",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/67f4834b000000000e02fe1a",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "转学生背后身份竟是！",
+      "products": 18
+    },
+    {
+      "id": "xhs-ab-b03",
+      "area": "B",
+      "boothNumber": "B03",
+      "officialBoothName": null,
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "翎山重工",
+          "profileToken": "63e392c80000000027037314",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314",
+          "xhsId": "5031489769",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
+              "title": "✨绝区零FES制品汇总（菜单）",
+              "folder": "b03-lingshan",
+              "savedImages": 2,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "世界遗忘我",
+          "profileToken": "660cbcb0000000000d0241f4",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/660cbcb0000000000d0241f4",
+          "xhsId": "shijieyiwangwo",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/660cbcb0000000000d0241f4/6aef1ce9000000001001109b?xsec_token=AB-iyowpC0xi_x2eZAzlwnwEbhwHPzDZL51v7ehMTF2pc=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/660cbcb0000000000d0241f4/6aef1ce9000000001001109b?xsec_token=AB-iyowpC0xi_x2eZAzlwnwEbhwHPzDZL51v7ehMTF2pc=&xsec_source=pc_user",
+              "title": "2026zzzFes参展确认！",
+              "folder": "b03-shijie",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "翎山重工 & 世界遗忘我",
+      "products": 93
+    },
+    {
+      "id": "xhs-ab-b04",
+      "area": "B",
+      "boothNumber": "B04",
+      "officialBoothName": "猫毛过敏中心",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "一打柯基",
+          "profileToken": "5c07edbb000000000501b2ef",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5c07edbb000000000501b2ef",
+          "xhsId": "544821827",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/search_result/6af23c94000000002a02d7ab?xsec_token=AB0VLh0bHJaIq7-TL-TeUD_JvEsnEsazvEyu9aMppA2ns=&xsec_source=",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/search_result/6af23c94000000002a02d7ab?xsec_token=AB0VLh0bHJaIq7-TL-TeUD_JvEsnEsazvEyu9aMppA2ns=&xsec_source=",
+              "title": "绝区零2026 FES | 布梦嘉年华 参展确认",
+              "folder": "b04-corgi",
+              "savedImages": 7,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "艾比里德尔",
+          "profileToken": "5fb32b81000000000101e210",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5fb32b81000000000101e210",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "-茗明竹-",
+          "profileToken": "62c1983d000000001b028ffa",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/62c1983d000000001b028ffa",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "猫毛过敏中心",
+      "products": 154
+    },
+    {
+      "id": "xhs-ab-b05",
+      "area": "B",
+      "boothNumber": "B05",
+      "officialBoothName": "大狗嚼嚼嚼",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "一般路过的同人女",
+          "profileToken": "6502dd370000000002013c15",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15",
+          "xhsId": "6449735425",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+              "title": "绝区零fes摊宣袭来！",
+              "folder": "b05-tongrennv",
+              "savedImages": 2,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "五万五",
+          "profileToken": "64a2f17b000000001001d5ae",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/64a2f17b000000001001d5ae",
+          "xhsId": "4359643216",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/64a2f17b000000001001d5ae/6af98505000000002a02e831?xsec_token=ABGJI10gSL8UrQJuH3w-aTqoNhwXWsysBwr6fSVBlRp3E=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/64a2f17b000000001001d5ae/6af98505000000002a02e831?xsec_token=ABGJI10gSL8UrQJuH3w-aTqoNhwXWsysBwr6fSVBlRp3E=&xsec_source=pc_user",
+              "title": "【绝区零FES】B05摊宣✨",
+              "folder": "b05-wuwanwu",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "大狗嚼嚼嚼",
+      "products": 159
+    },
+    {
+      "id": "xhs-ab-b06",
+      "area": "B",
+      "boothNumber": "B06",
+      "officialBoothName": "Level 咖啡厅",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "染式咖啡",
+          "profileToken": "64165fbd0000000012010358",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/64165fbd0000000012010358",
+          "xhsId": "KOFF1E",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+              "title": "绝区零FES摊宣第一弹！",
+              "folder": "b06-ranshi",
+              "savedImages": 8,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "Level 咖啡厅",
+      "products": 36
+    },
+    {
+      "id": "xhs-ab-b07",
+      "area": "B",
+      "boothNumber": "B07",
+      "officialBoothName": "旅涂剧社",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "旅涂剧社",
+          "profileToken": "650f2a6d0000000012007699",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699",
+          "xhsId": "9337157320",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0190b5000000002b02b353?xsec_token=ABJM6fmdH93Smv3Cm_CVr5THrSBo5_NorhdFv7xM3TRPQ=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0190b5000000002b02b353?xsec_token=ABJM6fmdH93Smv3Cm_CVr5THrSBo5_NorhdFv7xM3TRPQ=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B07摊位摊宣第1弹",
+              "folder": "b07-lvtu-part1",
+              "savedImages": 5,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B07摊位摊宣第2弹",
+              "folder": "b07-lvtu-part2",
+              "savedImages": 10,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B07摊位摊宣第3弹",
+              "folder": "b07-lvtu-part3",
+              "savedImages": 6,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B07摊位摊宣第4弹",
+              "folder": "b07-lvtu-part4",
+              "savedImages": 7,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "麻瓜佐",
+          "profileToken": "64a1c114000000001001ee24",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/64a1c114000000001001ee24",
+          "xhsId": "5581186127",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B07摊位摊宣第2弹",
+              "folder": "b07-lvtu-part2",
+              "savedImages": 10,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "不愿透露姓名的Coria",
+          "profileToken": "655076e1000000000802cdc5",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/655076e1000000000802cdc5",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "LxAE_OWO",
+          "profileToken": "",
+          "profileUrl": "",
+          "xhsId": "",
+          "status": "missing_profile_link",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。",
+        "原合集KKR归属B07；旅涂剧社本人第三弹明确B08，已修正。"
+      ],
+      "displayName": "旅涂剧社",
+      "products": 211
+    },
+    {
+      "id": "xhs-ab-b08",
+      "area": "B",
+      "boothNumber": "B08",
+      "officialBoothName": "反应过来已是豪饮",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "旅涂剧社",
+          "profileToken": "650f2a6d0000000012007699",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699",
+          "xhsId": "9337157320",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040983000000002b0290d6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ZISD91zeAB0N1jFMbKnBTc=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040983000000002b0290d6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ZISD91zeAB0N1jFMbKnBTc=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B08摊位摊宣第1弹",
+              "folder": "b08-lvtu-part1",
+              "savedImages": 5,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0409f4000000001802d186?xsec_token=ABUWWNxvjB5Ua7yyS67SO81bzqqgNf5uBm06eVI9ar0_I=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B08摊位摊宣第2弹",
+              "folder": "b08-lvtu-part2",
+              "savedImages": 2,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B08摊位摊宣第3弹",
+              "folder": "b08-lvtu-part3",
+              "savedImages": 4,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "yuyiosang",
+          "profileToken": "5dfc72010000000001003e8c",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5dfc72010000000001003e8c",
+          "xhsId": "753507591",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040983000000002b0290d6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ZISD91zeAB0N1jFMbKnBTc=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040983000000002b0290d6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ZISD91zeAB0N1jFMbKnBTc=&xsec_source=pc_user",
+              "title": "绝区零FES 2026 同人B08摊位摊宣第1弹",
+              "folder": "b08-lvtu-part1",
+              "savedImages": 5,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "黑特",
+          "profileToken": "5f7af52b000000000100057b",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5f7af52b000000000100057b",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "YAN034",
+          "profileToken": "",
+          "profileUrl": "",
+          "xhsId": "",
+          "status": "missing_profile_link",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": ""
+        },
+        {
+          "displayName": "カケルKKR不会画画（开稿中）",
+          "profileToken": "657c646900000000200306aa",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/657c646900000000200306aa",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "primary_source_corrected",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user"
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "反应过来已是豪饮",
+      "products": 89
+    },
+    {
+      "id": "xhs-ab-b09",
+      "area": "B",
+      "boothNumber": "B09",
+      "officialBoothName": "徐萌萌",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "徐萌萌",
+          "profileToken": "604ad6e6000000000100b6a3",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/604ad6e6000000000100b6a3",
+          "xhsId": "9527925547",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-ab-6afef95f000000002a01e964",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/604ad6e6000000000100b6a3/6afed977000000002a0295c7?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRFKCw3lPS0vaAHpzCo0lkI=&xsec_source=pc_user",
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/604ad6e6000000000100b6a3/6afed977000000002a0295c7?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRFKCw3lPS0vaAHpzCo0lkI=&xsec_source=pc_user",
+              "title": "绝区零FES提前点单+赠送签绘+大菜单+新无料",
+              "folder": "b09-xumengmeng",
+              "savedImages": 5,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/604ad6e6000000000100b6a3/6af98db0000000002501e895?xsec_token=ABGJI10gSL8UrQJuH3w-aTqtpP7GLDL-X0Mi16CDJhwAU=&xsec_source=pc_user",
+              "title": "【绝区零FES】B09徐萌萌正式摊宣来咯",
+              "folder": "b09-xumengmeng-formal",
+              "savedImages": 9,
+              "catalogued": false
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/604ad6e6000000000100b6a3/6b012e8a000000001803bbe7?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TBaWgL26kvXBT9N5UcqiAi4=&xsec_source=pc_user",
+              "title": "【绝区零FES】给大家画签绘+缺货补货说明",
+              "folder": "b09-xumengmeng-restock",
+              "savedImages": 3,
+              "catalogued": false
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "合集仅作线索，待创作者原帖核实。"
+      ],
+      "displayName": "徐萌萌",
+      "products": 271
+    },
+    {
+      "id": "xhs-cd-c01",
+      "area": "C",
+      "boothNumber": "C01",
+      "officialBoothName": null,
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "鱼爸养生小铺",
+          "profileToken": "5b289438f7e8b90bd7242018",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5b289438f7e8b90bd7242018",
+          "xhsId": "278495770",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/5b289438f7e8b90bd7242018/6b05275e000000002601077b?xsec_token=ABilI8RkEyDYET4YyD4-TuWfRfKW4JMsWWQRddWjihws8=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b289438f7e8b90bd7242018/6b05275e000000002601077b?xsec_token=ABilI8RkEyDYET4YyD4-TuWfRfKW4JMsWWQRddWjihws8=&xsec_source=pc_user",
+              "title": "菜单看看？📢 绝区零FES 2026|布梦嘉年华",
+              "folder": "c01-yuba",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "鱼爸养生小铺",
+      "products": 11
+    },
+    {
+      "id": "xhs-cd-c02",
+      "area": "C",
+      "boothNumber": "C02",
+      "officialBoothName": "猫狗豆line & 可爱公馆",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "可爱公馆（绝FES准备中）",
+          "profileToken": "5f9186d30000000001004330",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330",
+          "xhsId": "1021814915",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user",
+              "title": "绝区零FES同人区C02｜制品菜单一览",
+              "folder": "c02-kawaii",
+              "savedImages": 1,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6afdbd30000000002a028a50?xsec_token=ABuZ6pRNiy--a04FXEmayWZy1rvMy0Wk2mDyuyAizDGw4=&xsec_source=pc_user",
+              "title": "绝FES的摊位活动单独发发～",
+              "folder": "c02-kawaii-activities",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "Thoyadoggy【猫狗豆line版】",
+          "profileToken": "6648dde9000000000700557b",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/6648dde9000000000700557b",
+          "xhsId": "thoyadoggy_shop",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/6648dde9000000000700557b/6afc3c940000000016030f4b?xsec_token=AB6aJef607yjwYSAEHFF8pdNmbALqjR4gdCn6sJ2izcHY=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/6648dde9000000000700557b/6afc3c940000000016030f4b?xsec_token=AB6aJef607yjwYSAEHFF8pdNmbALqjR4gdCn6sJ2izcHY=&xsec_source=pc_user",
+              "title": "【摊宣整合】绝区零fes2026",
+              "folder": "c02-thoyadoggy",
+              "savedImages": 2,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "猫狗豆line & 可爱公馆",
+      "products": 369
+    },
+    {
+      "id": "xhs-cd-c03",
+      "area": "C",
+      "boothNumber": "C03",
+      "officialBoothName": "蔷薇石英",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "CAISENA",
+          "profileToken": "64ef84d30000000004027a9b",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/64ef84d30000000004027a9b",
+          "xhsId": "9962060975",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/64ef84d30000000004027a9b/6b011b480000000016031e89?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFLEVqRYYEy8bFQJY-29k6c=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/64ef84d30000000004027a9b/6b011b480000000016031e89?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFLEVqRYYEy8bFQJY-29k6c=&xsec_source=pc_user",
+              "title": "🌟绝区零FES2026制品信息🌟",
+              "folder": "c03-caisena",
+              "savedImages": 11,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "蔷薇石英",
+      "products": 46
+    },
+    {
+      "id": "xhs-cd-c04",
+      "area": "C",
+      "boothNumber": "C04",
+      "officialBoothName": "今天中午吃什么",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "白面包裹小黑猫",
+          "profileToken": "655c7a03000000000800018b",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b",
+          "xhsId": "27736308091",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/655c7a03000000000800018b/6afef19f000000002b007282?xsec_token=ABHykVsuqMbR7nC9d_sa_aVdgiC7z_tbymLPPzo-xKH_c=&xsec_source=pc_user",
+              "title": "绝区零fes参展制品公开✨",
+              "folder": "c04-blackcat",
+              "savedImages": 7,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "零时钟点工",
+          "profileToken": "625c39610000000021023df4",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/625c39610000000021023df4",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "今天中午吃什么",
+      "products": 27
+    },
+    {
+      "id": "xhs-cd-c05",
+      "area": "C",
+      "boothNumber": "C05",
+      "officialBoothName": "娃娃菜特供粥铺",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "高山娃娃菜",
+          "profileToken": "60d835d70000000001004cb1",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1",
+          "xhsId": "1151926361",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+              "title": "绝区零FES娃娃菜同人制品详细摊宣来啦！",
+              "folder": "c05-wawacai",
+              "savedImages": 3,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+              "title": "绝区零FES摊宣第二弹！",
+              "folder": "c05-wawacai-part2",
+              "savedImages": 6,
+              "catalogued": false
+            }
+          ]
+        },
+        {
+          "displayName": "阿粥（无糖多冰版）",
+          "profileToken": "5bff7cb144363b59069c99b4",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5bff7cb144363b59069c99b4",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "娃娃菜特供粥铺",
+      "products": 281
+    },
+    {
+      "id": "xhs-cd-c06",
+      "area": "C",
+      "boothNumber": "C06",
+      "officialBoothName": "AA贝果专业空洞拾遗",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "-saske-",
+          "profileToken": "5cde662b000000001002afb9",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5cde662b000000001002afb9",
+          "xhsId": "26482798234",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/search_result/6b0582b2000000001b01c5ce?xsec_token=ABh82yexlFrddlVJ3BR-su2vTvQLW5EjHt5FxaPTnbVic=&xsec_source=",
+              "title": "【绝区零FES】嗨嗨嗨C06总摊宣来咯💥",
+              "folder": "c06",
+              "savedImages": 16,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "AA贝果专业空洞拾遗",
+      "products": 196
+    },
+    {
+      "id": "xhs-cd-c07",
+      "area": "C",
+      "boothNumber": "C07",
+      "officialBoothName": "一生的请求",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "VIA石楠",
+          "profileToken": "66b37d39000000001d030600",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600",
+          "xhsId": "94116046294",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+              "title": "绝区零FES2026【C07一生的请求】正式摊宣",
+              "folder": "c07-via",
+              "savedImages": 6,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "奥奥orsat",
+          "profileToken": "5d9f18fc0000000001009687",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5d9f18fc0000000001009687",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "一生的请求",
+      "products": 39
+    },
+    {
+      "id": "xhs-cd-c08",
+      "area": "C",
+      "boothNumber": "C08",
+      "officialBoothName": "异世界狂欢",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "花久花酒",
+          "profileToken": "66960ab8000000000f037b66",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66",
+          "xhsId": "26586135124",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+              "title": "【2026绝区零FES】C08 正式摊宣",
+              "folder": "c08-huajiu",
+              "savedImages": 8,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "异世界狂欢",
+      "products": 41
+    },
+    {
+      "id": "xhs-cd-c09",
+      "area": "C",
+      "boothNumber": "C09",
+      "officialBoothName": "午起的鸟儿搜打撤",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "中午起床",
+          "profileToken": "5d374985000000001200274b",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5d374985000000001200274b",
+          "xhsId": "365980333",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/5d374985000000001200274b/6b010261000000002501216b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TENM-LnDkmf7SrjXM6fzSGU=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5d374985000000001200274b/6b010261000000002501216b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TENM-LnDkmf7SrjXM6fzSGU=&xsec_source=pc_user",
+              "title": "绝区零FES终宣【菜单】",
+              "folder": "c09-noon",
+              "savedImages": 5,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "小鸟软糖",
+          "profileToken": "5c8c81da000000001000daf7",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5c8c81da000000001000daf7",
+          "xhsId": "",
+          "status": "pending_primary_verification",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "午起的鸟儿搜打撤",
+      "products": 304
+    },
+    {
+      "id": "xhs-cd-d01",
+      "area": "D",
+      "boothNumber": "D01",
+      "officialBoothName": "原汁云喵 × 喵游星辰",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "原汁云喵",
+          "profileToken": "63dba288000000002702b44a",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a",
+          "xhsId": "5075324066",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+              "title": "🌟【绝区零FES2026】D01 正式摊宣✨",
+              "folder": "d01-yunmiao",
+              "savedImages": 6,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "原汁云喵 × 喵游星辰",
+      "products": 28
+    },
+    {
+      "id": "xhs-cd-d02",
+      "area": "D",
+      "boothNumber": "D02",
+      "officialBoothName": "那个S什么N的",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "SuperAppleMan",
+          "profileToken": "64ac0c75000000000b01600b",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b",
+          "xhsId": "9771593076",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/search_result/6afb0f5c000000001902634e?xsec_token=AB7NFljQ9BQ98RqgiSUSdSkKWQYrpVcjm0Gp72doT9uuw=&xsec_source=",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/search_result/6afb0f5c000000001902634e?xsec_token=AB7NFljQ9BQ98RqgiSUSdSkKWQYrpVcjm0Gp72doT9uuw=&xsec_source=",
+              "title": "摊宣绝区零FES 2026",
+              "folder": "d02-superapple",
+              "savedImages": 1,
+              "catalogued": false
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+              "title": "绝区零FES 菜單出來了！",
+              "folder": "d02-superapple-menu",
+              "savedImages": 3,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "Seseren",
+          "profileToken": "666bd21a000000001c000558",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558",
+          "xhsId": "11676399805",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+          "notes": [
+            "合集作者标注“应该”；与 D02 的对应关系必须优先核对，不得据此认定已参展。"
+          ],
+          "nextActions": [
+            "先确认是否确属 D02，再整理制品",
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+              "title": "绝区零fes 再修改完_final.png",
+              "folder": "d02-seseren",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "那个S什么N的",
+      "products": 43
+    },
+    {
+      "id": "xhs-cd-d03",
+      "area": "D",
+      "boothNumber": "D03",
+      "officialBoothName": "海棠韭号",
+      "status": "booth_confirmed_menu_pending",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "姬海棠羽笠果",
+          "profileToken": "64ccf5a4000000000b005826",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/64ccf5a4000000000b005826",
+          "xhsId": "4377075668",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/64ccf5a4000000000b005826/6af455840000000022038524?xsec_token=ABfJyBmhGcqnpIP_YCxxZludFmp0_xRtlAH8LFP7TY3_c=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/64ccf5a4000000000b005826/6af455840000000022038524?xsec_token=ABfJyBmhGcqnpIP_YCxxZludFmp0_xRtlAH8LFP7TY3_c=&xsec_source=pc_user",
+              "title": "绝区零fes我来啦",
+              "folder": "d03-haitang",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "一万根韭菜",
+          "profileToken": "5b3ad6dcf7e8b97142d161d5",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5b3ad6dcf7e8b97142d161d5",
+          "xhsId": "117338620",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/5b3ad6dcf7e8b97142d161d5/6af454430000000026027636?xsec_token=ABfJyBmhGcqnpIP_YCxxZluWJA7jSCFfH5rNsH_lnycZY=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b3ad6dcf7e8b97142d161d5/6af454430000000026027636?xsec_token=ABfJyBmhGcqnpIP_YCxxZluWJA7jSCFfH5rNsH_lnycZY=&xsec_source=pc_user",
+              "title": "绝区零fes2026摊宣D03",
+              "folder": "d03-leek",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "海棠韭号",
+      "products": 0
+    },
+    {
+      "id": "xhs-cd-d04",
+      "area": "D",
+      "boothNumber": "D04",
+      "officialBoothName": "心跳第七次",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "七赫兹_SevenHz",
+          "profileToken": "5d0480380000000011011dd7",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7",
+          "xhsId": "7_Hertz",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+              "title": "绝区零FES 新作明天公开！ 菜单抢先看❤️",
+              "folder": "d04-sevenhz-dream",
+              "savedImages": 10,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+              "title": "绝区零FES 妄想天使校服版 第一份菜单❤️",
+              "folder": "d04-sevenhz-school",
+              "savedImages": 10,
+              "catalogued": true
+            }
+          ]
+        },
+        {
+          "displayName": "心脏弱真君",
+          "profileToken": "",
+          "profileUrl": "",
+          "xhsId": "",
+          "status": "missing_profile_link",
+          "associationStatus": "unverified_collection_claim",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "",
+          "notes": [
+            "合集提到昵称，但未提供主页链接；尚不能唯一确定账号。"
+          ],
+          "nextActions": [
+            "先找可核对的原帖或主页链接，避免匹配同名账号",
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "心跳第七次",
+      "products": 24
+    },
+    {
+      "id": "xhs-cd-d05",
+      "area": "D",
+      "boothNumber": "D05",
+      "officialBoothName": "寰宇诺亚的小摊儿",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "寰宇诺亚",
+          "profileToken": "5b0362e511be1004582134da",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da",
+          "xhsId": "112415140",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+              "title": "绝区零2026 FES | 布梦嘉年华 摊宣第一弹！",
+              "folder": "d05-noah",
+              "savedImages": 0,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+              "title": "绝区零2026 FES | 布梦嘉年华 摊宣第一弹！",
+              "folder": "d05-noah-part1",
+              "savedImages": 6,
+              "catalogued": false
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+              "title": "绝区零2026 FES | 布梦嘉年华 摊宣第二弹！",
+              "folder": "d05-noah-part2",
+              "savedImages": 4,
+              "catalogued": false
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+              "title": "绝区零2026 FES | 布梦嘉年华 摊宣第三弹！",
+              "folder": "d05-noah-part3",
+              "savedImages": 3,
+              "catalogued": false
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+              "title": "绝区零2026 FES | 布梦嘉年华 摊宣第四弹！",
+              "folder": "d05-noah-part4",
+              "savedImages": 4,
+              "catalogued": false
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b050cfc00000000250135fc?xsec_token=ABilI8RkEyDYET4YyD4-TuWWqW6030jxtSUXToIXzMJ_0=&xsec_source=pc_user",
+              "title": "绝区零2026 FES | 布梦嘉年华 摊宣第五弹！",
+              "folder": "d05-noah-part5",
+              "savedImages": 1,
+              "catalogued": false
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "寰宇诺亚的小摊儿",
+      "products": 134
+    },
+    {
+      "id": "xhs-cd-d06",
+      "area": "D",
+      "boothNumber": "D06",
+      "officialBoothName": "ONANA Robotics",
+      "status": "booth_confirmed_menu_pending",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "ONANA Robotics",
+          "profileToken": "6814ba2d000000000d008c0b",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b",
+          "xhsId": "49299532604",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b/6af1965c0000000036016f75?xsec_token=ABmYIn2SU7nrjGXt-XtzEbTya_gOgTceSbve2HlkmQs8A=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b/6af1965c0000000036016f75?xsec_token=ABmYIn2SU7nrjGXt-XtzEbTya_gOgTceSbve2HlkmQs8A=&xsec_source=pc_user",
+              "title": "2026绝区零FES 参展确认！",
+              "folder": "d06-onana",
+              "savedImages": 1,
+              "catalogued": true
+            },
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b/6af305670000000024031998?xsec_token=ABJTKQDe4I7GKt1d_ltcPSK6QkRlcfYFsjQsivn7Wie3E=&xsec_source=pc_user",
+              "title": "澄清声明",
+              "folder": "d06-onana-statement",
+              "savedImages": 2,
+              "catalogued": false
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "ONANA Robotics",
+      "products": 0
+    },
+    {
+      "id": "xhs-cd-d07",
+      "area": "D",
+      "boothNumber": "D07",
+      "officialBoothName": "新艾利都小猫批发商",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "西瓜啵啵好喝",
+          "profileToken": "6461d2fe000000001203489a",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a",
+          "xhsId": "2221372165",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+              "title": "📺绝区零·FES·摊宣📺",
+              "folder": "d07-xigua",
+              "savedImages": 4,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "新艾利都小猫批发商",
+      "products": 52
+    },
+    {
+      "id": "xhs-cd-d08",
+      "area": "D",
+      "boothNumber": "D08",
+      "officialBoothName": "哈米伦&中天无限公司",
+      "status": "booth_confirmed_menu_pending",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "哈米伦的弄笛者",
+          "profileToken": "659fb8d8000000001f038d2a",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/659fb8d8000000001f038d2a",
+          "xhsId": "7137128699",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/user/profile/659fb8d8000000001f038d2a/6afd7333000000002501e7f2?xsec_token=ABuZ6pRNiy--a04FXEmayWZxWxjDetxfGjMw4pSKP5rGk=&xsec_source=pc_user",
+          "notes": [],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/user/profile/659fb8d8000000001f038d2a/6afd7333000000002501e7f2?xsec_token=ABuZ6pRNiy--a04FXEmayWZxWxjDetxfGjMw4pSKP5rGk=&xsec_source=pc_user",
+              "title": "绝区零乐队 live 开演！【绝fes参展】",
+              "folder": "d08-hamelin",
+              "savedImages": 1,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "哈米伦&中天无限公司",
+      "products": 0
+    },
+    {
+      "id": "xhs-cd-d09",
+      "area": "D",
+      "boothNumber": "D09",
+      "officialBoothName": "邦布帮&KKOMDA",
+      "status": "partially_catalogued",
+      "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+      "sourceReadDate": "2026-11-25",
+      "creators": [
+        {
+          "displayName": "邦布帮",
+          "profileToken": "6551d9ff000000000202a20c",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/6551d9ff000000000202a20c",
+          "xhsId": "",
+          "status": "verified_existing",
+          "associationStatus": "verified_in_existing_work",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "",
+          "notes": [
+            "root 已在既有工作中核对 D09 邦布帮；该状态来自此前直接核验，并非本合集提供的核验证明。",
+            "本队列按本次记录要求保留 xhsId 为空；主页 token 不作小红书号。"
+          ],
+          "nextActions": []
+        },
+        {
+          "displayName": "KKOMDA",
+          "profileToken": "66f613e1000000001e00d422",
+          "profileUrl": "https://www.xiaohongshu.com/user/profile/66f613e1000000001e00d422",
+          "xhsId": "42207877907",
+          "status": "catalogued_sources",
+          "associationStatus": "primary_source_read",
+          "sourceId": "xhs-community-cd-6afefc82000000002b03a492",
+          "originalAnnouncementUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+          "notes": [
+            "菜单待核对并合并到现有 D09；不要替换或覆盖已核对的邦布帮制品与稳定 ID。"
+          ],
+          "nextActions": [
+            "打开创作者主页，核对账号昵称与小红书号",
+            "找到本届原始摊宣并核实区域、摊位号及正式摊名",
+            "逐页读取原图，整理制品类型、角色、获取方式、价格与单位",
+            "保存原图并为每件制品保存独立图片，再写入已核对目录",
+            "将已核对菜单并入现有 D09，保留各作者来源和原有制品 ID"
+          ],
+          "originalAnnouncements": [
+            {
+              "url": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+              "title": "绝区零2026FES制品公开！",
+              "folder": "d09-kkomda",
+              "savedImages": 3,
+              "catalogued": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "摊位号与创作者关联来自用户整理合集，除注明既有核验的条目外，均需回到创作者原帖核对。"
+      ],
+      "displayName": "邦布帮&KKOMDA",
+      "products": 70
+    }
+  ]
+}

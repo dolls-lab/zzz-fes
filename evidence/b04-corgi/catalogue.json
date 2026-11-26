@@ -1,0 +1,116 @@
+{
+  "boothFacts": {
+    "number": "B04",
+    "name": "猫毛过敏中心",
+    "event": "绝区零FES2026",
+    "venue": "杭州大会展中心",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "creator": {
+      "name": "一打柯基",
+      "xhsId": "544821827",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5c07edbb000000000501b2ef?channel_type=web_note_detail_r10&parent_page_channel_type=web_profile_board&xsec_token=ABwwKK-bVAp1fVR6UWJhtCbakblPz9wVWGWzjWB3OqgbE=&xsec_source=pc_user"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6af23c94000000002a02d7ab?xsec_token=AB0VLh0bHJaIq7-TL-TeUD_JvEsnEsazvEyu9aMppA2ns=&xsec_source=",
+    "coCreators": [
+      "艾比里德尔",
+      "-茗明竹-"
+    ],
+    "source": "七张预告均明确B04、一打柯基和杭州大会展中心；帖子正文确认摊名、11.27—11.29及合摊作者。"
+  },
+  "status": "awaiting_product_menu",
+  "description": "已确认B04猫毛过敏中心及作者一打柯基；本帖只有参展插画，商品菜单待补。",
+  "missing": [
+    "逐款制品菜单",
+    "商品价格与单位",
+    "赠品及活动条件"
+  ],
+  "products": [],
+  "posters": [
+    {
+      "src": "assets/b04-corgi/menu-1.webp",
+      "page": 1,
+      "type": "announcement_art",
+      "width": 1080,
+      "height": 1440,
+      "description": "参展确认插画；印有创作者一打柯基、B04、杭州大会展中心。没有商品名称、类型、售价或获取条件。"
+    },
+    {
+      "src": "assets/b04-corgi/menu-2.webp",
+      "page": 2,
+      "type": "announcement_art",
+      "width": 1080,
+      "height": 1440,
+      "description": "参展确认插画；印有创作者一打柯基、B04、杭州大会展中心。没有商品名称、类型、售价或获取条件。"
+    },
+    {
+      "src": "assets/b04-corgi/menu-3.webp",
+      "page": 3,
+      "type": "announcement_art",
+      "width": 1080,
+      "height": 1440,
+      "description": "参展确认插画；印有创作者一打柯基、B04、杭州大会展中心。没有商品名称、类型、售价或获取条件。"
+    },
+    {
+      "src": "assets/b04-corgi/menu-4.webp",
+      "page": 4,
+      "type": "announcement_art",
+      "width": 1080,
+      "height": 1440,
+      "description": "参展确认插画；印有创作者一打柯基、B04、杭州大会展中心。没有商品名称、类型、售价或获取条件。"
+    },
+    {
+      "src": "assets/b04-corgi/menu-5.webp",
+      "page": 5,
+      "type": "announcement_art",
+      "width": 1080,
+      "height": 1440,
+      "description": "参展确认插画；印有创作者一打柯基、B04、杭州大会展中心。没有商品名称、类型、售价或获取条件。"
+    },
+    {
+      "src": "assets/b04-corgi/menu-6.webp",
+      "page": 6,
+      "type": "announcement_art",
+      "width": 1080,
+      "height": 1440,
+      "description": "参展确认插画；印有创作者一打柯基、B04、杭州大会展中心。没有商品名称、类型、售价或获取条件。"
+    },
+    {
+      "src": "assets/b04-corgi/menu-7.webp",
+      "page": 7,
+      "type": "announcement_art",
+      "width": 1080,
+      "height": 1440,
+      "description": "参展确认插画；印有创作者一打柯基、B04、杭州大会展中心。没有商品名称、类型、售价或获取条件。"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "products_and_prices",
+      "sourceImages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reason": "这7张是参展确认插画，不是商品菜单。未给出制品名称、载体、款式、价格或赠品活动条件；不能将插画人物拆分为可购买谷子。",
+      "nextEvidenceNeeded": "作者或联合摊位后续发布的制品菜单、价格表和活动规则。"
+    }
+  ],
+  "counts": {
+    "products": 0,
+    "independentProductImages": 0,
+    "sale": 0,
+    "gift": 0,
+    "free": 0,
+    "activities": 0,
+    "savedOriginals": 7
+  },
+  "method": "逐张视觉核对，保留7张完整原图并逐字节校验。没有可据以裁切独立实物制品的展示图，因此未生成伪商品图。"
+}

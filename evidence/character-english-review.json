@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-11-26",
+  "scope": "当前dist/data.js已出现的英文角色labels，加用户明确要求的Jane Doe与Soldier 11；只读审核，未改应用与数据。",
+  "snapshot": {
+    "path": "dist/data.js",
+    "sha256": "dac443b4e0f31da8b647dc32b80b0fa6ce758e1dffa8c5a2515782b03cde11e1",
+    "englishLabelCount": 17
+  },
+  "aliasGroups": [
+    {
+      "canonical": "席德",
+      "aliases": [
+        "席德",
+        "Seed",
+        "SEED",
+        "「席德」"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方中文角色页并列席德与Seed。"
+        }
+      ],
+      "ambiguity": null
+    },
+    {
+      "canonical": "扳机",
+      "aliases": [
+        "扳机",
+        "Trigger",
+        "「扳机」"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方中文角色页并列扳机与Trigger。"
+        }
+      ],
+      "ambiguity": null
+    },
+    {
+      "canonical": "伊德海莉",
+      "aliases": [
+        "伊德海莉",
+        "Yidhari"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方中文角色页并列伊德海莉与Yidhari。"
+        }
+      ],
+      "ambiguity": null
+    },
+    {
+      "canonical": "卢西娅",
+      "aliases": [
+        "卢西娅",
+        "Lucia",
+        "卢西亚"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方中文角色页并列卢西娅与Lucia；同页Lucy对应露西。"
+        },
+        {
+          "path": "dist/assets/c05-wawacai/products/c05-wwc-stand-061.webp",
+          "detail": "现有卢西亚快乐小羊立牌：蓝白头发、黑色角、黄色眼睛，与下列明确卢西娅同一角色形象。"
+        },
+        {
+          "path": "dist/assets/a07-youmaobing/products/a07-youmaobing-animal-48-magnet.webp",
+          "detail": "有猫饼卢西娅款，蓝白头发、黑色角、黄色眼睛与C05一致。"
+        },
+        {
+          "path": "dist/assets/c09-noon/products/c09-springlucia-badge.webp",
+          "detail": "软绒春日卢西娅款，图面英语Lucia，人物同C05。"
+        }
+      ],
+      "ambiguity": "Lucia与Lucy是不同角色，不得按词干或中文音近合并。"
+    },
+    {
+      "canonical": "奥菲丝",
+      "aliases": [
+        "奥菲丝",
+        "Orphie"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方角色名奥菲丝&「鬼火」与Orphie & Magus并列；角色对白分别指称奥菲丝和鬼火。"
+        }
+      ],
+      "ambiguity": "仅将单独Orphie归奥菲丝。组合Orphie & Magus须作为多人角色拆分为奥菲丝、鬼火；本组不自动补鬼火。"
+    },
+    {
+      "canonical": "维琳娜",
+      "aliases": [
+        "维琳娜",
+        "Velina",
+        "VELINA",
+        "Velina Airgid",
+        "维琳娜·艾嘉德"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方中文角色页明确维琳娜·艾嘉德与Velina Airgid并列。"
+        }
+      ],
+      "ambiguity": null,
+      "chineseFullName": "维琳娜·艾嘉德"
+    },
+    {
+      "canonical": "诺姆",
+      "aliases": [
+        "诺姆",
+        "Norma",
+        "Norma Hollowell",
+        "诺姆·霍洛维尔",
+        "诺玛"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character/detail?id=155657",
+          "detail": "官方中文角色目录检索结果明确并列诺姆·霍洛维尔与Norma Hollowell；该SPA文档包含完整角色列表。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/character?bbs_theme=light&bbs_theme_device=0&id=163786&lang=en-us",
+          "detail": "官方英文角色页标题Norma Hollowell。"
+        },
+        {
+          "path": "dist/assets/c02-thoyadoggy/products/c02-thoya-p03-badge-24.webp",
+          "detail": "现有诺玛款为金发、蓝眼、绿色报童帽；与D05写Norma款同一角色。"
+        },
+        {
+          "path": "evidence/d05-noah-part2/menu-3.webp",
+          "detail": "五款角色中右下金发蓝眼绿色报童帽角色，徽章、明信片、色纸均写Norma。"
+        },
+        {
+          "path": "dist/assets/c05-wawacai/products/c05-wwc-stand-005.webp",
+          "detail": "C05诺姆款同为金发绿色报童帽女孩。"
+        }
+      ],
+      "ambiguity": null,
+      "chineseFullName": "诺姆·霍洛维尔"
+    },
+    {
+      "canonical": "普罗米娅",
+      "aliases": [
+        "普罗米娅",
+        "Promeia",
+        "PROMEIA"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方中文角色页并列普罗米娅与Promeia。"
+        }
+      ],
+      "ambiguity": null
+    },
+    {
+      "canonical": "赛维里安",
+      "aliases": [
+        "赛维里安",
+        "SEVERIAN LOWELL",
+        "Severian Lowell",
+        "赛维里安·洛威尔"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character/detail?id=155657",
+          "detail": "官方中文角色目录并列赛维里安·洛威尔与Severian Lowell；该SPA文档包含完整角色列表。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/character",
+          "detail": "官方英文角色目录标题Severian Lowell。"
+        }
+      ],
+      "ambiguity": null,
+      "chineseFullName": "赛维里安·洛威尔"
+    },
+    {
+      "canonical": "丽娜",
+      "aliases": [
+        "丽娜",
+        "Alexandrina Sebastiane",
+        "Alexandrina",
+        "Rina",
+        "RINA",
+        "亚历山德丽娜"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "中文角色名亚历山德丽娜，英文缩写RINA；介绍中称丽娜。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/m/en-us/character?id=113612",
+          "detail": "英文角色页标题Alexandrina Sebastiane，正文自称Rina。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/news/123359",
+          "detail": "官方机制介绍标题Rina，正文全名Alexandrina Sebastiane。"
+        }
+      ],
+      "ambiguity": null
+    },
+    {
+      "canonical": "挽昼",
+      "aliases": [
+        "挽昼",
+        "SUNBRINGER",
+        "Sunbringer"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方中文角色页并列挽昼与Sunbringer，角色说明明确这是三人的共同名号。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/news/166997?lang=en-us&page=news",
+          "detail": "官方Agent Record | Sunbringer，2026-10-23，说明the three of us。"
+        }
+      ],
+      "ambiguity": "挽昼是官方三人共同身份/角色名。现有SUNBRINGER印象袜保留组合标签；不得仅据该英文名把单品展开为三个人物。"
+    },
+    {
+      "canonical": "简·杜",
+      "aliases": [
+        "简·杜",
+        "Jane Doe",
+        "JaneDoe",
+        "简杜",
+        "简"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方中文角色页明确并列简·杜与Jane Doe。"
+        }
+      ],
+      "ambiguity": null,
+      "requestedSupplement": true
+    },
+    {
+      "canonical": "11号",
+      "aliases": [
+        "11号",
+        "Soldier 11",
+        "Soldier11",
+        "ELEVEN"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "中文角色标题11号 ELEVEN；介绍为等待命令的士兵。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/character",
+          "detail": "英文角色目录同一代理人标题Soldier 11，介绍对应中文11号。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/news/155068",
+          "detail": "官方2025-03-21生日内容标题Happy Birthday Soldier 11，正文也使用11。"
+        }
+      ],
+      "ambiguity": null,
+      "requestedSupplement": true
+    },
+    {
+      "canonical": "星徽·比利",
+      "aliases": [
+        "星徽·比利",
+        "星辉·比利",
+        "Starlight - Billy"
+      ],
+      "scope": "zzz-character-exact-label",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方角色页明确星徽·比利 Starlight - Billy；星辉为现有录入的近字误写。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/news/163281",
+          "detail": "2026-03-28官方代理人档案标题星徽·比利。"
+        },
+        {
+          "path": "dist/assets/a07-youmaobing/products/a07-youmaobing-animal-33-magnet.webp",
+          "detail": "现有星辉·比利款为白色尖角头盔、黄色眼部、红黑衣的星徽形态。"
+        },
+        {
+          "path": "dist/assets/d09/products/d09-menu3-birthday-acrylic-3.webp",
+          "detail": "现有星徽·比利款同样尖角头盔、黄色眼部、红黑衣；与A07同形态，可统一该两种中文写法。"
+        }
+      ],
+      "ambiguity": "本组仅统一星徽/星辉两种写法与Starlight - Billy英文，未把普通比利造型自动折叠到该形态。"
+    }
+  ],
+  "delegatedMappings": [
+    {
+      "canonical": "克拉蕾",
+      "aliases": [
+        "克拉蕾",
+        "克拉蕾·弗林特",
+        "Claret",
+        "CLARET",
+        "Claret Flint"
+      ],
+      "scope": "zzz-character",
+      "evidence": [
+        {
+          "path": "evidence/d09/menu-2.webp",
+          "sourceUrls": [],
+          "detail": "棺材双闪徽章套组标题克拉蕾&洛克茜，单款印Claret Flint。"
+        }
+      ],
+      "owner": "remaining_b08_d04_c09",
+      "mergeInstruction": "已有character-audit.json同组；不要重复建立另一canonical。"
+    },
+    {
+      "canonical": "洛克茜",
+      "aliases": [
+        "洛克茜",
+        "ROXY",
+        "Roxy"
+      ],
+      "scope": "zzz-character",
+      "evidence": [
+        {
+          "path": "evidence/d09/menu-2.webp",
+          "sourceUrls": [],
+          "detail": "棺材双闪徽章套组标题克拉蕾&洛克茜，单款印Roxy。"
+        }
+      ],
+      "owner": "remaining_b08_d04_c09",
+      "mergeInstruction": "已有character-audit.json同组；不要重复建立另一canonical。"
+    },
+    {
+      "canonical": "德蕾琪娜",
+      "aliases": [
+        "德蕾琪娜",
+        "Dracaene",
+        "DRACAENE"
+      ],
+      "scope": "zzz-character",
+      "evidence": [
+        {
+          "path": "evidence/d09/menu-2.webp",
+          "sourceUrls": [],
+          "detail": "挽昼杯垫标题中文德蕾琪娜，左款印DRACAENE。"
+        }
+      ],
+      "owner": "remaining_b08_d04_c09",
+      "mergeInstruction": "已有character-audit.json同组；不要重复建立另一canonical。"
+    },
+    {
+      "canonical": "林德薇恩",
+      "aliases": [
+        "林德薇恩",
+        "Lindverne",
+        "LINDVERNE"
+      ],
+      "scope": "zzz-character",
+      "evidence": [
+        {
+          "path": "evidence/d09/menu-2.webp",
+          "sourceUrls": [],
+          "detail": "挽昼杯垫标题中文林德薇恩，中款印LINDVERNE。"
+        }
+      ],
+      "owner": "remaining_b08_d04_c09",
+      "mergeInstruction": "已有character-audit.json同组；不要重复建立另一canonical。"
+    },
+    {
+      "canonical": "艾尔妲",
+      "aliases": [
+        "艾尔妲",
+        "Eldreda",
+        "ELDREDA"
+      ],
+      "scope": "zzz-character",
+      "evidence": [
+        {
+          "path": "evidence/d09/menu-2.webp",
+          "sourceUrls": [],
+          "detail": "挽昼杯垫标题中文艾尔妲，右款印ELDREDA。"
+        }
+      ],
+      "owner": "remaining_b08_d04_c09",
+      "mergeInstruction": "已有character-audit.json同组；不要重复建立另一canonical。"
+    }
+  ],
+  "scopedCorrections": [
+    {
+      "productIds": [
+        "b07-lxae-candy-badge",
+        "b07-lxae-candy-key",
+        "b07-lxae-candy-stand",
+        "b07-lxae-candy-paper",
+        "b07-lxae-candy-acrylic"
+      ],
+      "from": "KRAMPIS",
+      "canonical": "照",
+      "aliases": [],
+      "status": "scoped-text-and-art-verified",
+      "evidence": [
+        {
+          "path": "evidence/b07-lvtu-part3/menu-3.webp",
+          "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+          "detail": "五款糖果系列同一粉色兔希人，画面中的蓝色小圆明确写照；大标题KRAMPIS不能据此作为全局角色别名。"
+        },
+        {
+          "path": "evidence/a07-santian/common-menu-4.webp",
+          "detail": "丽都一瞬第5款同一粉色兔希人明确题为照，作为交叉核对。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方照的英文名为Zhao，非KRAMPIS。"
+        }
+      ],
+      "ambiguity": "只更正这五个糖果系列商品的characters，不把其它出现的KRAMPIS或Krampus全局映射为照。"
+    }
+  ],
+  "delegatedScopedCorrections": [
+    {
+      "labels": [
+        "Sariel",
+        "Johiel",
+        "Remiel"
+      ],
+      "canonicalByProductId": {
+        "b07-noah-angel-badge-sariel": "南宫羽",
+        "b07-noah-angel-badge-johiel": "爱芮",
+        "b07-noah-angel-badge-remiel": "千夏"
+      },
+      "owner": "remaining_b08_d04_c09",
+      "evidence": [
+        {
+          "path": "evidence/b07-lvtu-part4/menu-1.webp",
+          "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+          "detail": "对方审核原图后逐商品更正；仅对该3款，不建立全局英文别名。"
+        }
+      ],
+      "ambiguity": "Remiel不能通过前缀匹配归到Remielle/蕾米埃尔。"
+    }
+  ],
+  "retainedLabels": [
+    {
+      "label": "Fairy",
+      "canonical": "Fairy",
+      "reason": "现有图为录像店的AI图标，原摊宣标题误拼FARIY。无必要强行翻译为中文名，现有规范Fairy保留。",
+      "evidence": [
+        {
+          "path": "evidence/a07-santian/common-menu-4.webp",
+          "detail": "录像店的好朋友系列AI图标。"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "label": "KRAMPUS",
+      "productIds": [
+        "b07-maguazuo-movie-key0"
+      ],
+      "reason": "画面大字可能为阵营信息，官方英文阵营Krampus Compliance Authority不是人名；该单款人物的中文身份尚无直接双语证据，不建立映射。",
+      "evidence": [
+        {
+          "path": "evidence/b07-lvtu-part2/menu-9.webp",
+          "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/character",
+          "detail": "官方阵营目录存在Krampus Compliance Authority。"
+        }
+      ]
+    },
+    {
+      "label": "Rosemary",
+      "productIds": [
+        "b08-yuyi-theatre-badge-0",
+        "b08-yuyi-theatre-charm-0",
+        "b08-yuyi-theatre-shikishi"
+      ],
+      "reason": "原图确实印Rosemary，与Claret配对；官方检索未核到对应中文姓名。保留原文待核，不猜测成洛克茜或其他角色。",
+      "evidence": [
+        {
+          "path": "evidence/b08-lvtu-part1/menu-5.webp",
+          "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040983000000002b0290d6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ZISD91zeAB0N1jFMbKnBTc=&xsec_source=pc_user"
+        }
+      ]
+    }
+  ],
+  "nonCharacterLabels": [
+    {
+      "label": "Summer ZZZ",
+      "productIds": [],
+      "reason": "A-2标题为夏日群像系列标题，不是单个角色英文姓名。应从角色字段移除后逐人复核，不把这段文字作为角色筛选项。",
+      "evidence": [
+        {
+          "path": "evidence/a03-4cfantasy/menu-3.webp",
+          "url": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+          "detail": "A-2泳池群像明信片下写Summer ZZZ。"
+        }
+      ]
+    }
+  ],
+  "normalizationNotes": [
+    "只对完整角色标签做大小写、空白归一后的精确匹配，不对商品名做词干/子串替换。",
+    "中文全名和简称共用已有canonical；英文官方全名可同时作为搜索别名。",
+    "Lucia与Lucy、Remiel与Remielle不可合并。",
+    "不确定英文标签保留原文与待核状态。"
+  ],
+  "inventory": [
+    {
+      "label": "Fairy",
+      "count": 1,
+      "productIds": [
+        "a07-santian-patch-fairy"
+      ],
+      "sourcePosters": [
+        "assets/a07-santian/common-menu-4.webp"
+      ]
+    },
+    {
+      "label": "VELINA",
+      "count": 4,
+      "productIds": [
+        "b07-maguazuo-summer-badge3",
+        "b07-maguazuo-summer-key3",
+        "b07-maguazuo-summer-stand3",
+        "b07-maguazuo-summer-allin"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part2/menu-1.webp"
+      ]
+    },
+    {
+      "label": "KRAMPUS",
+      "count": 1,
+      "productIds": [
+        "b07-maguazuo-movie-key0"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part2/menu-9.webp"
+      ]
+    },
+    {
+      "label": "KRAMPIS",
+      "count": 5,
+      "productIds": [
+        "b07-lxae-candy-badge",
+        "b07-lxae-candy-key",
+        "b07-lxae-candy-stand",
+        "b07-lxae-candy-paper",
+        "b07-lxae-candy-acrylic"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part3/menu-3.webp"
+      ]
+    },
+    {
+      "label": "Lucia",
+      "count": 2,
+      "productIds": [
+        "b07-lxae-q-key8",
+        "b07-lxae-q-brick6"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part3/menu-5.webp",
+        "assets/b07-lvtu-part3/menu-6.webp"
+      ]
+    },
+    {
+      "label": "Orphie",
+      "count": 3,
+      "productIds": [
+        "b07-lxae-q-key9",
+        "b07-lxae-q-brick1",
+        "b07-noah-obol-badge-orphie"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part3/menu-5.webp",
+        "assets/b07-lvtu-part3/menu-6.webp",
+        "assets/b07-lvtu-part4/menu-4.webp"
+      ]
+    },
+    {
+      "label": "Yidhari",
+      "count": 1,
+      "productIds": [
+        "b07-lxae-q-key13"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part3/menu-5.webp"
+      ]
+    },
+    {
+      "label": "SEED",
+      "count": 2,
+      "productIds": [
+        "b07-lxae-q-key14",
+        "b07-lxae-q-brick5"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part3/menu-5.webp",
+        "assets/b07-lvtu-part3/menu-6.webp"
+      ]
+    },
+    {
+      "label": "Seed",
+      "count": 1,
+      "productIds": [
+        "b07-noah-obol-badge-seed"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part4/menu-4.webp"
+      ]
+    },
+    {
+      "label": "Trigger",
+      "count": 1,
+      "productIds": [
+        "b07-noah-obol-badge-trigger"
+      ],
+      "sourcePosters": [
+        "assets/b07-lvtu-part4/menu-4.webp"
+      ]
+    },
+    {
+      "label": "Rosemary",
+      "count": 3,
+      "productIds": [
+        "b08-yuyi-theatre-badge-0",
+        "b08-yuyi-theatre-charm-0",
+        "b08-yuyi-theatre-shikishi"
+      ],
+      "sourcePosters": [
+        "assets/b08-lvtu-part1/menu-5.webp"
+      ]
+    },
+    {
+      "label": "Alexandrina Sebastiane",
+      "count": 2,
+      "productIds": [
+        "c07-via-exchange-round",
+        "c07-via-exchange-alexandrina"
+      ],
+      "sourcePosters": [
+        "assets/c07-via/menu-2.webp"
+      ]
+    },
+    {
+      "label": "SEVERIAN LOWELL",
+      "count": 20,
+      "productIds": [
+        "c07-via-exchange-severian",
+        "c07-via-gold-stamp-target-severian-blue",
+        "c07-via-gold-stamp-target-severian-chibi",
+        "c07-via-male-bag-gift",
+        "d01-ym-badge-target-severian",
+        "d01-ym-photo-target-severian",
+        "d01-ym-stand-severian",
+        "d01-ym-badge-box",
+        "d01-ym-photo-box",
+        "d01-ym-stand-set",
+        "d01-ym-foil-card-gift",
+        "d01-ym-postcard",
+        "d01-ym-shikishi",
+        "d01-ym-bag-sale",
+        "d01-ym-bag-gift",
+        "d01-ym-poster-sale",
+        "d01-ym-poster-gift",
+        "d01-ym-character-set-severian",
+        "d01-ym-promo-free",
+        "d01-ym-design-free"
+      ],
+      "sourcePosters": [
+        "assets/c07-via/menu-2.webp",
+        "assets/d01-yunmiao/menu-3.webp",
+        "assets/d01-yunmiao/menu-4.webp",
+        "assets/d01-yunmiao/menu-5.webp",
+        "assets/d01-yunmiao/menu-6.webp",
+        "assets/d01-yunmiao/menu-2.webp"
+      ]
+    },
+    {
+      "label": "PROMEIA",
+      "count": 5,
+      "productIds": [
+        "c08-hj-promeia-badge",
+        "c08-hj-promeia-instax",
+        "c08-hj-promeia-postcard",
+        "c08-hj-promeia-gem",
+        "c08-hj-promeia-shikishi"
+      ],
+      "sourcePosters": [
+        "assets/c08-huajiu/menu-7.webp"
+      ]
+    },
+    {
+      "label": "Velina",
+      "count": 11,
+      "productIds": [
+        "d05-noah-fes-velina-badge",
+        "d05-noah-fes-velina-postcard",
+        "d05-noah-fes-velina-shikishi",
+        "d05-noah-fes-velina-brick",
+        "d05-noah-fes-velina-stand",
+        "d05-noah-fes-group-postcard",
+        "d05-noah-fes-group-poster",
+        "d05-noah-fes-group-scroll",
+        "d05-noah-fes-group-micro",
+        "d05-noah-fes-group-acrylic",
+        "d05-noah-fes-bag"
+      ],
+      "sourcePosters": [
+        "assets/d05-noah-part2/menu-3.webp",
+        "assets/d05-noah-part2/menu-4.webp",
+        "assets/d05-noah-part2/menu-2.webp"
+      ]
+    },
+    {
+      "label": "Norma",
+      "count": 11,
+      "productIds": [
+        "d05-noah-fes-norma-badge",
+        "d05-noah-fes-norma-postcard",
+        "d05-noah-fes-norma-shikishi",
+        "d05-noah-fes-norma-brick",
+        "d05-noah-fes-norma-stand",
+        "d05-noah-fes-group-postcard",
+        "d05-noah-fes-group-poster",
+        "d05-noah-fes-group-scroll",
+        "d05-noah-fes-group-micro",
+        "d05-noah-fes-group-acrylic",
+        "d05-noah-fes-bag"
+      ],
+      "sourcePosters": [
+        "assets/d05-noah-part2/menu-3.webp",
+        "assets/d05-noah-part2/menu-4.webp",
+        "assets/d05-noah-part2/menu-2.webp"
+      ]
+    },
+    {
+      "label": "SUNBRINGER",
+      "count": 1,
+      "productIds": [
+        "d05-noah-socks-sunbringer"
+      ],
+      "sourcePosters": [
+        "assets/d05-noah-part5/menu-1.webp"
+      ]
+    }
+  ],
+  "supplementalChineseReview": {
+    "resolved": [
+      "卢西亚→卢西娅",
+      "诺玛→诺姆",
+      "星辉·比利→星徽·比利"
+    ],
+    "method": "已查看所列独立裁图及D05原海报，结合官方命名；属于具体图形对应与错字修正，非仅凭音近或字近推断。",
+    "unresolved": [
+      "KRAMPUS",
+      "Rosemary"
+    ]
+  }
+}

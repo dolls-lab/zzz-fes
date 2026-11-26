@@ -1,0 +1,348 @@
+{
+  "boothFacts": {
+    "number": "B08",
+    "name": "反应过来已是豪饮"
+  },
+  "products": [
+    {
+      "id": "b08-yan-shikishi-0",
+      "name": "天琴组·伊芙琳·亚克力色纸",
+      "sourceImage": 1,
+      "box": [
+        60,
+        249,
+        248,
+        528
+      ],
+      "price": 38,
+      "category": "色纸",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-shikishi-1",
+      "name": "天琴组·耀嘉音·亚克力色纸",
+      "sourceImage": 1,
+      "box": [
+        61,
+        545,
+        249,
+        819
+      ],
+      "price": 38,
+      "category": "色纸",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-polaroid-0",
+      "name": "天琴组·伊芙琳·烫色拍立得",
+      "sourceImage": 1,
+      "box": [
+        261,
+        299,
+        532,
+        536
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "6.5×10cm；同一图案的烫色效果展示合并为一项。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-polaroid-1",
+      "name": "天琴组·耀嘉音·烫色拍立得",
+      "sourceImage": 1,
+      "box": [
+        513,
+        317,
+        779,
+        539
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "6.5×10cm；同一图案的烫色效果展示合并为一项。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-badge-set-0",
+      "name": "天琴组·伊芙琳·黑白烫色双闪徽章（套组选项）",
+      "sourceImage": 1,
+      "box": [
+        269,
+        607,
+        400,
+        819
+      ],
+      "price": null,
+      "category": "吧唧",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "8.5×5.5cm；原图标“烫色双闪徽章套组45元”，四款按图鉴目标分别展示，不视为45元单个可售。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "priceLabel": "45元/四款套组"
+    },
+    {
+      "id": "b08-yan-badge-set-1",
+      "name": "天琴组·耀嘉音·黑白烫色双闪徽章（套组选项）",
+      "sourceImage": 1,
+      "box": [
+        405,
+        607,
+        536,
+        819
+      ],
+      "price": null,
+      "category": "吧唧",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "8.5×5.5cm；原图标“烫色双闪徽章套组45元”，四款按图鉴目标分别展示，不视为45元单个可售。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "priceLabel": "45元/四款套组"
+    },
+    {
+      "id": "b08-yan-badge-set-2",
+      "name": "天琴组·伊芙琳·彩色烫色双闪徽章（套组选项）",
+      "sourceImage": 1,
+      "box": [
+        540,
+        605,
+        671,
+        819
+      ],
+      "price": null,
+      "category": "吧唧",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "8.5×5.5cm；原图标“烫色双闪徽章套组45元”，四款按图鉴目标分别展示，不视为45元单个可售。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "priceLabel": "45元/四款套组"
+    },
+    {
+      "id": "b08-yan-badge-set-3",
+      "name": "天琴组·耀嘉音·彩色烫色双闪徽章（套组选项）",
+      "sourceImage": 1,
+      "box": [
+        673,
+        605,
+        805,
+        819
+      ],
+      "price": null,
+      "category": "吧唧",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "8.5×5.5cm；原图标“烫色双闪徽章套组45元”，四款按图鉴目标分别展示，不视为45元单个可售。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034",
+      "priceLabel": "45元/四款套组"
+    },
+    {
+      "id": "b08-yan-lightcard-0",
+      "name": "天琴组·耀嘉音·光栅卡",
+      "sourceImage": 1,
+      "box": [
+        820,
+        319,
+        982,
+        558
+      ],
+      "price": 18,
+      "category": "卡片",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "10×15cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-lightcard-1",
+      "name": "天琴组·伊芙琳·光栅卡",
+      "sourceImage": 1,
+      "box": [
+        824,
+        587,
+        985,
+        814
+      ],
+      "price": 18,
+      "category": "卡片",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "10×15cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-astra-lentibadge",
+      "name": "天琴组·耀嘉音·光栅双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        295,
+        882,
+        428,
+        1092
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "4.3×7cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-astra-lentishikishi",
+      "name": "天琴组·耀嘉音·光栅亚克力色纸",
+      "sourceImage": 1,
+      "box": [
+        627,
+        863,
+        817,
+        1142
+      ],
+      "price": 38,
+      "category": "色纸",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-bigdog-badge",
+      "name": "诶？！大狗！·长条双闪徽章",
+      "sourceImage": 2,
+      "box": [
+        258,
+        225,
+        401,
+        613
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "characters": [],
+      "note": "4×11cm；原图无角色文字，暂按系列名收录。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-bigdog-charm",
+      "name": "诶？！大狗！·亚克力钥匙扣",
+      "sourceImage": 2,
+      "box": [
+        565,
+        146,
+        852,
+        617
+      ],
+      "price": 18,
+      "category": "挂件",
+      "characters": [],
+      "note": "7cm；原图无角色文字，暂按系列名收录。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-judgement-badge",
+      "name": "裁决将至！·双闪徽章",
+      "sourceImage": 2,
+      "box": [
+        87,
+        735,
+        318,
+        969
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [],
+      "note": "58mm；原图无角色文字，暂按系列名收录。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-judgement-paper",
+      "name": "裁决将至！·微喷色纸",
+      "sourceImage": 2,
+      "box": [
+        335,
+        748,
+        657,
+        969
+      ],
+      "price": 19,
+      "category": "色纸",
+      "characters": [],
+      "note": "14×21cm；原图无角色文字，暂按系列名收录。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    },
+    {
+      "id": "b08-yan-judgement-acrylic",
+      "name": "裁决将至！·亚克力色纸",
+      "sourceImage": 2,
+      "box": [
+        698,
+        748,
+        1018,
+        969
+      ],
+      "price": 38,
+      "category": "色纸",
+      "characters": [],
+      "note": "14×21cm；原图无角色文字，暂按系列名收录。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "YAN034"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "部分角色名",
+      "reason": "诶？！大狗！与裁决将至原菜单无角色文字，保留系列名，不猜测角色。"
+    }
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "records": [
+    {
+      "id": "c08-hj-angel-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 67,
+        "y": 729,
+        "width": 304,
+        "height": 427
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-badge.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        304,
+        427
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "db16c1d24c07b074f63fe6a0905ad26f573b16cbcebb48702aa812bb1dc54902",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-angel-instax",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 75,
+        "y": 1700,
+        "width": 288,
+        "height": 440
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-instax.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        288,
+        440
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "bb0b3b36177a054d4e57b5cadfedc28f23706a098ec9cb6cf2f0db3152bf13a1",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-angel-lace",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 65,
+        "y": 2691,
+        "width": 307,
+        "height": 418
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-lace.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        307,
+        418
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "0861a928f2e6936421c5112796888a0a59f78a728e0106a08b1cdb27367857c4",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-angel-holo",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-4.webp",
+      "crop": {
+        "x": 75,
+        "y": 440,
+        "width": 257,
+        "height": 766
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-holo.webp",
+      "sourceSize": [
+        1080,
+        2100
+      ],
+      "outputSize": [
+        257,
+        766
+      ],
+      "sourceSha256": "dba8c237a76b095ac62986711255c03d40304bc52914d90a7c273adb21509fb4",
+      "outputSha256": "193a04885a1195444a2e48a12819fbb3f4717f7dca4fa211a4547146a9d0b726",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-angel-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 70,
+        "y": 438,
+        "width": 299,
+        "height": 449
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-shikishi.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        299,
+        449
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "e6e55c8da6d195e597cc0c006f44aaf5426e2ca5e651ecc918218e1f5a691b09",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-angel-stand",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 64,
+        "y": 1454,
+        "width": 310,
+        "height": 427
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-stand.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        310,
+        427
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "fbfc1b50714d7a5f7628e6d6f09405561159c33427e9fd52e126dfcada3ff516",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-angel-gem",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 64,
+        "y": 2447,
+        "width": 310,
+        "height": 298
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-gem.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        310,
+        298
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "f4eca54a594dbefb9c5a96db6c9416d0783188902ea5ce0e776369aef3618eae",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 388,
+        "y": 729,
+        "width": 306,
+        "height": 427
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-badge.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        306,
+        427
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "0ba0699ec99bd647409068b3ef62aa082abdc6bc09760c6a7bae3646dba95eee",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-instax",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 397,
+        "y": 1700,
+        "width": 287,
+        "height": 440
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-instax.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        287,
+        440
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "6e5371d2217a8edf7949b754d5dd2daeb0a36bcec0038f447b340525b0b35a36",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-lace",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 389,
+        "y": 2691,
+        "width": 306,
+        "height": 418
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-lace.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        306,
+        418
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "a67eef8d98178d6cfe41f00d8d0232ccd42f676590057679bd84dd4deb013bfc",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-holo",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-4.webp",
+      "crop": {
+        "x": 415,
+        "y": 440,
+        "width": 257,
+        "height": 766
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-holo.webp",
+      "sourceSize": [
+        1080,
+        2100
+      ],
+      "outputSize": [
+        257,
+        766
+      ],
+      "sourceSha256": "dba8c237a76b095ac62986711255c03d40304bc52914d90a7c273adb21509fb4",
+      "outputSha256": "02efc650e41e10ea6908dcf555ac5a287c0890d463cd2df61e2be5c0807cac17",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 391,
+        "y": 438,
+        "width": 300,
+        "height": 449
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-shikishi.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        300,
+        449
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "989e006d89c9767b6ac3628abb3ed4d0f9658672981983034538c53198f83f83",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-stand",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 385,
+        "y": 1454,
+        "width": 312,
+        "height": 427
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-stand.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        312,
+        427
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "9b99529dfad8292a86a064fb92ba674a4c864a97026d343b26857bdded5b3adb",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-gem",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 385,
+        "y": 2447,
+        "width": 312,
+        "height": 298
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-gem.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        312,
+        298
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "e9c92da993500b311393a2a74306cf412c23f7ef7c196c3219e4ee52a87b0e47",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 709,
+        "y": 729,
+        "width": 307,
+        "height": 427
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-badge.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        307,
+        427
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "f3e0f99c97bd19bb4174b589c4a06b83ad6bc13916c767713aa44654ffa729ee",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-instax",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 718,
+        "y": 1700,
+        "width": 289,
+        "height": 440
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-instax.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        289,
+        440
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "0cc567a5793379fd52004c5654aea6499684b462542c0af19928b4e78bbe8e96",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-lace",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-3.webp",
+      "crop": {
+        "x": 712,
+        "y": 2691,
+        "width": 306,
+        "height": 418
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-lace.webp",
+      "sourceSize": [
+        1080,
+        3227
+      ],
+      "outputSize": [
+        306,
+        418
+      ],
+      "sourceSha256": "ae441cae680bbb80bce8a87b0096b2cdd4fec6452643f5520cb2edeef4fea41e",
+      "outputSha256": "64e37afa30f75bc355be8107eca55a43a1a7c9f1085e26bd5f44cd31ac3f8fad",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-holo",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-4.webp",
+      "crop": {
+        "x": 747,
+        "y": 440,
+        "width": 258,
+        "height": 766
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-holo.webp",
+      "sourceSize": [
+        1080,
+        2100
+      ],
+      "outputSize": [
+        258,
+        766
+      ],
+      "sourceSha256": "dba8c237a76b095ac62986711255c03d40304bc52914d90a7c273adb21509fb4",
+      "outputSha256": "3b05fdf519ba99baf4d78f00ee7a90c5b54c2f04a005c407fd739ac4ca85f7bc",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 713,
+        "y": 438,
+        "width": 300,
+        "height": 449
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-shikishi.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        300,
+        449
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "26f38f94feca4ebded54534e3c9f3ac8265dfbaf327bb0b4d4c30b71b429c727",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-stand",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 708,
+        "y": 1454,
+        "width": 310,
+        "height": 427
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-stand.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        310,
+        427
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "f06a2a38e65ef165dfde8c152b5c25f1849063ad63768786cb92a5bdadb7b8a4",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-gem",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-5.webp",
+      "crop": {
+        "x": 708,
+        "y": 2447,
+        "width": 310,
+        "height": 298
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-gem.webp",
+      "sourceSize": [
+        1080,
+        2856
+      ],
+      "outputSize": [
+        310,
+        298
+      ],
+      "sourceSha256": "edd423d782be8de9b9057a68c42532d8db4fdf53a462d35e4cac6f2b75a79b23",
+      "outputSha256": "c27e76ba508e09fd61db5682d10759c1f7af73107de11e153c644c10b7d28437",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-angel-set",
+      "kind": "component_overview",
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-set.webp",
+      "outputSize": [
+        1200,
+        800
+      ],
+      "components": [
+        {
+          "productId": "c08-hj-angel-badge",
+          "src": "assets/c08-huajiu/products/c08-hj-angel-badge.webp",
+          "x": 18,
+          "y": 15,
+          "width": 263,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-angel-instax",
+          "src": "assets/c08-huajiu/products/c08-hj-angel-instax.webp",
+          "x": 329,
+          "y": 15,
+          "width": 242,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-angel-lace",
+          "src": "assets/c08-huajiu/products/c08-hj-angel-lace.webp",
+          "x": 614,
+          "y": 15,
+          "width": 272,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-angel-holo",
+          "src": "assets/c08-huajiu/products/c08-hj-angel-holo.webp",
+          "x": 988,
+          "y": 15,
+          "width": 124,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-angel-shikishi",
+          "src": "assets/c08-huajiu/products/c08-hj-angel-shikishi.webp",
+          "x": 27,
+          "y": 415,
+          "width": 246,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-angel-stand",
+          "src": "assets/c08-huajiu/products/c08-hj-angel-stand.webp",
+          "x": 315,
+          "y": 415,
+          "width": 269,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-angel-gem",
+          "src": "assets/c08-huajiu/products/c08-hj-angel-gem.webp",
+          "x": 610,
+          "y": 465,
+          "width": 280,
+          "height": 269
+        }
+      ],
+      "outputSha256": "f15d7cf964ea1a1ee9c773e40cfe41a129d260c5c0501bd5e28e372f9b28cb87",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-set",
+      "kind": "component_overview",
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-set.webp",
+      "outputSize": [
+        1200,
+        800
+      ],
+      "components": [
+        {
+          "productId": "c08-hj-swordsman-badge",
+          "src": "assets/c08-huajiu/products/c08-hj-swordsman-badge.webp",
+          "x": 17,
+          "y": 15,
+          "width": 265,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-swordsman-instax",
+          "src": "assets/c08-huajiu/products/c08-hj-swordsman-instax.webp",
+          "x": 329,
+          "y": 15,
+          "width": 241,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-swordsman-lace",
+          "src": "assets/c08-huajiu/products/c08-hj-swordsman-lace.webp",
+          "x": 614,
+          "y": 15,
+          "width": 271,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-swordsman-holo",
+          "src": "assets/c08-huajiu/products/c08-hj-swordsman-holo.webp",
+          "x": 988,
+          "y": 15,
+          "width": 124,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-swordsman-shikishi",
+          "src": "assets/c08-huajiu/products/c08-hj-swordsman-shikishi.webp",
+          "x": 26,
+          "y": 415,
+          "width": 247,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-swordsman-stand",
+          "src": "assets/c08-huajiu/products/c08-hj-swordsman-stand.webp",
+          "x": 315,
+          "y": 415,
+          "width": 270,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-swordsman-gem",
+          "src": "assets/c08-huajiu/products/c08-hj-swordsman-gem.webp",
+          "x": 610,
+          "y": 466,
+          "width": 280,
+          "height": 267
+        }
+      ],
+      "outputSha256": "dae6d79f069520eaa6ff6cd0db8435cfc8096d9ec023107b7c38a46529d9cc25",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-set",
+      "kind": "component_overview",
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-set.webp",
+      "outputSize": [
+        1200,
+        800
+      ],
+      "components": [
+        {
+          "productId": "c08-hj-succubus-badge",
+          "src": "assets/c08-huajiu/products/c08-hj-succubus-badge.webp",
+          "x": 17,
+          "y": 15,
+          "width": 266,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-succubus-instax",
+          "src": "assets/c08-huajiu/products/c08-hj-succubus-instax.webp",
+          "x": 328,
+          "y": 15,
+          "width": 243,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-succubus-lace",
+          "src": "assets/c08-huajiu/products/c08-hj-succubus-lace.webp",
+          "x": 614,
+          "y": 15,
+          "width": 271,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-succubus-holo",
+          "src": "assets/c08-huajiu/products/c08-hj-succubus-holo.webp",
+          "x": 987,
+          "y": 15,
+          "width": 125,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-succubus-shikishi",
+          "src": "assets/c08-huajiu/products/c08-hj-succubus-shikishi.webp",
+          "x": 26,
+          "y": 415,
+          "width": 247,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-succubus-stand",
+          "src": "assets/c08-huajiu/products/c08-hj-succubus-stand.webp",
+          "x": 315,
+          "y": 415,
+          "width": 269,
+          "height": 370
+        },
+        {
+          "productId": "c08-hj-succubus-gem",
+          "src": "assets/c08-huajiu/products/c08-hj-succubus-gem.webp",
+          "x": 610,
+          "y": 465,
+          "width": 280,
+          "height": 269
+        }
+      ],
+      "outputSha256": "773a5e48121acfd8caff4e759f51d73b913291c8c70ee4de5f2aae0f3434f537",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-promeia-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-7.webp",
+      "crop": {
+        "x": 248,
+        "y": 681,
+        "width": 586,
+        "height": 585
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-promeia-badge.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        586,
+        585
+      ],
+      "sourceSha256": "e8f6254356b7dfd8969b124391fc1d381ff543ad543ae264bde442436f8ab663",
+      "outputSha256": "7ba0d8d5d77a9383cf4dd494db4ae9aa5bc3a96e94408a768e9a462d60409663",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-promeia-instax",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-7.webp",
+      "crop": {
+        "x": 195,
+        "y": 1737,
+        "width": 691,
+        "height": 573
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-promeia-instax.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        691,
+        573
+      ],
+      "sourceSha256": "e8f6254356b7dfd8969b124391fc1d381ff543ad543ae264bde442436f8ab663",
+      "outputSha256": "c91c564330b5f76286161f424e9923a2bd7fcf1120f50da2c68679218dcc75ba",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-promeia-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-7.webp",
+      "crop": {
+        "x": 330,
+        "y": 2779,
+        "width": 421,
+        "height": 589
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-promeia-postcard.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        421,
+        589
+      ],
+      "sourceSha256": "e8f6254356b7dfd8969b124391fc1d381ff543ad543ae264bde442436f8ab663",
+      "outputSha256": "9e6722ec62e8bdadd490f6d25e7f7c86a86c6e930ff1a24ebdc4de905f3034aa",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-promeia-gem",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-7.webp",
+      "crop": {
+        "x": 248,
+        "y": 3833,
+        "width": 586,
+        "height": 585
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-promeia-gem.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        586,
+        585
+      ],
+      "sourceSha256": "e8f6254356b7dfd8969b124391fc1d381ff543ad543ae264bde442436f8ab663",
+      "outputSha256": "17823a20a6bf5fc1b0ea9f4f6b4ba5f078aa5963df757c4e8709479a873b436e",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-promeia-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-7.webp",
+      "crop": {
+        "x": 337,
+        "y": 4872,
+        "width": 407,
+        "height": 609
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-promeia-shikishi.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        407,
+        609
+      ],
+      "sourceSha256": "e8f6254356b7dfd8969b124391fc1d381ff543ad543ae264bde442436f8ab663",
+      "outputSha256": "e436d7e51e46d04a67b5996b050f38472c753fc7ee5c6e6a94b0dc04e26c991b",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-demon-badge",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-8.webp",
+      "crop": {
+        "x": 280,
+        "y": 486,
+        "width": 520,
+        "height": 518
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-demon-badge.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        520,
+        518
+      ],
+      "sourceSha256": "379a3ac38a6ac4898d188a307abedba25a9f165325146e2ba1a801f5b03a2d4e",
+      "outputSha256": "0e6344cdbf378324c5e1ff53f6b22b66d0158b7cec1b24b74b74cc8de683be70",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-demon-magnet",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-8.webp",
+      "crop": {
+        "x": 306,
+        "y": 1559,
+        "width": 467,
+        "height": 468
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-demon-magnet.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        467,
+        468
+      ],
+      "sourceSha256": "379a3ac38a6ac4898d188a307abedba25a9f165325146e2ba1a801f5b03a2d4e",
+      "outputSha256": "af227fecd287582d46f289d932a95bda8cc7c60564748df6d6233816a588c172",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-demon-thick",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-8.webp",
+      "crop": {
+        "x": 280,
+        "y": 2591,
+        "width": 518,
+        "height": 513
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-demon-thick.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        518,
+        513
+      ],
+      "sourceSha256": "379a3ac38a6ac4898d188a307abedba25a9f165325146e2ba1a801f5b03a2d4e",
+      "outputSha256": "78196aa27fc1b1dd87fd981c1ebfb728cfb41db77ce28440a512dc5364a50220",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-demon-spring",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-8.webp",
+      "crop": {
+        "x": 360,
+        "y": 3633,
+        "width": 345,
+        "height": 544
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-demon-spring.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        345,
+        544
+      ],
+      "sourceSha256": "379a3ac38a6ac4898d188a307abedba25a9f165325146e2ba1a801f5b03a2d4e",
+      "outputSha256": "9faa433ac40b8529a81c7d05f47dd841598280a2e31a8ff454fa60c1a4494ce5",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-demon-charm",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-8.webp",
+      "crop": {
+        "x": 280,
+        "y": 4689,
+        "width": 520,
+        "height": 517
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-demon-charm.webp",
+      "sourceSize": [
+        1080,
+        5760
+      ],
+      "outputSize": [
+        520,
+        517
+      ],
+      "sourceSha256": "379a3ac38a6ac4898d188a307abedba25a9f165325146e2ba1a801f5b03a2d4e",
+      "outputSha256": "74593c0699aec2865a833155284743bc804b81010412556fa0ed8b9ce58a71aa",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-swordsman-bag-gift",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-6.webp",
+      "crop": {
+        "x": 785,
+        "y": 494,
+        "width": 209,
+        "height": 243
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-swordsman-bag-gift.webp",
+      "sourceSize": [
+        1080,
+        2119
+      ],
+      "outputSize": [
+        209,
+        243
+      ],
+      "sourceSha256": "e60757140b99be4b9326f921436cb611e8d65d9daa3d26bb95a413d95ddb67ec",
+      "outputSha256": "22a0cf3b8c9c0c0e090596d6aaf00bd9caa587bebe01e4983777774a82b57a24",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-angel-bag-gift",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-6.webp",
+      "crop": {
+        "x": 785,
+        "y": 816,
+        "width": 209,
+        "height": 246
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-angel-bag-gift.webp",
+      "sourceSize": [
+        1080,
+        2119
+      ],
+      "outputSize": [
+        209,
+        246
+      ],
+      "sourceSha256": "e60757140b99be4b9326f921436cb611e8d65d9daa3d26bb95a413d95ddb67ec",
+      "outputSha256": "3043f895ebb548326471563c4cf5bf30955468a80f549e14671ab896ebdd495f",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-succubus-bag-gift",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-6.webp",
+      "crop": {
+        "x": 785,
+        "y": 1137,
+        "width": 209,
+        "height": 248
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-succubus-bag-gift.webp",
+      "sourceSize": [
+        1080,
+        2119
+      ],
+      "outputSize": [
+        209,
+        248
+      ],
+      "sourceSha256": "e60757140b99be4b9326f921436cb611e8d65d9daa3d26bb95a413d95ddb67ec",
+      "outputSha256": "2b2adb342e064930273258e941b83dfbfd7ff92d97ce6712eada42d47fbafb3b",
+      "pixelMatch": true
+    },
+    {
+      "id": "c08-hj-card-set-gift",
+      "kind": "exact_crop",
+      "source": "evidence/c08-huajiu/menu-6.webp",
+      "crop": {
+        "x": 729,
+        "y": 657,
+        "width": 87,
+        "height": 78
+      },
+      "output": "dist/assets/c08-huajiu/products/c08-hj-card-set-gift.webp",
+      "sourceSize": [
+        1080,
+        2119
+      ],
+      "outputSize": [
+        87,
+        78
+      ],
+      "sourceSha256": "e60757140b99be4b9326f921436cb611e8d65d9daa3d26bb95a413d95ddb67ec",
+      "outputSha256": "06ff09205b784c2c77b45d01cdb86793b6ffeb9ea52f5c68e24071847fbbc078",
+      "pixelMatch": true
+    }
+  ]
+}

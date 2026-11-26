@@ -1,0 +1,616 @@
+{
+  "boothFacts": {
+    "number": "B02",
+    "zone": "B",
+    "name": "转学生背后身份竟是！",
+    "event": "绝区零 2026 FES",
+    "dates": [],
+    "creator": {
+      "name": "谙虞",
+      "xhsId": "1091695108",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5fc97e5900000000010095e2",
+      "verifiedAt": "2026-11-25"
+    },
+    "collaborators": [
+      {
+        "name": "¹今日份『%#b&■』時間。。",
+        "xhsId": ""
+      },
+      {
+        "name": "德黑兰潜水灵芝",
+        "xhsId": ""
+      },
+      {
+        "name": "深海骨尾魚-",
+        "xhsId": ""
+      },
+      {
+        "name": "西红柿酱",
+        "xhsId": ""
+      },
+      {
+        "name": "雪饼不是仙贝",
+        "xhsId": ""
+      },
+      {
+        "name": "鱼芝士",
+        "xhsId": ""
+      }
+    ],
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6b002041000000002903ea02?xsec_token=ABbZTIyo5K4tFWAqQ5X7a1AcYE7MprlZpRy_D4-pXsNv8=&xsec_source=",
+    "sourceImageCount": 7,
+    "note": "摊位名由正文及菜单明确；本批只覆盖谙虞个人制品和合摊满赠，不代表其他合摊作者的全部商品。下载文件的实际顺序与正文页码不同，sourceImage 引用本地文件。"
+  },
+  "products": [
+    {
+      "id": "b02-anyu-video-shop-wise",
+      "name": "录像店一日·哲款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "price": 28,
+      "rawPrice": 28,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-video-shop-wise.webp",
+        "alt": "录像店一日·哲款（原帖局部）",
+        "sourceWidth": 234,
+        "sourceHeight": 341,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ]
+    },
+    {
+      "id": "b02-anyu-video-shop-belle",
+      "name": "录像店一日·铃款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 28,
+      "rawPrice": 28,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-video-shop-belle.webp",
+        "alt": "录像店一日·铃款（原帖局部）",
+        "sourceWidth": 236,
+        "sourceHeight": 360,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ]
+    },
+    {
+      "id": "b02-anyu-video-shop-set",
+      "name": "录像店一日·兄妹 set",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 52,
+      "rawPrice": 52,
+      "priceCurrency": "CNY",
+      "unit": "套",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-video-shop-set.webp",
+        "alt": "录像店一日·兄妹 set（原帖局部）",
+        "sourceWidth": 365,
+        "sourceHeight": 377,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ],
+      "saleUnit": "set"
+    },
+    {
+      "id": "b02-anyu-school-belle",
+      "name": "入学放送·铃款",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 16,
+      "rawPrice": 16,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-school-belle.webp",
+        "alt": "入学放送·铃款（原帖局部）",
+        "sourceWidth": 257,
+        "sourceHeight": 272,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ]
+    },
+    {
+      "id": "b02-anyu-school-wise",
+      "name": "入学放送·哲款",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "price": 16,
+      "rawPrice": 16,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-school-wise.webp",
+        "alt": "入学放送·哲款（原帖局部）",
+        "sourceWidth": 264,
+        "sourceHeight": 273,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ]
+    },
+    {
+      "id": "b02-anyu-photo-1",
+      "name": "来合照吧·录像店款",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃",
+        "伊埃斯"
+      ],
+      "price": 10,
+      "rawPrice": 10,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-photo-1.webp",
+        "alt": "来合照吧·录像店款（原帖局部）",
+        "sourceWidth": 269,
+        "sourceHeight": 179,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ],
+      "sourceKey": "b02-anyu",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b002041000000002903ea02?xsec_token=ABbZTIyo5K4tFWAqQ5X7a1AcYE7MprlZpRy_D4-pXsNv8=&xsec_source=",
+      "creatorName": "谙虞",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b02-anyu-photo-1"
+      }
+    },
+    {
+      "id": "b02-anyu-photo-2",
+      "name": "来合照吧·云岿山款",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 10,
+      "rawPrice": 10,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-photo-2.webp",
+        "alt": "来合照吧·云岿山款（原帖局部）",
+        "sourceWidth": 269,
+        "sourceHeight": 179,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ],
+      "sourceKey": "b02-anyu",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b002041000000002903ea02?xsec_token=ABbZTIyo5K4tFWAqQ5X7a1AcYE7MprlZpRy_D4-pXsNv8=&xsec_source=",
+      "creatorName": "谙虞",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b02-anyu-photo-2"
+      }
+    },
+    {
+      "id": "b02-anyu-photo-3",
+      "name": "来合照吧·夏日款",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 10,
+      "rawPrice": 10,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-photo-3.webp",
+        "alt": "来合照吧·夏日款（原帖局部）",
+        "sourceWidth": 269,
+        "sourceHeight": 176,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ],
+      "sourceKey": "b02-anyu",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b002041000000002903ea02?xsec_token=ABbZTIyo5K4tFWAqQ5X7a1AcYE7MprlZpRy_D4-pXsNv8=&xsec_source=",
+      "creatorName": "谙虞",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b02-anyu-photo-3"
+      }
+    },
+    {
+      "id": "b02-anyu-shining-proxies",
+      "name": "闪耀绳匠·哲＆铃",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 20,
+      "rawPrice": 20,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 1,
+      "priceSourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-shining-proxies.webp",
+        "alt": "闪耀绳匠·哲＆铃（原帖局部）",
+        "sourceWidth": 329,
+        "sourceHeight": 247,
+        "sourcePoster": "assets/b02-anyu/menu-1.webp"
+      },
+      "evidenceImages": [
+        1
+      ]
+    },
+    {
+      "id": "b02-anyu-toast-plate",
+      "name": "日常存档·吐司餐盘",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 40,
+      "rawPrice": 40,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 7,
+      "priceSourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-toast-plate.webp",
+        "alt": "日常存档·吐司餐盘（原帖局部）",
+        "sourceWidth": 1080,
+        "sourceHeight": 1001,
+        "sourcePoster": "assets/b02-anyu/menu-7.webp"
+      },
+      "evidenceImages": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "b02-anyu-magnetic-lightbox",
+      "name": "日常存档·磁吸灯箱",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 28,
+      "rawPrice": 28,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 5,
+      "priceSourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-magnetic-lightbox.webp",
+        "alt": "日常存档·磁吸灯箱（原帖局部）",
+        "sourceWidth": 529,
+        "sourceHeight": 369,
+        "sourcePoster": "assets/b02-anyu/menu-5.webp"
+      },
+      "evidenceImages": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "b02-anyu-food-pair",
+      "name": "美食不可辜负·兄妹 set",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 12,
+      "rawPrice": 12,
+      "priceCurrency": "CNY",
+      "unit": "套",
+      "note": "",
+      "sourceImage": 6,
+      "priceSourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-food-pair.webp",
+        "alt": "美食不可辜负·兄妹 set（原帖局部）",
+        "sourceWidth": 685,
+        "sourceHeight": 325,
+        "sourcePoster": "assets/b02-anyu/menu-6.webp"
+      },
+      "evidenceImages": [
+        3,
+        6
+      ],
+      "saleUnit": "set"
+    },
+    {
+      "id": "b02-anyu-burger-proxies",
+      "name": "美味堡饱·哲＆铃",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 24,
+      "rawPrice": 24,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 2,
+      "priceSourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-burger-proxies.webp",
+        "alt": "美味堡饱·哲＆铃（原帖局部）",
+        "sourceWidth": 762,
+        "sourceHeight": 753,
+        "sourcePoster": "assets/b02-anyu/menu-2.webp"
+      },
+      "evidenceImages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "b02-anyu-green-apple-roxy",
+      "name": "青苹果·洛克茜挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "洛克茜"
+      ],
+      "price": 15,
+      "rawPrice": 15,
+      "priceCurrency": "CNY",
+      "unit": "",
+      "note": "",
+      "sourceImage": 3,
+      "priceSourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-green-apple-roxy.webp",
+        "alt": "青苹果·洛克茜挂件（原帖局部）",
+        "sourceWidth": 227,
+        "sourceHeight": 381,
+        "sourcePoster": "assets/b02-anyu/menu-3.webp"
+      },
+      "evidenceImages": [
+        3
+      ]
+    },
+    {
+      "id": "b02-anyu-gift-bangboo-draw",
+      "name": "邦布邮票盲抽·25档满赠",
+      "category": "活动",
+      "acquisition": "gift",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "rawPrice": null,
+      "priceLabel": "",
+      "priceCurrency": "",
+      "unit": "",
+      "note": "合摊满赠图：25 档位，邦布邮票盲抽，可叠加。原图展示多款，不代表可自选；未写每次张数、随机分布或各档位通用叠加规则。档位数字不是商品售价。",
+      "sourceImage": 4,
+      "priceSourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-gift-bangboo-draw.webp",
+        "alt": "邦布邮票盲抽·25档满赠（原帖局部）",
+        "sourceWidth": 561,
+        "sourceHeight": 329,
+        "sourcePoster": "assets/b02-anyu/menu-4.webp"
+      },
+      "evidenceImages": [
+        4
+      ]
+    },
+    {
+      "id": "b02-anyu-gift-clear-card",
+      "name": "蚂蚁线透卡·68档满赠",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": null,
+      "rawPrice": null,
+      "priceLabel": "",
+      "priceCurrency": "",
+      "unit": "",
+      "note": "合摊满赠图：68 档位，蚂蚁线透卡。图示为折立展示，原帖未将图中部分拆成不同赠品。档位数字不是商品售价。",
+      "sourceImage": 4,
+      "priceSourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-gift-clear-card.webp",
+        "alt": "蚂蚁线透卡·68档满赠（原帖局部）",
+        "sourceWidth": 534,
+        "sourceHeight": 301,
+        "sourcePoster": "assets/b02-anyu/menu-4.webp"
+      },
+      "evidenceImages": [
+        4
+      ]
+    },
+    {
+      "id": "b02-anyu-gift-a3-poster",
+      "name": "A3海报·128档满赠",
+      "category": "海报",
+      "acquisition": "gift",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": null,
+      "rawPrice": null,
+      "priceLabel": "",
+      "priceCurrency": "",
+      "unit": "",
+      "note": "合摊满赠图：128 档位，A3 海报。海报部分被其他赠品示意叠住，裁图保留原帖可见内容，不补绘遮挡部分。档位数字不是商品售价。",
+      "sourceImage": 4,
+      "priceSourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-gift-a3-poster.webp",
+        "alt": "A3海报·128档满赠（原帖局部）",
+        "sourceWidth": 722,
+        "sourceHeight": 961,
+        "sourcePoster": "assets/b02-anyu/menu-4.webp"
+      },
+      "evidenceImages": [
+        4
+      ]
+    },
+    {
+      "id": "b02-anyu-gift-sketch",
+      "name": "签绘·188档满赠",
+      "category": "签绘",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "rawPrice": null,
+      "priceLabel": "",
+      "priceCurrency": "",
+      "unit": "",
+      "note": "合摊满赠图：188 档位，签绘。原帖仅问号示意，没有公开签绘实物、角色或样式，已公开样式待补；此裁图是占位示意，不能当成商品实物图。档位数字不是商品售价。",
+      "sourceImage": 4,
+      "priceSourceImage": 4,
+      "imageStatus": "placeholder",
+      "image": {
+        "src": "assets/b02-anyu/products/b02-anyu-gift-sketch.webp",
+        "alt": "签绘·188档满赠（原帖问号示意，非实物）",
+        "sourceWidth": 322,
+        "sourceHeight": 324,
+        "sourcePoster": "assets/b02-anyu/menu-4.webp"
+      },
+      "evidenceImages": [
+        4
+      ],
+      "sourceKey": "b02-anyu",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b002041000000002903ea02?xsec_token=ABbZTIyo5K4tFWAqQ5X7a1AcYE7MprlZpRy_D4-pXsNv8=&xsec_source=",
+      "creatorName": "谙虞",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b02-anyu-gift-sketch"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "sourceImage": 1,
+      "field": "部分商品品类",
+      "note": "入学放送、来合照吧、闪耀绳匠仅列系列与款式，未明确材质/品类；保留其他分类。"
+    },
+    {
+      "sourceImage": 3,
+      "field": "美味堡饱和美食不可辜负的用途",
+      "note": "实拍可见外形，未明示具体用途、材质和尺寸，不猜成包或徽章。"
+    },
+    {
+      "sourceImage": 4,
+      "field": "签绘样式",
+      "note": "只公布问号示意，imageStatus 为 placeholder，不冒充商品实物图。"
+    },
+    {
+      "sourceImage": 4,
+      "field": "满赠叠加规则",
+      "note": "只在25档邦布邮票盲抽后明确可叠加，未扩大到其他档位。"
+    }
+  ],
+  "counts": {
+    "originalImages": 7,
+    "products": 18,
+    "saleProducts": 14,
+    "giftProducts": 4,
+    "actualProductCrops": 17,
+    "placeholderCrops": 1
+  },
+  "extractionNote": "单人款、合售套组和随机活动保留原规则；四张实拍与菜单同款合并去重，签绘只保留已明确标注的原帖问号示意。",
+  "checkedAt": "2026-11-25"
+}

@@ -1,0 +1,411 @@
+{
+  "boothFacts": {
+    "number": "C02",
+    "zone": "C",
+    "name": "猫狗豆line&可爱公馆",
+    "event": "绝区零FES2026",
+    "dates": [],
+    "venue": "杭州大会展中心4号馆同人区",
+    "creator": {
+      "name": "可爱公馆（绝FES准备中）",
+      "xhsId": "1021814915",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330",
+      "verifiedAt": "2026-11-25"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6afdbd30000000002a028a50?xsec_token=ABuZ6pRNiy--a04FXEmayWZy1rvMy0Wk2mDyuyAizDGw4=&xsec_source=pc_user",
+    "sourceImageCount": 1,
+    "note": "本批只记录可爱公馆独立活动帖。与同摊Thoyadoggy的50/100满赠纸袋及到摊无料规则分别保留，不合并条件。"
+  },
+  "products": [
+    {
+      "id": "c02-kawaii-act-stamp",
+      "name": "可爱公馆·到摊盖章",
+      "category": "活动",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "摊位可盖章；作者正文要求自备10cm以上纸张。是盖章服务，不是赠送印章本体；不需要为领取而代用户执行关注。",
+      "acquisition": "free",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-stamp.webp",
+        "alt": "可爱公馆·到摊盖章（原帖局部）",
+        "sourceWidth": 159,
+        "sourceHeight": 151,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-free-card-phaethon",
+      "name": "无料方卡·哲铃款",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "关注小红书 @可爱公馆 后领取，哲铃款/邦布款二选一。图示正反面是同一张方卡。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-free-card-phaethon.webp",
+        "alt": "无料方卡·哲铃款（原帖局部）",
+        "sourceWidth": 241,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-free-card-bangboo",
+      "name": "无料方卡·邦布款",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "邦布"
+      ],
+      "note": "关注小红书 @可爱公馆 后领取，哲铃款/邦布款二选一。图示正反面是同一张方卡。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-free-card-bangboo.webp",
+        "alt": "无料方卡·邦布款（原帖局部）",
+        "sourceWidth": 239,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-1",
+      "name": "对应柄图明信片/小卡·蕾米埃尔图案",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "购入相关柄图制品，赠对应明信片或小卡；原活动图未逐张指定品类/尺寸。不是任买商品即可任选全部款式，图案之间有重叠的地方保留原帖可见部分。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-1.webp",
+        "alt": "对应柄图明信片/小卡·蕾米埃尔图案（原帖局部）",
+        "sourceWidth": 165,
+        "sourceHeight": 209,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-2",
+      "name": "对应柄图明信片/小卡·上方图示款1",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "购入相关柄图制品，赠对应明信片或小卡；原活动图未逐张指定品类/尺寸。不是任买商品即可任选全部款式，图案之间有重叠的地方保留原帖可见部分。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-2.webp",
+        "alt": "对应柄图明信片/小卡·上方图示款1（原帖局部）",
+        "sourceWidth": 150,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-3",
+      "name": "对应柄图明信片/小卡·上方图示款2",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "购入相关柄图制品，赠对应明信片或小卡；原活动图未逐张指定品类/尺寸。不是任买商品即可任选全部款式，图案之间有重叠的地方保留原帖可见部分。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-3.webp",
+        "alt": "对应柄图明信片/小卡·上方图示款2（原帖局部）",
+        "sourceWidth": 151,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-4",
+      "name": "对应柄图明信片/小卡·上方图示款3",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "购入相关柄图制品，赠对应明信片或小卡；原活动图未逐张指定品类/尺寸。不是任买商品即可任选全部款式，图案之间有重叠的地方保留原帖可见部分。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-4.webp",
+        "alt": "对应柄图明信片/小卡·上方图示款3（原帖局部）",
+        "sourceWidth": 121,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-5",
+      "name": "对应柄图明信片/小卡·妄想天使合照",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "购入相关柄图制品，赠对应明信片或小卡；原活动图未逐张指定品类/尺寸。不是任买商品即可任选全部款式，图案之间有重叠的地方保留原帖可见部分。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-5.webp",
+        "alt": "对应柄图明信片/小卡·妄想天使合照（原帖局部）",
+        "sourceWidth": 220,
+        "sourceHeight": 159,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-6",
+      "name": "对应柄图明信片/小卡·千夏Q版",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "购入相关柄图制品，赠对应明信片或小卡；原活动图未逐张指定品类/尺寸。不是任买商品即可任选全部款式，图案之间有重叠的地方保留原帖可见部分。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-6.webp",
+        "alt": "对应柄图明信片/小卡·千夏Q版（原帖局部）",
+        "sourceWidth": 82,
+        "sourceHeight": 129,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-7",
+      "name": "对应柄图明信片/小卡·爱芮Q版",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "购入相关柄图制品，赠对应明信片或小卡；原活动图未逐张指定品类/尺寸。不是任买商品即可任选全部款式，图案之间有重叠的地方保留原帖可见部分。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-7.webp",
+        "alt": "对应柄图明信片/小卡·爱芮Q版（原帖局部）",
+        "sourceWidth": 77,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-8",
+      "name": "对应柄图明信片/小卡·南宫羽Q版",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "购入相关柄图制品，赠对应明信片或小卡；原活动图未逐张指定品类/尺寸。不是任买商品即可任选全部款式，图案之间有重叠的地方保留原帖可见部分。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-8.webp",
+        "alt": "对应柄图明信片/小卡·南宫羽Q版（原帖局部）",
+        "sourceWidth": 93,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-gift-bag-angels-remiel",
+      "name": "大纸袋·妄想天使＋蕾米款",
+      "category": "生活用品",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "蕾米埃尔"
+      ],
+      "note": "摊位满88赠大纸袋；此款标100个，为备量而非售价。图中正背面为一只袋子。是否可自选两款、每日分配未说明。正文称大纸袋与小卡盲抽赠品可叠加。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-gift-bag-angels-remiel.webp",
+        "alt": "大纸袋·妄想天使＋蕾米款（原帖局部）",
+        "sourceWidth": 343,
+        "sourceHeight": 184,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-gift-bag-phaethon",
+      "name": "大纸袋·哲铃比心款",
+      "category": "生活用品",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "摊位满88赠大纸袋；此款标50个，为备量而非售价。图中正背面为一只袋子。是否可自选两款、每日分配未说明。正文称大纸袋与小卡盲抽赠品可叠加。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-gift-bag-phaethon.webp",
+        "alt": "大纸袋·哲铃比心款（原帖局部）",
+        "sourceWidth": 307,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    },
+    {
+      "id": "c02-kawaii-act-pixel-draw",
+      "name": "像素系列小卡盲抽·每满10活动",
+      "category": "活动",
+      "price": null,
+      "unit": "",
+      "characters": [],
+      "note": "可爱公馆活动：摊位每满10r赠像素系列小卡盲抽×1；原图展示18种图案，不能当作可任选单款。正文明确可与大纸袋满赠叠加。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-pixel-draw.webp",
+        "alt": "像素系列小卡盲抽·每满10活动（原帖局部）",
+        "sourceWidth": 461,
+        "sourceHeight": 375,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop",
+      "sourceKey": "c02-kawaii-activities",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6afdbd30000000002a028a50?xsec_token=ABuZ6pRNiy--a04FXEmayWZy1rvMy0Wk2mDyuyAizDGw4=&xsec_source=pc_user",
+      "creatorName": "可爱公馆（绝FES准备中）",
+      "optionsCharacters": [
+        "叶瞬光",
+        "浮波柚叶",
+        "伊芙琳",
+        "薇薇安",
+        "铃",
+        "哲",
+        "简·杜",
+        "赛斯",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "莱特",
+        "可琳",
+        "艾莲",
+        "莱卡恩",
+        "安比",
+        "妮可",
+        "柏妮思"
+      ],
+      "optionsMode": "random",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c02-kawaii-act-pixel-draw"
+      }
+    },
+    {
+      "id": "c02-kawaii-act-pixel-set-sketch",
+      "name": "像素系列18张整套＋签绘·满188活动",
+      "category": "活动",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "叶瞬光",
+        "仪玄",
+        "薇薇安",
+        "铃",
+        "哲",
+        "简·杜",
+        "赛斯",
+        "星见雅",
+        "蕾米埃尔",
+        "浅羽悠真",
+        "莱特",
+        "可琳",
+        "艾莲",
+        "莱卡恩",
+        "安比",
+        "妮可",
+        "柏妮思"
+      ],
+      "note": "可爱公馆活动：满188r可获得像素系列小卡整套18张＋签绘×1；签绘每日数量有限。裁图只展示已经公布的小卡，未公开签绘成品样式，不用小卡图冒充签绘实物。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/c02-kawaii-activities/products/c02-kawaii-act-pixel-set-sketch.webp",
+        "alt": "像素系列18张整套＋签绘·满188活动（原帖局部）",
+        "sourceWidth": 461,
+        "sourceHeight": 375,
+        "sourcePoster": "assets/c02-kawaii-activities/menu-1.webp"
+      },
+      "imageStatus": "original-crop"
+    }
+  ],
+  "unreadable": [
+    {
+      "sourceImage": 1,
+      "field": "部分相关柄图赠卡品类/角色",
+      "note": "原图只统称明信片/小卡，未逐张细分，未确认角色留空。"
+    },
+    {
+      "sourceImage": 1,
+      "field": "大纸袋可选方式",
+      "note": "标两款备量100/50个，但未说明可任选或分配顺序。"
+    },
+    {
+      "sourceImage": 1,
+      "field": "签绘样式",
+      "note": "仅写签绘一份，图中没有签绘成品。"
+    }
+  ],
+  "counts": {
+    "originalImages": 1,
+    "products": 15,
+    "giftProducts": 14,
+    "freeProducts": 1
+  },
+  "checkedAt": "2026-11-25"
+}

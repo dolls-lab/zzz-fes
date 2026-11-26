@@ -1,0 +1,1039 @@
+{
+  "records": [
+    {
+      "id": "b07-noah-angel-badge-sariel",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-1.webp",
+      "crop": {
+        "x": 50,
+        "y": 257,
+        "width": 147,
+        "height": 207
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-angel-badge-sariel.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        147,
+        207
+      ],
+      "sourceSha256": "a4a01787613002ecc162abbdb4c214294442a94e0fdbcc7c612f0842a2eb8913",
+      "outputSha256": "bf0e00365603820990423fe1456a0b75e5e8f2e1128ee16d5694d7854d8cd1eb",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-angel-badge-johiel",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-1.webp",
+      "crop": {
+        "x": 213,
+        "y": 258,
+        "width": 141,
+        "height": 208
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-angel-badge-johiel.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        141,
+        208
+      ],
+      "sourceSha256": "a4a01787613002ecc162abbdb4c214294442a94e0fdbcc7c612f0842a2eb8913",
+      "outputSha256": "cc56012e5b45c079e86299a960684c67a1a77cf0b081ca1afb188e386f12c0e6",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-angel-badge-remiel",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-1.webp",
+      "crop": {
+        "x": 373,
+        "y": 256,
+        "width": 141,
+        "height": 211
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-angel-badge-remiel.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        141,
+        211
+      ],
+      "sourceSha256": "a4a01787613002ecc162abbdb4c214294442a94e0fdbcc7c612f0842a2eb8913",
+      "outputSha256": "71145b536479ddb847be96d858f6c271097ceb2f3abb14316f15cb321062427b",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-angel-instax-set",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-1.webp",
+      "crop": {
+        "x": 53,
+        "y": 541,
+        "width": 480,
+        "height": 157
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-angel-instax-set.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        480,
+        157
+      ],
+      "sourceSha256": "a4a01787613002ecc162abbdb4c214294442a94e0fdbcc7c612f0842a2eb8913",
+      "outputSha256": "9cf27cff27a89d034758e15cf863effe79bc2023273a4285014a47fef1262c69",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-angel-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-1.webp",
+      "crop": {
+        "x": 537,
+        "y": 302,
+        "width": 489,
+        "height": 364
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-angel-scroll.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        489,
+        364
+      ],
+      "sourceSha256": "a4a01787613002ecc162abbdb4c214294442a94e0fdbcc7c612f0842a2eb8913",
+      "outputSha256": "e0f3bda904d35f5bbcbe5f0436dd41c151a5a516ddc7044756070944c39d710d",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-angel-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-1.webp",
+      "crop": {
+        "x": 55,
+        "y": 756,
+        "width": 355,
+        "height": 244
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-angel-shikishi.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        355,
+        244
+      ],
+      "sourceSha256": "a4a01787613002ecc162abbdb4c214294442a94e0fdbcc7c612f0842a2eb8913",
+      "outputSha256": "a04c288c6fe31c44338b96d6071384541495b68c5f410ce30d50cc1f171f3a10",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-angel-lenticular",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-1.webp",
+      "crop": {
+        "x": 431,
+        "y": 805,
+        "width": 234,
+        "height": 163
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-angel-lenticular.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        234,
+        163
+      ],
+      "sourceSha256": "a4a01787613002ecc162abbdb4c214294442a94e0fdbcc7c612f0842a2eb8913",
+      "outputSha256": "3ef61fd45a64a1dd8006ee8b4782531b1b4e0e54d336c3ac6929e97240f0ca82",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-angel-bag",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-1.webp",
+      "crop": {
+        "x": 688,
+        "y": 765,
+        "width": 312,
+        "height": 232
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-angel-bag.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        312,
+        232
+      ],
+      "sourceSha256": "a4a01787613002ecc162abbdb4c214294442a94e0fdbcc7c612f0842a2eb8913",
+      "outputSha256": "e9284954ce4559e66eac9057664a368b1953b134551b3b8873afb927e333d0e9",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-lidu-postcard-set",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-2.webp",
+      "crop": {
+        "x": 73,
+        "y": 263,
+        "width": 923,
+        "height": 793
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-lidu-postcard-set.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        923,
+        793
+      ],
+      "sourceSha256": "472cf80eaf8b7e9134b42d1daedcc143907526238a6895a1ae3898ad864ed722",
+      "outputSha256": "b93947604ec959540e9277d7d62c351da4f537ead4f6d733965f967bc0d33ddd",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-beach-badge-alice",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-3.webp",
+      "crop": {
+        "x": 68,
+        "y": 253,
+        "width": 141,
+        "height": 205
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-beach-badge-alice.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        141,
+        205
+      ],
+      "sourceSha256": "e007783a3e56deb4e5021f89d876e8cf1ff9e3a3cce85aba0f3f0d5b35603479",
+      "outputSha256": "8f6577b2ce9e2f5d5272b0266c9720fcf12f7b8ad7e705349d5cd07b13827f5a",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-beach-badge-yuzuha",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-3.webp",
+      "crop": {
+        "x": 211,
+        "y": 253,
+        "width": 141,
+        "height": 205
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-beach-badge-yuzuha.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        141,
+        205
+      ],
+      "sourceSha256": "e007783a3e56deb4e5021f89d876e8cf1ff9e3a3cce85aba0f3f0d5b35603479",
+      "outputSha256": "1369f4d942f89938153737b847f21154809cb2d57853b87e7f80ac286457d363",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-beach-alice-stand",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-3.webp",
+      "crop": {
+        "x": 350,
+        "y": 246,
+        "width": 248,
+        "height": 209
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-beach-alice-stand.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        248,
+        209
+      ],
+      "sourceSha256": "e007783a3e56deb4e5021f89d876e8cf1ff9e3a3cce85aba0f3f0d5b35603479",
+      "outputSha256": "59d760835e5dbc1f6fde758028031cfdee075e8078bb820e20412b51f9dc0b7c",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-beach-instax-set",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-3.webp",
+      "crop": {
+        "x": 89,
+        "y": 537,
+        "width": 312,
+        "height": 162
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-beach-instax-set.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        312,
+        162
+      ],
+      "sourceSha256": "e007783a3e56deb4e5021f89d876e8cf1ff9e3a3cce85aba0f3f0d5b35603479",
+      "outputSha256": "a366c1bfdfd4cfa0ef604a0281389f7cec44246f724355f7d89d3851aed805df",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-beach-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-3.webp",
+      "crop": {
+        "x": 595,
+        "y": 258,
+        "width": 417,
+        "height": 310
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-beach-scroll.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        417,
+        310
+      ],
+      "sourceSha256": "e007783a3e56deb4e5021f89d876e8cf1ff9e3a3cce85aba0f3f0d5b35603479",
+      "outputSha256": "2c79d377a233e017c3257e1320edc7765991bc3792a3593303cfe5a1952d33d6",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-beach-lenticular",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-3.webp",
+      "crop": {
+        "x": 419,
+        "y": 566,
+        "width": 178,
+        "height": 127
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-beach-lenticular.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        178,
+        127
+      ],
+      "sourceSha256": "e007783a3e56deb4e5021f89d876e8cf1ff9e3a3cce85aba0f3f0d5b35603479",
+      "outputSha256": "f0741772f964d3c3b7d51bb3b316062f5f11b35139ce4090d02bd53b846a1655",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-beach-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-3.webp",
+      "crop": {
+        "x": 98,
+        "y": 772,
+        "width": 477,
+        "height": 223
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-beach-shikishi.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        477,
+        223
+      ],
+      "sourceSha256": "e007783a3e56deb4e5021f89d876e8cf1ff9e3a3cce85aba0f3f0d5b35603479",
+      "outputSha256": "5bd938b788684d90c448a49a0e765338c2fb526700f02fd481a023dda97b6965",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-beach-bag",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-3.webp",
+      "crop": {
+        "x": 610,
+        "y": 716,
+        "width": 388,
+        "height": 291
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-beach-bag.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        388,
+        291
+      ],
+      "sourceSha256": "e007783a3e56deb4e5021f89d876e8cf1ff9e3a3cce85aba0f3f0d5b35603479",
+      "outputSha256": "2d7c222cc5789e4f57d6e93a812e4772527e6b2f580de22e5cce60d8ee647ccc",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-obol-badge-seed",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-4.webp",
+      "crop": {
+        "x": 68,
+        "y": 237,
+        "width": 151,
+        "height": 217
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-obol-badge-seed.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        151,
+        217
+      ],
+      "sourceSha256": "d606e17e6149ccb33e0d43fb1544b4df191b99d1d19e70b88929eeb813e6c488",
+      "outputSha256": "fb99c8e7b9957563b235547e805ebd1064443b665a56d2743985b82108a12205",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-obol-badge-trigger",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-4.webp",
+      "crop": {
+        "x": 222,
+        "y": 237,
+        "width": 149,
+        "height": 220
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-obol-badge-trigger.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        149,
+        220
+      ],
+      "sourceSha256": "d606e17e6149ccb33e0d43fb1544b4df191b99d1d19e70b88929eeb813e6c488",
+      "outputSha256": "44903ca485703aa57c1fa22d98259e91db23c6c584d83e11496f8f164e4558fe",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-obol-badge-orphie",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-4.webp",
+      "crop": {
+        "x": 371,
+        "y": 237,
+        "width": 152,
+        "height": 220
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-obol-badge-orphie.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        152,
+        220
+      ],
+      "sourceSha256": "d606e17e6149ccb33e0d43fb1544b4df191b99d1d19e70b88929eeb813e6c488",
+      "outputSha256": "1b17fa08e6931480e82d6453f6c15f588bb85558aa7c21afa011c65682950e02",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-obol-instax-set",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-4.webp",
+      "crop": {
+        "x": 114,
+        "y": 526,
+        "width": 523,
+        "height": 155
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-obol-instax-set.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        523,
+        155
+      ],
+      "sourceSha256": "d606e17e6149ccb33e0d43fb1544b4df191b99d1d19e70b88929eeb813e6c488",
+      "outputSha256": "1afd187fd69abd8dd1e517d2b4f38b230892327b19c2b0063e008c0d60c6815f",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-obol-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-4.webp",
+      "crop": {
+        "x": 669,
+        "y": 132,
+        "width": 353,
+        "height": 660
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-obol-scroll.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        353,
+        660
+      ],
+      "sourceSha256": "d606e17e6149ccb33e0d43fb1544b4df191b99d1d19e70b88929eeb813e6c488",
+      "outputSha256": "1a339436617ef73ea9e3f14c1455e42f9b3b9e5d8d121fe5a228da9919f6c3e1",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-obol-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-4.webp",
+      "crop": {
+        "x": 140,
+        "y": 718,
+        "width": 183,
+        "height": 272
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-obol-shikishi.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        183,
+        272
+      ],
+      "sourceSha256": "d606e17e6149ccb33e0d43fb1544b4df191b99d1d19e70b88929eeb813e6c488",
+      "outputSha256": "60caaaea6268267ad75a9f2439e30974b679372c77884b15427c2a80815709a6",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-obol-lenticular",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-4.webp",
+      "crop": {
+        "x": 441,
+        "y": 794,
+        "width": 134,
+        "height": 190
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-obol-lenticular.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        134,
+        190
+      ],
+      "sourceSha256": "d606e17e6149ccb33e0d43fb1544b4df191b99d1d19e70b88929eeb813e6c488",
+      "outputSha256": "44871e153a94d1fc047810865308eca77b977046cf2a5f35e8e076015048c81d",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-obol-bag",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-4.webp",
+      "crop": {
+        "x": 734,
+        "y": 875,
+        "width": 218,
+        "height": 280
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-obol-bag.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        218,
+        280
+      ],
+      "sourceSha256": "d606e17e6149ccb33e0d43fb1544b4df191b99d1d19e70b88929eeb813e6c488",
+      "outputSha256": "1e0a28a495281b4558903b92d632345e48785c5bf747439f35d5fb4e60360b2b",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-mockingbird-badge-vivian",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-5.webp",
+      "crop": {
+        "x": 141,
+        "y": 245,
+        "width": 156,
+        "height": 220
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-mockingbird-badge-vivian.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        156,
+        220
+      ],
+      "sourceSha256": "983cf8e557846d31719828b66793c85c889dfc44261f37f471454a91074a8b6c",
+      "outputSha256": "ea3e6e349210bed8727b6494bf9491f4873bdb9c2c52da83f49fb335b5119956",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-mockingbird-badge-hugo",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-5.webp",
+      "crop": {
+        "x": 324,
+        "y": 244,
+        "width": 156,
+        "height": 223
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-mockingbird-badge-hugo.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        156,
+        223
+      ],
+      "sourceSha256": "983cf8e557846d31719828b66793c85c889dfc44261f37f471454a91074a8b6c",
+      "outputSha256": "7eabc311d0676eac320790c647c5ab5de54f011da1a0c0ca0dc9e593073732a6",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-mockingbird-instax-set",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-5.webp",
+      "crop": {
+        "x": 142,
+        "y": 518,
+        "width": 359,
+        "height": 177
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-mockingbird-instax-set.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        359,
+        177
+      ],
+      "sourceSha256": "983cf8e557846d31719828b66793c85c889dfc44261f37f471454a91074a8b6c",
+      "outputSha256": "743b29b08fa3d6872ff35fd1bd381d5e19fced02721fd536112e595372f11a76",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-mockingbird-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-5.webp",
+      "crop": {
+        "x": 646,
+        "y": 157,
+        "width": 341,
+        "height": 642
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-mockingbird-scroll.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        341,
+        642
+      ],
+      "sourceSha256": "983cf8e557846d31719828b66793c85c889dfc44261f37f471454a91074a8b6c",
+      "outputSha256": "7a81ab5a0fcafd6f1eeea64d4db0edae66df2fed829b792d26a355301300e417",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-mockingbird-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-5.webp",
+      "crop": {
+        "x": 150,
+        "y": 750,
+        "width": 160,
+        "height": 236
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-mockingbird-shikishi.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        160,
+        236
+      ],
+      "sourceSha256": "983cf8e557846d31719828b66793c85c889dfc44261f37f471454a91074a8b6c",
+      "outputSha256": "133950f6291fe3d2e0ecfe9448170cb19909e0a2542c5d0aa721984b8bac41de",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-mockingbird-lenticular",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-5.webp",
+      "crop": {
+        "x": 455,
+        "y": 791,
+        "width": 126,
+        "height": 186
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-mockingbird-lenticular.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        126,
+        186
+      ],
+      "sourceSha256": "983cf8e557846d31719828b66793c85c889dfc44261f37f471454a91074a8b6c",
+      "outputSha256": "0d23d5e41c32c841a1da8569884ffae26fc7d73ff18af9139e55ced7a73de4a5",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-mockingbird-bag",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-5.webp",
+      "crop": {
+        "x": 673,
+        "y": 859,
+        "width": 229,
+        "height": 300
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-mockingbird-bag.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        229,
+        300
+      ],
+      "sourceSha256": "983cf8e557846d31719828b66793c85c889dfc44261f37f471454a91074a8b6c",
+      "outputSha256": "4d1878dc2ccf511a5b3d68174932f9c85f604b83c4eb758835005e6e8aa0894c",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-armwrestling-badge",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-6.webp",
+      "crop": {
+        "x": 100,
+        "y": 247,
+        "width": 309,
+        "height": 200
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-armwrestling-badge.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        309,
+        200
+      ],
+      "sourceSha256": "a7d76223cceaa2b3ab5e85e0411f3287a95ee794c9f5f67e040d7d22a3c2e01c",
+      "outputSha256": "a9d4af80e72acd20d9f4cd4475b4e6a6b17f98b226f6e45922eab4e640e7e157",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-armwrestling-instax",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-6.webp",
+      "crop": {
+        "x": 51,
+        "y": 499,
+        "width": 188,
+        "height": 129
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-armwrestling-instax.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        188,
+        129
+      ],
+      "sourceSha256": "a7d76223cceaa2b3ab5e85e0411f3287a95ee794c9f5f67e040d7d22a3c2e01c",
+      "outputSha256": "e7c70a072a2b693f0b94d802d6ec05f58583389c229ef04c62d2d4140a358635",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-armwrestling-lenticular",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-6.webp",
+      "crop": {
+        "x": 357,
+        "y": 515,
+        "width": 227,
+        "height": 154
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-armwrestling-lenticular.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        227,
+        154
+      ],
+      "sourceSha256": "a7d76223cceaa2b3ab5e85e0411f3287a95ee794c9f5f67e040d7d22a3c2e01c",
+      "outputSha256": "802f1665aa0eaef43a16677f4cccba52f6c60e1da88ef803190031246fe51f14",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-armwrestling-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-6.webp",
+      "crop": {
+        "x": 542,
+        "y": 160,
+        "width": 461,
+        "height": 340
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-armwrestling-scroll.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        461,
+        340
+      ],
+      "sourceSha256": "a7d76223cceaa2b3ab5e85e0411f3287a95ee794c9f5f67e040d7d22a3c2e01c",
+      "outputSha256": "ebde6589a072b64e517dec4922e6cffbcdc364550df7822b0803f50866d99712",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-armwrestling-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-6.webp",
+      "crop": {
+        "x": 42,
+        "y": 738,
+        "width": 507,
+        "height": 240
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-armwrestling-shikishi.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        507,
+        240
+      ],
+      "sourceSha256": "a7d76223cceaa2b3ab5e85e0411f3287a95ee794c9f5f67e040d7d22a3c2e01c",
+      "outputSha256": "86286e402547beff20964627208a300513ff0da1b8200f42f6d2f13c6f769a41",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-armwrestling-bag",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-6.webp",
+      "crop": {
+        "x": 640,
+        "y": 717,
+        "width": 380,
+        "height": 286
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-armwrestling-bag.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        380,
+        286
+      ],
+      "sourceSha256": "a7d76223cceaa2b3ab5e85e0411f3287a95ee794c9f5f67e040d7d22a3c2e01c",
+      "outputSha256": "203aab644ba83fbc43076bca1b7975fb3f58d85f64769ce01b87676c1358c4de",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-section6-miyabi-badge",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-7.webp",
+      "crop": {
+        "x": 92,
+        "y": 239,
+        "width": 156,
+        "height": 216
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-section6-miyabi-badge.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        156,
+        216
+      ],
+      "sourceSha256": "54b5631e9456dbbc06cda7ce923281832ebd9e9678b4e79f9db8ef5729d5994a",
+      "outputSha256": "4ead4837525f53affb111e88993825f14ae8d7bc66ddea75294b5218697ecddd",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-section6-stand",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-7.webp",
+      "crop": {
+        "x": 340,
+        "y": 203,
+        "width": 283,
+        "height": 271
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-section6-stand.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        283,
+        271
+      ],
+      "sourceSha256": "54b5631e9456dbbc06cda7ce923281832ebd9e9678b4e79f9db8ef5729d5994a",
+      "outputSha256": "a8ccfb7a7ae9d3b07a2a4e401099c333b70384ec7a140496dca70ec47e8aad98",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-section6-miyabi-instax",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-7.webp",
+      "crop": {
+        "x": 104,
+        "y": 508,
+        "width": 190,
+        "height": 188
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-section6-miyabi-instax.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        190,
+        188
+      ],
+      "sourceSha256": "54b5631e9456dbbc06cda7ce923281832ebd9e9678b4e79f9db8ef5729d5994a",
+      "outputSha256": "a98e42fcc70cb8671fa35df50060bac19c60ea7734c846b64c07c1d61acd3eb1",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-section6-lenticular",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-7.webp",
+      "crop": {
+        "x": 442,
+        "y": 510,
+        "width": 135,
+        "height": 192
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-section6-lenticular.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        135,
+        192
+      ],
+      "sourceSha256": "54b5631e9456dbbc06cda7ce923281832ebd9e9678b4e79f9db8ef5729d5994a",
+      "outputSha256": "a2464219759219e64043dc19d16348788dd0d34bf9e57536a15e84425965c23e",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-section6-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-7.webp",
+      "crop": {
+        "x": 662,
+        "y": 210,
+        "width": 354,
+        "height": 668
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-section6-scroll.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        354,
+        668
+      ],
+      "sourceSha256": "54b5631e9456dbbc06cda7ce923281832ebd9e9678b4e79f9db8ef5729d5994a",
+      "outputSha256": "f10ef5748d240e6590022eb637166554534cffacbd19af173ac2310e5bc04173",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-section6-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-7.webp",
+      "crop": {
+        "x": 169,
+        "y": 730,
+        "width": 207,
+        "height": 308
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-section6-shikishi.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        207,
+        308
+      ],
+      "sourceSha256": "54b5631e9456dbbc06cda7ce923281832ebd9e9678b4e79f9db8ef5729d5994a",
+      "outputSha256": "e9c8f5fbc3b48150b9cefe12c0ccf8234a1cbf7d98e615db69b4d52075bf032e",
+      "pixelMatch": true
+    },
+    {
+      "id": "b07-noah-section6-harumasa-clearcard",
+      "kind": "exact_crop",
+      "source": "evidence/b07-lvtu-part4/menu-7.webp",
+      "crop": {
+        "x": 454,
+        "y": 786,
+        "width": 184,
+        "height": 294
+      },
+      "output": "dist/assets/b07-lvtu-part4/products/b07-noah-section6-harumasa-clearcard.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "outputSize": [
+        184,
+        294
+      ],
+      "sourceSha256": "54b5631e9456dbbc06cda7ce923281832ebd9e9678b4e79f9db8ef5729d5994a",
+      "outputSha256": "8195bd5c6ac4210c71833c59981c3e967be96ae1263a62399d714a434496524e",
+      "pixelMatch": true
+    }
+  ]
+}

@@ -1,0 +1,1982 @@
+[
+  {
+    "productId": "c06-p2-diffraction-pair",
+    "source": "evidence/c06/menu-2.webp",
+    "sourcePoster": "assets/c06/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1664
+    },
+    "crop": {
+      "x": 124,
+      "y": 38,
+      "width": 760,
+      "height": 565
+    },
+    "output": "dist/assets/c06/products/c06-p2-diffraction-pair.webp",
+    "dimensions": {
+      "width": 760,
+      "height": 565
+    }
+  },
+  {
+    "productId": "c06-p2-shikishi-1",
+    "source": "evidence/c06/menu-2.webp",
+    "sourcePoster": "assets/c06/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1664
+    },
+    "crop": {
+      "x": 118,
+      "y": 763,
+      "width": 270,
+      "height": 272
+    },
+    "output": "dist/assets/c06/products/c06-p2-shikishi-1.webp",
+    "dimensions": {
+      "width": 270,
+      "height": 272
+    }
+  },
+  {
+    "productId": "c06-p2-shikishi-2",
+    "source": "evidence/c06/menu-2.webp",
+    "sourcePoster": "assets/c06/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1664
+    },
+    "crop": {
+      "x": 397,
+      "y": 763,
+      "width": 262,
+      "height": 270
+    },
+    "output": "dist/assets/c06/products/c06-p2-shikishi-2.webp",
+    "dimensions": {
+      "width": 262,
+      "height": 270
+    }
+  },
+  {
+    "productId": "c06-p2-shikishi-3",
+    "source": "evidence/c06/menu-2.webp",
+    "sourcePoster": "assets/c06/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1664
+    },
+    "crop": {
+      "x": 669,
+      "y": 763,
+      "width": 267,
+      "height": 270
+    },
+    "output": "dist/assets/c06/products/c06-p2-shikishi-3.webp",
+    "dimensions": {
+      "width": 267,
+      "height": 270
+    }
+  },
+  {
+    "productId": "c06-p2-shikishi-4",
+    "source": "evidence/c06/menu-2.webp",
+    "sourcePoster": "assets/c06/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1664
+    },
+    "crop": {
+      "x": 118,
+      "y": 1044,
+      "width": 270,
+      "height": 263
+    },
+    "output": "dist/assets/c06/products/c06-p2-shikishi-4.webp",
+    "dimensions": {
+      "width": 270,
+      "height": 263
+    }
+  },
+  {
+    "productId": "c06-p2-shikishi-5",
+    "source": "evidence/c06/menu-2.webp",
+    "sourcePoster": "assets/c06/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1664
+    },
+    "crop": {
+      "x": 398,
+      "y": 1044,
+      "width": 260,
+      "height": 263
+    },
+    "output": "dist/assets/c06/products/c06-p2-shikishi-5.webp",
+    "dimensions": {
+      "width": 260,
+      "height": 263
+    }
+  },
+  {
+    "productId": "c06-p2-shikishi-6",
+    "source": "evidence/c06/menu-2.webp",
+    "sourcePoster": "assets/c06/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1664
+    },
+    "crop": {
+      "x": 669,
+      "y": 1044,
+      "width": 267,
+      "height": 263
+    },
+    "output": "dist/assets/c06/products/c06-p2-shikishi-6.webp",
+    "dimensions": {
+      "width": 267,
+      "height": 263
+    }
+  },
+  {
+    "productId": "c06-p3-gacha-single",
+    "source": "evidence/c06/menu-3.webp",
+    "sourcePoster": "assets/c06/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2460
+    },
+    "crop": {
+      "x": 67,
+      "y": 910,
+      "width": 965,
+      "height": 1201
+    },
+    "output": "dist/assets/c06/products/c06-p3-gacha-single.webp",
+    "dimensions": {
+      "width": 965,
+      "height": 1201
+    }
+  },
+  {
+    "productId": "c06-p3-gacha-box",
+    "source": "evidence/c06/menu-3.webp",
+    "sourcePoster": "assets/c06/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2460
+    },
+    "crop": {
+      "x": 67,
+      "y": 910,
+      "width": 965,
+      "height": 1201
+    },
+    "output": "dist/assets/c06/products/c06-p3-gacha-box.webp",
+    "dimensions": {
+      "width": 965,
+      "height": 1201
+    }
+  },
+  {
+    "productId": "c06-p4-tissue-box",
+    "source": "evidence/c06/menu-4.webp",
+    "sourcePoster": "assets/c06/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1105
+    },
+    "crop": {
+      "x": 125,
+      "y": 101,
+      "width": 855,
+      "height": 579
+    },
+    "output": "dist/assets/c06/products/c06-p4-tissue-box.webp",
+    "dimensions": {
+      "width": 855,
+      "height": 579
+    }
+  },
+  {
+    "productId": "c06-p5-blanket",
+    "source": "evidence/c06/menu-5.webp",
+    "sourcePoster": "assets/c06/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2483
+    },
+    "crop": {
+      "x": 163,
+      "y": 947,
+      "width": 783,
+      "height": 984
+    },
+    "output": "dist/assets/c06/products/c06-p5-blanket.webp",
+    "dimensions": {
+      "width": 783,
+      "height": 984
+    }
+  },
+  {
+    "productId": "c06-p5-silver-postcard",
+    "source": "evidence/c06/menu-5.webp",
+    "sourcePoster": "assets/c06/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2483
+    },
+    "crop": {
+      "x": 335,
+      "y": 1903,
+      "width": 416,
+      "height": 518
+    },
+    "output": "dist/assets/c06/products/c06-p5-silver-postcard.webp",
+    "dimensions": {
+      "width": 416,
+      "height": 518
+    }
+  },
+  {
+    "productId": "c06-p6-mini-album",
+    "source": "evidence/c06/menu-6.webp",
+    "sourcePoster": "assets/c06/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1541
+    },
+    "crop": {
+      "x": 213,
+      "y": 75,
+      "width": 727,
+      "height": 1096
+    },
+    "output": "dist/assets/c06/products/c06-p6-mini-album.webp",
+    "dimensions": {
+      "width": 727,
+      "height": 1096
+    }
+  },
+  {
+    "productId": "c06-p7-accordion-folder",
+    "source": "evidence/c06/menu-7.webp",
+    "sourcePoster": "assets/c06/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2517
+    },
+    "crop": {
+      "x": 17,
+      "y": 985,
+      "width": 856,
+      "height": 715
+    },
+    "output": "dist/assets/c06/products/c06-p7-accordion-folder.webp",
+    "dimensions": {
+      "width": 856,
+      "height": 715
+    }
+  },
+  {
+    "productId": "c06-p7-investigation-board",
+    "source": "evidence/c06/menu-7.webp",
+    "sourcePoster": "assets/c06/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2517
+    },
+    "crop": {
+      "x": 66,
+      "y": 1768,
+      "width": 478,
+      "height": 705
+    },
+    "output": "dist/assets/c06/products/c06-p7-investigation-board.webp",
+    "dimensions": {
+      "width": 478,
+      "height": 705
+    }
+  },
+  {
+    "productId": "c06-p8-monsoon-board",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 404,
+      "y": 56,
+      "width": 641,
+      "height": 442
+    },
+    "output": "dist/assets/c06/products/c06-p8-monsoon-board.webp",
+    "dimensions": {
+      "width": 641,
+      "height": 442
+    }
+  },
+  {
+    "productId": "c06-p8-monsoon-badge",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 742,
+      "y": 530,
+      "width": 296,
+      "height": 304
+    },
+    "output": "dist/assets/c06/products/c06-p8-monsoon-badge.webp",
+    "dimensions": {
+      "width": 296,
+      "height": 304
+    }
+  },
+  {
+    "productId": "c06-p8-suit-badge-1",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 53,
+      "y": 916,
+      "width": 314,
+      "height": 321
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-badge-1.webp",
+    "dimensions": {
+      "width": 314,
+      "height": 321
+    }
+  },
+  {
+    "productId": "c06-p8-suit-badge-2",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 385,
+      "y": 916,
+      "width": 314,
+      "height": 321
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-badge-2.webp",
+    "dimensions": {
+      "width": 314,
+      "height": 321
+    }
+  },
+  {
+    "productId": "c06-p8-suit-badge-3",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 715,
+      "y": 917,
+      "width": 317,
+      "height": 320
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-badge-3.webp",
+    "dimensions": {
+      "width": 317,
+      "height": 320
+    }
+  },
+  {
+    "productId": "c06-p8-suit-badge-4",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 53,
+      "y": 1237,
+      "width": 315,
+      "height": 319
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-badge-4.webp",
+    "dimensions": {
+      "width": 315,
+      "height": 319
+    }
+  },
+  {
+    "productId": "c06-p8-suit-badge-5",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 386,
+      "y": 1241,
+      "width": 312,
+      "height": 321
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-badge-5.webp",
+    "dimensions": {
+      "width": 312,
+      "height": 321
+    }
+  },
+  {
+    "productId": "c06-p8-suit-charm-1",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 732,
+      "y": 1618,
+      "width": 250,
+      "height": 258
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-charm-1.webp",
+    "dimensions": {
+      "width": 250,
+      "height": 258
+    }
+  },
+  {
+    "productId": "c06-p8-suit-charm-2",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 545,
+      "y": 1798,
+      "width": 252,
+      "height": 260
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-charm-2.webp",
+    "dimensions": {
+      "width": 252,
+      "height": 260
+    }
+  },
+  {
+    "productId": "c06-p8-suit-charm-3",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 798,
+      "y": 1840,
+      "width": 252,
+      "height": 263
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-charm-3.webp",
+    "dimensions": {
+      "width": 252,
+      "height": 263
+    }
+  },
+  {
+    "productId": "c06-p8-suit-card-pair",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 68,
+      "y": 1628,
+      "width": 253,
+      "height": 260
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-card-pair.webp",
+    "dimensions": {
+      "width": 253,
+      "height": 260
+    }
+  },
+  {
+    "productId": "c06-p8-suit-card-miyabi",
+    "source": "evidence/c06/menu-8.webp",
+    "sourcePoster": "assets/c06/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2296
+    },
+    "crop": {
+      "x": 68,
+      "y": 1902,
+      "width": 253,
+      "height": 260
+    },
+    "output": "dist/assets/c06/products/c06-p8-suit-card-miyabi.webp",
+    "dimensions": {
+      "width": 253,
+      "height": 260
+    }
+  },
+  {
+    "productId": "c06-p9-angels-board",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 174,
+      "y": 923,
+      "width": 418,
+      "height": 527
+    },
+    "output": "dist/assets/c06/products/c06-p9-angels-board.webp",
+    "dimensions": {
+      "width": 418,
+      "height": 527
+    }
+  },
+  {
+    "productId": "c06-p9-angels-acrylic-coaster",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 576,
+      "y": 983,
+      "width": 258,
+      "height": 257
+    },
+    "output": "dist/assets/c06/products/c06-p9-angels-acrylic-coaster.webp",
+    "dimensions": {
+      "width": 258,
+      "height": 257
+    }
+  },
+  {
+    "productId": "c06-p9-angels-postcard",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 608,
+      "y": 1233,
+      "width": 322,
+      "height": 416
+    },
+    "output": "dist/assets/c06/products/c06-p9-angels-postcard.webp",
+    "dimensions": {
+      "width": 322,
+      "height": 416
+    }
+  },
+  {
+    "productId": "c06-p9-angels-card",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 439,
+      "y": 1416,
+      "width": 201,
+      "height": 270
+    },
+    "output": "dist/assets/c06/products/c06-p9-angels-card.webp",
+    "dimensions": {
+      "width": 201,
+      "height": 270
+    }
+  },
+  {
+    "productId": "c06-p9-heart-fan-1",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 119,
+      "y": 1763,
+      "width": 217,
+      "height": 300
+    },
+    "output": "dist/assets/c06/products/c06-p9-heart-fan-1.webp",
+    "dimensions": {
+      "width": 217,
+      "height": 300
+    }
+  },
+  {
+    "productId": "c06-p9-heart-fan-2",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 299,
+      "y": 1764,
+      "width": 212,
+      "height": 298
+    },
+    "output": "dist/assets/c06/products/c06-p9-heart-fan-2.webp",
+    "dimensions": {
+      "width": 212,
+      "height": 298
+    }
+  },
+  {
+    "productId": "c06-p9-heart-fan-3",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 479,
+      "y": 1763,
+      "width": 215,
+      "height": 300
+    },
+    "output": "dist/assets/c06/products/c06-p9-heart-fan-3.webp",
+    "dimensions": {
+      "width": 215,
+      "height": 300
+    }
+  },
+  {
+    "productId": "c06-p9-towel-set",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 430,
+      "y": 2109,
+      "width": 602,
+      "height": 190
+    },
+    "output": "dist/assets/c06/products/c06-p9-towel-set.webp",
+    "dimensions": {
+      "width": 602,
+      "height": 190
+    }
+  },
+  {
+    "productId": "c06-p9-ceramic-coaster-1",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 431,
+      "y": 2110,
+      "width": 191,
+      "height": 188
+    },
+    "output": "dist/assets/c06/products/c06-p9-ceramic-coaster-1.webp",
+    "dimensions": {
+      "width": 191,
+      "height": 188
+    }
+  },
+  {
+    "productId": "c06-p9-ceramic-coaster-2",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 628,
+      "y": 2110,
+      "width": 190,
+      "height": 188
+    },
+    "output": "dist/assets/c06/products/c06-p9-ceramic-coaster-2.webp",
+    "dimensions": {
+      "width": 190,
+      "height": 188
+    }
+  },
+  {
+    "productId": "c06-p9-ceramic-coaster-3",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 838,
+      "y": 2110,
+      "width": 191,
+      "height": 188
+    },
+    "output": "dist/assets/c06/products/c06-p9-ceramic-coaster-3.webp",
+    "dimensions": {
+      "width": 191,
+      "height": 188
+    }
+  },
+  {
+    "productId": "c06-p9-coin-purse-1",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 56,
+      "y": 2446,
+      "width": 280,
+      "height": 212
+    },
+    "output": "dist/assets/c06/products/c06-p9-coin-purse-1.webp",
+    "dimensions": {
+      "width": 280,
+      "height": 212
+    }
+  },
+  {
+    "productId": "c06-p9-coin-purse-2",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 340,
+      "y": 2442,
+      "width": 284,
+      "height": 218
+    },
+    "output": "dist/assets/c06/products/c06-p9-coin-purse-2.webp",
+    "dimensions": {
+      "width": 284,
+      "height": 218
+    }
+  },
+  {
+    "productId": "c06-p9-coin-purse-3",
+    "source": "evidence/c06/menu-9.webp",
+    "sourcePoster": "assets/c06/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2876
+    },
+    "crop": {
+      "x": 618,
+      "y": 2434,
+      "width": 281,
+      "height": 216
+    },
+    "output": "dist/assets/c06/products/c06-p9-coin-purse-3.webp",
+    "dimensions": {
+      "width": 281,
+      "height": 216
+    }
+  },
+  {
+    "productId": "c06-p10-sunna-bag",
+    "source": "evidence/c06/menu-10.webp",
+    "sourcePoster": "assets/c06/menu-10.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2303
+    },
+    "crop": {
+      "x": 90,
+      "y": 963,
+      "width": 582,
+      "height": 438
+    },
+    "output": "dist/assets/c06/products/c06-p10-sunna-bag.webp",
+    "dimensions": {
+      "width": 582,
+      "height": 438
+    }
+  },
+  {
+    "productId": "c06-p10-stamp-set",
+    "source": "evidence/c06/menu-10.webp",
+    "sourcePoster": "assets/c06/menu-10.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2303
+    },
+    "crop": {
+      "x": 42,
+      "y": 1409,
+      "width": 387,
+      "height": 386
+    },
+    "output": "dist/assets/c06/products/c06-p10-stamp-set.webp",
+    "dimensions": {
+      "width": 387,
+      "height": 386
+    }
+  },
+  {
+    "productId": "c06-p10-felt-set",
+    "source": "evidence/c06/menu-10.webp",
+    "sourcePoster": "assets/c06/menu-10.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2303
+    },
+    "crop": {
+      "x": 685,
+      "y": 1301,
+      "width": 365,
+      "height": 365
+    },
+    "output": "dist/assets/c06/products/c06-p10-felt-set.webp",
+    "dimensions": {
+      "width": 365,
+      "height": 365
+    }
+  },
+  {
+    "productId": "c06-p10-animal-left",
+    "source": "evidence/c06/menu-10.webp",
+    "sourcePoster": "assets/c06/menu-10.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2303
+    },
+    "crop": {
+      "x": 92,
+      "y": 1807,
+      "width": 415,
+      "height": 325
+    },
+    "output": "dist/assets/c06/products/c06-p10-animal-left.webp",
+    "dimensions": {
+      "width": 415,
+      "height": 325
+    }
+  },
+  {
+    "productId": "c06-p10-animal-lyra",
+    "source": "evidence/c06/menu-10.webp",
+    "sourcePoster": "assets/c06/menu-10.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2303
+    },
+    "crop": {
+      "x": 622,
+      "y": 1812,
+      "width": 410,
+      "height": 320
+    },
+    "output": "dist/assets/c06/products/c06-p10-animal-lyra.webp",
+    "dimensions": {
+      "width": 410,
+      "height": 320
+    }
+  },
+  {
+    "productId": "c06-p11-sticker-transfer-1",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 0,
+      "y": 51,
+      "width": 347,
+      "height": 226
+    },
+    "output": "dist/assets/c06/products/c06-p11-sticker-transfer-1.webp",
+    "dimensions": {
+      "width": 347,
+      "height": 226
+    }
+  },
+  {
+    "productId": "c06-p11-sticker-transfer-2",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 368,
+      "y": 53,
+      "width": 344,
+      "height": 224
+    },
+    "output": "dist/assets/c06/products/c06-p11-sticker-transfer-2.webp",
+    "dimensions": {
+      "width": 344,
+      "height": 224
+    }
+  },
+  {
+    "productId": "c06-p11-sticker-transfer-3",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 733,
+      "y": 53,
+      "width": 347,
+      "height": 224
+    },
+    "output": "dist/assets/c06/products/c06-p11-sticker-transfer-3.webp",
+    "dimensions": {
+      "width": 347,
+      "height": 224
+    }
+  },
+  {
+    "productId": "c06-p11-fridge-magnet-1",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 17,
+      "y": 288,
+      "width": 145,
+      "height": 121
+    },
+    "output": "dist/assets/c06/products/c06-p11-fridge-magnet-1.webp",
+    "dimensions": {
+      "width": 145,
+      "height": 121
+    }
+  },
+  {
+    "productId": "c06-p11-fridge-magnet-2",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 174,
+      "y": 283,
+      "width": 152,
+      "height": 126
+    },
+    "output": "dist/assets/c06/products/c06-p11-fridge-magnet-2.webp",
+    "dimensions": {
+      "width": 152,
+      "height": 126
+    }
+  },
+  {
+    "productId": "c06-p11-fridge-magnet-3",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 351,
+      "y": 292,
+      "width": 139,
+      "height": 117
+    },
+    "output": "dist/assets/c06/products/c06-p11-fridge-magnet-3.webp",
+    "dimensions": {
+      "width": 139,
+      "height": 117
+    }
+  },
+  {
+    "productId": "c06-p11-fridge-magnet-4",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 515,
+      "y": 283,
+      "width": 141,
+      "height": 122
+    },
+    "output": "dist/assets/c06/products/c06-p11-fridge-magnet-4.webp",
+    "dimensions": {
+      "width": 141,
+      "height": 122
+    }
+  },
+  {
+    "productId": "c06-p11-sunna-charm",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 60,
+      "y": 576,
+      "width": 368,
+      "height": 367
+    },
+    "output": "dist/assets/c06/products/c06-p11-sunna-charm.webp",
+    "dimensions": {
+      "width": 368,
+      "height": 367
+    }
+  },
+  {
+    "productId": "c06-p11-stand-nangong",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 533,
+      "y": 594,
+      "width": 263,
+      "height": 248
+    },
+    "output": "dist/assets/c06/products/c06-p11-stand-nangong.webp",
+    "dimensions": {
+      "width": 263,
+      "height": 248
+    }
+  },
+  {
+    "productId": "c06-p11-stand-animal",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 811,
+      "y": 582,
+      "width": 223,
+      "height": 259
+    },
+    "output": "dist/assets/c06/products/c06-p11-stand-animal.webp",
+    "dimensions": {
+      "width": 223,
+      "height": 259
+    }
+  },
+  {
+    "productId": "c06-p11-portrait-board-1",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 76,
+      "y": 1031,
+      "width": 279,
+      "height": 275
+    },
+    "output": "dist/assets/c06/products/c06-p11-portrait-board-1.webp",
+    "dimensions": {
+      "width": 279,
+      "height": 275
+    }
+  },
+  {
+    "productId": "c06-p11-portrait-board-2",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 371,
+      "y": 1032,
+      "width": 280,
+      "height": 274
+    },
+    "output": "dist/assets/c06/products/c06-p11-portrait-board-2.webp",
+    "dimensions": {
+      "width": 280,
+      "height": 274
+    }
+  },
+  {
+    "productId": "c06-p11-laser-coaster-1",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 551,
+      "y": 1338,
+      "width": 242,
+      "height": 238
+    },
+    "output": "dist/assets/c06/products/c06-p11-laser-coaster-1.webp",
+    "dimensions": {
+      "width": 242,
+      "height": 238
+    }
+  },
+  {
+    "productId": "c06-p11-laser-coaster-2",
+    "source": "evidence/c06/menu-11.webp",
+    "sourcePoster": "assets/c06/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1712
+    },
+    "crop": {
+      "x": 798,
+      "y": 1338,
+      "width": 243,
+      "height": 239
+    },
+    "output": "dist/assets/c06/products/c06-p11-laser-coaster-2.webp",
+    "dimensions": {
+      "width": 243,
+      "height": 239
+    }
+  },
+  {
+    "productId": "c06-p12-redemption-badge",
+    "source": "evidence/c06/menu-12.webp",
+    "sourcePoster": "assets/c06/menu-12.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2073
+    },
+    "crop": {
+      "x": 180,
+      "y": 939,
+      "width": 321,
+      "height": 453
+    },
+    "output": "dist/assets/c06/products/c06-p12-redemption-badge.webp",
+    "dimensions": {
+      "width": 321,
+      "height": 453
+    }
+  },
+  {
+    "productId": "c06-p12-redemption-postcard",
+    "source": "evidence/c06/menu-12.webp",
+    "sourcePoster": "assets/c06/menu-12.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2073
+    },
+    "crop": {
+      "x": 542,
+      "y": 866,
+      "width": 446,
+      "height": 546
+    },
+    "output": "dist/assets/c06/products/c06-p12-redemption-postcard.webp",
+    "dimensions": {
+      "width": 446,
+      "height": 546
+    }
+  },
+  {
+    "productId": "c06-p12-redemption-board",
+    "source": "evidence/c06/menu-12.webp",
+    "sourcePoster": "assets/c06/menu-12.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2073
+    },
+    "crop": {
+      "x": 151,
+      "y": 1533,
+      "width": 394,
+      "height": 390
+    },
+    "output": "dist/assets/c06/products/c06-p12-redemption-board.webp",
+    "dimensions": {
+      "width": 394,
+      "height": 390
+    }
+  },
+  {
+    "productId": "c06-p12-redemption-gem",
+    "source": "evidence/c06/menu-12.webp",
+    "sourcePoster": "assets/c06/menu-12.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2073
+    },
+    "crop": {
+      "x": 645,
+      "y": 1520,
+      "width": 279,
+      "height": 405
+    },
+    "output": "dist/assets/c06/products/c06-p12-redemption-gem.webp",
+    "dimensions": {
+      "width": 279,
+      "height": 405
+    }
+  },
+  {
+    "productId": "c06-p13-chill-stand",
+    "source": "evidence/c06/menu-13.webp",
+    "sourcePoster": "assets/c06/menu-13.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2123
+    },
+    "crop": {
+      "x": 34,
+      "y": 102,
+      "width": 451,
+      "height": 559
+    },
+    "output": "dist/assets/c06/products/c06-p13-chill-stand.webp",
+    "dimensions": {
+      "width": 451,
+      "height": 559
+    }
+  },
+  {
+    "productId": "c06-p13-chill-postcard",
+    "source": "evidence/c06/menu-13.webp",
+    "sourcePoster": "assets/c06/menu-13.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2123
+    },
+    "crop": {
+      "x": 568,
+      "y": 59,
+      "width": 409,
+      "height": 600
+    },
+    "output": "dist/assets/c06/products/c06-p13-chill-postcard.webp",
+    "dimensions": {
+      "width": 409,
+      "height": 600
+    }
+  },
+  {
+    "productId": "c06-p13-chill-card",
+    "source": "evidence/c06/menu-13.webp",
+    "sourcePoster": "assets/c06/menu-13.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2123
+    },
+    "crop": {
+      "x": 78,
+      "y": 807,
+      "width": 358,
+      "height": 263
+    },
+    "output": "dist/assets/c06/products/c06-p13-chill-card.webp",
+    "dimensions": {
+      "width": 358,
+      "height": 263
+    }
+  },
+  {
+    "productId": "c06-p13-monochrome-badge",
+    "source": "evidence/c06/menu-13.webp",
+    "sourcePoster": "assets/c06/menu-13.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2123
+    },
+    "crop": {
+      "x": 636,
+      "y": 810,
+      "width": 391,
+      "height": 190
+    },
+    "output": "dist/assets/c06/products/c06-p13-monochrome-badge.webp",
+    "dimensions": {
+      "width": 391,
+      "height": 190
+    }
+  },
+  {
+    "productId": "c06-p13-monochrome-pvc",
+    "source": "evidence/c06/menu-13.webp",
+    "sourcePoster": "assets/c06/menu-13.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2123
+    },
+    "crop": {
+      "x": 621,
+      "y": 1031,
+      "width": 427,
+      "height": 153
+    },
+    "output": "dist/assets/c06/products/c06-p13-monochrome-pvc.webp",
+    "dimensions": {
+      "width": 427,
+      "height": 153
+    }
+  },
+  {
+    "productId": "c06-p13-staff-pass",
+    "source": "evidence/c06/menu-13.webp",
+    "sourcePoster": "assets/c06/menu-13.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2123
+    },
+    "crop": {
+      "x": 673,
+      "y": 1259,
+      "width": 367,
+      "height": 331
+    },
+    "output": "dist/assets/c06/products/c06-p13-staff-pass.webp",
+    "dimensions": {
+      "width": 367,
+      "height": 331
+    }
+  },
+  {
+    "productId": "c06-p13-id-photo-set",
+    "source": "evidence/c06/menu-13.webp",
+    "sourcePoster": "assets/c06/menu-13.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2123
+    },
+    "crop": {
+      "x": 78,
+      "y": 1254,
+      "width": 516,
+      "height": 741
+    },
+    "output": "dist/assets/c06/products/c06-p13-id-photo-set.webp",
+    "dimensions": {
+      "width": 516,
+      "height": 741
+    }
+  },
+  {
+    "productId": "c06-p14-stage-board",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 373,
+      "y": 1058,
+      "width": 688,
+      "height": 526
+    },
+    "output": "dist/assets/c06/products/c06-p14-stage-board.webp",
+    "dimensions": {
+      "width": 688,
+      "height": 526
+    }
+  },
+  {
+    "productId": "c06-p14-stage-pvc",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 164,
+      "y": 964,
+      "width": 396,
+      "height": 314
+    },
+    "output": "dist/assets/c06/products/c06-p14-stage-pvc.webp",
+    "dimensions": {
+      "width": 396,
+      "height": 314
+    }
+  },
+  {
+    "productId": "c06-p14-stage-postcard",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 23,
+      "y": 1377,
+      "width": 505,
+      "height": 386
+    },
+    "output": "dist/assets/c06/products/c06-p14-stage-postcard.webp",
+    "dimensions": {
+      "width": 505,
+      "height": 386
+    }
+  },
+  {
+    "productId": "c06-p14-stage-brick",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 538,
+      "y": 1514,
+      "width": 523,
+      "height": 337
+    },
+    "output": "dist/assets/c06/products/c06-p14-stage-brick.webp",
+    "dimensions": {
+      "width": 523,
+      "height": 337
+    }
+  },
+  {
+    "productId": "c06-p14-school-holder",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 87,
+      "y": 1980,
+      "width": 343,
+      "height": 355
+    },
+    "output": "dist/assets/c06/products/c06-p14-school-holder.webp",
+    "dimensions": {
+      "width": 343,
+      "height": 355
+    }
+  },
+  {
+    "productId": "c06-p14-school-postcards",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 509,
+      "y": 2014,
+      "width": 536,
+      "height": 384
+    },
+    "output": "dist/assets/c06/products/c06-p14-school-postcards.webp",
+    "dimensions": {
+      "width": 536,
+      "height": 384
+    }
+  },
+  {
+    "productId": "c06-p14-school-cards",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 61,
+      "y": 2479,
+      "width": 355,
+      "height": 266
+    },
+    "output": "dist/assets/c06/products/c06-p14-school-cards.webp",
+    "dimensions": {
+      "width": 355,
+      "height": 266
+    }
+  },
+  {
+    "productId": "c06-p14-white-dress-silver",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 479,
+      "y": 2563,
+      "width": 217,
+      "height": 296
+    },
+    "output": "dist/assets/c06/products/c06-p14-white-dress-silver.webp",
+    "dimensions": {
+      "width": 217,
+      "height": 296
+    }
+  },
+  {
+    "productId": "c06-p14-white-dress-lenticular",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 479,
+      "y": 2563,
+      "width": 217,
+      "height": 296
+    },
+    "output": "dist/assets/c06/products/c06-p14-white-dress-lenticular.webp",
+    "dimensions": {
+      "width": 217,
+      "height": 296
+    }
+  },
+  {
+    "productId": "c06-p14-white-dress-board",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 479,
+      "y": 2563,
+      "width": 217,
+      "height": 296
+    },
+    "output": "dist/assets/c06/products/c06-p14-white-dress-board.webp",
+    "dimensions": {
+      "width": 217,
+      "height": 296
+    }
+  },
+  {
+    "productId": "c06-p14-white-dress-hanging",
+    "source": "evidence/c06/menu-14.webp",
+    "sourcePoster": "assets/c06/menu-14.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2919
+    },
+    "crop": {
+      "x": 479,
+      "y": 2563,
+      "width": 217,
+      "height": 296
+    },
+    "output": "dist/assets/c06/products/c06-p14-white-dress-hanging.webp",
+    "dimensions": {
+      "width": 217,
+      "height": 296
+    }
+  },
+  {
+    "productId": "c06-p15-wood-magnet-1",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 126,
+      "y": 62,
+      "width": 209,
+      "height": 201
+    },
+    "output": "dist/assets/c06/products/c06-p15-wood-magnet-1.webp",
+    "dimensions": {
+      "width": 209,
+      "height": 201
+    }
+  },
+  {
+    "productId": "c06-p15-wood-magnet-2",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 351,
+      "y": 64,
+      "width": 195,
+      "height": 205
+    },
+    "output": "dist/assets/c06/products/c06-p15-wood-magnet-2.webp",
+    "dimensions": {
+      "width": 195,
+      "height": 205
+    }
+  },
+  {
+    "productId": "c06-p15-wood-magnet-3",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 557,
+      "y": 60,
+      "width": 186,
+      "height": 206
+    },
+    "output": "dist/assets/c06/products/c06-p15-wood-magnet-3.webp",
+    "dimensions": {
+      "width": 186,
+      "height": 206
+    }
+  },
+  {
+    "productId": "c06-p15-wood-magnet-4",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 749,
+      "y": 70,
+      "width": 207,
+      "height": 202
+    },
+    "output": "dist/assets/c06/products/c06-p15-wood-magnet-4.webp",
+    "dimensions": {
+      "width": 207,
+      "height": 202
+    }
+  },
+  {
+    "productId": "c06-p15-wood-magnet-5",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 132,
+      "y": 282,
+      "width": 207,
+      "height": 195
+    },
+    "output": "dist/assets/c06/products/c06-p15-wood-magnet-5.webp",
+    "dimensions": {
+      "width": 207,
+      "height": 195
+    }
+  },
+  {
+    "productId": "c06-p15-wood-magnet-6",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 345,
+      "y": 263,
+      "width": 202,
+      "height": 206
+    },
+    "output": "dist/assets/c06/products/c06-p15-wood-magnet-6.webp",
+    "dimensions": {
+      "width": 202,
+      "height": 206
+    }
+  },
+  {
+    "productId": "c06-p15-wood-magnet-7",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 562,
+      "y": 274,
+      "width": 203,
+      "height": 207
+    },
+    "output": "dist/assets/c06/products/c06-p15-wood-magnet-7.webp",
+    "dimensions": {
+      "width": 203,
+      "height": 207
+    }
+  },
+  {
+    "productId": "c06-p15-wood-magnet-8",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 776,
+      "y": 278,
+      "width": 197,
+      "height": 200
+    },
+    "output": "dist/assets/c06/products/c06-p15-wood-magnet-8.webp",
+    "dimensions": {
+      "width": 197,
+      "height": 200
+    }
+  },
+  {
+    "productId": "c06-p15-water-acrylic",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 131,
+      "y": 629,
+      "width": 317,
+      "height": 303
+    },
+    "output": "dist/assets/c06/products/c06-p15-water-acrylic.webp",
+    "dimensions": {
+      "width": 317,
+      "height": 303
+    }
+  },
+  {
+    "productId": "c06-p15-halloween-stand",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 649,
+      "y": 618,
+      "width": 302,
+      "height": 316
+    },
+    "output": "dist/assets/c06/products/c06-p15-halloween-stand.webp",
+    "dimensions": {
+      "width": 302,
+      "height": 316
+    }
+  },
+  {
+    "productId": "c06-p15-coffee-card",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 299,
+      "y": 1163,
+      "width": 219,
+      "height": 349
+    },
+    "output": "dist/assets/c06/products/c06-p15-coffee-card.webp",
+    "dimensions": {
+      "width": 219,
+      "height": 349
+    }
+  },
+  {
+    "productId": "c06-p15-coffee-board",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 528,
+      "y": 1096,
+      "width": 275,
+      "height": 416
+    },
+    "output": "dist/assets/c06/products/c06-p15-coffee-board.webp",
+    "dimensions": {
+      "width": 275,
+      "height": 416
+    }
+  },
+  {
+    "productId": "c06-p15-coffee-postcard",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 242,
+      "y": 1513,
+      "width": 275,
+      "height": 410
+    },
+    "output": "dist/assets/c06/products/c06-p15-coffee-postcard.webp",
+    "dimensions": {
+      "width": 275,
+      "height": 410
+    }
+  },
+  {
+    "productId": "c06-p15-coffee-transparent",
+    "source": "evidence/c06/menu-15.webp",
+    "sourcePoster": "assets/c06/menu-15.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 2096
+    },
+    "crop": {
+      "x": 528,
+      "y": 1513,
+      "width": 276,
+      "height": 411
+    },
+    "output": "dist/assets/c06/products/c06-p15-coffee-transparent.webp",
+    "dimensions": {
+      "width": 276,
+      "height": 411
+    }
+  },
+  {
+    "productId": "c06-p16-gift-stickers",
+    "source": "evidence/c06/menu-16.webp",
+    "sourcePoster": "assets/c06/menu-16.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3238
+    },
+    "crop": {
+      "x": 168,
+      "y": 1160,
+      "width": 789,
+      "height": 474
+    },
+    "output": "dist/assets/c06/products/c06-p16-gift-stickers.webp",
+    "dimensions": {
+      "width": 789,
+      "height": 474
+    }
+  },
+  {
+    "productId": "c06-p16-gift-diffraction",
+    "source": "evidence/c06/menu-16.webp",
+    "sourcePoster": "assets/c06/menu-16.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3238
+    },
+    "crop": {
+      "x": 125,
+      "y": 1845,
+      "width": 761,
+      "height": 557
+    },
+    "output": "dist/assets/c06/products/c06-p16-gift-diffraction.webp",
+    "dimensions": {
+      "width": 761,
+      "height": 557
+    }
+  },
+  {
+    "productId": "c06-p16-gift-paperbag",
+    "source": "evidence/c06/menu-16.webp",
+    "sourcePoster": "assets/c06/menu-16.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 3238
+    },
+    "crop": {
+      "x": 127,
+      "y": 2521,
+      "width": 605,
+      "height": 526
+    },
+    "output": "dist/assets/c06/products/c06-p16-gift-paperbag.webp",
+    "dimensions": {
+      "width": 605,
+      "height": 526
+    }
+  }
+]

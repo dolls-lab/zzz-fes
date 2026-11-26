@@ -1,0 +1,413 @@
+{
+  "boothFacts": {
+    "number": "A09",
+    "name": "是悠咪的漫长假期"
+  },
+  "unreadable": [],
+  "products": [
+    {
+      "id": "a09-h2o-stick",
+      "name": "浅羽悠真打卡棒",
+      "sourceImage": 2,
+      "price": 35,
+      "category": "打卡棒",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "人物18cm，棍16cm，CNC。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-stick.webp",
+        "alt": "浅羽悠真打卡棒 · 原摊宣独立裁图",
+        "sourceWidth": 351,
+        "sourceHeight": 524,
+        "sourcePoster": "assets/a09-h2o/menu-2.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-gift20",
+      "name": "满20赠浅羽悠真色纸",
+      "sourceImage": 2,
+      "price": null,
+      "category": "色纸",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "仅冰镇H2O制品单笔满20元。20和60档不叠加，满60二选一；不跨作者累计，仅现场领，送完即止。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-gift20.webp",
+        "alt": "满20赠浅羽悠真色纸 · 原摊宣独立裁图",
+        "sourceWidth": 288,
+        "sourceHeight": 288,
+        "sourcePoster": "assets/a09-h2o/menu-2.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-gift60",
+      "name": "满60赠浅羽悠真弓箭明信片",
+      "sourceImage": 2,
+      "price": null,
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "仅冰镇H2O制品单笔满60元，可选此明信片或20档色纸其一；不叠加、不跨作者累计，仅现场领，送完即止。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-gift60.webp",
+        "alt": "满60赠浅羽悠真弓箭明信片 · 原摊宣独立裁图",
+        "sourceWidth": 412,
+        "sourceHeight": 443,
+        "sourcePoster": "assets/a09-h2o/menu-2.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-cafe1",
+      "name": "1.0特调明信片·浅羽悠真",
+      "sourceImage": 3,
+      "price": 15,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "10×15cm，逆向白瓷＆哑银，800g加厚对裱；同图正反面合并一项。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-cafe1.webp",
+        "alt": "1.0特调明信片·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 551,
+        "sourceHeight": 428,
+        "sourcePoster": "assets/a09-h2o/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-cafe2",
+      "name": "1.0特调明信片·哲",
+      "sourceImage": 3,
+      "price": 15,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "note": "10×15cm，逆向白瓷＆哑银，800g加厚对裱；同图正反面合并一项。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-cafe2.webp",
+        "alt": "1.0特调明信片·哲 · 原摊宣独立裁图",
+        "sourceWidth": 536,
+        "sourceHeight": 414,
+        "sourcePoster": "assets/a09-h2o/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-cafe3",
+      "name": "1.0特调明信片·莱特",
+      "sourceImage": 3,
+      "price": 15,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "note": "10×15cm，逆向白瓷＆哑银，800g加厚对裱；同图正反面合并一项。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-cafe3.webp",
+        "alt": "1.0特调明信片·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 533,
+        "sourceHeight": 416,
+        "sourcePoster": "assets/a09-h2o/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-cafe4",
+      "name": "1.0特调明信片·雨果",
+      "sourceImage": 3,
+      "price": 15,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "note": "10×15cm，逆向白瓷＆哑银，800g加厚对裱；同图正反面合并一项。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-cafe4.webp",
+        "alt": "1.0特调明信片·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 530,
+        "sourceHeight": 414,
+        "sourcePoster": "assets/a09-h2o/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-cafe-set",
+      "name": "1.0特调明信片四款套组",
+      "sourceImage": 3,
+      "price": 50,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "哲",
+        "莱特",
+        "雨果"
+      ],
+      "note": "四款套组；单款另列。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-cafe-set.webp",
+        "alt": "1.0特调明信片四款套组 · 原摊宣独立裁图",
+        "sourceWidth": 850,
+        "sourceHeight": 1816,
+        "sourcePoster": "assets/a09-h2o/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-leisure-card",
+      "name": "悠闲时光明信片",
+      "sourceImage": 4,
+      "price": 10,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "10×15cm，触感银。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-leisure-card.webp",
+        "alt": "悠闲时光明信片 · 原摊宣独立裁图",
+        "sourceWidth": 525,
+        "sourceHeight": 433,
+        "sourcePoster": "assets/a09-h2o/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-leisure-brick",
+      "name": "悠闲时光亚克力砖",
+      "sourceImage": 4,
+      "price": 56,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "15×9×1cm，CNC。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-leisure-brick.webp",
+        "alt": "悠闲时光亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 412,
+        "sourceHeight": 265,
+        "sourcePoster": "assets/a09-h2o/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-blood-card",
+      "name": "Blood & Candy明信片",
+      "sourceImage": 4,
+      "price": 8,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "14×10cm，烫色。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-blood-card.webp",
+        "alt": "Blood & Candy明信片 · 原摊宣独立裁图",
+        "sourceWidth": 527,
+        "sourceHeight": 465,
+        "sourcePoster": "assets/a09-h2o/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-blood-shikishi",
+      "name": "Blood & Candy色纸",
+      "sourceImage": 4,
+      "price": 21,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "21×14cm，触感银。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-blood-shikishi.webp",
+        "alt": "Blood & Candy色纸 · 原摊宣独立裁图",
+        "sourceWidth": 410,
+        "sourceHeight": 305,
+        "sourcePoster": "assets/a09-h2o/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-chocolate",
+      "name": "黑巧100%明信片",
+      "sourceImage": 5,
+      "price": 10,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "10×14cm，触感银。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-chocolate.webp",
+        "alt": "黑巧100%明信片 · 原摊宣独立裁图",
+        "sourceWidth": 534,
+        "sourceHeight": 451,
+        "sourcePoster": "assets/a09-h2o/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-end-card",
+      "name": "苍白的尽头明信片",
+      "sourceImage": 5,
+      "price": 8,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "10×14cm，烫色。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-end-card.webp",
+        "alt": "苍白的尽头明信片 · 原摊宣独立裁图",
+        "sourceWidth": 549,
+        "sourceHeight": 465,
+        "sourcePoster": "assets/a09-h2o/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-end-shikishi",
+      "name": "苍白的尽头亚克力色纸",
+      "sourceImage": 5,
+      "price": 25,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "21×14cm，双闪。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-end-shikishi.webp",
+        "alt": "苍白的尽头亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 358,
+        "sourceHeight": 514,
+        "sourcePoster": "assets/a09-h2o/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-arrival",
+      "name": "你的“真”来了明信片",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "10×14cm，触感银；画师从不加班的豆丁丁。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-arrival.webp",
+        "alt": "你的“真”来了明信片 · 原摊宣独立裁图",
+        "sourceWidth": 380,
+        "sourceHeight": 292,
+        "sourcePoster": "assets/a09-h2o/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-crow",
+      "name": "乌鸦振翅之时明信片",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "10×14cm，烫色。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-crow.webp",
+        "alt": "乌鸦振翅之时明信片 · 原摊宣独立裁图",
+        "sourceWidth": 564,
+        "sourceHeight": 462,
+        "sourcePoster": "assets/a09-h2o/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-h2o-spirit",
+      "name": "意气风发明信片",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "10×14cm，烫色。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/653521ca000000000301cb36/6afffb0d0000000016018cc3?xsec_token=ABv65Wqxj1iyykusbQv0_PIXwaXYScy1nHUrjF4F-9PEU=&xsec_source=pc_user",
+      "creatorName": "冰镇H2O",
+      "image": {
+        "src": "assets/a09-h2o/products/a09-h2o-spirit.webp",
+        "alt": "意气风发明信片 · 原摊宣独立裁图",
+        "sourceWidth": 560,
+        "sourceHeight": 478,
+        "sourcePoster": "assets/a09-h2o/menu-6.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 18,
+    "independentProductImages": 18
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

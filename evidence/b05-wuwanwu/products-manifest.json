@@ -1,0 +1,806 @@
+[
+  {
+    "id": "b05-55-wing-badge",
+    "source": "frame-03.webp",
+    "box": [
+      287,
+      43,
+      357,
+      145
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-wing-badge.webp",
+    "sha256": "a88718a627c639081f40a1e65577a39b67717365adffd8f06210ec3ad77d67b5"
+  },
+  {
+    "id": "b05-55-wing-card",
+    "source": "frame-03.webp",
+    "box": [
+      379,
+      92,
+      454,
+      241
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-wing-card.webp",
+    "sha256": "6eba0a19088f94dfb2079d0e8f9df6d220f6fe2aad6be8c19bcd0524bb710d16"
+  },
+  {
+    "id": "b05-55-wing-pc",
+    "source": "frame-03.webp",
+    "box": [
+      229,
+      154,
+      311,
+      266
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-wing-pc.webp",
+    "sha256": "54a36a67d82e277b0f5b01c658651b23b38789c295754acec7aeb63b958cc5a6"
+  },
+  {
+    "id": "b05-55-wing-bag",
+    "source": "frame-03.webp",
+    "box": [
+      265,
+      270,
+      437,
+      414
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-wing-bag.webp",
+    "sha256": "deda509ce6ca4094ab1bed6a8088cf765485e98fa49c01077c16c397c4bd8ba1"
+  },
+  {
+    "id": "b05-55-cotton-0-0",
+    "source": "frame-03.webp",
+    "box": [
+      278,
+      458,
+      351,
+      530
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-cotton-0-0.webp",
+    "sha256": "5f7244f006b65afd7abfd595b3c0e5c810f4cc2a8e6b93d3c122d4afe5846da1"
+  },
+  {
+    "id": "b05-55-cotton-0-1",
+    "source": "frame-03.webp",
+    "box": [
+      348,
+      528,
+      412,
+      624
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-cotton-0-1.webp",
+    "sha256": "a7f9230432fc5f0d283b7dae17fe26473f64cdd2a3093b1a9b4250c6f50872b7"
+  },
+  {
+    "id": "b05-55-cotton-0-2",
+    "source": "frame-03.webp",
+    "box": [
+      252,
+      617,
+      331,
+      694
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-cotton-0-2.webp",
+    "sha256": "e4af834b1d7ae7ea8adfdec473a2dc73ef7e9d4eafc1033044838b11095d8224"
+  },
+  {
+    "id": "b05-55-cotton-1-0",
+    "source": "frame-03.webp",
+    "box": [
+      358,
+      458,
+      432,
+      526
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-cotton-1-0.webp",
+    "sha256": "95071982044c00ad9cb732659cd2368f363d1bf1bbfe3e3c8d515fdda32c0773"
+  },
+  {
+    "id": "b05-55-cotton-1-1",
+    "source": "frame-03.webp",
+    "box": [
+      422,
+      561,
+      486,
+      655
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-cotton-1-1.webp",
+    "sha256": "b10a93718fc639f301f929827891097950221473c5201cada6b65e86aa0c2044"
+  },
+  {
+    "id": "b05-55-cotton-1-2",
+    "source": "frame-03.webp",
+    "box": [
+      340,
+      630,
+      421,
+      709
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-cotton-1-2.webp",
+    "sha256": "81d84e9ac004d18308f430d6792e922aa87a83a92762997fc52a80d8c01c86d3"
+  },
+  {
+    "id": "b05-55-eff-badge0",
+    "source": "frame-05.webp",
+    "box": [
+      295,
+      29,
+      347,
+      81
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-badge0.webp",
+    "sha256": "c9f7222a899430e1f9d212a8ffad87fe3b05bd2b306cfd9da3b5f226ab5ece4c"
+  },
+  {
+    "id": "b05-55-eff-badge1",
+    "source": "frame-05.webp",
+    "box": [
+      344,
+      29,
+      395,
+      81
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-badge1.webp",
+    "sha256": "45c88a09de19ec14cb823227248812e5b13694c978d115ac2e562b6d6db3bdfd"
+  },
+  {
+    "id": "b05-55-eff-badge2",
+    "source": "frame-05.webp",
+    "box": [
+      394,
+      29,
+      447,
+      82
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-badge2.webp",
+    "sha256": "985640c7ffdeb1a9c66f423ab374f7be9c1ed9d655c5b6de12d0fbafce776ae0"
+  },
+  {
+    "id": "b05-55-eff-coaster0",
+    "source": "frame-05.webp",
+    "box": [
+      258,
+      86,
+      321,
+      136
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-coaster0.webp",
+    "sha256": "df4e59f2d7de1fd075e95f3935337009678baf133cf95806706c5d9d4772ed61"
+  },
+  {
+    "id": "b05-55-eff-coaster1",
+    "source": "frame-05.webp",
+    "box": [
+      300,
+      128,
+      365,
+      177
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-coaster1.webp",
+    "sha256": "5febec5f27a6d224b6ac3f4f9e58dac1fdaeea896ca0458265d9b480b9fe444f"
+  },
+  {
+    "id": "b05-55-eff-coaster2",
+    "source": "frame-05.webp",
+    "box": [
+      338,
+      86,
+      404,
+      134
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-coaster2.webp",
+    "sha256": "af7b029ec85295143a9e7a60330e9f27f6e3c3fc11bf77d3d34fc2dac986e2ab"
+  },
+  {
+    "id": "b05-55-eff-photo0",
+    "source": "frame-05.webp",
+    "box": [
+      310,
+      180,
+      362,
+      255
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-photo0.webp",
+    "sha256": "cc4f3b28ad46a021371a3b45fb4e22be90ce8fa3ecb428a90b6fe95ea7a5477e"
+  },
+  {
+    "id": "b05-55-eff-photo1",
+    "source": "frame-05.webp",
+    "box": [
+      365,
+      165,
+      414,
+      240
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-photo1.webp",
+    "sha256": "bfe896a3a425ad9676768e9d63b1f071966c4bb270d3cef842556f78b6708f7b"
+  },
+  {
+    "id": "b05-55-eff-photo2",
+    "source": "frame-05.webp",
+    "box": [
+      415,
+      154,
+      466,
+      230
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-photo2.webp",
+    "sha256": "be4f260ee8491c96534db76eff7afa26c39f6f2e685fa12a281d09e8953a7e56"
+  },
+  {
+    "id": "b05-55-eff-stand0",
+    "source": "frame-05.webp",
+    "box": [
+      254,
+      253,
+      330,
+      347
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-stand0.webp",
+    "sha256": "07d8614e0906386b721672dc75fd5784ae97004aa0b2c5c8c49b157d65c4ea68"
+  },
+  {
+    "id": "b05-55-eff-stand1",
+    "source": "frame-05.webp",
+    "box": [
+      300,
+      281,
+      381,
+      370
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-stand1.webp",
+    "sha256": "ab236e1c73e9f0d122a1428c3445a35c92946f7baec1d795f0b0516ff4197c85"
+  },
+  {
+    "id": "b05-55-eff-stand2",
+    "source": "frame-05.webp",
+    "box": [
+      341,
+      246,
+      421,
+      330
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-stand2.webp",
+    "sha256": "c8bdd9d8821faa41dcbcaea18ea25104454346376f322abf63fb0a2ca7b48cf0"
+  },
+  {
+    "id": "b05-55-eff-shikishi",
+    "source": "frame-05.webp",
+    "box": [
+      336,
+      380,
+      462,
+      456
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-shikishi.webp",
+    "sha256": "a11a08676f56b822ac3f8b94aa9d691950ffd5b0220c11b1637d6e3854abefbb"
+  },
+  {
+    "id": "b05-55-eff-card0",
+    "source": "frame-05.webp",
+    "box": [
+      274,
+      459,
+      316,
+      521
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-card0.webp",
+    "sha256": "116d060f538f63512ff39d59db332fab4bf0333fc256e600d5b38de13fd47d75"
+  },
+  {
+    "id": "b05-55-eff-card1",
+    "source": "frame-05.webp",
+    "box": [
+      323,
+      459,
+      365,
+      521
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-card1.webp",
+    "sha256": "3502c2b03162e4efc87ec40d9da9e7bf79f9d495d2699b9769c0fdba7e9532bd"
+  },
+  {
+    "id": "b05-55-eff-card2",
+    "source": "frame-05.webp",
+    "box": [
+      369,
+      459,
+      413,
+      521
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-card2.webp",
+    "sha256": "7f8c2b671b9e850b1a658b7d6506815148e7d224dd9e3ba6d87acaf4e15306a6"
+  },
+  {
+    "id": "b05-55-eff-checkin",
+    "source": "frame-05.webp",
+    "box": [
+      388,
+      533,
+      457,
+      589
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-eff-checkin.webp",
+    "sha256": "81bc1ca84af10f36d80a312dba91e02eb1f962694a81763ce3228c8b4250e16f"
+  },
+  {
+    "id": "b05-55-delusion0",
+    "source": "frame-05.webp",
+    "box": [
+      293,
+      634,
+      347,
+      711
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-delusion0.webp",
+    "sha256": "ce7af0aa7e9dc6eaa778954158f4be2558687c867f166e2de16c95a84cf0959f"
+  },
+  {
+    "id": "b05-55-delusion1",
+    "source": "frame-05.webp",
+    "box": [
+      351,
+      634,
+      406,
+      711
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-delusion1.webp",
+    "sha256": "c4583d16a1e163f8c86bd3f9da1cca44da9c2ff017e953584816947472aeee7a"
+  },
+  {
+    "id": "b05-55-delusion2",
+    "source": "frame-05.webp",
+    "box": [
+      409,
+      634,
+      466,
+      711
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-delusion2.webp",
+    "sha256": "12dd3c4354fbf421aa5cf51513abac01db2ba2dbffd939329bac2b4769bc806a"
+  },
+  {
+    "id": "b05-55-spark-badge",
+    "source": "frame-07.webp",
+    "box": [
+      271,
+      44,
+      359,
+      131
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-spark-badge.webp",
+    "sha256": "a9d3969938234c8edcecf2c96d3360253d2a182a70ca6fda639c14b208044266"
+  },
+  {
+    "id": "b05-55-spark-heart",
+    "source": "frame-07.webp",
+    "box": [
+      367,
+      115,
+      447,
+      188
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-spark-heart.webp",
+    "sha256": "042562ce9ab76730495428d98a6cec06582a10c3c6bd6cd8dd0d0fe0677a1882"
+  },
+  {
+    "id": "b05-55-spark-photo",
+    "source": "frame-07.webp",
+    "box": [
+      211,
+      151,
+      300,
+      284
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-spark-photo.webp",
+    "sha256": "ab1cccc93caeaf70fa941a987e9b7c1cf23639a995c68cf633fb8eda44c53f57"
+  },
+  {
+    "id": "b05-55-spark-shikishi",
+    "source": "frame-07.webp",
+    "box": [
+      400,
+      206,
+      487,
+      337
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-spark-shikishi.webp",
+    "sha256": "857b31ab81a9c02702c1d1705d66ba6745daf697032a96c63755c3ca259ca946"
+  },
+  {
+    "id": "b05-55-spark-album",
+    "source": "frame-07.webp",
+    "box": [
+      240,
+      344,
+      389,
+      514
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-spark-album.webp",
+    "sha256": "bee5181b67409ffc72f0ce1d16c6873bd594d4e29d1ce1f16fb96d5edc8b6d14"
+  },
+  {
+    "id": "b05-55-mission-badge",
+    "source": "frame-07.webp",
+    "box": [
+      271,
+      557,
+      362,
+      651
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-mission-badge.webp",
+    "sha256": "17f4ed8ff804b7037be1c6962e7434b057cf4377b032d659ca6b815be4988597"
+  },
+  {
+    "id": "b05-55-mission-card",
+    "source": "frame-07.webp",
+    "box": [
+      367,
+      593,
+      452,
+      714
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-mission-card.webp",
+    "sha256": "4940e12e6194f49b33f4617a55f33794d7491ae0e3d2f0c418a98b2c1517572a"
+  },
+  {
+    "id": "b05-55-lumina-badge",
+    "source": "frame-09.webp",
+    "box": [
+      278,
+      30,
+      361,
+      114
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-lumina-badge.webp",
+    "sha256": "fb54275147eabcd55920030bd306b8d808507529f8be8e7f01a9973ade440640"
+  },
+  {
+    "id": "b05-55-lumina-phone",
+    "source": "frame-09.webp",
+    "box": [
+      365,
+      92,
+      460,
+      251
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-lumina-phone.webp",
+    "sha256": "80c07084cd3b94d094d32bb428c73c5394322b9683ecfbe2542a3e7cbe0f42d1"
+  },
+  {
+    "id": "b05-55-lumina-photo",
+    "source": "frame-09.webp",
+    "box": [
+      221,
+      131,
+      303,
+      255
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-lumina-photo.webp",
+    "sha256": "2a5384a240f66e0f224a3f9345b2e57555a981c66b80fde7c3154369d7ffdf05"
+  },
+  {
+    "id": "b05-55-lumina-album",
+    "source": "frame-09.webp",
+    "box": [
+      251,
+      258,
+      423,
+      391
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-lumina-album.webp",
+    "sha256": "6a93219df53a63cd3895f7569b11df3b6dc909c03093c1bf549fbd90b67d0bc7"
+  },
+  {
+    "id": "b05-55-white-badge",
+    "source": "frame-09.webp",
+    "box": [
+      283,
+      443,
+      360,
+      520
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-white-badge.webp",
+    "sha256": "e0ebc27fe60ef147d6716c8895a454de2755272623fe297896e66484cafd9fc7"
+  },
+  {
+    "id": "b05-55-white-coaster",
+    "source": "frame-09.webp",
+    "box": [
+      376,
+      499,
+      476,
+      600
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-white-coaster.webp",
+    "sha256": "27c43096e819a905e1695503d4448b0dfa8c51d34f243f0ec7b80d040d624669"
+  },
+  {
+    "id": "b05-55-white-photo",
+    "source": "frame-09.webp",
+    "box": [
+      221,
+      536,
+      306,
+      660
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-white-photo.webp",
+    "sha256": "e3bc6bfa01487a3ea74caefbc1d66100a415b02bd8a960bdbbd7d9cc15693cb7"
+  },
+  {
+    "id": "b05-55-white-key",
+    "source": "frame-09.webp",
+    "box": [
+      389,
+      614,
+      501,
+      708
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-white-key.webp",
+    "sha256": "8908970d689f915066f6c56e1c36a041f72229b9140e46eeb97aeb0561d441d6"
+  },
+  {
+    "id": "b05-55-sunny-badge",
+    "source": "frame-11.webp",
+    "box": [
+      271,
+      34,
+      367,
+      132
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-sunny-badge.webp",
+    "sha256": "55c3890a632ccbe3202ecaceaacec54ef6d77a8fe0584192225e46569c0af882"
+  },
+  {
+    "id": "b05-55-sunny-shikishi",
+    "source": "frame-11.webp",
+    "box": [
+      387,
+      101,
+      474,
+      226
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-sunny-shikishi.webp",
+    "sha256": "6d89b912f65fa053f324bf9e19be52ae6b91ccfe7c29db0eacf144bb017a0429"
+  },
+  {
+    "id": "b05-55-sunny-ticket",
+    "source": "frame-11.webp",
+    "box": [
+      249,
+      137,
+      308,
+      249
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-sunny-ticket.webp",
+    "sha256": "7bf26746daff485c36645be8d669bd8c1c0b42b398fa8ef22d0925208b9c6f51"
+  },
+  {
+    "id": "b05-55-twinkle-badge",
+    "source": "frame-11.webp",
+    "box": [
+      272,
+      284,
+      364,
+      380
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-twinkle-badge.webp",
+    "sha256": "e65b6a617f2b27eba575b9467754634ce602ad1a7337440109500570e047c13d"
+  },
+  {
+    "id": "b05-55-twinkle-shikishi",
+    "source": "frame-11.webp",
+    "box": [
+      387,
+      351,
+      471,
+      477
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-twinkle-shikishi.webp",
+    "sha256": "103baaabe060412fba351e3764f88cbb43c3478379202c20a36f64fac23153b1"
+  },
+  {
+    "id": "b05-55-twinkle-photo",
+    "source": "frame-11.webp",
+    "box": [
+      218,
+      391,
+      305,
+      517
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-twinkle-photo.webp",
+    "sha256": "9d00db81d6f8d44daf585217d7fd0d98fc676c71e3bb2c46a947fe42acdf1e55"
+  },
+  {
+    "id": "b05-55-twinkle-fold",
+    "source": "frame-11.webp",
+    "box": [
+      412,
+      469,
+      483,
+      576
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-twinkle-fold.webp",
+    "sha256": "e7441a97ae5f397796e6a9da249d20aadc23395fc8e120e0040f038a9cc34caf"
+  },
+  {
+    "id": "b05-55-click0",
+    "source": "frame-11.webp",
+    "box": [
+      284,
+      625,
+      338,
+      708
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-click0.webp",
+    "sha256": "94cc833dcbed93fbd304e5ad55937d8dfac2524541cd8e9093905302b88b1846"
+  },
+  {
+    "id": "b05-55-click1",
+    "source": "frame-11.webp",
+    "box": [
+      339,
+      625,
+      393,
+      708
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-click1.webp",
+    "sha256": "bd2af4aad04a5ac3e5ecd143b269fe970c98a2f1cfee5094760991e8726d0d79"
+  },
+  {
+    "id": "b05-55-click2",
+    "source": "frame-11.webp",
+    "box": [
+      394,
+      625,
+      448,
+      708
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-click2.webp",
+    "sha256": "ffba5acb8086c8d59428be42797e45837bcf9ef3a3d0ff97986b6152c1c076c5"
+  },
+  {
+    "id": "b05-55-click3",
+    "source": "frame-11.webp",
+    "box": [
+      449,
+      625,
+      503,
+      708
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-click3.webp",
+    "sha256": "d9b7aed5561442a827a46c3337488e0d0eb728abdeda7e81c2596e804fa3cc10"
+  },
+  {
+    "id": "b05-55-gift66-0",
+    "source": "frame-13.webp",
+    "box": [
+      120,
+      211,
+      256,
+      317
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-gift66-0.webp",
+    "sha256": "47d56517c19de7a7f93bedc4dc5f928d4b1a9e607acdc277a81a1e6d2c1cd87d"
+  },
+  {
+    "id": "b05-55-gift66-1",
+    "source": "frame-13.webp",
+    "box": [
+      260,
+      199,
+      352,
+      329
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-gift66-1.webp",
+    "sha256": "133aab9c2a0e4ee4814360d07be2c075268547824b04f24592f76a8c80252cf2"
+  },
+  {
+    "id": "b05-55-gift88",
+    "source": "frame-13.webp",
+    "box": [
+      364,
+      225,
+      605,
+      359
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-gift88.webp",
+    "sha256": "d67136ad2cd4f59e42a078d0d277fe74db798eed6376e89eb7e0271ab059d657"
+  },
+  {
+    "id": "b05-55-gift99-0",
+    "source": "frame-13.webp",
+    "box": [
+      122,
+      378,
+      216,
+      476
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-gift99-0.webp",
+    "sha256": "113da225dd9e929d6d57bd50372b50a396038fcea763b984375df0cfac61ea33"
+  },
+  {
+    "id": "b05-55-gift99-1",
+    "source": "frame-13.webp",
+    "box": [
+      220,
+      378,
+      314,
+      476
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-gift99-1.webp",
+    "sha256": "294be0a5f6756eea907d9191b857a89c95faffe0b6049b3965cd322fc7b8d7ff"
+  },
+  {
+    "id": "b05-55-gift99-2",
+    "source": "frame-13.webp",
+    "box": [
+      122,
+      477,
+      216,
+      574
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-gift99-2.webp",
+    "sha256": "c4dcfb53a27bef9d246704a2f90695a45e91166719d2498d36434ae3f5e8fc98"
+  },
+  {
+    "id": "b05-55-gift99-3",
+    "source": "frame-13.webp",
+    "box": [
+      220,
+      477,
+      314,
+      574
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-gift99-3.webp",
+    "sha256": "d062530d06a7261aac95acdec156709930b9c8b05bdc0d972058c7365216bba5"
+  },
+  {
+    "id": "b05-55-free-polaroid-0",
+    "source": "frame-13.webp",
+    "box": [
+      341,
+      410,
+      421,
+      515
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-free-polaroid-0.webp",
+    "sha256": "03f2037736e475257a3cee22b14851021f81d1c5be4b0adbe6999c45c4f3f1d7"
+  },
+  {
+    "id": "b05-55-free-polaroid-1",
+    "source": "frame-13.webp",
+    "box": [
+      423,
+      410,
+      500,
+      515
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-free-polaroid-1.webp",
+    "sha256": "bd8b5b37cf17609a475390cf244feb57d4f26d4b6b82fc9953ed6a775edc1a84"
+  },
+  {
+    "id": "b05-55-activity-card-0",
+    "source": "frame-13.webp",
+    "box": [
+      440,
+      588,
+      517,
+      708
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-activity-card-0.webp",
+    "sha256": "838713b49e90ba9de56589469ee98328159f9746bde8cd2a935ad8f0c5030ae9"
+  },
+  {
+    "id": "b05-55-activity-card-1",
+    "source": "frame-13.webp",
+    "box": [
+      523,
+      588,
+      601,
+      708
+    ],
+    "file": "assets/b05-wuwanwu/products/b05-55-activity-card-1.webp",
+    "sha256": "d30e9143d8f87620de734ae631c553d745f109c1f02741d51265f2dfcd016f6f"
+  }
+]

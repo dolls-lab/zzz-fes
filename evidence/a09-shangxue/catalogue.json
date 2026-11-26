@@ -1,0 +1,193 @@
+{
+  "boothFacts": {
+    "number": "A09",
+    "name": "悠咪的漫长假期",
+    "creator": {
+      "name": "殇雪笙桃",
+      "xhsId": "27453062322",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f"
+    }
+  },
+  "products": [
+    {
+      "id": "a09-sx-stand",
+      "name": "无边小立牌",
+      "category": "立牌",
+      "price": 14,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [],
+      "creatorName": "殇雪笙桃",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+      "note": "7 cm 厚亚克力。",
+      "image": {
+        "src": "assets/a09-shangxue/products/a09-sx-stand.webp",
+        "alt": "无边小立牌 · 原摊宣独立裁图",
+        "sourceWidth": 129,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/a09-shangxue/menu-1.webp"
+      },
+      "sourceKey": "a09-shangxue",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a09-sx-stand"
+      }
+    },
+    {
+      "id": "a09-sx-spoon",
+      "name": "咖啡勺",
+      "category": "生活用品",
+      "price": 16,
+      "unit": "把",
+      "acquisition": "sale",
+      "characters": [],
+      "creatorName": "殇雪笙桃",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+      "note": "17 cm 不锈钢。",
+      "image": {
+        "src": "assets/a09-shangxue/products/a09-sx-spoon.webp",
+        "alt": "咖啡勺 · 原摊宣独立裁图",
+        "sourceWidth": 91,
+        "sourceHeight": 244,
+        "sourcePoster": "assets/a09-shangxue/menu-1.webp"
+      },
+      "sourceKey": "a09-shangxue",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a09-sx-spoon"
+      }
+    },
+    {
+      "id": "a09-sx-postcard",
+      "name": "明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "creatorName": "殇雪笙桃",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+      "note": "10×14 cm 触感银对裱；原图两面一并保留。",
+      "image": {
+        "src": "assets/a09-shangxue/products/a09-sx-postcard.webp",
+        "alt": "明信片 · 原摊宣独立裁图",
+        "sourceWidth": 215,
+        "sourceHeight": 206,
+        "sourcePoster": "assets/a09-shangxue/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-sx-shikishi",
+      "name": "对裱琉光色纸",
+      "category": "色纸",
+      "price": 21,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "creatorName": "殇雪笙桃",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+      "note": "14×21 cm 单面加固。",
+      "image": {
+        "src": "assets/a09-shangxue/products/a09-sx-shikishi.webp",
+        "alt": "对裱琉光色纸 · 原摊宣独立裁图",
+        "sourceWidth": 171,
+        "sourceHeight": 251,
+        "sourcePoster": "assets/a09-shangxue/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-sx-acrylic",
+      "name": "亚克力双闪",
+      "category": "色纸",
+      "price": 25,
+      "unit": "件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "creatorName": "殇雪笙桃",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+      "note": "图示蓝色款，幻彩珠光蓝闪底哑银边；两图关系及尺寸待核实，按菜单一项记录。",
+      "image": {
+        "src": "assets/a09-shangxue/products/a09-sx-acrylic.webp",
+        "alt": "亚克力双闪 · 原摊宣独立裁图",
+        "sourceWidth": 250,
+        "sourceHeight": 204,
+        "sourcePoster": "assets/a09-shangxue/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-sx-gift-print",
+      "name": "艺术微喷明信片·满30赠",
+      "category": "明信片",
+      "price": null,
+      "unit": "张",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "creatorName": "殇雪笙桃",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+      "note": "10×15 cm。仅此作者消费满30元赠；只限线下场贩领取。",
+      "image": {
+        "src": "assets/a09-shangxue/products/a09-sx-gift-print.webp",
+        "alt": "艺术微喷明信片·满30赠 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/a09-shangxue/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-sx-gift-follow",
+      "name": "珠光纸明信片·消费或关注礼",
+      "category": "明信片",
+      "price": null,
+      "unit": "张",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "creatorName": "殇雪笙桃",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/68b3fa86000000001a00a81f/6b011445000000002b03b2bd?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TDr-csHjg1-Oh3mP4XGR1Po=&xsec_source=pc_user",
+      "note": "10×14 cm。消费 OR 关注即领；只限线下场贩领取。",
+      "image": {
+        "src": "assets/a09-shangxue/products/a09-sx-gift-follow.webp",
+        "alt": "珠光纸明信片·消费或关注礼 · 原摊宣独立裁图",
+        "sourceWidth": 180,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/a09-shangxue/menu-1.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "acrylic_size_and_variants",
+      "reason": "亚克力双闪尺寸及两图关系不明确，保留原菜单单项，不推断单套价格。"
+    },
+    {
+      "field": "character_names",
+      "reason": "海报未逐款印角色名；保留制品原名，待后续核对。"
+    }
+  ],
+  "counts": {
+    "products": 7,
+    "sale": 5,
+    "gift": 1,
+    "free": 1,
+    "independentProductImages": 7
+  },
+  "method": "原图精确坐标裁切，独立WebP逐像素校验通过。"
+}

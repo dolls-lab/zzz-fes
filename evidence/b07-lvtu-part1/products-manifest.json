@@ -1,0 +1,554 @@
+[
+  {
+    "id": "b07-coria-school-badge0",
+    "source": "menu-1.webp",
+    "box": [
+      51,
+      271,
+      231,
+      458
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-badge0.webp",
+    "sha256": "65ec5cc0857db268f6f47d7c6b990a72a4b66e5eeaa7424b5368af3a4d215acc"
+  },
+  {
+    "id": "b07-coria-school-badge1",
+    "source": "menu-1.webp",
+    "box": [
+      244,
+      272,
+      425,
+      459
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-badge1.webp",
+    "sha256": "8574a1e2ec7c2dc5b3626b5dd3cec7dcc8ba58978424f6562d8c17b71f38537d"
+  },
+  {
+    "id": "b07-coria-school-badge2",
+    "source": "menu-1.webp",
+    "box": [
+      431,
+      272,
+      616,
+      460
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-badge2.webp",
+    "sha256": "5ea1dde883d1c458405cc47085c988802e8309895d790a91e9efacc6be469388"
+  },
+  {
+    "id": "b07-coria-school-photo0",
+    "source": "menu-1.webp",
+    "box": [
+      65,
+      478,
+      247,
+      675
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-photo0.webp",
+    "sha256": "eb4898aa7c22c5de3c732b360076f504927feb08f9ab9f2232e20dbeb0e1da8a"
+  },
+  {
+    "id": "b07-coria-school-photo1",
+    "source": "menu-1.webp",
+    "box": [
+      257,
+      478,
+      434,
+      675
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-photo1.webp",
+    "sha256": "04617601aa2b48c4d07125a1709ae875a595ba96bbab2224b4ca696e7e7658ad"
+  },
+  {
+    "id": "b07-coria-school-photo2",
+    "source": "menu-1.webp",
+    "box": [
+      442,
+      478,
+      625,
+      675
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-photo2.webp",
+    "sha256": "72f9dad3aa447a6c5e51ab949e0b78d0b73c1be713553cc59173b03f65e61cef"
+  },
+  {
+    "id": "b07-coria-school-key0",
+    "source": "menu-1.webp",
+    "box": [
+      50,
+      687,
+      230,
+      1009
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-key0.webp",
+    "sha256": "5263f40f987eed7fc7e8771fb9911dc2ef8c037f79274726ecd9e4bc52ee8acb"
+  },
+  {
+    "id": "b07-coria-school-key1",
+    "source": "menu-1.webp",
+    "box": [
+      240,
+      687,
+      414,
+      1009
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-key1.webp",
+    "sha256": "58473daeb8006337ce41f045109fafda07704fad455e2ddb52708829ec1a46b9"
+  },
+  {
+    "id": "b07-coria-school-key2",
+    "source": "menu-1.webp",
+    "box": [
+      439,
+      687,
+      613,
+      1009
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-key2.webp",
+    "sha256": "2d422d5a7cb8d6ff99b8e8d4402cb576b75c7702601139e3be1b06a4b1d8a02e"
+  },
+  {
+    "id": "b07-coria-school-stand0",
+    "source": "menu-1.webp",
+    "box": [
+      675,
+      459,
+      853,
+      820
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-stand0.webp",
+    "sha256": "bdc4981a01aaf3c31873cea4ed4856355785679c0edc5a5f067daf5903f9c602"
+  },
+  {
+    "id": "b07-coria-school-stand1",
+    "source": "menu-1.webp",
+    "box": [
+      842,
+      600,
+      1034,
+      962
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-stand1.webp",
+    "sha256": "d5f31bf51ce3b28265eb6d8e57337d423d7b25804b1356817dc9b265b26624a6"
+  },
+  {
+    "id": "b07-coria-school-stand2",
+    "source": "menu-1.webp",
+    "box": [
+      679,
+      786,
+      870,
+      1149
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-stand2.webp",
+    "sha256": "0b3f7cc49b378b42116534c0bacdd64520d5b4e246be4b4c8b12cca63d760c65"
+  },
+  {
+    "id": "b07-coria-school-paper",
+    "source": "menu-1.webp",
+    "box": [
+      623,
+      157,
+      961,
+      387
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-paper.webp",
+    "sha256": "ebec38b572238619582b4004259f76ed48a0a24c1d15b62bc6b7f5fbf3ccc40e"
+  },
+  {
+    "id": "b07-coria-school-acrylic",
+    "source": "menu-1.webp",
+    "box": [
+      710,
+      218,
+      1046,
+      448
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-school-acrylic.webp",
+    "sha256": "d87a6b4486542bab5be1af7fb2ed903be735d908c133cd02036a63e76cc197a1"
+  },
+  {
+    "id": "b07-coria-court-remielle0",
+    "source": "menu-3.webp",
+    "box": [
+      58,
+      354,
+      265,
+      558
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-court-remielle0.webp",
+    "sha256": "4a448f90fb365d24dcd5db400f9c84b1f421be2bbf067278b3c5faf2aef12c76"
+  },
+  {
+    "id": "b07-coria-court-remielle1",
+    "source": "menu-3.webp",
+    "box": [
+      294,
+      315,
+      511,
+      562
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-court-remielle1.webp",
+    "sha256": "ae3710b649ed927a66407feccae8fc480325a104c2fa5f15d8693cb29d544ec8"
+  },
+  {
+    "id": "b07-coria-court-remielle2",
+    "source": "menu-3.webp",
+    "box": [
+      554,
+      205,
+      746,
+      569
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-court-remielle2.webp",
+    "sha256": "09deee44bb530fc798ca5c58141c74f0ba97797a32c425a35366ce84c373a31e"
+  },
+  {
+    "id": "b07-coria-court-remielle3",
+    "source": "menu-3.webp",
+    "box": [
+      774,
+      152,
+      998,
+      566
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-court-remielle3.webp",
+    "sha256": "94a4fc0c0332799b2cb0d407c735894b8006ba554b3ab8b21cfc034a8f29eb65"
+  },
+  {
+    "id": "b07-coria-court-phoenix0",
+    "source": "menu-3.webp",
+    "box": [
+      64,
+      789,
+      274,
+      1005
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-court-phoenix0.webp",
+    "sha256": "616781a84f06c85306782d0f9ff5d412763a3d2b3997a48b4d43823daef3f554"
+  },
+  {
+    "id": "b07-coria-court-phoenix1",
+    "source": "menu-3.webp",
+    "box": [
+      290,
+      730,
+      518,
+      1010
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-court-phoenix1.webp",
+    "sha256": "1d2d1af40c0ee5db8a8ff5bb67c6a81c9a1e03589cb87ed9858d68ec24e14a4d"
+  },
+  {
+    "id": "b07-coria-court-phoenix2",
+    "source": "menu-3.webp",
+    "box": [
+      555,
+      730,
+      744,
+      1008
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-court-phoenix2.webp",
+    "sha256": "0e7b37c993b1ade861a3f24a5cf5a767605ea9a9575ae307ff5068becd0817ae"
+  },
+  {
+    "id": "b07-coria-court-phoenix3",
+    "source": "menu-3.webp",
+    "box": [
+      767,
+      641,
+      1005,
+      1015
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-court-phoenix3.webp",
+    "sha256": "5bdc2d898bcd03662c82693b9e2ccb88e151960d2457dc4d91980bcb6446b1f0"
+  },
+  {
+    "id": "b07-coria-claw-photo",
+    "source": "menu-4.webp",
+    "box": [
+      58,
+      363,
+      308,
+      538
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-claw-photo.webp",
+    "sha256": "089da80f9836a3fc0ef33828e452b49377ff5462be517ce22cc0437834281dae"
+  },
+  {
+    "id": "b07-coria-claw-clear",
+    "source": "menu-4.webp",
+    "box": [
+      315,
+      362,
+      570,
+      538
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-claw-clear.webp",
+    "sha256": "6a1249006a675481f46970dd9bfa4ccb7d3b60b45210000347b866eea836c39d"
+  },
+  {
+    "id": "b07-coria-claw-badge-v",
+    "source": "menu-4.webp",
+    "box": [
+      580,
+      313,
+      779,
+      515
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-claw-badge-v.webp",
+    "sha256": "a59b32fcc4af3a39fde55508b521ceb8fa6f2a42856b3f864e04cf22c88b9187"
+  },
+  {
+    "id": "b07-coria-claw-badge-h",
+    "source": "menu-4.webp",
+    "box": [
+      749,
+      368,
+      1035,
+      556
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-claw-badge-h.webp",
+    "sha256": "26b6dbc5f51c143622c2f751b78e2881f74ca1bf3f47f1ef99559ba9565d5238"
+  },
+  {
+    "id": "b07-coria-claw-key",
+    "source": "menu-4.webp",
+    "box": [
+      78,
+      682,
+      338,
+      999
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-claw-key.webp",
+    "sha256": "9d96955f2dd21329ea623d5650b97d89b811a874c084fc98636bb3bbe2a1c33c"
+  },
+  {
+    "id": "b07-coria-claw-stand",
+    "source": "menu-4.webp",
+    "box": [
+      346,
+      687,
+      707,
+      999
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-claw-stand.webp",
+    "sha256": "9fab0bc88cc92394995e29a632ed2c880de0c2a8ea2aba0e7e07ec410b12c919"
+  },
+  {
+    "id": "b07-coria-claw-shikishi",
+    "source": "menu-4.webp",
+    "box": [
+      748,
+      640,
+      961,
+      1004
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-claw-shikishi.webp",
+    "sha256": "b1374820cc724606828727436b35f685cc5e01ccb4d6a77d181fb828e4bed747"
+  },
+  {
+    "id": "b07-coria-holiday-badge0",
+    "source": "menu-5.webp",
+    "box": [
+      44,
+      331,
+      193,
+      487
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-holiday-badge0.webp",
+    "sha256": "3c8e5768b3d862077a91b5c8b2c6426e56d153aeadae2f2356a6f3b2bf794e13"
+  },
+  {
+    "id": "b07-coria-holiday-badge1",
+    "source": "menu-5.webp",
+    "box": [
+      186,
+      331,
+      339,
+      487
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-holiday-badge1.webp",
+    "sha256": "5ada3542775fcca1fdd985880a6bc86e89cbb513fe5575f81935a564ff448b7b"
+  },
+  {
+    "id": "b07-coria-holiday-badge2",
+    "source": "menu-5.webp",
+    "box": [
+      333,
+      334,
+      489,
+      487
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-holiday-badge2.webp",
+    "sha256": "6c4db412d5dc39c23430de58de15003127b94229cd06e8a577b7982441578a4b"
+  },
+  {
+    "id": "b07-coria-holiday-acrylic",
+    "source": "menu-5.webp",
+    "box": [
+      504,
+      305,
+      790,
+      479
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-holiday-acrylic.webp",
+    "sha256": "10add17c648c97bf5150a5284270336485670b6f8a7755bd8d72dfd5982170ac"
+  },
+  {
+    "id": "b07-coria-holiday-paper",
+    "source": "menu-5.webp",
+    "box": [
+      754,
+      339,
+      1042,
+      486
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-holiday-paper.webp",
+    "sha256": "5244216002c0be8c64f43f962748d48317a4c405decc9a301e4caa4c5d35b025"
+  },
+  {
+    "id": "b07-coria-yeshunguang-badge-heart",
+    "source": "menu-5.webp",
+    "box": [
+      40,
+      631,
+      209,
+      779
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-yeshunguang-badge-heart.webp",
+    "sha256": "b996c6a7c9a0c716b9559ed99cd3a1c5164b73ac13b3f8dbbd6caa0fc3d58109"
+  },
+  {
+    "id": "b07-coria-yeshunguang-badge-round",
+    "source": "menu-5.webp",
+    "box": [
+      201,
+      628,
+      359,
+      780
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-yeshunguang-badge-round.webp",
+    "sha256": "4bbcd3fc4b1a5bfa6dfd50eb18c0a83092799959926669e9ee4adb67a9bbb337"
+  },
+  {
+    "id": "b07-coria-yeshunguang-stand",
+    "source": "menu-5.webp",
+    "box": [
+      326,
+      591,
+      625,
+      792
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-yeshunguang-stand.webp",
+    "sha256": "e7725a3c8bb1d6942e9c14bba0bce10df20bb515afc0ea5858a98cff0f96e956"
+  },
+  {
+    "id": "b07-coria-yeshunguang-acrylic",
+    "source": "menu-5.webp",
+    "box": [
+      620,
+      635,
+      869,
+      787
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-yeshunguang-acrylic.webp",
+    "sha256": "96bd4ba673047d4808945f333972df5e77b67d8bcaeb159212828aa62d579e41"
+  },
+  {
+    "id": "b07-coria-yeshunguang-paper",
+    "source": "menu-5.webp",
+    "box": [
+      790,
+      645,
+      1038,
+      783
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-yeshunguang-paper.webp",
+    "sha256": "3936e2d9e90d65e553d23196f1f8fb9fcc3f9327c4bead42a56e0458e9cfde42"
+  },
+  {
+    "id": "b07-coria-aria-heart",
+    "source": "menu-5.webp",
+    "box": [
+      336,
+      894,
+      502,
+      1039
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-aria-heart.webp",
+    "sha256": "5c37f8eb570cecc3e26a0da3b3e6b25851815da45bedee421d723d589359fdb1"
+  },
+  {
+    "id": "b07-coria-aria-acrylic",
+    "source": "menu-5.webp",
+    "box": [
+      585,
+      865,
+      748,
+      1028
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-aria-acrylic.webp",
+    "sha256": "6b90d731104102558a81694e93f6849b6aa85b46b90cc6afb1fa4334c918f350"
+  },
+  {
+    "id": "b07-coria-free-badge",
+    "source": "menu-2.webp",
+    "box": [
+      60,
+      226,
+      303,
+      473
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-free-badge.webp",
+    "sha256": "3682b58f4f9b35d1c9e1a80587099d49cf8117a0005f0e5d19d5696dd1a84b31"
+  },
+  {
+    "id": "b07-coria-free-bag",
+    "source": "menu-2.webp",
+    "box": [
+      643,
+      175,
+      1002,
+      488
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-free-bag.webp",
+    "sha256": "c1d8dcdd12912fe78f50f9e828061f07dad8c5de0cace7af4bd307e61bff9377"
+  },
+  {
+    "id": "b07-coria-gift30",
+    "source": "menu-2.webp",
+    "box": [
+      64,
+      656,
+      402,
+      857
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-gift30.webp",
+    "sha256": "8811ab1f5cb9a9ff27edea7572fc03437305e3b1acf6b1face26430ed24be6f6"
+  },
+  {
+    "id": "b07-coria-gift100",
+    "source": "menu-2.webp",
+    "box": [
+      427,
+      652,
+      799,
+      930
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-gift100.webp",
+    "sha256": "e9555e7e6fdf39e7f1c78d01c6ece1087c3e27df740e6ec7bbe3ec9824fc7fe3"
+  },
+  {
+    "id": "b07-coria-gift150",
+    "source": "menu-2.webp",
+    "box": [
+      831,
+      647,
+      1001,
+      922
+    ],
+    "file": "assets/b07-lvtu-part1/products/b07-coria-gift150.webp",
+    "sha256": "61f7a923286885e1c92b7832802b8ba00fda1ed78264cdc30fb91440c4bbe9e5"
+  }
+]

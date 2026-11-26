@@ -1,0 +1,460 @@
+{
+  "boothFacts": {
+    "number": "B01",
+    "name": "空巡局"
+  },
+  "unreadable": [
+    {
+      "field": "random_draw_price",
+      "reason": "36元是调频一次价格，不是指定款的保证单价。price留空、priceLabel明确随机，避免预算按指定款误算。"
+    },
+    {
+      "field": "unpictured_products",
+      "reason": "正文提蟑螂邦布公仔返场及亚克力毛绒色纸/钥匙扣奖品，但本帖无清楚逐款图价，未编造为有图单品。第6号位问号不作为已公开商品。"
+    }
+  ],
+  "products": [
+    {
+      "id": "b01-gk-astra-robin",
+      "name": "代理人印象CD·耀嘉音＆知更鸟",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "耀嘉音",
+        "知更鸟"
+      ],
+      "sourceImage": 1,
+      "note": "5号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-astra-robin.webp",
+        "alt": "代理人印象CD·耀嘉音＆知更鸟 · 原摊宣独立裁图",
+        "sourceWidth": 360,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/b01-goukong/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-astra",
+      "name": "代理人印象CD·耀嘉音",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "耀嘉音"
+      ],
+      "sourceImage": 1,
+      "note": "5号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-astra.webp",
+        "alt": "代理人印象CD·耀嘉音 · 原摊宣独立裁图",
+        "sourceWidth": 365,
+        "sourceHeight": 241,
+        "sourcePoster": "assets/b01-goukong/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-angels",
+      "name": "代理人印象CD·妄想天使",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "sourceImage": 1,
+      "note": "5号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-angels.webp",
+        "alt": "代理人印象CD·妄想天使 · 原摊宣独立裁图",
+        "sourceWidth": 362,
+        "sourceHeight": 237,
+        "sourcePoster": "assets/b01-goukong/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-ellen",
+      "name": "代理人印象CD·艾莲",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "艾莲"
+      ],
+      "sourceImage": 1,
+      "note": "5号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-ellen.webp",
+        "alt": "代理人印象CD·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 368,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/b01-goukong/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-yixuan",
+      "name": "代理人印象CD·仪玄",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "仪玄"
+      ],
+      "sourceImage": 1,
+      "note": "4号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-yixuan.webp",
+        "alt": "代理人印象CD·仪玄 · 原摊宣独立裁图",
+        "sourceWidth": 354,
+        "sourceHeight": 228,
+        "sourcePoster": "assets/b01-goukong/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-yeshunguang",
+      "name": "代理人印象CD·叶瞬光",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "叶瞬光"
+      ],
+      "sourceImage": 1,
+      "note": "4号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-yeshunguang.webp",
+        "alt": "代理人印象CD·叶瞬光 · 原摊宣独立裁图",
+        "sourceWidth": 346,
+        "sourceHeight": 228,
+        "sourcePoster": "assets/b01-goukong/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-claret",
+      "name": "代理人印象CD·克拉蕾·弗林特",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "克拉蕾·弗林特"
+      ],
+      "sourceImage": 1,
+      "note": "4号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-claret.webp",
+        "alt": "代理人印象CD·克拉蕾·弗林特 · 原摊宣独立裁图",
+        "sourceWidth": 342,
+        "sourceHeight": 228,
+        "sourcePoster": "assets/b01-goukong/menu-1.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-miyabi",
+      "name": "代理人印象CD·星见雅",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "星见雅"
+      ],
+      "sourceImage": 3,
+      "note": "3号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-miyabi.webp",
+        "alt": "代理人印象CD·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 361,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-harumasa",
+      "name": "代理人印象CD·浅羽悠真",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "sourceImage": 3,
+      "note": "3号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-harumasa.webp",
+        "alt": "代理人印象CD·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 370,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-cissia",
+      "name": "代理人印象CD·希希芙",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "希希芙"
+      ],
+      "sourceImage": 3,
+      "note": "2号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-cissia.webp",
+        "alt": "代理人印象CD·希希芙 · 原摊宣独立裁图",
+        "sourceWidth": 370,
+        "sourceHeight": 241,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-severian",
+      "name": "代理人印象CD·赛维里安·洛威尔",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "赛维里安"
+      ],
+      "sourceImage": 3,
+      "note": "2号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-severian.webp",
+        "alt": "代理人印象CD·赛维里安·洛威尔 · 原摊宣独立裁图",
+        "sourceWidth": 372,
+        "sourceHeight": 242,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-vivian",
+      "name": "代理人印象CD·薇薇安",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "薇薇安"
+      ],
+      "sourceImage": 3,
+      "note": "1号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-vivian.webp",
+        "alt": "代理人印象CD·薇薇安 · 原摊宣独立裁图",
+        "sourceWidth": 368,
+        "sourceHeight": 241,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-hugo",
+      "name": "代理人印象CD·雨果",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "雨果"
+      ],
+      "sourceImage": 3,
+      "note": "1号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-hugo.webp",
+        "alt": "代理人印象CD·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 369,
+        "sourceHeight": 241,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-rosca-orange",
+      "name": "代理人印象CD·罗斯凯利法·橙发款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "菲欧妮"
+      ],
+      "sourceImage": 3,
+      "note": "6号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-rosca-orange.webp",
+        "alt": "代理人印象CD·罗斯凯利法·橙发款 · 原摊宣独立裁图",
+        "sourceWidth": 326,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-remielle",
+      "name": "代理人印象CD·蕾米埃尔",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "sourceImage": 3,
+      "note": "6号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-remielle.webp",
+        "alt": "代理人印象CD·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 332,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-wanzhou",
+      "name": "代理人印象CD·挽昼·特典工艺款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "挽昼"
+      ],
+      "sourceImage": 2,
+      "note": "6号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-wanzhou.webp",
+        "alt": "代理人印象CD·挽昼·特典工艺款 · 原摊宣独立裁图",
+        "sourceWidth": 1027,
+        "sourceHeight": 973,
+        "sourcePoster": "assets/b01-goukong/menu-2.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-phaethon",
+      "name": "代理人印象CD·哲＆铃",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "sourceImage": 3,
+      "note": "6号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-phaethon.webp",
+        "alt": "代理人印象CD·哲＆铃 · 原摊宣独立裁图",
+        "sourceWidth": 328,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    },
+    {
+      "id": "b01-gk-rosca-silver",
+      "name": "代理人印象CD·罗斯凯利法·银发合影款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": null,
+      "priceLabel": "36元/次调频（同号位随机）",
+      "rawPrice": "36￥进行调频",
+      "unit": "次",
+      "characters": [
+        "维琳娜",
+        "诺姆"
+      ],
+      "sourceImage": 3,
+      "note": "6号位。通过摊位调频游戏获取：选择号位后随机一款该号位驱动盘。每日前100名打卡可获定轨道具指定一款；具体细则以现场为准。原图称FES场限、不通贩。",
+      "image": {
+        "src": "assets/b01-goukong/products/b01-gk-rosca-silver.webp",
+        "alt": "代理人印象CD·罗斯凯利法·银发合影款 · 原摊宣独立裁图",
+        "sourceWidth": 337,
+        "sourceHeight": 222,
+        "sourcePoster": "assets/b01-goukong/menu-3.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63d73027000000002702aa1a/6b027f3d000000002602644c?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7veEmxAlihcLiZySMHl714=&xsec_source=pc_user",
+      "creatorName": "狗空不是米吹"
+    }
+  ],
+  "counts": {
+    "products": 18,
+    "independentProductImages": 18
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

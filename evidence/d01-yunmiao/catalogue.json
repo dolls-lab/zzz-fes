@@ -1,0 +1,737 @@
+{
+  "boothFacts": {
+    "number": "D01",
+    "name": "原汁云喵x喵游星辰",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "location": "杭州大会展中心4号馆",
+    "creator": {
+      "name": "原汁云喵",
+      "xhsId": "5075324066",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+    "description": "Velvet Late Hour同人企划；画师原汁云喵、制品设计舍舍、宣图设计鱿鱼丝大王。"
+  },
+  "products": [
+    {
+      "id": "d01-ym-badge-target-harumasa",
+      "name": "典藏徽章盲盒·浅羽悠真目标款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": null,
+      "unit": "抽",
+      "note": "50×80mm，柯式印刷、羽毛纹闪底、局部烫色。单抽随机；此条目仅记录目标款心愿，不保证获得该款。整盒72元保配4种，无隐藏。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-badge-target-harumasa.webp",
+        "alt": "典藏徽章盲盒·浅羽悠真目标款 · 原摊宣独立裁图",
+        "sourceWidth": 252,
+        "sourceHeight": 401,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      },
+      "priceLabel": "18元/抽（随机，非自选）"
+    },
+    {
+      "id": "d01-ym-photo-target-harumasa",
+      "name": "光影收藏相卡盲袋·浅羽悠真目标款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": null,
+      "unit": "抽",
+      "note": "65×100mm，高克重相纸质感银纸、触感膜、局部烫色。单抽随机；此条目仅记录目标款心愿，不保证获得该款。整盒32元保配4种，无隐藏。原图为同款正背面示意，裁图优先正面。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-photo-target-harumasa.webp",
+        "alt": "光影收藏相卡盲袋·浅羽悠真目标款 · 原摊宣独立裁图",
+        "sourceWidth": 260,
+        "sourceHeight": 400,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      },
+      "priceLabel": "8元/抽（随机，非自选）"
+    },
+    {
+      "id": "d01-ym-stand-harumasa",
+      "name": "亚克力典藏摆台·浅羽悠真",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 25,
+      "unit": "款",
+      "note": "89×120mm，高透亚克力、防刮覆膜；4款可选。100元全套赠收藏烫色小卡4张。",
+      "sourceImage": 4,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-stand-harumasa.webp",
+        "alt": "亚克力典藏摆台·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 395,
+        "sourceHeight": 561,
+        "sourcePoster": "assets/d01-yunmiao/menu-4.webp"
+      }
+    },
+    {
+      "id": "d01-ym-badge-target-lighter",
+      "name": "典藏徽章盲盒·莱特目标款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": null,
+      "unit": "抽",
+      "note": "50×80mm，柯式印刷、羽毛纹闪底、局部烫色。单抽随机；此条目仅记录目标款心愿，不保证获得该款。整盒72元保配4种，无隐藏。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-badge-target-lighter.webp",
+        "alt": "典藏徽章盲盒·莱特目标款 · 原摊宣独立裁图",
+        "sourceWidth": 250,
+        "sourceHeight": 402,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      },
+      "priceLabel": "18元/抽（随机，非自选）"
+    },
+    {
+      "id": "d01-ym-photo-target-lighter",
+      "name": "光影收藏相卡盲袋·莱特目标款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": null,
+      "unit": "抽",
+      "note": "65×100mm，高克重相纸质感银纸、触感膜、局部烫色。单抽随机；此条目仅记录目标款心愿，不保证获得该款。整盒32元保配4种，无隐藏。原图为同款正背面示意，裁图优先正面。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-photo-target-lighter.webp",
+        "alt": "光影收藏相卡盲袋·莱特目标款 · 原摊宣独立裁图",
+        "sourceWidth": 260,
+        "sourceHeight": 400,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      },
+      "priceLabel": "8元/抽（随机，非自选）"
+    },
+    {
+      "id": "d01-ym-stand-lighter",
+      "name": "亚克力典藏摆台·莱特",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 25,
+      "unit": "款",
+      "note": "89×120mm，高透亚克力、防刮覆膜；4款可选。100元全套赠收藏烫色小卡4张。",
+      "sourceImage": 4,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-stand-lighter.webp",
+        "alt": "亚克力典藏摆台·莱特 · 原摊宣独立裁图",
+        "sourceWidth": 395,
+        "sourceHeight": 562,
+        "sourcePoster": "assets/d01-yunmiao/menu-4.webp"
+      }
+    },
+    {
+      "id": "d01-ym-badge-target-severian",
+      "name": "典藏徽章盲盒·SEVERIAN LOWELL（白发兽耳款）目标款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "SEVERIAN LOWELL"
+      ],
+      "price": null,
+      "unit": "抽",
+      "note": "50×80mm，柯式印刷、羽毛纹闪底、局部烫色。单抽随机；此条目仅记录目标款心愿，不保证获得该款。整盒72元保配4种，无隐藏。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-badge-target-severian.webp",
+        "alt": "典藏徽章盲盒·SEVERIAN LOWELL（白发兽耳款）目标款 · 原摊宣独立裁图",
+        "sourceWidth": 253,
+        "sourceHeight": 405,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      },
+      "priceLabel": "18元/抽（随机，非自选）"
+    },
+    {
+      "id": "d01-ym-photo-target-severian",
+      "name": "光影收藏相卡盲袋·SEVERIAN LOWELL（白发兽耳款）目标款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "SEVERIAN LOWELL"
+      ],
+      "price": null,
+      "unit": "抽",
+      "note": "65×100mm，高克重相纸质感银纸、触感膜、局部烫色。单抽随机；此条目仅记录目标款心愿，不保证获得该款。整盒32元保配4种，无隐藏。原图为同款正背面示意，裁图优先正面。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-photo-target-severian.webp",
+        "alt": "光影收藏相卡盲袋·SEVERIAN LOWELL（白发兽耳款）目标款 · 原摊宣独立裁图",
+        "sourceWidth": 260,
+        "sourceHeight": 398,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      },
+      "priceLabel": "8元/抽（随机，非自选）"
+    },
+    {
+      "id": "d01-ym-stand-severian",
+      "name": "亚克力典藏摆台·SEVERIAN LOWELL（白发兽耳款）",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "SEVERIAN LOWELL"
+      ],
+      "price": 25,
+      "unit": "款",
+      "note": "89×120mm，高透亚克力、防刮覆膜；4款可选。100元全套赠收藏烫色小卡4张。",
+      "sourceImage": 4,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-stand-severian.webp",
+        "alt": "亚克力典藏摆台·SEVERIAN LOWELL（白发兽耳款） · 原摊宣独立裁图",
+        "sourceWidth": 396,
+        "sourceHeight": 563,
+        "sourcePoster": "assets/d01-yunmiao/menu-4.webp"
+      }
+    },
+    {
+      "id": "d01-ym-badge-target-hugo",
+      "name": "典藏徽章盲盒·雨果目标款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": null,
+      "unit": "抽",
+      "note": "50×80mm，柯式印刷、羽毛纹闪底、局部烫色。单抽随机；此条目仅记录目标款心愿，不保证获得该款。整盒72元保配4种，无隐藏。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-badge-target-hugo.webp",
+        "alt": "典藏徽章盲盒·雨果目标款 · 原摊宣独立裁图",
+        "sourceWidth": 252,
+        "sourceHeight": 405,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      },
+      "priceLabel": "18元/抽（随机，非自选）"
+    },
+    {
+      "id": "d01-ym-photo-target-hugo",
+      "name": "光影收藏相卡盲袋·雨果目标款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": null,
+      "unit": "抽",
+      "note": "65×100mm，高克重相纸质感银纸、触感膜、局部烫色。单抽随机；此条目仅记录目标款心愿，不保证获得该款。整盒32元保配4种，无隐藏。原图为同款正背面示意，裁图优先正面。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-photo-target-hugo.webp",
+        "alt": "光影收藏相卡盲袋·雨果目标款 · 原摊宣独立裁图",
+        "sourceWidth": 260,
+        "sourceHeight": 398,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      },
+      "priceLabel": "8元/抽（随机，非自选）"
+    },
+    {
+      "id": "d01-ym-stand-hugo",
+      "name": "亚克力典藏摆台·雨果",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 25,
+      "unit": "款",
+      "note": "89×120mm，高透亚克力、防刮覆膜；4款可选。100元全套赠收藏烫色小卡4张。",
+      "sourceImage": 4,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-stand-hugo.webp",
+        "alt": "亚克力典藏摆台·雨果 · 原摊宣独立裁图",
+        "sourceWidth": 395,
+        "sourceHeight": 563,
+        "sourcePoster": "assets/d01-yunmiao/menu-4.webp"
+      }
+    },
+    {
+      "id": "d01-ym-badge-box",
+      "name": "典藏徽章整盒（保配4种，无隐藏）",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": 72,
+      "unit": "盒",
+      "note": "4种保配，无隐藏；50×80mm。整盒销售单位，不将72元写成单枚价格。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-badge-box.webp",
+        "alt": "典藏徽章整盒（保配4种，无隐藏） · 原摊宣独立裁图",
+        "sourceWidth": 689,
+        "sourceHeight": 820,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      }
+    },
+    {
+      "id": "d01-ym-photo-box",
+      "name": "光影收藏相卡整盒（保配4种，无隐藏）",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": 32,
+      "unit": "盒",
+      "note": "4种保配，无隐藏；65×100mm。图中每款前后叠放为正背面示意。",
+      "sourceImage": 3,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-photo-box.webp",
+        "alt": "光影收藏相卡整盒（保配4种，无隐藏） · 原摊宣独立裁图",
+        "sourceWidth": 750,
+        "sourceHeight": 868,
+        "sourcePoster": "assets/d01-yunmiao/menu-3.webp"
+      }
+    },
+    {
+      "id": "d01-ym-stand-set",
+      "name": "亚克力典藏摆台全套（4款）",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": 100,
+      "unit": "套",
+      "note": "4款摆台全套，赠收藏烫色小卡一套4张。",
+      "sourceImage": 4,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-stand-set.webp",
+        "alt": "亚克力典藏摆台全套（4款） · 原摊宣独立裁图",
+        "sourceWidth": 817,
+        "sourceHeight": 1149,
+        "sourcePoster": "assets/d01-yunmiao/menu-4.webp"
+      }
+    },
+    {
+      "id": "d01-ym-foil-card-gift",
+      "name": "收藏烫色小卡套组（购买全套摆台赠）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": null,
+      "unit": "套",
+      "note": "购买100元全套亚克力摆台赠送一套4张；76×120mm，加厚收藏级卡纸、局部烫金、圆角裁切。未列单卖价格。",
+      "sourceImage": 4,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-foil-card-gift.webp",
+        "alt": "收藏烫色小卡套组（购买全套摆台赠） · 原摊宣独立裁图",
+        "sourceWidth": 725,
+        "sourceHeight": 395,
+        "sourcePoster": "assets/d01-yunmiao/menu-4.webp"
+      }
+    },
+    {
+      "id": "d01-ym-postcard",
+      "name": "厚制艺术明信片（全员）",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": 9,
+      "unit": "张",
+      "note": "100×150mm，多层复合超厚卡纸、局部烫色。图片显示同一张明信片正背面。",
+      "sourceImage": 5,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-postcard.webp",
+        "alt": "厚制艺术明信片（全员） · 原摊宣独立裁图",
+        "sourceWidth": 758,
+        "sourceHeight": 571,
+        "sourcePoster": "assets/d01-yunmiao/menu-5.webp"
+      }
+    },
+    {
+      "id": "d01-ym-shikishi",
+      "name": "亚克力艺术色纸（全员）",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": 35,
+      "unit": "张",
+      "note": "154×250mm，高透加厚亚克力板、局部烫色、流沙黑边。",
+      "sourceImage": 5,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-shikishi.webp",
+        "alt": "亚克力艺术色纸（全员） · 原摊宣独立裁图",
+        "sourceWidth": 779,
+        "sourceHeight": 487,
+        "sourcePoster": "assets/d01-yunmiao/menu-5.webp"
+      }
+    },
+    {
+      "id": "d01-ym-bag-sale",
+      "name": "全员典藏手提纸袋（单购）",
+      "category": "包袋",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "39×28×10cm，场贩限定，高清彩印搭配环保油墨。可单购，也可消费满99元获赠；满赠可叠加：消费满99元赠纸袋，再满99元（累计198元）赠海报；之后每满99元纸袋与海报循环赠送。数量有限，先到先得。",
+      "sourceImage": 6,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-bag-sale.webp",
+        "alt": "全员典藏手提纸袋（单购） · 原摊宣独立裁图",
+        "sourceWidth": 691,
+        "sourceHeight": 551,
+        "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+      }
+    },
+    {
+      "id": "d01-ym-bag-gift",
+      "name": "全员典藏手提纸袋（满99元赠）",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "39×28×10cm，场贩限定，高清彩印搭配环保油墨。满赠可叠加：消费满99元赠纸袋，再满99元（累计198元）赠海报；之后每满99元纸袋与海报循环赠送。数量有限，先到先得。",
+      "sourceImage": 6,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-bag-gift.webp",
+        "alt": "全员典藏手提纸袋（满99元赠） · 原摊宣独立裁图",
+        "sourceWidth": 691,
+        "sourceHeight": 551,
+        "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+      }
+    },
+    {
+      "id": "d01-ym-poster-sale",
+      "name": "全员典藏海报（单购）",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": 23,
+      "unit": "张",
+      "note": "224×360mm，高克重哑光艺术纸、加厚灰板。可单购，也可消费满198元获赠；满赠可叠加：消费满99元赠纸袋，再满99元（累计198元）赠海报；之后每满99元纸袋与海报循环赠送。数量有限，先到先得。",
+      "sourceImage": 6,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-poster-sale.webp",
+        "alt": "全员典藏海报（单购） · 原摊宣独立裁图",
+        "sourceWidth": 802,
+        "sourceHeight": 502,
+        "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+      }
+    },
+    {
+      "id": "d01-ym-poster-gift",
+      "name": "全员典藏海报（满198元赠）",
+      "category": "海报",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "224×360mm，高克重哑光艺术纸、加厚灰板。满赠可叠加：消费满99元赠纸袋，再满99元（累计198元）赠海报；之后每满99元纸袋与海报循环赠送。数量有限，先到先得。",
+      "sourceImage": 6,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-poster-gift.webp",
+        "alt": "全员典藏海报（满198元赠） · 原摊宣独立裁图",
+        "sourceWidth": 802,
+        "sourceHeight": 502,
+        "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+      }
+    },
+    {
+      "id": "d01-ym-character-set-harumasa",
+      "name": "单人套组·浅羽悠真",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 95,
+      "unit": "套",
+      "note": "徽章、拍立得、摆台、全员明信片、全员色纸各1；每角色每天限10套，先到先得；每人限购1套。图为已公开单品裁图组成的内容概览，不是原帖实拍套组。套组将相卡称为拍立得，未另给新图。",
+      "sourceImage": 6,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "componentIds": [
+        "d01-ym-badge-target-harumasa",
+        "d01-ym-photo-target-harumasa",
+        "d01-ym-stand-harumasa",
+        "d01-ym-postcard",
+        "d01-ym-shikishi"
+      ],
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-character-set-harumasa.webp",
+        "alt": "浅羽悠真套组 · 真实裁片内容概览",
+        "sourceWidth": 1200,
+        "sourceHeight": 800,
+        "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+      },
+      "imageStatus": "component_overview"
+    },
+    {
+      "id": "d01-ym-character-set-lighter",
+      "name": "单人套组·莱特",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 95,
+      "unit": "套",
+      "note": "徽章、拍立得、摆台、全员明信片、全员色纸各1；每角色每天限10套，先到先得；每人限购1套。图为已公开单品裁图组成的内容概览，不是原帖实拍套组。套组将相卡称为拍立得，未另给新图。",
+      "sourceImage": 6,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "componentIds": [
+        "d01-ym-badge-target-lighter",
+        "d01-ym-photo-target-lighter",
+        "d01-ym-stand-lighter",
+        "d01-ym-postcard",
+        "d01-ym-shikishi"
+      ],
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-character-set-lighter.webp",
+        "alt": "莱特套组 · 真实裁片内容概览",
+        "sourceWidth": 1200,
+        "sourceHeight": 800,
+        "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+      },
+      "imageStatus": "component_overview"
+    },
+    {
+      "id": "d01-ym-character-set-severian",
+      "name": "单人套组·SEVERIAN LOWELL（白发兽耳款）",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "SEVERIAN LOWELL"
+      ],
+      "price": 95,
+      "unit": "套",
+      "note": "徽章、拍立得、摆台、全员明信片、全员色纸各1；每角色每天限10套，先到先得；每人限购1套。图为已公开单品裁图组成的内容概览，不是原帖实拍套组。套组将相卡称为拍立得，未另给新图。",
+      "sourceImage": 6,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "componentIds": [
+        "d01-ym-badge-target-severian",
+        "d01-ym-photo-target-severian",
+        "d01-ym-stand-severian",
+        "d01-ym-postcard",
+        "d01-ym-shikishi"
+      ],
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-character-set-severian.webp",
+        "alt": "SEVERIAN LOWELL（白发兽耳款）套组 · 真实裁片内容概览",
+        "sourceWidth": 1200,
+        "sourceHeight": 800,
+        "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+      },
+      "imageStatus": "component_overview"
+    },
+    {
+      "id": "d01-ym-character-set-hugo",
+      "name": "单人套组·雨果",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 95,
+      "unit": "套",
+      "note": "徽章、拍立得、摆台、全员明信片、全员色纸各1；每角色每天限10套，先到先得；每人限购1套。图为已公开单品裁图组成的内容概览，不是原帖实拍套组。套组将相卡称为拍立得，未另给新图。",
+      "sourceImage": 6,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "componentIds": [
+        "d01-ym-badge-target-hugo",
+        "d01-ym-photo-target-hugo",
+        "d01-ym-stand-hugo",
+        "d01-ym-postcard",
+        "d01-ym-shikishi"
+      ],
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-character-set-hugo.webp",
+        "alt": "雨果套组 · 真实裁片内容概览",
+        "sourceWidth": 1200,
+        "sourceHeight": 800,
+        "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+      },
+      "imageStatus": "component_overview"
+    },
+    {
+      "id": "d01-ym-promo-free",
+      "name": "Velvet Late Hour企划宣传无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "关注、点赞、收藏并评论原摊宣，现场向摊娘出示领取。每日限200份，先到先得；到摊位侧边无料领取区。原帖未写材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-promo-free.webp",
+        "alt": "Velvet Late Hour企划宣传无料 · 原摊宣独立裁图",
+        "sourceWidth": 486,
+        "sourceHeight": 647,
+        "sourcePoster": "assets/d01-yunmiao/menu-2.webp"
+      }
+    },
+    {
+      "id": "d01-ym-design-free",
+      "name": "Velvet Late Hour幕后设定图无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真",
+        "莱特",
+        "SEVERIAN LOWELL",
+        "雨果"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "拍照打卡摊位照或本摊制品返图，在小红书/抖音/微博任意平台带 #绝区零fes #D01 @原汁云喵 及10字以上文案，现场出示给摊娘领取。每日限200份，先到先得；原帖未写材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "原汁云喵",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d01-yunmiao/products/d01-ym-design-free.webp",
+        "alt": "Velvet Late Hour幕后设定图无料 · 原摊宣独立裁图",
+        "sourceWidth": 591,
+        "sourceHeight": 446,
+        "sourcePoster": "assets/d01-yunmiao/menu-2.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "characters",
+      "reason": "白发兽耳角色原图写SEVERIAN LOWELL，中文名未在本来源明确，保留英文名称。"
+    },
+    {
+      "field": "specification",
+      "productIds": [
+        "d01-ym-postcard"
+      ],
+      "reason": "明信片滚边工艺最后字不够明确，保留尺寸和清晰工艺，不猜写。"
+    }
+  ],
+  "counts": {
+    "products": 28,
+    "sale": 23,
+    "gift": 3,
+    "free": 2,
+    "exactCrops": 24,
+    "componentOverviews": 4,
+    "savedOriginals": 6
+  },
+  "method": "8个盲抽目标款以price:null及priceLabel记录随机单抽，不误当保证选款售价；套组独立呈现。"
+}

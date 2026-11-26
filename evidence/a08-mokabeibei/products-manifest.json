@@ -1,0 +1,1322 @@
+{
+  "records": [
+    {
+      "id": "a08-moka-beauty-vivian-badge-01",
+      "productId": "a08-moka-beauty-vivian-badge-01",
+      "source": "evidence/a08-mokabeibei-part1/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 226,
+        "y": 515,
+        "width": 357,
+        "height": 357
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-vivian-badge-01.webp",
+      "outputSize": [
+        357,
+        357
+      ],
+      "sourceSha256": "7902aa7aea57c05de63ff405766a55b450b1f4775be97f21dd9310daa7251134",
+      "outputSha256": "c8b72ca8612d0af32885281ee89a56c9cd715c8dbd172740c306803b5b2b5d86",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-vivian-badge-02",
+      "productId": "a08-moka-beauty-vivian-badge-02",
+      "source": "evidence/a08-mokabeibei-part1/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 230,
+        "y": 975,
+        "width": 354,
+        "height": 355
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-vivian-badge-02.webp",
+      "outputSize": [
+        354,
+        355
+      ],
+      "sourceSha256": "7902aa7aea57c05de63ff405766a55b450b1f4775be97f21dd9310daa7251134",
+      "outputSha256": "3f9eab103797f7fd642ffd1c93c9a46d855b1cd1fdb098f68e47c3ed3027127c",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-vivian-stand-standing",
+      "productId": "a08-moka-beauty-vivian-stand-standing",
+      "source": "evidence/a08-mokabeibei-part1/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 14,
+        "y": 194,
+        "width": 608,
+        "height": 993
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-vivian-stand-standing.webp",
+      "outputSize": [
+        608,
+        993
+      ],
+      "sourceSha256": "d5ca6fda6d3439ca22f44ac7181dd356c79c4079e8164135417a905e62e248e9",
+      "outputSha256": "558164e3c979514349769dfb8921b1eb4da37d392d7a7de32f9267a22af43739",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-vivian-stand-seated",
+      "productId": "a08-moka-beauty-vivian-stand-seated",
+      "source": "evidence/a08-mokabeibei-part1/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 5,
+        "y": 300,
+        "width": 677,
+        "height": 741
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-vivian-stand-seated.webp",
+      "outputSize": [
+        677,
+        741
+      ],
+      "sourceSha256": "f01f864068c7d2ad8ecb21f530d0cad9e4841114b3f07884ebfa71883c0a55fd",
+      "outputSha256": "f2338b98855b7ef45ec75abb7eb148e7a34ef67e7a216dd52313f079336272a6",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-vivian-small-card",
+      "productId": "a08-moka-beauty-vivian-small-card",
+      "source": "evidence/a08-mokabeibei-part1/menu-6.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 296,
+        "y": 88,
+        "width": 681,
+        "height": 535
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-vivian-small-card.webp",
+      "outputSize": [
+        681,
+        535
+      ],
+      "sourceSha256": "169b85c86c8416c39a56b0443ccc4ae04348e775cf15f6f5e0c390cdcba1cbd2",
+      "outputSha256": "427bffda65d040b7f54cd1bbdad143f52c2cff2de42a352c3cf5a9bf092204bd",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-vivian-clear-card",
+      "productId": "a08-moka-beauty-vivian-clear-card",
+      "source": "evidence/a08-mokabeibei-part1/menu-6.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 329,
+        "y": 747,
+        "width": 702,
+        "height": 475
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-vivian-clear-card.webp",
+      "outputSize": [
+        702,
+        475
+      ],
+      "sourceSha256": "169b85c86c8416c39a56b0443ccc4ae04348e775cf15f6f5e0c390cdcba1cbd2",
+      "outputSha256": "fd0a3ed87a625221736b7fb1be14e8728297424821eb4e058a9c6fe3745048f0",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-vivian-set",
+      "productId": "a08-moka-beauty-vivian-set",
+      "source": "evidence/a08-mokabeibei-part1/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 38,
+        "y": 268,
+        "width": 1019,
+        "height": 786
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-vivian-set.webp",
+      "outputSize": [
+        1019,
+        786
+      ],
+      "sourceSha256": "4c9bc5eb9b0391c422387e4d6985b0e7ebdcf7f788d3a6199e289e4d8f26180e",
+      "outputSha256": "21690f8848cd4b636c256cb8027da119fc02133935023dc18f5a14d492413da5",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-jane-badge",
+      "productId": "a08-moka-beauty-jane-badge",
+      "source": "evidence/a08-mokabeibei-part2/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 244,
+        "y": 335,
+        "width": 310,
+        "height": 310
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-jane-badge.webp",
+      "outputSize": [
+        310,
+        310
+      ],
+      "sourceSha256": "a7119ab9a30860b5e7b8f443ea776a4f1b784191c79bd897bdc056a67e01caff",
+      "outputSha256": "cd2003a3cd26210e6052017d7fdb60e4e6ef33def672220ebb181da7b3eeec1a",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-jane-stand",
+      "productId": "a08-moka-beauty-jane-stand",
+      "source": "evidence/a08-mokabeibei-part2/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 252,
+        "y": 690,
+        "width": 451,
+        "height": 678
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-jane-stand.webp",
+      "outputSize": [
+        451,
+        678
+      ],
+      "sourceSha256": "a7119ab9a30860b5e7b8f443ea776a4f1b784191c79bd897bdc056a67e01caff",
+      "outputSha256": "6cb18b830a89f6b95330ded53bd2eb443d002a220948590188c2921b4af6e4b2",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-jane-set",
+      "productId": "a08-moka-beauty-jane-set",
+      "source": "evidence/a08-mokabeibei-part2/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 34,
+        "y": 329,
+        "width": 1033,
+        "height": 824
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-jane-set.webp",
+      "outputSize": [
+        1033,
+        824
+      ],
+      "sourceSha256": "08153c85ab2dfc1e53740e7652b158f00a4cc38722c87f4dd76f23539efecac4",
+      "outputSha256": "cbe979d689b336a386115304fb5d3cecbae5982aa242a44c602ca9028dfdce73",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-velina-badge",
+      "productId": "a08-moka-beauty-velina-badge",
+      "source": "evidence/a08-mokabeibei-part3/menu-3.webp",
+      "sourceSize": [
+        1032,
+        1374
+      ],
+      "crop": {
+        "x": 228,
+        "y": 321,
+        "width": 301,
+        "height": 301
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-velina-badge.webp",
+      "outputSize": [
+        301,
+        301
+      ],
+      "sourceSha256": "f03c801bea4f440dc4537aa759ef055b760693a267249e98367beb36bbb30149",
+      "outputSha256": "93a5f1ca93328f5c2061c8e6a755d7397d8ed60ad3fcfb99bdd39736d4c0a5cd",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-velina-stand",
+      "productId": "a08-moka-beauty-velina-stand",
+      "source": "evidence/a08-mokabeibei-part3/menu-3.webp",
+      "sourceSize": [
+        1032,
+        1374
+      ],
+      "crop": {
+        "x": 207,
+        "y": 674,
+        "width": 340,
+        "height": 654
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-velina-stand.webp",
+      "outputSize": [
+        340,
+        654
+      ],
+      "sourceSha256": "f03c801bea4f440dc4537aa759ef055b760693a267249e98367beb36bbb30149",
+      "outputSha256": "bffd0ec2761c305cbecb24e0152ed676d0d2f85f4d6cf793075062c8f4d03c06",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-velina-set",
+      "productId": "a08-moka-beauty-velina-set",
+      "source": "evidence/a08-mokabeibei-part3/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 33,
+        "y": 332,
+        "width": 1037,
+        "height": 824
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-velina-set.webp",
+      "outputSize": [
+        1037,
+        824
+      ],
+      "sourceSha256": "5b14085373f42df641d103cff358c8a30172c5f9eb1b4e84833f06f516203e67",
+      "outputSha256": "50028b0b9e9a65f15c1dc076d283be7b05571d8a44b8a0108e9d1e8d9e35ced5",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-miyabi-badge",
+      "productId": "a08-moka-beauty-miyabi-badge",
+      "source": "evidence/a08-mokabeibei-part4/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 244,
+        "y": 337,
+        "width": 314,
+        "height": 312
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-miyabi-badge.webp",
+      "outputSize": [
+        314,
+        312
+      ],
+      "sourceSha256": "b0a254f46a5ab227c1650f0f751e2525b78390a88713aefb45cd5709ca0a42c8",
+      "outputSha256": "03ef4840b8deaa1e57df8fc4f3d28c629dff3f184bd0b845e55500ed28c90a74",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-miyabi-stand",
+      "productId": "a08-moka-beauty-miyabi-stand",
+      "source": "evidence/a08-mokabeibei-part4/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 256,
+        "y": 678,
+        "width": 422,
+        "height": 717
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-miyabi-stand.webp",
+      "outputSize": [
+        422,
+        717
+      ],
+      "sourceSha256": "b0a254f46a5ab227c1650f0f751e2525b78390a88713aefb45cd5709ca0a42c8",
+      "outputSha256": "4c45caa717902d72334ba00260db0ceda8cb59521667f1228d088bc1ec82b547",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-beauty-miyabi-set",
+      "productId": "a08-moka-beauty-miyabi-set",
+      "source": "evidence/a08-mokabeibei-part4/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 33,
+        "y": 330,
+        "width": 1035,
+        "height": 830
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-beauty-miyabi-set.webp",
+      "outputSize": [
+        1035,
+        830
+      ],
+      "sourceSha256": "a1adc5a3add0a2d029c5a393a10fb3782f7fc977d69c06e03d2f6c14981c7d3d",
+      "outputSha256": "5a7b194fe01c52530c049f4adf868dab4d209143842ff23aafb01b5bde98b153",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-miyabi-badge",
+      "productId": "a08-moka-newyear-miyabi-badge",
+      "source": "evidence/a08-mokabeibei-part5/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 268,
+        "y": 119,
+        "width": 298,
+        "height": 300
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-badge.webp",
+      "outputSize": [
+        298,
+        300
+      ],
+      "sourceSha256": "bfbc83ee0900661b07ae3968b22bf3a54a3bcd4c8996ed9bed9f31bc233ab62a",
+      "outputSha256": "8e54a9502f1f3ee88915b61590c3c1b67844acfef04689f7a002b8b00a40c9e5",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-harumasa-badge",
+      "productId": "a08-moka-newyear-harumasa-badge",
+      "source": "evidence/a08-mokabeibei-part5/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 597,
+        "y": 121,
+        "width": 300,
+        "height": 300
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-badge.webp",
+      "outputSize": [
+        300,
+        300
+      ],
+      "sourceSha256": "bfbc83ee0900661b07ae3968b22bf3a54a3bcd4c8996ed9bed9f31bc233ab62a",
+      "outputSha256": "c45585de083780d35576e698a0c940cdb6db0767318cef3bee4c2fc1ff0ee979",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-postcard-set",
+      "productId": "a08-moka-newyear-postcard-set",
+      "source": "evidence/a08-mokabeibei-part5/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 186,
+        "y": 757,
+        "width": 735,
+        "height": 347
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-postcard-set.webp",
+      "outputSize": [
+        735,
+        347
+      ],
+      "sourceSha256": "bfbc83ee0900661b07ae3968b22bf3a54a3bcd4c8996ed9bed9f31bc233ab62a",
+      "outputSha256": "9ba77592a1ceacb49b4c92c1bf968f17159cc7a49b8cba399c057726665517d7",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-harumasa-stand",
+      "productId": "a08-moka-newyear-harumasa-stand",
+      "source": "evidence/a08-mokabeibei-part5/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 143,
+        "y": 76,
+        "width": 363,
+        "height": 663
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-stand.webp",
+      "outputSize": [
+        363,
+        663
+      ],
+      "sourceSha256": "043e3b1251aecf6b774d2c67f444f08f7a774317b2511eafc6332837fd29e0b8",
+      "outputSha256": "0b1c1a0a9d9ab7452d09853bb516b0428fb47ed1637c895a8bf5dd7fc9d68a03",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-miyabi-stand",
+      "productId": "a08-moka-newyear-miyabi-stand",
+      "source": "evidence/a08-mokabeibei-part5/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 600,
+        "y": 447,
+        "width": 419,
+        "height": 644
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-stand.webp",
+      "outputSize": [
+        419,
+        644
+      ],
+      "sourceSha256": "043e3b1251aecf6b774d2c67f444f08f7a774317b2511eafc6332837fd29e0b8",
+      "outputSha256": "7921638c5cd269fe4d25c202fe1b1e28823497feffd570cd28d940dbdb6f8660",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-miyabi-charm",
+      "productId": "a08-moka-newyear-miyabi-charm",
+      "source": "evidence/a08-mokabeibei-part5/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 202,
+        "y": 226,
+        "width": 319,
+        "height": 719
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-charm.webp",
+      "outputSize": [
+        319,
+        719
+      ],
+      "sourceSha256": "9cc27d86d3c11719b05af9c17e1c46094c08985511b4d5421a0ff2c4c851254b",
+      "outputSha256": "0df4f4cbfd589227ed5f24d40d600ce11d5133403e899074b0d2643ea6835804",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-harumasa-charm",
+      "productId": "a08-moka-newyear-harumasa-charm",
+      "source": "evidence/a08-mokabeibei-part5/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 574,
+        "y": 227,
+        "width": 314,
+        "height": 719
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-charm.webp",
+      "outputSize": [
+        314,
+        719
+      ],
+      "sourceSha256": "9cc27d86d3c11719b05af9c17e1c46094c08985511b4d5421a0ff2c4c851254b",
+      "outputSha256": "61af189b791b08188fe19a675364cbb8c3677048398ecb7dcc0d4cf7bbc19e9b",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-full-set",
+      "productId": "a08-moka-newyear-full-set",
+      "source": "evidence/a08-mokabeibei-part5/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 101,
+        "y": 266,
+        "width": 877,
+        "height": 735
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-full-set.webp",
+      "outputSize": [
+        877,
+        735
+      ],
+      "sourceSha256": "63d438126c51f42924d61122128a3453610d34314fa5ebf280d1197bc4520a74",
+      "outputSha256": "9302a2cecc5ed45a3da92007be1f530e7a9a72c2835c7c02736f7e68026d19a9",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-large-harumasa-badge",
+      "productId": "a08-moka-large-harumasa-badge",
+      "source": "evidence/a08-mokabeibei-part6/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 224,
+        "y": 306,
+        "width": 356,
+        "height": 358
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-large-harumasa-badge.webp",
+      "outputSize": [
+        356,
+        358
+      ],
+      "sourceSha256": "c2507849688c19db28e8b27b1afa3bcb69e1974a2b8b8cad631cc3e7c42b71f1",
+      "outputSha256": "915373053246ef6eb153a3b899bb66c6fde609e4b5d3cdf2cc6936385f5384a1",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-large-harumasa-stand",
+      "productId": "a08-moka-large-harumasa-stand",
+      "source": "evidence/a08-mokabeibei-part6/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 249,
+        "y": 762,
+        "width": 666,
+        "height": 635
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-large-harumasa-stand.webp",
+      "outputSize": [
+        666,
+        635
+      ],
+      "sourceSha256": "c2507849688c19db28e8b27b1afa3bcb69e1974a2b8b8cad631cc3e7c42b71f1",
+      "outputSha256": "a8e0128130897e013b6a30e7a18742bd8376282a28db6bb49d8d7f50df177e6d",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-large-harumasa-set",
+      "productId": "a08-moka-large-harumasa-set",
+      "source": "evidence/a08-mokabeibei-part6/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 24,
+        "y": 478,
+        "width": 1038,
+        "height": 665
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-large-harumasa-set.webp",
+      "outputSize": [
+        1038,
+        665
+      ],
+      "sourceSha256": "31c79dc352d2e5478af8f6bbb077c825b50486688af3235fb376fea688a14644",
+      "outputSha256": "28c1c1ef161dfd559947470e72d74d66c10c5e89f4bfc8742c2973cbfd97e56b",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-badge-white",
+      "productId": "a08-moka-remielle-badge-white",
+      "source": "evidence/a08-mokabeibei-part7/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 274,
+        "y": 359,
+        "width": 289,
+        "height": 418
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-badge-white.webp",
+      "outputSize": [
+        289,
+        418
+      ],
+      "sourceSha256": "013e53f32561085229641bf4369d21a3bd1e4643faa034c1b2ff519921cc3a9d",
+      "outputSha256": "548e44425c124bb497d3d3035ae5b9d1ea9fe0c9028611f925ae85006a11f858",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-lace-card-white",
+      "productId": "a08-moka-remielle-lace-card-white",
+      "source": "evidence/a08-mokabeibei-part7/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 271,
+        "y": 881,
+        "width": 295,
+        "height": 453
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-lace-card-white.webp",
+      "outputSize": [
+        295,
+        453
+      ],
+      "sourceSha256": "013e53f32561085229641bf4369d21a3bd1e4643faa034c1b2ff519921cc3a9d",
+      "outputSha256": "24f30dae75a41fbab56b7659a103e8d2c26a822185aa65987733643141a5611d",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-large-stand-white",
+      "productId": "a08-moka-remielle-large-stand-white",
+      "source": "evidence/a08-mokabeibei-part7/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 16,
+        "y": 827,
+        "width": 596,
+        "height": 529
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-large-stand-white.webp",
+      "outputSize": [
+        596,
+        529
+      ],
+      "sourceSha256": "b57e240aca818b93bc20b6041dac10df944078335a531320121f249ab31a3746",
+      "outputSha256": "8fd39e0bcc1a09b36d9ea316e44b17125296c364ccde49aaf738ece0891f0c02",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-single-set-white",
+      "productId": "a08-moka-remielle-single-set-white",
+      "source": "evidence/a08-mokabeibei-part7/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 62,
+        "y": 166,
+        "width": 889,
+        "height": 509
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-single-set-white.webp",
+      "outputSize": [
+        889,
+        509
+      ],
+      "sourceSha256": "a4f33d537ddfa540f652cd5b8359edb282cf5c4864960e689028ec294291b31d",
+      "outputSha256": "5224941cd90fa5683ab2419536ffd0a784ee6601b59fe0d5999940e43e061b41",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-badge-black",
+      "productId": "a08-moka-remielle-badge-black",
+      "source": "evidence/a08-mokabeibei-part7/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 591,
+        "y": 358,
+        "width": 291,
+        "height": 418
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-badge-black.webp",
+      "outputSize": [
+        291,
+        418
+      ],
+      "sourceSha256": "013e53f32561085229641bf4369d21a3bd1e4643faa034c1b2ff519921cc3a9d",
+      "outputSha256": "a49fda273bd4ecfe81acaebbe9db9c74d1335888453cf2d0fbbd8c6f8bbb6b00",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-lace-card-black",
+      "productId": "a08-moka-remielle-lace-card-black",
+      "source": "evidence/a08-mokabeibei-part7/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 588,
+        "y": 881,
+        "width": 298,
+        "height": 453
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-lace-card-black.webp",
+      "outputSize": [
+        298,
+        453
+      ],
+      "sourceSha256": "013e53f32561085229641bf4369d21a3bd1e4643faa034c1b2ff519921cc3a9d",
+      "outputSha256": "c0570fe59e7741d866e24dbafdef0aceadc374e79bbab5ee0263564a88521373",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-large-stand-black",
+      "productId": "a08-moka-remielle-large-stand-black",
+      "source": "evidence/a08-mokabeibei-part7/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 440,
+        "y": 350,
+        "width": 588,
+        "height": 547
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-large-stand-black.webp",
+      "outputSize": [
+        588,
+        547
+      ],
+      "sourceSha256": "b57e240aca818b93bc20b6041dac10df944078335a531320121f249ab31a3746",
+      "outputSha256": "1124cafb0af671b4382d66c230f6e9e78bf8e49dde9e48980d425a66c8ae746d",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-single-set-black",
+      "productId": "a08-moka-remielle-single-set-black",
+      "source": "evidence/a08-mokabeibei-part7/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 147,
+        "y": 610,
+        "width": 917,
+        "height": 539
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-single-set-black.webp",
+      "outputSize": [
+        917,
+        539
+      ],
+      "sourceSha256": "a4f33d537ddfa540f652cd5b8359edb282cf5c4864960e689028ec294291b31d",
+      "outputSha256": "1cc49f91001043a0097af803b4626beeb4be8e1826cdec5353fce5f8a23c85ba",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-dual-stand-set",
+      "productId": "a08-moka-remielle-dual-stand-set",
+      "source": "evidence/a08-mokabeibei-part7/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 16,
+        "y": 350,
+        "width": 1012,
+        "height": 1008
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-dual-stand-set.webp",
+      "outputSize": [
+        1012,
+        1008
+      ],
+      "sourceSha256": "b57e240aca818b93bc20b6041dac10df944078335a531320121f249ab31a3746",
+      "outputSha256": "1e15d44ee8ebb0bd67593765b412fad489e726282582df39060bd47c218b6312",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-double-set",
+      "productId": "a08-moka-remielle-double-set",
+      "source": "evidence/a08-mokabeibei-part7/menu-5.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 62,
+        "y": 166,
+        "width": 1003,
+        "height": 983
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-double-set.webp",
+      "outputSize": [
+        1003,
+        983
+      ],
+      "sourceSha256": "a4f33d537ddfa540f652cd5b8359edb282cf5c4864960e689028ec294291b31d",
+      "outputSha256": "15d8f207f47550d947f9a63653ccc3c78b2aadd6cd16186d889cdfc02bbb6ae4",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-shell-shikishi",
+      "productId": "a08-moka-remielle-shell-shikishi",
+      "source": "evidence/a08-mokabeibei-part7/menu-6.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 379,
+        "y": 1011,
+        "width": 577,
+        "height": 328
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-shell-shikishi.webp",
+      "outputSize": [
+        577,
+        328
+      ],
+      "sourceSha256": "83e9ed21b99f1e02decb7c6dd4e4ee7840f20b873af1308a8382366a87d59f1b",
+      "outputSha256": "a8b16b223efbc63d7b50a562b78323cd2b93660aae009243d669a16be42204f5",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-stand-nangong",
+      "productId": "a08-moka-404-stand-nangong",
+      "source": "evidence/a08-mokabeibei-part8/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 117,
+        "y": 120,
+        "width": 254,
+        "height": 478
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-stand-nangong.webp",
+      "outputSize": [
+        254,
+        478
+      ],
+      "sourceSha256": "e8a87ed2fdf2c1fef8ca333638a8452fe52a1cab2b24bf05c4779a1b3c5c3ad7",
+      "outputSha256": "877926e26e6c3514d205d21d9e0394f8be095162f710028de2cc4ff90c16a14e",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-badge-nangong",
+      "productId": "a08-moka-404-badge-nangong",
+      "source": "evidence/a08-mokabeibei-part8/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 41,
+        "y": 151,
+        "width": 397,
+        "height": 397
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-badge-nangong.webp",
+      "outputSize": [
+        397,
+        397
+      ],
+      "sourceSha256": "1f1684f55d5c4face5156f0e170c63e697ff0d1f1a3e80a04dc1bb3fee469eaa",
+      "outputSha256": "57af160516ef55518b3b4609f095e99b48033a664363332e93dc70e1ac007526",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-instax-nangong",
+      "productId": "a08-moka-404-instax-nangong",
+      "source": "evidence/a08-mokabeibei-part8/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 61,
+        "y": 142,
+        "width": 590,
+        "height": 476
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-instax-nangong.webp",
+      "outputSize": [
+        590,
+        476
+      ],
+      "sourceSha256": "f6c53604c60b6a00db9d885bb994e599aa76af5771920efc6f092f04a44424d0",
+      "outputSha256": "95694108510b07a849d88904e11e1679f28c0ce732fbed91e9c55635336e384b",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-stand-sunna",
+      "productId": "a08-moka-404-stand-sunna",
+      "source": "evidence/a08-mokabeibei-part8/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 742,
+        "y": 418,
+        "width": 288,
+        "height": 481
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-stand-sunna.webp",
+      "outputSize": [
+        288,
+        481
+      ],
+      "sourceSha256": "e8a87ed2fdf2c1fef8ca333638a8452fe52a1cab2b24bf05c4779a1b3c5c3ad7",
+      "outputSha256": "d8166b2fd016a2fd8aafd64a3763fb262794db7f8181dd7f15b6d9bb00a3f7c2",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-badge-sunna",
+      "productId": "a08-moka-404-badge-sunna",
+      "source": "evidence/a08-mokabeibei-part8/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 558,
+        "y": 535,
+        "width": 399,
+        "height": 397
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-badge-sunna.webp",
+      "outputSize": [
+        399,
+        397
+      ],
+      "sourceSha256": "1f1684f55d5c4face5156f0e170c63e697ff0d1f1a3e80a04dc1bb3fee469eaa",
+      "outputSha256": "da9a115f41c999dc2475fa62d23217a9e69c031725d13181e1e32b8e56e9f61a",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-instax-sunna",
+      "productId": "a08-moka-404-instax-sunna",
+      "source": "evidence/a08-mokabeibei-part8/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 495,
+        "y": 548,
+        "width": 564,
+        "height": 438
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-instax-sunna.webp",
+      "outputSize": [
+        564,
+        438
+      ],
+      "sourceSha256": "f6c53604c60b6a00db9d885bb994e599aa76af5771920efc6f092f04a44424d0",
+      "outputSha256": "6a42bca300a01de4522b38bec7b37b0a57be69b6275cad68d2e111abf82f7f38",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-stand-aria",
+      "productId": "a08-moka-404-stand-aria",
+      "source": "evidence/a08-mokabeibei-part8/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 134,
+        "y": 823,
+        "width": 280,
+        "height": 547
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-stand-aria.webp",
+      "outputSize": [
+        280,
+        547
+      ],
+      "sourceSha256": "e8a87ed2fdf2c1fef8ca333638a8452fe52a1cab2b24bf05c4779a1b3c5c3ad7",
+      "outputSha256": "e7060d9cc28e91ef3252fdfae80ac997499735738747754410123835371663e0",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-badge-aria",
+      "productId": "a08-moka-404-badge-aria",
+      "source": "evidence/a08-mokabeibei-part8/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 42,
+        "y": 939,
+        "width": 397,
+        "height": 397
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-badge-aria.webp",
+      "outputSize": [
+        397,
+        397
+      ],
+      "sourceSha256": "1f1684f55d5c4face5156f0e170c63e697ff0d1f1a3e80a04dc1bb3fee469eaa",
+      "outputSha256": "fd068dbba5a449ab7126d9cd0a2d8661b487ef1deebaa0d1f08ce66326eaf41f",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-404-instax-aria",
+      "productId": "a08-moka-404-instax-aria",
+      "source": "evidence/a08-mokabeibei-part8/menu-4.webp",
+      "sourceSize": [
+        1080,
+        1443
+      ],
+      "crop": {
+        "x": 74,
+        "y": 916,
+        "width": 556,
+        "height": 452
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-404-instax-aria.webp",
+      "outputSize": [
+        556,
+        452
+      ],
+      "sourceSha256": "f6c53604c60b6a00db9d885bb994e599aa76af5771920efc6f092f04a44424d0",
+      "outputSha256": "108d89030ddc1241b34d08a40f4636fe851f482c1f6c58f5ffa238b2c8d73676",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-z-stand-harumasa",
+      "productId": "a08-moka-z-stand-harumasa",
+      "source": "evidence/a08-mokabeibei/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1526
+      ],
+      "crop": {
+        "x": 38,
+        "y": 695,
+        "width": 154,
+        "height": 186
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-z-stand-harumasa.webp",
+      "outputSize": [
+        154,
+        186
+      ],
+      "sourceSha256": "652d7a1f7d1bde4960b3b311014abe87e212e7267999553c3c12078704e33b9b",
+      "outputSha256": "d96ef16113d0bbfdfbbf1bb00d0eba61c1e2e0bad143ccc81c01c8102bbebdb3",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-z-badge-harumasa",
+      "productId": "a08-moka-z-badge-harumasa",
+      "source": "evidence/a08-mokabeibei/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1526
+      ],
+      "crop": {
+        "x": 583,
+        "y": 722,
+        "width": 88,
+        "height": 86
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-z-badge-harumasa.webp",
+      "outputSize": [
+        88,
+        86
+      ],
+      "sourceSha256": "652d7a1f7d1bde4960b3b311014abe87e212e7267999553c3c12078704e33b9b",
+      "outputSha256": "94aa3c81c063ab3ae7cdad0c15eea84224b869af13f1f61abd33e6f4cfebb698",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-z-stand-miyabi",
+      "productId": "a08-moka-z-stand-miyabi",
+      "source": "evidence/a08-mokabeibei/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1526
+      ],
+      "crop": {
+        "x": 228,
+        "y": 697,
+        "width": 147,
+        "height": 184
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-z-stand-miyabi.webp",
+      "outputSize": [
+        147,
+        184
+      ],
+      "sourceSha256": "652d7a1f7d1bde4960b3b311014abe87e212e7267999553c3c12078704e33b9b",
+      "outputSha256": "9b51475f776e36438915d59998cdd0b04d108624adca614c356ebee1f493ae02",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-z-badge-miyabi",
+      "productId": "a08-moka-z-badge-miyabi",
+      "source": "evidence/a08-mokabeibei/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1526
+      ],
+      "crop": {
+        "x": 582,
+        "y": 803,
+        "width": 87,
+        "height": 83
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-z-badge-miyabi.webp",
+      "outputSize": [
+        87,
+        83
+      ],
+      "sourceSha256": "652d7a1f7d1bde4960b3b311014abe87e212e7267999553c3c12078704e33b9b",
+      "outputSha256": "958c09d481829329a6ee7fd4de6f20f53dc42d36435118e0d1028107de916c64",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-z-stand-ellen",
+      "productId": "a08-moka-z-stand-ellen",
+      "source": "evidence/a08-mokabeibei/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1526
+      ],
+      "crop": {
+        "x": 387,
+        "y": 699,
+        "width": 126,
+        "height": 184
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-z-stand-ellen.webp",
+      "outputSize": [
+        126,
+        184
+      ],
+      "sourceSha256": "652d7a1f7d1bde4960b3b311014abe87e212e7267999553c3c12078704e33b9b",
+      "outputSha256": "3d5c7252fc0e929e992c4fdc5d0861aec62c493daa16f5dce4b874c56ed78bde",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-z-badge-ellen",
+      "productId": "a08-moka-z-badge-ellen",
+      "source": "evidence/a08-mokabeibei/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1526
+      ],
+      "crop": {
+        "x": 650,
+        "y": 758,
+        "width": 87,
+        "height": 87
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-z-badge-ellen.webp",
+      "outputSize": [
+        87,
+        87
+      ],
+      "sourceSha256": "652d7a1f7d1bde4960b3b311014abe87e212e7267999553c3c12078704e33b9b",
+      "outputSha256": "23bf0d335b4646a3d13c0ec19dd184f846839b461a953b98f2b9518ce8ab3858",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-remielle-random-postcard-gift",
+      "productId": "a08-moka-remielle-random-postcard-gift",
+      "source": "evidence/a08-mokabeibei/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1526
+      ],
+      "crop": {
+        "x": 802,
+        "y": 1370,
+        "width": 231,
+        "height": 138
+      },
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-remielle-random-postcard-gift.webp",
+      "outputSize": [
+        231,
+        138
+      ],
+      "sourceSha256": "652d7a1f7d1bde4960b3b311014abe87e212e7267999553c3c12078704e33b9b",
+      "outputSha256": "6535a66fe303a5214fac81ba99208ac1208f4bdfed4e5ba55ea4809e78b18d41",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-single-set-miyabi",
+      "productId": "a08-moka-newyear-single-set-miyabi",
+      "kind": "component_overview",
+      "components": [
+        {
+          "productId": "a08-moka-newyear-miyabi-stand",
+          "source": "assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-stand.webp",
+          "x": 10,
+          "y": 42,
+          "width": 419,
+          "height": 644
+        },
+        {
+          "productId": "a08-moka-newyear-miyabi-badge",
+          "source": "assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-badge.webp",
+          "x": 509,
+          "y": 214,
+          "width": 298,
+          "height": 300
+        },
+        {
+          "productId": "a08-moka-newyear-miyabi-charm",
+          "source": "assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-charm.webp",
+          "x": 938,
+          "y": 5,
+          "width": 319,
+          "height": 719
+        }
+      ],
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-single-set-miyabi.webp",
+      "outputSize": [
+        1317,
+        763
+      ],
+      "outputSha256": "63b9b7af81b59f913ea8dee410711c507a81859a7ab0e6edefddcf40079b6e81",
+      "pixelMatch": true
+    },
+    {
+      "id": "a08-moka-newyear-single-set-harumasa",
+      "productId": "a08-moka-newyear-single-set-harumasa",
+      "kind": "component_overview",
+      "components": [
+        {
+          "productId": "a08-moka-newyear-harumasa-stand",
+          "source": "assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-stand.webp",
+          "x": 10,
+          "y": 33,
+          "width": 363,
+          "height": 663
+        },
+        {
+          "productId": "a08-moka-newyear-harumasa-badge",
+          "source": "assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-badge.webp",
+          "x": 424,
+          "y": 214,
+          "width": 300,
+          "height": 300
+        },
+        {
+          "productId": "a08-moka-newyear-harumasa-charm",
+          "source": "assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-charm.webp",
+          "x": 800,
+          "y": 5,
+          "width": 314,
+          "height": 719
+        }
+      ],
+      "output": "dist/assets/a08-mokabeibei/products/a08-moka-newyear-single-set-harumasa.webp",
+      "outputSize": [
+        1149,
+        763
+      ],
+      "outputSha256": "ac18c753930e76afde3513baf9fbf5d4683faabcbdcf2c0f52e4670dfbb5c3de",
+      "pixelMatch": true
+    }
+  ]
+}

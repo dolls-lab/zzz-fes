@@ -1,0 +1,3508 @@
+{
+  "boothFacts": {
+    "number": "C02",
+    "zone": "C",
+    "name": "猫狗豆line&可爱公馆",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "venue": "杭州大会展中心4号馆同人区",
+    "creator": {
+      "name": "可爱公馆（绝FES准备中）",
+      "xhsId": "1021814915",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330",
+      "verifiedAt": "2026-11-25"
+    },
+    "artistCredit": "君君JUNwww",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user",
+    "sourceImageCount": 1,
+    "videoMenuFrameCount": 4,
+    "additionalSourceUrls": [
+      "https://www.xiaohongshu.com/user/profile/6648dde9000000000700557b/6afc3c940000000016030f4b?xsec_token=AB6aJef607yjwYSAEHFF8pdNmbALqjR4gdCn6sJ2izcHY=&xsec_source=pc_user"
+    ],
+    "note": "原网页为轮播视频；已读取保存视频的第03/05/07/09秒四张完整菜单，菜单本体不是最初封面。活动条件另见可爱公馆独立活动来源，不与Thoyadoggy规则混同。"
+  },
+  "products": [
+    {
+      "id": "c02-kawaii-f03-pose-card-1",
+      "name": "POSE·白瓷小卡·克拉蕾",
+      "category": "卡片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "6.5×10cm；图示正反面不拆售。两角色小卡套价15元。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-card-1.webp",
+        "alt": "POSE·白瓷小卡·克拉蕾（原帖视频帧局部）",
+        "sourceWidth": 110,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-lace-1",
+      "name": "POSE·蕾丝明信片·克拉蕾",
+      "category": "明信片",
+      "price": 10,
+      "unit": "张",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "15×10cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-lace-1.webp",
+        "alt": "POSE·蕾丝明信片·克拉蕾（原帖视频帧局部）",
+        "sourceWidth": 91,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-badge-1",
+      "name": "POSE·大椭圆徽章·克拉蕾",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "9.3×6.3cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-badge-1.webp",
+        "alt": "POSE·大椭圆徽章·克拉蕾（原帖视频帧局部）",
+        "sourceWidth": 103,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-board-1",
+      "name": "POSE·亚克力色纸·克拉蕾",
+      "category": "色纸",
+      "price": 35,
+      "unit": "个",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-board-1.webp",
+        "alt": "POSE·亚克力色纸·克拉蕾（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 101,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-card-2",
+      "name": "POSE·白瓷小卡·洛克茜",
+      "category": "卡片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "6.5×10cm；图示正反面不拆售。两角色小卡套价15元。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-card-2.webp",
+        "alt": "POSE·白瓷小卡·洛克茜（原帖视频帧局部）",
+        "sourceWidth": 110,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-lace-2",
+      "name": "POSE·蕾丝明信片·洛克茜",
+      "category": "明信片",
+      "price": 10,
+      "unit": "张",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "15×10cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-lace-2.webp",
+        "alt": "POSE·蕾丝明信片·洛克茜（原帖视频帧局部）",
+        "sourceWidth": 91,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-badge-2",
+      "name": "POSE·大椭圆徽章·洛克茜",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "9.3×6.3cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-badge-2.webp",
+        "alt": "POSE·大椭圆徽章·洛克茜（原帖视频帧局部）",
+        "sourceWidth": 103,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-board-2",
+      "name": "POSE·亚克力色纸·洛克茜",
+      "category": "色纸",
+      "price": 35,
+      "unit": "个",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-board-2.webp",
+        "alt": "POSE·亚克力色纸·洛克茜（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 101,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-card-pair",
+      "name": "POSE·白瓷小卡双角色套组",
+      "category": "卡片",
+      "price": 15,
+      "unit": "套",
+      "characters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "note": "原帖8元/张、15元/套；图示两角色，每张双面。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-card-pair.webp",
+        "alt": "POSE·白瓷小卡双角色套组（原帖视频帧局部）",
+        "sourceWidth": 110,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-hanging",
+      "name": "POSE·挂画",
+      "category": "海报",
+      "price": 49,
+      "unit": "个",
+      "characters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "note": "40×60cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-hanging.webp",
+        "alt": "POSE·挂画（原帖视频帧局部）",
+        "sourceWidth": 213,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-set-1",
+      "name": "POSE·克拉蕾单角色SET（含挂画）",
+      "category": "套装",
+      "price": 109,
+      "unit": "套",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "原帖单角色SET109（含挂画）；展示图为整系列陈列，选择对应角色的单品及共用挂画，具体包装以摊主为准。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-set-1.webp",
+        "alt": "POSE·克拉蕾单角色SET（含挂画）（原帖视频帧局部）",
+        "sourceWidth": 644,
+        "sourceHeight": 197,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-set-2",
+      "name": "POSE·洛克茜单角色SET（含挂画）",
+      "category": "套装",
+      "price": 109,
+      "unit": "套",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "原帖单角色SET109（含挂画）；展示图为整系列陈列，选择对应角色的单品及共用挂画，具体包装以摊主为准。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-set-2.webp",
+        "alt": "POSE·洛克茜单角色SET（含挂画）（原帖视频帧局部）",
+        "sourceWidth": 644,
+        "sourceHeight": 197,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-pose-set-both",
+      "name": "POSE·双角色SET（含挂画）",
+      "category": "套装",
+      "price": 169,
+      "unit": "套",
+      "characters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "note": "原帖双角色SET169（含挂画），按该套组购买方式保留。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-set-both.webp",
+        "alt": "POSE·双角色SET（含挂画）（原帖视频帧局部）",
+        "sourceWidth": 644,
+        "sourceHeight": 197,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-wing-lace",
+      "name": "羽翼之下·蕾丝明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "15×10cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-wing-lace.webp",
+        "alt": "羽翼之下·蕾丝明信片（原帖视频帧局部）",
+        "sourceWidth": 116,
+        "sourceHeight": 140,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-wing-badge",
+      "name": "羽翼之下·肥皂烫色徽章",
+      "category": "徽章",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10.5×7.5cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-wing-badge.webp",
+        "alt": "羽翼之下·肥皂烫色徽章（原帖视频帧局部）",
+        "sourceWidth": 110,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-wing-charm",
+      "name": "羽翼之下·云母板挂件串",
+      "category": "挂件",
+      "price": 32,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "7cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-wing-charm.webp",
+        "alt": "羽翼之下·云母板挂件串（原帖视频帧局部）",
+        "sourceWidth": 98,
+        "sourceHeight": 150,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-wing-board",
+      "name": "羽翼之下·亚克力色纸",
+      "category": "色纸",
+      "price": 36,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "15×21cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-wing-board.webp",
+        "alt": "羽翼之下·亚克力色纸（原帖视频帧局部）",
+        "sourceWidth": 112,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-wing-hanging",
+      "name": "羽翼之下·挂画",
+      "category": "海报",
+      "price": 49,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "40×60cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-wing-hanging.webp",
+        "alt": "羽翼之下·挂画（原帖视频帧局部）",
+        "sourceWidth": 122,
+        "sourceHeight": 172,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-wing-set",
+      "name": "羽翼之下·ALL IN",
+      "category": "套装",
+      "price": 139,
+      "unit": "套",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "原帖ALL IN139，对应本系列五种制品。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-wing-set.webp",
+        "alt": "羽翼之下·ALL IN（原帖视频帧局部）",
+        "sourceWidth": 621,
+        "sourceHeight": 173,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-sunbringer-lace",
+      "name": "初代挽昼《离别》·蕾丝明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "15×10cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-sunbringer-lace.webp",
+        "alt": "初代挽昼《离别》·蕾丝明信片（原帖视频帧局部）",
+        "sourceWidth": 73,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-sunbringer-badge",
+      "name": "初代挽昼《离别》·水晶徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "8×3.8cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-sunbringer-badge.webp",
+        "alt": "初代挽昼《离别》·水晶徽章（原帖视频帧局部）",
+        "sourceWidth": 70,
+        "sourceHeight": 106,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-sunbringer-charm",
+      "name": "初代挽昼《离别》·宝石亚克力挂件",
+      "category": "挂件",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "6.3cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-sunbringer-charm.webp",
+        "alt": "初代挽昼《离别》·宝石亚克力挂件（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-sunbringer-board",
+      "name": "初代挽昼《离别》·亚克力色纸",
+      "category": "色纸",
+      "price": 35,
+      "unit": "",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "15×21cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-sunbringer-board.webp",
+        "alt": "初代挽昼《离别》·亚克力色纸（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 128,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-velina-postcard",
+      "name": "维琳娜·明信片·左图款（工艺待核）",
+      "category": "明信片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "15×10cm；视频720×960，细小工艺文字不强行补全。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-velina-postcard.webp",
+        "alt": "维琳娜·明信片·左图款（工艺待核）（原帖视频帧局部）",
+        "sourceWidth": 151,
+        "sourceHeight": 61,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-velina-lace",
+      "name": "维琳娜·蕾丝明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "15×10cm；视频720×960，细小工艺文字不强行补全。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-velina-lace.webp",
+        "alt": "维琳娜·蕾丝明信片（原帖视频帧局部）",
+        "sourceWidth": 104,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-velina-badge",
+      "name": "维琳娜·烫色方徽章",
+      "category": "徽章",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "85×55mm；视频720×960，细小工艺文字不强行补全。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-velina-badge.webp",
+        "alt": "维琳娜·烫色方徽章（原帖视频帧局部）",
+        "sourceWidth": 86,
+        "sourceHeight": 79,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f03-velina-board",
+      "name": "维琳娜·亚克力色纸",
+      "category": "色纸",
+      "price": 36,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "15×21cm；视频720×960，细小工艺文字不强行补全。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f03-velina-board.webp",
+        "alt": "维琳娜·亚克力色纸（原帖视频帧局部）",
+        "sourceWidth": 143,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-photo-clear-card",
+      "name": "妄想天使《来拍照吧》·烫色透卡",
+      "category": "卡片",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "14cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-photo-clear-card.webp",
+        "alt": "妄想天使《来拍照吧》·烫色透卡（原帖视频帧局部）",
+        "sourceWidth": 106,
+        "sourceHeight": 78,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-photo-holder",
+      "name": "妄想天使《来拍照吧》·卡套",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "10cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-photo-holder.webp",
+        "alt": "妄想天使《来拍照吧》·卡套（原帖视频帧局部）",
+        "sourceWidth": 124,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-photo-badge",
+      "name": "妄想天使《来拍照吧》·双闪大徽章",
+      "category": "徽章",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "10cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-photo-badge.webp",
+        "alt": "妄想天使《来拍照吧》·双闪大徽章（原帖视频帧局部）",
+        "sourceWidth": 94,
+        "sourceHeight": 96,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-photo-board",
+      "name": "妄想天使《来拍照吧》·亚克力双闪色纸",
+      "category": "色纸",
+      "price": 36,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "21cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-photo-board.webp",
+        "alt": "妄想天使《来拍照吧》·亚克力双闪色纸（原帖视频帧局部）",
+        "sourceWidth": 132,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-photo-mousepad",
+      "name": "妄想天使《来拍照吧》·大号鼠标垫",
+      "category": "生活用品",
+      "price": 49,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "40×80cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-photo-mousepad.webp",
+        "alt": "妄想天使《来拍照吧》·大号鼠标垫（原帖视频帧局部）",
+        "sourceWidth": 137,
+        "sourceHeight": 78,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-photo-set",
+      "name": "妄想天使《来拍照吧》·ALL IN",
+      "category": "套装",
+      "price": 129,
+      "unit": "套",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "原图本系列五种制品，ALL IN129。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-photo-set.webp",
+        "alt": "妄想天使《来拍照吧》·ALL IN（原帖视频帧局部）",
+        "sourceWidth": 636,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-heart-1",
+      "name": "制服裙·桃心双闪徽章·千夏",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "闪底：珍珠白",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-heart-1.webp",
+        "alt": "制服裙·桃心双闪徽章·千夏（原帖视频帧局部）",
+        "sourceWidth": 71,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-heart-2",
+      "name": "制服裙·桃心双闪徽章·爱芮",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "闪底：珍珠白",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-heart-2.webp",
+        "alt": "制服裙·桃心双闪徽章·爱芮（原帖视频帧局部）",
+        "sourceWidth": 70,
+        "sourceHeight": 83,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-heart-3",
+      "name": "制服裙·桃心双闪徽章·南宫羽",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "闪底：珍珠白",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-heart-3.webp",
+        "alt": "制服裙·桃心双闪徽章·南宫羽（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-oval-1",
+      "name": "制服裙·椭圆双闪徽章·千夏",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "闪底：彩瓷",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-oval-1.webp",
+        "alt": "制服裙·椭圆双闪徽章·千夏（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 105,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-oval-2",
+      "name": "制服裙·椭圆双闪徽章·爱芮",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "闪底：彩瓷",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-oval-2.webp",
+        "alt": "制服裙·椭圆双闪徽章·爱芮（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 105,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-oval-3",
+      "name": "制服裙·椭圆双闪徽章·南宫羽",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "闪底：彩瓷",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-oval-3.webp",
+        "alt": "制服裙·椭圆双闪徽章·南宫羽（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 106,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-board-1",
+      "name": "制服裙·烫色琉晶色纸·千夏",
+      "category": "色纸",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-board-1.webp",
+        "alt": "制服裙·烫色琉晶色纸·千夏（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-board-2",
+      "name": "制服裙·烫色琉晶色纸·爱芮",
+      "category": "色纸",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-board-2.webp",
+        "alt": "制服裙·烫色琉晶色纸·爱芮（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-board-3",
+      "name": "制服裙·烫色琉晶色纸·南宫羽",
+      "category": "色纸",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-board-3.webp",
+        "alt": "制服裙·烫色琉晶色纸·南宫羽（原帖视频帧局部）",
+        "sourceWidth": 68,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-ticket-1",
+      "name": "制服裙·双面逆向镭射票·千夏",
+      "category": "卡片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "每张为双面，不拆开出售。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-ticket-1.webp",
+        "alt": "制服裙·双面逆向镭射票·千夏（原帖视频帧局部）",
+        "sourceWidth": 63,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-ticket-2",
+      "name": "制服裙·双面逆向镭射票·爱芮",
+      "category": "卡片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "每张为双面，不拆开出售。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-ticket-2.webp",
+        "alt": "制服裙·双面逆向镭射票·爱芮（原帖视频帧局部）",
+        "sourceWidth": 63,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-ticket-3",
+      "name": "制服裙·双面逆向镭射票·南宫羽",
+      "category": "卡片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "每张为双面，不拆开出售。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-ticket-3.webp",
+        "alt": "制服裙·双面逆向镭射票·南宫羽（原帖视频帧局部）",
+        "sourceWidth": 67,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-lightbox-1",
+      "name": "制服裙·触控式侧吸旋转灯箱冰箱贴·千夏",
+      "category": "生活用品",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原图不同角色各一款。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-lightbox-1.webp",
+        "alt": "制服裙·触控式侧吸旋转灯箱冰箱贴·千夏（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 82,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-lightbox-2",
+      "name": "制服裙·触控式侧吸旋转灯箱冰箱贴·爱芮",
+      "category": "生活用品",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原图不同角色各一款。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-lightbox-2.webp",
+        "alt": "制服裙·触控式侧吸旋转灯箱冰箱贴·爱芮（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-lightbox-3",
+      "name": "制服裙·触控式侧吸旋转灯箱冰箱贴·南宫羽",
+      "category": "生活用品",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原图不同角色各一款。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-lightbox-3.webp",
+        "alt": "制服裙·触控式侧吸旋转灯箱冰箱贴·南宫羽（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 82,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-stand-1",
+      "name": "制服裙·镭射双插立牌·千夏",
+      "category": "摆件",
+      "price": 32,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "16cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-stand-1.webp",
+        "alt": "制服裙·镭射双插立牌·千夏（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 126,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-stand-2",
+      "name": "制服裙·镭射双插立牌·爱芮",
+      "category": "摆件",
+      "price": 32,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "16cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-stand-2.webp",
+        "alt": "制服裙·镭射双插立牌·爱芮（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 126,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-stand-3",
+      "name": "制服裙·镭射双插立牌·南宫羽",
+      "category": "摆件",
+      "price": 32,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "16cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-stand-3.webp",
+        "alt": "制服裙·镭射双插立牌·南宫羽（原帖视频帧局部）",
+        "sourceWidth": 67,
+        "sourceHeight": 126,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-set-1",
+      "name": "制服裙·千夏单角色SET",
+      "category": "套装",
+      "price": 109,
+      "unit": "套",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原帖单角色SET109；按同一角色的六类制品组成。套图保留整系列原图，不能把其他角色也理解为同套。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-set-1.webp",
+        "alt": "制服裙·千夏单角色SET（原帖视频帧局部）",
+        "sourceWidth": 645,
+        "sourceHeight": 287,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-set-2",
+      "name": "制服裙·爱芮单角色SET",
+      "category": "套装",
+      "price": 109,
+      "unit": "套",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原帖单角色SET109；按同一角色的六类制品组成。套图保留整系列原图，不能把其他角色也理解为同套。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-set-2.webp",
+        "alt": "制服裙·爱芮单角色SET（原帖视频帧局部）",
+        "sourceWidth": 645,
+        "sourceHeight": 287,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-uniform-set-3",
+      "name": "制服裙·南宫羽单角色SET",
+      "category": "套装",
+      "price": 109,
+      "unit": "套",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原帖单角色SET109；按同一角色的六类制品组成。套图保留整系列原图，不能把其他角色也理解为同套。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-uniform-set-3.webp",
+        "alt": "制服裙·南宫羽单角色SET（原帖视频帧局部）",
+        "sourceWidth": 645,
+        "sourceHeight": 287,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-1",
+      "name": "搓脸脸·珠光大方卡·图示款1",
+      "category": "卡片",
+      "price": 6,
+      "unit": "张",
+      "characters": [
+        "千夏"
+      ],
+      "note": "12cm；四款图示，单张6元、全套20元。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-card-1.webp",
+        "alt": "搓脸脸·珠光大方卡·图示款1（原帖视频帧局部）",
+        "sourceWidth": 79,
+        "sourceHeight": 36,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-2",
+      "name": "搓脸脸·珠光大方卡·图示款2",
+      "category": "卡片",
+      "price": 6,
+      "unit": "张",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "12cm；四款图示，单张6元、全套20元。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-card-2.webp",
+        "alt": "搓脸脸·珠光大方卡·图示款2（原帖视频帧局部）",
+        "sourceWidth": 79,
+        "sourceHeight": 36,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-3",
+      "name": "搓脸脸·珠光大方卡·图示款3",
+      "category": "卡片",
+      "price": 6,
+      "unit": "张",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "12cm；四款图示，单张6元、全套20元。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-card-3.webp",
+        "alt": "搓脸脸·珠光大方卡·图示款3（原帖视频帧局部）",
+        "sourceWidth": 79,
+        "sourceHeight": 36,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-4",
+      "name": "搓脸脸·珠光大方卡·图示款4",
+      "category": "卡片",
+      "price": 6,
+      "unit": "张",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "12cm；四款图示，单张6元、全套20元。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-card-4.webp",
+        "alt": "搓脸脸·珠光大方卡·图示款4（原帖视频帧局部）",
+        "sourceWidth": 79,
+        "sourceHeight": 36,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-set",
+      "name": "搓脸脸·珠光大方卡套组",
+      "category": "卡片",
+      "price": 20,
+      "unit": "套",
+      "characters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "note": "原图单张6元、全套20元，四款共同展示。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-card-set.webp",
+        "alt": "搓脸脸·珠光大方卡套组（原帖视频帧局部）",
+        "sourceWidth": 79,
+        "sourceHeight": 139,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-coaster-1",
+      "name": "搓脸脸·皮革杯垫·图示款1",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "10cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-coaster-1.webp",
+        "alt": "搓脸脸·皮革杯垫·图示款1（原帖视频帧局部）",
+        "sourceWidth": 57,
+        "sourceHeight": 59,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-coaster-2",
+      "name": "搓脸脸·皮革杯垫·图示款2",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "10cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-coaster-2.webp",
+        "alt": "搓脸脸·皮革杯垫·图示款2（原帖视频帧局部）",
+        "sourceWidth": 56,
+        "sourceHeight": 59,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-coaster-3",
+      "name": "搓脸脸·皮革杯垫·图示款3",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "10cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-coaster-3.webp",
+        "alt": "搓脸脸·皮革杯垫·图示款3（原帖视频帧局部）",
+        "sourceWidth": 57,
+        "sourceHeight": 61,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-coaster-4",
+      "name": "搓脸脸·皮革杯垫·图示款4",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "10cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-coaster-4.webp",
+        "alt": "搓脸脸·皮革杯垫·图示款4（原帖视频帧局部）",
+        "sourceWidth": 56,
+        "sourceHeight": 61,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-badge-1",
+      "name": "搓脸脸·毛绒徽章·图示款1",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "7.5cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-badge-1.webp",
+        "alt": "搓脸脸·毛绒徽章·图示款1（原帖视频帧局部）",
+        "sourceWidth": 59,
+        "sourceHeight": 59,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-badge-2",
+      "name": "搓脸脸·毛绒徽章·图示款2",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "7.5cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-badge-2.webp",
+        "alt": "搓脸脸·毛绒徽章·图示款2（原帖视频帧局部）",
+        "sourceWidth": 56,
+        "sourceHeight": 59,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-badge-3",
+      "name": "搓脸脸·毛绒徽章·图示款3",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "7.5cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-badge-3.webp",
+        "alt": "搓脸脸·毛绒徽章·图示款3（原帖视频帧局部）",
+        "sourceWidth": 59,
+        "sourceHeight": 61,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-badge-4",
+      "name": "搓脸脸·毛绒徽章·图示款4",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "7.5cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-badge-4.webp",
+        "alt": "搓脸脸·毛绒徽章·图示款4（原帖视频帧局部）",
+        "sourceWidth": 56,
+        "sourceHeight": 61,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-clip-1",
+      "name": "搓脸脸·冰箱贴便签夹·图示款1",
+      "category": "生活用品",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "8cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-clip-1.webp",
+        "alt": "搓脸脸·冰箱贴便签夹·图示款1（原帖视频帧局部）",
+        "sourceWidth": 60,
+        "sourceHeight": 61,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-clip-2",
+      "name": "搓脸脸·冰箱贴便签夹·图示款2",
+      "category": "生活用品",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "8cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-clip-2.webp",
+        "alt": "搓脸脸·冰箱贴便签夹·图示款2（原帖视频帧局部）",
+        "sourceWidth": 58,
+        "sourceHeight": 61,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-clip-3",
+      "name": "搓脸脸·冰箱贴便签夹·图示款3",
+      "category": "生活用品",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "8cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-clip-3.webp",
+        "alt": "搓脸脸·冰箱贴便签夹·图示款3（原帖视频帧局部）",
+        "sourceWidth": 60,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-clip-4",
+      "name": "搓脸脸·冰箱贴便签夹·图示款4",
+      "category": "生活用品",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "8cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-clip-4.webp",
+        "alt": "搓脸脸·冰箱贴便签夹·图示款4（原帖视频帧局部）",
+        "sourceWidth": 58,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-charm-1",
+      "name": "搓脸脸·亚克力挂件串串·图示款1",
+      "category": "挂件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "6cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-charm-1.webp",
+        "alt": "搓脸脸·亚克力挂件串串·图示款1（原帖视频帧局部）",
+        "sourceWidth": 48,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-charm-2",
+      "name": "搓脸脸·亚克力挂件串串·图示款2",
+      "category": "挂件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "6cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-charm-2.webp",
+        "alt": "搓脸脸·亚克力挂件串串·图示款2（原帖视频帧局部）",
+        "sourceWidth": 48,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-charm-3",
+      "name": "搓脸脸·亚克力挂件串串·图示款3",
+      "category": "挂件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "6cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-charm-3.webp",
+        "alt": "搓脸脸·亚克力挂件串串·图示款3（原帖视频帧局部）",
+        "sourceWidth": 49,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-charm-4",
+      "name": "搓脸脸·亚克力挂件串串·图示款4",
+      "category": "挂件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "6cm；按本商品图示左至右、上至下编号，跨商品图案排序不推定相同。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-charm-4.webp",
+        "alt": "搓脸脸·亚克力挂件串串·图示款4（原帖视频帧局部）",
+        "sourceWidth": 55,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f05-face-character-set",
+      "name": "搓脸脸·单角色SET",
+      "category": "套装",
+      "price": 79,
+      "unit": "套",
+      "characters": [],
+      "note": "原帖只写单角色SET79，具体可选角色和跨品类图案对应未逐一标字。先保留套组购买选项，不猜造多份具体角色配置。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f05-face-character-set.webp",
+        "alt": "搓脸脸·单角色SET（原帖视频帧局部）",
+        "sourceWidth": 638,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/c02-kawaii/frame-05.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user",
+      "sourceKey": "c02-kawaii",
+      "creatorName": "可爱公馆（绝FES准备中）",
+      "optionsCharacters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "optionsMode": "choose",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c02-kawaii-f05-face-character-set"
+      }
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-1",
+      "name": "像素系列亚克力冰箱贴·图示款1",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-1.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款1（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-2",
+      "name": "像素系列亚克力冰箱贴·图示款2",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-2.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款2（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-3",
+      "name": "像素系列亚克力冰箱贴·图示款3",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-3.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款3（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-4",
+      "name": "像素系列亚克力冰箱贴·图示款4",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-4.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款4（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-5",
+      "name": "像素系列亚克力冰箱贴·图示款5",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-5.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款5（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-6",
+      "name": "像素系列亚克力冰箱贴·图示款6",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-6.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款6（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-7",
+      "name": "像素系列亚克力冰箱贴·图示款7",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-7.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款7（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-8",
+      "name": "像素系列亚克力冰箱贴·图示款8",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-8.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款8（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-9",
+      "name": "像素系列亚克力冰箱贴·图示款9",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-9.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款9（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-10",
+      "name": "像素系列亚克力冰箱贴·图示款10",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "苍角"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-10.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款10（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-11",
+      "name": "像素系列亚克力冰箱贴·图示款11",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "莱特"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-11.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款11（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-12",
+      "name": "像素系列亚克力冰箱贴·图示款12",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-12.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款12（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-13",
+      "name": "像素系列亚克力冰箱贴·图示款13",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-13.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款13（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-14",
+      "name": "像素系列亚克力冰箱贴·图示款14",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "可琳"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-14.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款14（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-15",
+      "name": "像素系列亚克力冰箱贴·图示款15",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "柏妮思"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-15.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款15（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-16",
+      "name": "像素系列亚克力冰箱贴·图示款16",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-16.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款16（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-17",
+      "name": "像素系列亚克力冰箱贴·图示款17",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "妮可"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-17.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款17（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-18",
+      "name": "像素系列亚克力冰箱贴·图示款18",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "安比"
+      ],
+      "note": "原图明确单个15元。款号按从上至下、从左至右；两种叶瞬光图案各自保留。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-18.webp",
+        "alt": "像素系列亚克力冰箱贴·图示款18（原帖视频帧局部）",
+        "sourceWidth": 69,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-1",
+      "name": "像素系列58mm银葱吧唧·图示款1",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-1.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款1（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-2",
+      "name": "像素系列58mm银葱吧唧·图示款2",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-2.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款2（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-3",
+      "name": "像素系列58mm银葱吧唧·图示款3",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-3.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款3（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-4",
+      "name": "像素系列58mm银葱吧唧·图示款4",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-4.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款4（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-5",
+      "name": "像素系列58mm银葱吧唧·图示款5",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-5.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款5（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-6",
+      "name": "像素系列58mm银葱吧唧·图示款6",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-6.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款6（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-7",
+      "name": "像素系列58mm银葱吧唧·图示款7",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-7.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款7（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-8",
+      "name": "像素系列58mm银葱吧唧·图示款8",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-8.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款8（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-9",
+      "name": "像素系列58mm银葱吧唧·图示款9",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-9.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款9（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-10",
+      "name": "像素系列58mm银葱吧唧·图示款10",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "苍角"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-10.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款10（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-11",
+      "name": "像素系列58mm银葱吧唧·图示款11",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "柏妮思"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-11.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款11（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-12",
+      "name": "像素系列58mm银葱吧唧·图示款12",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "莱特"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-12.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款12（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-13",
+      "name": "像素系列58mm银葱吧唧·图示款13",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "青衣"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-13.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款13（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-14",
+      "name": "像素系列58mm银葱吧唧·图示款14",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-14.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款14（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-15",
+      "name": "像素系列58mm银葱吧唧·图示款15",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-15.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款15（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-16",
+      "name": "像素系列58mm银葱吧唧·图示款16",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-16.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款16（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-17",
+      "name": "像素系列58mm银葱吧唧·图示款17",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "可琳"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-17.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款17（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-18",
+      "name": "像素系列58mm银葱吧唧·图示款18",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "丽娜"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-18.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款18（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-19",
+      "name": "像素系列58mm银葱吧唧·图示款19",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-19.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款19（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-20",
+      "name": "像素系列58mm银葱吧唧·图示款20",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "妮可"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-20.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款20（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-21",
+      "name": "像素系列58mm银葱吧唧·图示款21",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "安比"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-21.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款21（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-22",
+      "name": "像素系列58mm银葱吧唧·图示款22",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "猫又"
+      ],
+      "note": "58mm；按本商品从上至下、从左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-22.webp",
+        "alt": "像素系列58mm银葱吧唧·图示款22（原帖视频帧局部）",
+        "sourceWidth": 76,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-lyra-card-1",
+      "name": "天琴组CP·红金双烫小卡·图示左款",
+      "category": "卡片",
+      "price": 6,
+      "unit": "张",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "单张6元，套组10元；原图单卡很小，保持真实像素裁片。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-lyra-card-1.webp",
+        "alt": "天琴组CP·红金双烫小卡·图示左款（原帖视频帧局部）",
+        "sourceWidth": 33,
+        "sourceHeight": 41,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-lyra-card-2",
+      "name": "天琴组CP·红金双烫小卡·图示右款",
+      "category": "卡片",
+      "price": 6,
+      "unit": "张",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "单张6元，套组10元；原图单卡很小，保持真实像素裁片。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-lyra-card-2.webp",
+        "alt": "天琴组CP·红金双烫小卡·图示右款（原帖视频帧局部）",
+        "sourceWidth": 43,
+        "sourceHeight": 41,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-lyra-card-pair",
+      "name": "天琴组CP·红金双烫小卡套组",
+      "category": "卡片",
+      "price": 10,
+      "unit": "套",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-lyra-card-pair.webp",
+        "alt": "天琴组CP·红金双烫小卡套组（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 41,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-lyra-board",
+      "name": "天琴组CP·亚克力色纸",
+      "category": "色纸",
+      "price": 35,
+      "unit": "",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "14×21cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-lyra-board.webp",
+        "alt": "天琴组CP·亚克力色纸（原帖视频帧局部）",
+        "sourceWidth": 56,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-lyra-stand",
+      "name": "天琴组CP·镭射立牌",
+      "category": "摆件",
+      "price": 42,
+      "unit": "",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "18cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-lyra-stand.webp",
+        "alt": "天琴组CP·镭射立牌（原帖视频帧局部）",
+        "sourceWidth": 64,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-lyra-poster",
+      "name": "天琴组CP·大海报（纸材待核）",
+      "category": "海报",
+      "price": 20,
+      "unit": "",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "A3；品名字样按视频可读部分，细小纸材待核。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-lyra-poster.webp",
+        "alt": "天琴组CP·大海报（纸材待核）（原帖视频帧局部）",
+        "sourceWidth": 74,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-lyra-badge",
+      "name": "天琴组CP·大椭圆吧唧",
+      "category": "徽章",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "双闪烫色。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-lyra-badge.webp",
+        "alt": "天琴组CP·大椭圆吧唧（原帖视频帧局部）",
+        "sourceWidth": 70,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-lyra-set",
+      "name": "天琴组CP·ALL IN",
+      "category": "套装",
+      "price": 119,
+      "unit": "套",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "对应本系列小卡套组和四类其他商品。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-lyra-set.webp",
+        "alt": "天琴组CP·ALL IN（原帖视频帧局部）",
+        "sourceWidth": 305,
+        "sourceHeight": 153,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-jane-postcard",
+      "name": "简·特工装·双面烫色明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "双面。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-jane-postcard.webp",
+        "alt": "简·特工装·双面烫色明信片（原帖视频帧局部）",
+        "sourceWidth": 78,
+        "sourceHeight": 83,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-jane-badge",
+      "name": "简·特工装·反光吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "5.8cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-jane-badge.webp",
+        "alt": "简·特工装·反光吧唧（原帖视频帧局部）",
+        "sourceWidth": 61,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-jane-square",
+      "name": "简·特工装·反光方吧",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "5.5×8.5cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-jane-square.webp",
+        "alt": "简·特工装·反光方吧（原帖视频帧局部）",
+        "sourceWidth": 51,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-jane-board",
+      "name": "简·特工装·反光亚克力色纸",
+      "category": "色纸",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "15cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-jane-board.webp",
+        "alt": "简·特工装·反光亚克力色纸（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-jane-stand",
+      "name": "简·特工装·镭射立牌",
+      "category": "摆件",
+      "price": 35,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "14×13cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-jane-stand.webp",
+        "alt": "简·特工装·镭射立牌（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-jane-set",
+      "name": "简·特工装·ALL IN",
+      "category": "套装",
+      "price": 89,
+      "unit": "套",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-jane-set.webp",
+        "alt": "简·特工装·ALL IN（原帖视频帧局部）",
+        "sourceWidth": 304,
+        "sourceHeight": 170,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-jane-gift-card",
+      "name": "简·特工装·随购小卡",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "本系列框内写任意购买送小卡×1；工艺小字未可靠读清，未扩大到全摊所有商品。",
+      "acquisition": "gift",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-jane-gift-card.webp",
+        "alt": "简·特工装·随购小卡（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 43,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-likeme-postcard",
+      "name": "照·likeme·双面烫色明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "双面；名字按原图系列标题照。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-likeme-postcard.webp",
+        "alt": "照·likeme·双面烫色明信片（原帖视频帧局部）",
+        "sourceWidth": 62,
+        "sourceHeight": 85,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-likeme-coaster",
+      "name": "照·likeme·皮革杯垫",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "10cm；名字按原图系列标题照。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-likeme-coaster.webp",
+        "alt": "照·likeme·皮革杯垫（原帖视频帧局部）",
+        "sourceWidth": 62,
+        "sourceHeight": 78,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-likeme-gem",
+      "name": "照·likeme·宝石挂件",
+      "category": "挂件",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "8cm；名字按原图系列标题照。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-likeme-gem.webp",
+        "alt": "照·likeme·宝石挂件（原帖视频帧局部）",
+        "sourceWidth": 58,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-likeme-square",
+      "name": "照·likeme·双闪方吧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "6.1cm；名字按原图系列标题照。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-likeme-square.webp",
+        "alt": "照·likeme·双闪方吧（原帖视频帧局部）",
+        "sourceWidth": 61,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-likeme-plush-badge",
+      "name": "照·likeme·毛绒吧唧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "7.5cm；名字按原图系列标题照。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-likeme-plush-badge.webp",
+        "alt": "照·likeme·毛绒吧唧（原帖视频帧局部）",
+        "sourceWidth": 63,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-likeme-board",
+      "name": "照·likeme·包边色纸",
+      "category": "色纸",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "14×21cm；名字按原图系列标题照。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-likeme-board.webp",
+        "alt": "照·likeme·包边色纸（原帖视频帧局部）",
+        "sourceWidth": 75,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f07-likeme-set",
+      "name": "照·likeme·ALL IN",
+      "category": "套装",
+      "price": 89,
+      "unit": "套",
+      "characters": [
+        "照"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f07-likeme-set.webp",
+        "alt": "照·likeme·ALL IN（原帖视频帧局部）",
+        "sourceWidth": 313,
+        "sourceHeight": 175,
+        "sourcePoster": "assets/c02-kawaii/frame-07.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-stamps",
+      "name": "铃《洋装与旗袍》·三烫邮票套组",
+      "category": "纸品",
+      "price": 10,
+      "unit": "套",
+      "characters": [
+        "铃"
+      ],
+      "note": "6.5×4.5cm；图示两款合为套组，不拆售。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-stamps.webp",
+        "alt": "铃《洋装与旗袍》·三烫邮票套组（原帖视频帧局部）",
+        "sourceWidth": 111,
+        "sourceHeight": 62,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-badge-set",
+      "name": "铃《洋装与旗袍》·烫色双徽章套组",
+      "category": "徽章",
+      "price": 35,
+      "unit": "套",
+      "characters": [
+        "铃"
+      ],
+      "note": "7.5cm；原帖按套定价。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-badge-set.webp",
+        "alt": "铃《洋装与旗袍》·烫色双徽章套组（原帖视频帧局部）",
+        "sourceWidth": 130,
+        "sourceHeight": 67,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-board-1",
+      "name": "铃《洋装与旗袍》·烫色琉晶色纸·洋装款",
+      "category": "色纸",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "21×14cm；单个22元，一套40元。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-board-1.webp",
+        "alt": "铃《洋装与旗袍》·烫色琉晶色纸·洋装款（原帖视频帧局部）",
+        "sourceWidth": 111,
+        "sourceHeight": 169,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-board-2",
+      "name": "铃《洋装与旗袍》·烫色琉晶色纸·旗袍款",
+      "category": "色纸",
+      "price": 22,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "21×14cm；单个22元，一套40元。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-board-2.webp",
+        "alt": "铃《洋装与旗袍》·烫色琉晶色纸·旗袍款（原帖视频帧局部）",
+        "sourceWidth": 112,
+        "sourceHeight": 169,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-board-set",
+      "name": "铃《洋装与旗袍》·烫色琉晶色纸套组",
+      "category": "色纸",
+      "price": 40,
+      "unit": "套",
+      "characters": [
+        "铃"
+      ],
+      "note": "两款套组，单个22元。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-board-set.webp",
+        "alt": "铃《洋装与旗袍》·烫色琉晶色纸套组（原帖视频帧局部）",
+        "sourceWidth": 222,
+        "sourceHeight": 169,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-stand-1",
+      "name": "铃《洋装与旗袍》·镭射大立牌·洋装款",
+      "category": "摆件",
+      "price": 42,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "18cm；单个42元，一套80元。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-stand-1.webp",
+        "alt": "铃《洋装与旗袍》·镭射大立牌·洋装款（原帖视频帧局部）",
+        "sourceWidth": 118,
+        "sourceHeight": 163,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-stand-2",
+      "name": "铃《洋装与旗袍》·镭射大立牌·旗袍款",
+      "category": "摆件",
+      "price": 42,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "18cm；单个42元，一套80元。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-stand-2.webp",
+        "alt": "铃《洋装与旗袍》·镭射大立牌·旗袍款（原帖视频帧局部）",
+        "sourceWidth": 127,
+        "sourceHeight": 163,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-stand-set",
+      "name": "铃《洋装与旗袍》·镭射大立牌套组",
+      "category": "摆件",
+      "price": 80,
+      "unit": "套",
+      "characters": [
+        "铃"
+      ],
+      "note": "两款套组，单个42元。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-stand-set.webp",
+        "alt": "铃《洋装与旗袍》·镭射大立牌套组（原帖视频帧局部）",
+        "sourceWidth": 254,
+        "sourceHeight": 163,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-belle-all",
+      "name": "铃《洋装与旗袍》·ALL IN",
+      "category": "套装",
+      "price": 159,
+      "unit": "套",
+      "characters": [
+        "铃"
+      ],
+      "note": "原帖ALL IN159；邮票、双徽章、两款色纸和两款立牌按套组配置。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-belle-all.webp",
+        "alt": "铃《洋装与旗袍》·ALL IN（原帖视频帧局部）",
+        "sourceWidth": 638,
+        "sourceHeight": 187,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-maid-bangboo-stand",
+      "name": "女仆小邦布·厚亚小立牌",
+      "category": "摆件",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "邦布"
+      ],
+      "note": "6cm。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-maid-bangboo-stand.webp",
+        "alt": "女仆小邦布·厚亚小立牌（原帖视频帧局部）",
+        "sourceWidth": 103,
+        "sourceHeight": 105,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-maid-bangboo-lightbox",
+      "name": "女仆小邦布·触控式冰箱贴灯箱",
+      "category": "生活用品",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "邦布"
+      ],
+      "note": "4cm；原图正面和背面为同一商品。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-maid-bangboo-lightbox.webp",
+        "alt": "女仆小邦布·触控式冰箱贴灯箱（原帖视频帧局部）",
+        "sourceWidth": 190,
+        "sourceHeight": 106,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-phaethon-mirror-badge",
+      "name": "哲铃比心/交付·不锈钢镜面吧唧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "5cm。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-phaethon-mirror-badge.webp",
+        "alt": "哲铃比心/交付·不锈钢镜面吧唧（原帖视频帧局部）",
+        "sourceWidth": 70,
+        "sourceHeight": 59,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-phaethon-card",
+      "name": "哲铃比心/交付·双面镭射小卡",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "5.4×8.6cm。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-phaethon-card.webp",
+        "alt": "哲铃比心/交付·双面镭射小卡（原帖视频帧局部）",
+        "sourceWidth": 61,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-phaethon-postcard",
+      "name": "哲铃比心/交付·彩虹烫明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "15×10cm。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-phaethon-postcard.webp",
+        "alt": "哲铃比心/交付·彩虹烫明信片（原帖视频帧局部）",
+        "sourceWidth": 89,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-phaethon-lightbox",
+      "name": "哲铃比心/交付·触控式冰箱贴灯箱",
+      "category": "生活用品",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "尺寸小字未可靠读清。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-phaethon-lightbox.webp",
+        "alt": "哲铃比心/交付·触控式冰箱贴灯箱（原帖视频帧局部）",
+        "sourceWidth": 57,
+        "sourceHeight": 62,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-phaethon-square",
+      "name": "哲铃比心/交付·双闪方吧",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "8cm。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-phaethon-square.webp",
+        "alt": "哲铃比心/交付·双闪方吧（原帖视频帧局部）",
+        "sourceWidth": 60,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    },
+    {
+      "id": "c02-kawaii-f09-phaethon-board",
+      "name": "哲铃比心/交付·双闪亚克力色纸",
+      "category": "色纸",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "15cm。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-video-frame-crop",
+      "image": {
+        "src": "assets/c02-kawaii/products/c02-kawaii-f09-phaethon-board.webp",
+        "alt": "哲铃比心/交付·双闪亚克力色纸（原帖视频帧局部）",
+        "sourceWidth": 90,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/c02-kawaii/frame-09.webp"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user"
+    }
+  ],
+  "unreadable": [
+    {
+      "sourceImage": 7,
+      "field": "像素吧唧逐款角色",
+      "note": "保留22款真实裁图与款号；未能可靠逐一读角色文字者留空，不复用18款冰箱贴的排序。"
+    },
+    {
+      "sourceImage": 5,
+      "field": "搓脸脸单角色SET具体配置",
+      "note": "只标单角色SET79，跨品类图案顺序不推定相同，作为一个可选套组条目保留。"
+    },
+    {
+      "sourceImage": 3,
+      "field": "细小工艺与尺寸文字",
+      "note": "720×960视频帧细字有限，不可靠字段在各商品note标注，未凭空补全。"
+    }
+  ],
+  "counts": {
+    "originalImages": 1,
+    "videoMenuFrames": 4,
+    "products": 155,
+    "saleProducts": 154,
+    "giftProducts": 1
+  },
+  "checkedAt": "2026-11-25",
+  "extractionNote": "帧截图与视频原文件均已本地保存；所有裁图为对应帧的精确像素区域，未用AI补绘低清内容。"
+}

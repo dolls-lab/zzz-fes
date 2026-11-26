@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-26",
+  "browsers": [
+    "Chrome",
+    "Codex IAB"
+  ],
+  "url": "http://127.0.0.1:4173/",
+  "checks": {
+    "options": [
+      "按制品类型分组",
+      "按角色分组"
+    ],
+    "A03": {
+      "uniqueProducts": 188,
+      "characterGroups": 28,
+      "displayRows": 210,
+      "multiCharacterPair": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "multiCharacterSummerSet": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "janeCanonical": "简·杜",
+      "unknownProducts": 19
+    },
+    "A06": {
+      "uniqueProducts": 400,
+      "characterGroups": 67,
+      "soldier11Groups": 1,
+      "soldier11Products": 3
+    },
+    "acquisitionFilterPreserved": true,
+    "switchBackToCategory": "passed"
+  },
+  "personalStateModified": false,
+  "result": "passed"
+}

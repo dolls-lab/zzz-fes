@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "id": "b01-qs-apron",
+      "booth": "B01",
+      "name": "妄想天使一次性围裙",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "evidence": [
+        "dist/assets/b01-qiyueshu/products/b01-qs-apron.webp",
+        "dist/assets/b01-qiyueshu/menu-1.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-gift88-1",
+      "booth": "B05",
+      "name": "满88赠纸袋·妄想天使",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "evidence": [
+        "dist/assets/b05-tongrennv/products/b05-tn-gift88-1.webp",
+        "dist/assets/b05-tongrennv/menu-2.webp"
+      ]
+    }
+  ],
+  "remainingUnclear": [
+    "b04-cat-angels-beat-memo"
+  ],
+  "collectiveCharacterLabelsRemaining": 0,
+  "rule": "只将图中实际出现的角色逐一记录；单人款不自动补全三人。",
+  "verification": {
+    "syntax": "passed",
+    "offlineScript": "passed",
+    "archiveCrc": "passed",
+    "ChromeApronGroups": [
+      "南宫羽",
+      "爱芮",
+      "千夏"
+    ],
+    "IABGiftBagGroups": [
+      "南宫羽",
+      "爱芮",
+      "千夏"
+    ],
+    "personalStateChanged": false
+  }
+}

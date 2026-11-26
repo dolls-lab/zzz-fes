@@ -1,0 +1,542 @@
+[
+  {
+    "id": "a03-ch-band-large",
+    "source": "menu-1.webp",
+    "box": [
+      586,
+      244,
+      1041,
+      677
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-band-large.webp",
+    "sha256": "565aebdecf78a5baef912e6216b9b84fd4d5ef63f4821ef4f4988b4b55846c09"
+  },
+  {
+    "id": "a03-ch-dreamcatcher",
+    "source": "menu-1.webp",
+    "box": [
+      25,
+      520,
+      420,
+      1411
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-dreamcatcher.webp",
+    "sha256": "481bcf97072f1a97baaa11f66c945a9ecd5b16990c88a0ec7ae5afc0a23c7ddb"
+  },
+  {
+    "id": "a03-ch-wanzhou-small",
+    "source": "menu-1.webp",
+    "box": [
+      498,
+      780,
+      601,
+      1008
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-wanzhou-small.webp",
+    "sha256": "88a9310199b778c4e5d89e438c4f88aca690abc53bca10029aa6bdf1c29eec08"
+  },
+  {
+    "id": "a03-ch-wanzhou-large",
+    "source": "menu-1.webp",
+    "box": [
+      555,
+      681,
+      676,
+      1008
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-wanzhou-large.webp",
+    "sha256": "a969ffc8492a308c0bbb415364e5b54bdba8e2108e7876a59586b7946a7360bd"
+  },
+  {
+    "id": "a03-ch-wanzhou-mid",
+    "source": "menu-1.webp",
+    "box": [
+      665,
+      718,
+      779,
+      1008
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-wanzhou-mid.webp",
+    "sha256": "dc330351e31646e79d5576b3b7ebec32ee32df366f59eb87e07db249496a0798"
+  },
+  {
+    "id": "a03-ch-band-0",
+    "source": "menu-1.webp",
+    "box": [
+      791,
+      907,
+      902,
+      1183
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-band-0.webp",
+    "sha256": "7739033f2bcf769b569e2dd4c2e042b9beed9a98e7b5d86e313906bad33c328d"
+  },
+  {
+    "id": "a03-ch-band-1",
+    "source": "menu-1.webp",
+    "box": [
+      857,
+      842,
+      976,
+      1183
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-band-1.webp",
+    "sha256": "548c5137ca60220f59a5e9251e2548fe595ebb45832e7178bff7267306b36e9a"
+  },
+  {
+    "id": "a03-ch-band-2",
+    "source": "menu-1.webp",
+    "box": [
+      954,
+      942,
+      1049,
+      1183
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-band-2.webp",
+    "sha256": "8c80647d980cefb5905d55cab5604bd63edcd788444d572dcd1d1360843458e6"
+  },
+  {
+    "id": "a03-ch-remielle-0",
+    "source": "menu-1.webp",
+    "box": [
+      424,
+      1164,
+      609,
+      1418
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-remielle-0.webp",
+    "sha256": "fddbfafcb20c59bcdb8764603935832a5ba46b7208f9e4994d035ce407b8ff32"
+  },
+  {
+    "id": "a03-ch-remielle-1",
+    "source": "menu-1.webp",
+    "box": [
+      591,
+      1171,
+      708,
+      1424
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-remielle-1.webp",
+    "sha256": "541f6e845ae18fe322aae4b0693b20d3a1e28b40f13fee117349b26c52d1305c"
+  },
+  {
+    "id": "a03-ch-remielle-2",
+    "source": "menu-1.webp",
+    "box": [
+      684,
+      1160,
+      864,
+      1420
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-remielle-2.webp",
+    "sha256": "fb021bbcd46b2bc2cfd29d7e04af0f0c7507e4dfe2e026bd06924839b03dbc8a"
+  },
+  {
+    "id": "a03-ch-flip-stage",
+    "source": "menu-3.webp",
+    "box": [
+      77,
+      290,
+      427,
+      677
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-flip-stage.webp",
+    "sha256": "46b42fa54f7dade15cd87fb10342aa63632138996fcd6411888a833fc162c33a"
+  },
+  {
+    "id": "a03-ch-flint-tv",
+    "source": "menu-3.webp",
+    "box": [
+      506,
+      280,
+      1052,
+      680
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-flint-tv.webp",
+    "sha256": "cd4e1fe6d7e222a6bc8b1f41e7fec9327ad4ba7b57645dc01e6d0da82f42ac59"
+  },
+  {
+    "id": "a03-ch-videostore",
+    "source": "menu-3.webp",
+    "box": [
+      129,
+      762,
+      429,
+      1023
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-videostore.webp",
+    "sha256": "e2ac500d1b713324d9c578126ead3c0654824a56e5ca3045386c21f09733fbc0"
+  },
+  {
+    "id": "a03-ch-pancake",
+    "source": "menu-3.webp",
+    "box": [
+      750,
+      688,
+      1079,
+      925
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-pancake.webp",
+    "sha256": "7a9a71fd0c6440776829b3ae6a088e777c1cc77643b818830a50a0d907016297"
+  },
+  {
+    "id": "a03-ch-bath",
+    "source": "menu-3.webp",
+    "box": [
+      750,
+      910,
+      1079,
+      1115
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-bath.webp",
+    "sha256": "4c4040e79ff6611b1f97aea1b0c2c38e93fc38600dad0fad4bcab87925a177c9"
+  },
+  {
+    "id": "a03-ch-temple-pen",
+    "source": "menu-3.webp",
+    "box": [
+      17,
+      1091,
+      368,
+      1425
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-temple-pen.webp",
+    "sha256": "ee9b5501d14087b2531d8f86d8fec0da42fb74790e9b0baf8d4be61c6b075cdc"
+  },
+  {
+    "id": "a03-ch-temple-calendar",
+    "source": "menu-3.webp",
+    "box": [
+      508,
+      1127,
+      951,
+      1482
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-temple-calendar.webp",
+    "sha256": "f95ac10338df2e97a1e31dc89fb9550f0231c137a3e7dbc858a2d9ff315585f6"
+  },
+  {
+    "id": "a03-ch-phone",
+    "source": "menu-4.webp",
+    "box": [
+      34,
+      247,
+      519,
+      564
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-phone.webp",
+    "sha256": "3c1bd32708b40d9af550965b831c404bc6ece8313317f70fea85a418d9af9e41"
+  },
+  {
+    "id": "a03-ch-angels-stand-mini1",
+    "source": "menu-4.webp",
+    "box": [
+      828,
+      325,
+      895,
+      418
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-stand-mini1.webp",
+    "sha256": "aabf5168d360bf0c359204db08eea4b2dbcd0b33e4a3806c335358483614f1a9"
+  },
+  {
+    "id": "a03-ch-angels-stand-mini2",
+    "source": "menu-4.webp",
+    "box": [
+      890,
+      325,
+      954,
+      422
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-stand-mini2.webp",
+    "sha256": "fa1077ef63dd6acc3038c6fd963766c698be86798861470566e334afb8d5e1ab"
+  },
+  {
+    "id": "a03-ch-angels-stand-mini3",
+    "source": "menu-4.webp",
+    "box": [
+      951,
+      334,
+      1027,
+      442
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-stand-mini3.webp",
+    "sha256": "72ecec44ca977dffefc21d46a523c64c3dfec86e20e779d08902f5a295e8cf29"
+  },
+  {
+    "id": "a03-ch-angels-stand-nangong",
+    "source": "menu-4.webp",
+    "box": [
+      783,
+      398,
+      870,
+      567
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-stand-nangong.webp",
+    "sha256": "f42847eeba9118bc43141610a60a2f6f959e346a7c66937061ca46558ebc18aa"
+  },
+  {
+    "id": "a03-ch-angels-stand-sunna",
+    "source": "menu-4.webp",
+    "box": [
+      855,
+      403,
+      931,
+      568
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-stand-sunna.webp",
+    "sha256": "08405dff64fbce824bd6ecdf1aefcb64d74165738d5b5468cc8e30a4caa57d36"
+  },
+  {
+    "id": "a03-ch-angels-stand-aria",
+    "source": "menu-4.webp",
+    "box": [
+      928,
+      403,
+      1017,
+      572
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-stand-aria.webp",
+    "sha256": "39942be282f78d1b4875f47f1ec8cb28850dc0a37c26fcd4b9f6ecaefb810eac"
+  },
+  {
+    "id": "a03-ch-angels-key-mini1",
+    "source": "menu-4.webp",
+    "box": [
+      828,
+      325,
+      895,
+      418
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-key-mini1.webp",
+    "sha256": "aabf5168d360bf0c359204db08eea4b2dbcd0b33e4a3806c335358483614f1a9"
+  },
+  {
+    "id": "a03-ch-angels-key-mini2",
+    "source": "menu-4.webp",
+    "box": [
+      890,
+      325,
+      954,
+      422
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-key-mini2.webp",
+    "sha256": "fa1077ef63dd6acc3038c6fd963766c698be86798861470566e334afb8d5e1ab"
+  },
+  {
+    "id": "a03-ch-angels-key-mini3",
+    "source": "menu-4.webp",
+    "box": [
+      951,
+      334,
+      1027,
+      442
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-key-mini3.webp",
+    "sha256": "72ecec44ca977dffefc21d46a523c64c3dfec86e20e779d08902f5a295e8cf29"
+  },
+  {
+    "id": "a03-ch-angels-key-nangong",
+    "source": "menu-4.webp",
+    "box": [
+      783,
+      398,
+      870,
+      567
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-key-nangong.webp",
+    "sha256": "f42847eeba9118bc43141610a60a2f6f959e346a7c66937061ca46558ebc18aa"
+  },
+  {
+    "id": "a03-ch-angels-key-sunna",
+    "source": "menu-4.webp",
+    "box": [
+      855,
+      403,
+      931,
+      568
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-key-sunna.webp",
+    "sha256": "08405dff64fbce824bd6ecdf1aefcb64d74165738d5b5468cc8e30a4caa57d36"
+  },
+  {
+    "id": "a03-ch-angels-key-aria",
+    "source": "menu-4.webp",
+    "box": [
+      928,
+      403,
+      1017,
+      572
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-key-aria.webp",
+    "sha256": "39942be282f78d1b4875f47f1ec8cb28850dc0a37c26fcd4b9f6ecaefb810eac"
+  },
+  {
+    "id": "a03-ch-angels-badge-mini1",
+    "source": "menu-4.webp",
+    "box": [
+      828,
+      325,
+      895,
+      418
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-badge-mini1.webp",
+    "sha256": "aabf5168d360bf0c359204db08eea4b2dbcd0b33e4a3806c335358483614f1a9"
+  },
+  {
+    "id": "a03-ch-angels-badge-mini2",
+    "source": "menu-4.webp",
+    "box": [
+      890,
+      325,
+      954,
+      422
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-badge-mini2.webp",
+    "sha256": "fa1077ef63dd6acc3038c6fd963766c698be86798861470566e334afb8d5e1ab"
+  },
+  {
+    "id": "a03-ch-angels-badge-mini3",
+    "source": "menu-4.webp",
+    "box": [
+      951,
+      334,
+      1027,
+      442
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-badge-mini3.webp",
+    "sha256": "72ecec44ca977dffefc21d46a523c64c3dfec86e20e779d08902f5a295e8cf29"
+  },
+  {
+    "id": "a03-ch-angels-badge-nangong",
+    "source": "menu-4.webp",
+    "box": [
+      783,
+      398,
+      870,
+      567
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-badge-nangong.webp",
+    "sha256": "f42847eeba9118bc43141610a60a2f6f959e346a7c66937061ca46558ebc18aa"
+  },
+  {
+    "id": "a03-ch-angels-badge-sunna",
+    "source": "menu-4.webp",
+    "box": [
+      855,
+      403,
+      931,
+      568
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-badge-sunna.webp",
+    "sha256": "08405dff64fbce824bd6ecdf1aefcb64d74165738d5b5468cc8e30a4caa57d36"
+  },
+  {
+    "id": "a03-ch-angels-badge-aria",
+    "source": "menu-4.webp",
+    "box": [
+      928,
+      403,
+      1017,
+      572
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-angels-badge-aria.webp",
+    "sha256": "39942be282f78d1b4875f47f1ec8cb28850dc0a37c26fcd4b9f6ecaefb810eac"
+  },
+  {
+    "id": "a03-ch-hairclip",
+    "source": "menu-4.webp",
+    "box": [
+      28,
+      600,
+      283,
+      835
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-hairclip.webp",
+    "sha256": "a54fcb62faa011fa8d3d568217f5bfd2efb2cc73ce2f1e01139c5f729289fc37"
+  },
+  {
+    "id": "a03-ch-folder-aria",
+    "source": "menu-4.webp",
+    "box": [
+      278,
+      890,
+      425,
+      1002
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-folder-aria.webp",
+    "sha256": "5c032986395b278e225cc490b2b156c84f277b758004e1137db34223e67122db"
+  },
+  {
+    "id": "a03-ch-folder-nangong",
+    "source": "menu-4.webp",
+    "box": [
+      204,
+      967,
+      342,
+      1065
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-folder-nangong.webp",
+    "sha256": "94e2d3c4678c4c3d939b8c4017fa399de993da34f410c48c0a7393c9aa810408"
+  },
+  {
+    "id": "a03-ch-folder-sunna",
+    "source": "menu-4.webp",
+    "box": [
+      282,
+      1002,
+      414,
+      1094
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-folder-sunna.webp",
+    "sha256": "be335c376f73445da0466003536e4fb401d46bdd2c9213b43e0b7eca9dc67c47"
+  },
+  {
+    "id": "a03-ch-folder-set",
+    "source": "menu-4.webp",
+    "box": [
+      200,
+      886,
+      428,
+      1099
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-folder-set.webp",
+    "sha256": "24d472de5619096e7c5c12fc07c17e19d16a1ce599f6cb9aba150fb30930abdb"
+  },
+  {
+    "id": "a03-ch-impression-clip",
+    "source": "menu-4.webp",
+    "box": [
+      42,
+      1112,
+      287,
+      1320
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-impression-clip.webp",
+    "sha256": "086817a05a69b635df5eaa32d2ca1f4b4ee81e9644651841d75c8c7408b615d6"
+  },
+  {
+    "id": "a03-ch-aria-disc-dark",
+    "source": "menu-4.webp",
+    "box": [
+      465,
+      594,
+      838,
+      956
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-aria-disc-dark.webp",
+    "sha256": "fefd75d0907f1f01fec617ea7edb5553f51f79e88285c404b6839d778bd712fd"
+  },
+  {
+    "id": "a03-ch-aria-disc-light",
+    "source": "menu-4.webp",
+    "box": [
+      631,
+      878,
+      1005,
+      1237
+    ],
+    "file": "assets/a03-cuihuoshe/products/a03-ch-aria-disc-light.webp",
+    "sha256": "bd1d59aac2014253d8ca8b44967155852f222243bbd5382eecea5c7a176eaa74"
+  }
+]

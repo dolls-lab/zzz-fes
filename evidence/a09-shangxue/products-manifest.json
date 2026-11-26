@@ -1,0 +1,86 @@
+[
+  {
+    "id": "a09-sx-stand",
+    "source": "menu-1.webp",
+    "box": [
+      166,
+      238,
+      295,
+      453
+    ],
+    "file": "assets/a09-shangxue/products/a09-sx-stand.webp",
+    "sha256": "531b103688afa0b9d7ed2081d48b17d007ea9a797005cbc070f0501cc92deb73"
+  },
+  {
+    "id": "a09-sx-spoon",
+    "source": "menu-1.webp",
+    "box": [
+      486,
+      230,
+      577,
+      474
+    ],
+    "file": "assets/a09-shangxue/products/a09-sx-spoon.webp",
+    "sha256": "698acebc30701d7538b41ef3279ec1ba3bc32e08b807164965400c5578b4d186"
+  },
+  {
+    "id": "a09-sx-postcard",
+    "source": "menu-1.webp",
+    "box": [
+      719,
+      238,
+      934,
+      444
+    ],
+    "file": "assets/a09-shangxue/products/a09-sx-postcard.webp",
+    "sha256": "4a83197d7745e17dab6d52e732acf72d37ca2ff952c4e1b46952df98ad92278c"
+  },
+  {
+    "id": "a09-sx-shikishi",
+    "source": "menu-1.webp",
+    "box": [
+      248,
+      573,
+      419,
+      824
+    ],
+    "file": "assets/a09-shangxue/products/a09-sx-shikishi.webp",
+    "sha256": "a8da5001aa13be3c0df354ddbb8642e7812a6e8c0e4cd2a3a2dc3f178d152cf3"
+  },
+  {
+    "id": "a09-sx-acrylic",
+    "source": "menu-1.webp",
+    "box": [
+      610,
+      601,
+      860,
+      805
+    ],
+    "file": "assets/a09-shangxue/products/a09-sx-acrylic.webp",
+    "sha256": "fa9872cfef51f35c10b483bff695b6c5172128565e0f36648b419233ac139690"
+  },
+  {
+    "id": "a09-sx-gift-print",
+    "source": "menu-1.webp",
+    "box": [
+      121,
+      1004,
+      285,
+      1243
+    ],
+    "file": "assets/a09-shangxue/products/a09-sx-gift-print.webp",
+    "sha256": "6088fc4f9d976eceed8dc1ef6524b6c2caafcf5fe00e0a40e78003d31687040e"
+  },
+  {
+    "id": "a09-sx-gift-follow",
+    "source": "menu-1.webp",
+    "box": [
+      811,
+      1004,
+      991,
+      1242
+    ],
+    "file": "assets/a09-shangxue/products/a09-sx-gift-follow.webp",
+    "sha256": "6e06e1e62b61a9b6c7fd6585a626367268f7f5ed6454d8f8d88cd85d7d2ed94c"
+  }
+]

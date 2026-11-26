@@ -1,0 +1,19 @@
+{
+  "boothFacts": {
+    "number": "D06",
+    "name": null,
+    "creator": {
+      "name": "ONANA Robotics",
+      "xhsId": "49299532604",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b"
+    }
+  },
+  "status": "awaiting_product_menu",
+  "products": [],
+  "unreadable": [
+    {
+      "field": "products_and_prices",
+      "reason": "已核实作者本人参展公告；未见可核实的逐款商品菜单或价格。保留原帖和原图，等待进一步菜单。"
+    }
+  ]
+}

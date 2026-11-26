@@ -1,0 +1,114 @@
+{
+  "searchedAt": "2026-11-25",
+  "eventScope": "2026 杭州绝区零 FES 布梦嘉年华，2026-11-27 至 2026-11-29",
+  "method": "公开 Web 搜索与直接页面读取；本次检索未控制浏览器、未使用登录状态、未调用隐藏接口。",
+  "newXiaohongshuPostCount": 0,
+  "coverage": {"A": "未获得符合2026杭州场次的可核对线索", "B": "有其他平台线索，小红书原帖未检索到", "C": "未获得符合2026杭州场次的可核对线索", "D": "有其他平台线索；D09已由主代理另行通过内置浏览器核验，不计作本轮新检索结果"},
+  "queries": [
+    "site:xiaohongshu.com 绝区零fes 摊宣",
+    "site:xiaohongshu.com 绝区零 2026 摊位",
+    "site:xiaohongshu.com 布梦嘉年华",
+    "绝区零fes摊宣 小红书 2026",
+    "绝区零 布梦嘉年华 摊宣 小红书 A区",
+    "绝区零fes 摊位整合 查询 小红书",
+    "绝区零fes 摊宣 xhslink.com",
+    "绝区零 2026 FES A01 A02 A03",
+    "绝区零 布梦嘉年华 C01",
+    "绝区零 FES 摊宣 11.27"
+  ],
+  "searchOutcome": "小红书限域查询返回空结果；其他查询主要重复命中已有的米游社、B站和新浪线索。本轮未取得新的小红书摊宣URL、完整区域名单或可直接读取的新商品原图。以下保留实际检索到的其他平台链接，不能用于宣称完成小红书逐摊核验。",
+  "leads": [
+    {
+      "title": "绝区零FES 2026|布梦嘉年华 三日 参展确认！",
+      "author": "KKR不会画画（同人图区搜索索引所示，原帖作者待复核）",
+      "boothNumber": "B07",
+      "boothName": "旅涂剧社",
+      "url": "https://www.miyoushe.com/planet/article/79591574",
+      "authorEvidenceUrl": "https://www.miyoushe.com/ys/home/59",
+      "platform": "米游社",
+      "evidenceType": "search_index_only",
+      "eventEvidence": "标题明确2026 FES；索引正文列参展日期11.27-11.29。",
+      "summary": "索引列B07旅涂剧社，并提到麻瓜佐、LxAE_OWO、不愿透露姓名的coria合摊。",
+      "limitations": "原帖此前直接打开404；尚无小红书原帖、账号ID或商品图核验。"
+    },
+    {
+      "title": "绝区零 FES 布罗嘉年华摊位 B08 摊宣",
+      "author": "yuyiosang杰衣",
+      "boothNumber": "B08",
+      "boothName": "回过神来已是豪饮",
+      "url": "https://www.sina.cn/news/detail/5368211841221421.html",
+      "platform": "新浪公开页呈现微博摊宣",
+      "evidenceType": "public_body_read_in_previous_research_search_reconfirmed",
+      "eventEvidence": "发布时间2026-11-23，含绝区零FES标签；该正文未明确城市及参展日期。",
+      "summary": "正文明确B08与摊名，并提及色纸场贩。",
+      "limitations": "杭州场归属仍待确认；商品是否下架及价格需看最新原帖；不是小红书证据。"
+    },
+    {
+      "title": "绝区零 FES2026 参展预告：布梦嘉年华",
+      "author": "原汁云喵",
+      "boothNumber": "D01",
+      "boothName": null,
+      "projectName": "Velvet Late Hour",
+      "url": "https://www.sina.cn/news/detail/5364859513866724.html",
+      "platform": "新浪公开页呈现微博摊宣",
+      "evidenceType": "public_body_read_in_previous_research_search_reconfirmed",
+      "eventEvidence": "原文明确2026年11月27-29日、杭州大会展中心及D01。",
+      "summary": "参展预告提及Velvet Late Hour同人企划。",
+      "limitations": "企划名不能直接视作正式摊名；预告未给商品明细；小红书原帖未检索到。"
+    },
+    {
+      "title": "绝区零2026 FES | 布梦嘉年华 摊宣第二弹！",
+      "author": "寰宇诺亚",
+      "boothNumber": "D05",
+      "boothName": "寰宇诺亚的小摊儿",
+      "url": "https://www.miyoushe.com/hna/article/79677360",
+      "platform": "米游社",
+      "evidenceType": "search_index_only",
+      "eventEvidence": "标题明确2026 FES布梦嘉年华。",
+      "summary": "索引正文显示D05及摊名，图片正文尚未核对。",
+      "limitations": "原帖此前直接打开404；小红书原帖与ID未检索到。"
+    },
+    {
+      "title": "绝区零乐队 live 开演！【绝fes参展】",
+      "author": null,
+      "boothNumber": "D08",
+      "boothName": "哈米伦中天有限公司",
+      "url": "https://www.bilibili.com/video/BV15GsU6dEjs/",
+      "platform": "哔哩哔哩",
+      "evidenceType": "search_index_only",
+      "eventEvidence": "索引发布时间2026-11-18，简介列11.27-11.29与D08。",
+      "summary": "简介为乐队企划参展预告。",
+      "limitations": "页面此前返回412，未看视频、图片及上传者；没有已核实的制品信息或小红书链接。"
+    },
+    {
+      "title": "套票今晚6点开抢！绝区零FES杭州线下抢票指南，这4点先要看清",
+      "author": null,
+      "boothNumber": "B04",
+      "boothName": "猫毛过敏中心",
+      "url": "https://post.smzdm.com/p/al39ldp0/",
+      "platform": "什么值得买",
+      "evidenceType": "third_party_search_index_only",
+      "eventEvidence": "文章描述2026杭州布梦嘉年华。",
+      "summary": "第三方攻略提到4号馆同人区B04猫毛过敏中心。",
+      "limitations": "未找到可读的对应第一方摊宣，仅留检索线索。"
+    },
+    {
+      "title": "绝区零2026 FES | 布梦嘉年华 正式摊宣来噜",
+      "author": "一打柯基",
+      "boothNumber": null,
+      "boothName": null,
+      "url": "https://www.miyoushe.com/zzz/article/79673664",
+      "profileUrl": "https://www.miyoushe.com/zzz/accountCenter/postList?id=73745121",
+      "platform": "米游社",
+      "evidenceType": "profile_post_title_in_search_index",
+      "eventEvidence": "作者主页索引列11-20发表的2026 FES正式摊宣。",
+      "summary": "作者主页显示这篇摊宣标题及10张图片标记；此前从主页点击观察到原帖URL。",
+      "limitations": "原帖直接打开404，未核对摊号与商品；该作者2025广州C10资料不可沿用到2026。"
+    }
+  ],
+  "excluded": [
+    {"url": "https://www.bilibili.com/opus/1141709552615424001", "reason": "徐萌萌搜绳小队C01为2025广州场，不能录入2026杭州。"},
+    {"url": "https://www.bilibili.com/video/BV1aGS8B8Ezv/", "reason": "标题明确2025 FES，A01等区域名单是往届，不能套用2026。"},
+    {"url": "https://www.sina.cn/media/5371778373", "reason": "A03 Awaken为2026东京Tonamo9模型展，不是绝区零FES。"}
+  ]
+}

@@ -1,0 +1,1163 @@
+{
+  "boothFacts": {
+    "number": "B07",
+    "name": "旅涂剧社",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "旅涂剧社",
+      "xhsId": "9337157320",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699"
+    },
+    "coCreators": [
+      "寰宇诺亚"
+    ],
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+    "description": "第4弹：寰宇诺亚去年作品在2026年B07寄售。以本弹菜单为来源，不与D05同画师产品跨摊合并。正文提及大量无料，但未提供本弹无料款式和规则，暂不虚构无料商品。"
+  },
+  "products": [
+    {
+      "id": "b07-noah-angel-badge-sariel",
+      "name": "妄想天使·Sariel大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Sariel"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。原图印有英文角色名，保留原文，未推断中文名。",
+      "sourceImage": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-angel-badge-sariel.webp",
+        "alt": "妄想天使·Sariel大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 147,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-noah-angel-badge-johiel",
+      "name": "妄想天使·Johiel大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Johiel"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。原图印有英文角色名，保留原文，未推断中文名。",
+      "sourceImage": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-angel-badge-johiel.webp",
+        "alt": "妄想天使·Johiel大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 141,
+        "sourceHeight": 208,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-noah-angel-badge-remiel",
+      "name": "妄想天使·Remiel大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Remiel"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。原图印有英文角色名，保留原文，未推断中文名。",
+      "sourceImage": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-angel-badge-remiel.webp",
+        "alt": "妄想天使·Remiel大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 141,
+        "sourceHeight": 211,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-noah-angel-instax-set",
+      "name": "妄想天使拍立得套组",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。6.5×10cm，图示3角色，正背面为同一张；菜单标套组12元，未标单卖价格。",
+      "sourceImage": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-angel-instax-set.webp",
+        "alt": "妄想天使拍立得套组 · 原摊宣独立裁图",
+        "sourceWidth": 480,
+        "sourceHeight": 157,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-noah-angel-scroll",
+      "name": "妄想天使影像级绢布挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 55,
+      "unit": "幅",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。40×70cm。",
+      "sourceImage": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-angel-scroll.webp",
+        "alt": "妄想天使影像级绢布挂画 · 原摊宣独立裁图",
+        "sourceWidth": 489,
+        "sourceHeight": 364,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-noah-angel-shikishi",
+      "name": "妄想天使亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 38,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。10×15cm。",
+      "sourceImage": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-angel-shikishi.webp",
+        "alt": "妄想天使亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 355,
+        "sourceHeight": 244,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-noah-angel-lenticular",
+      "name": "妄想天使立体光栅卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。10×15cm。",
+      "sourceImage": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-angel-lenticular.webp",
+        "alt": "妄想天使立体光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 234,
+        "sourceHeight": 163,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-noah-angel-bag",
+      "name": "妄想天使纸袋（规则待确认）",
+      "category": "包袋",
+      "acquisition": "unknown",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。菜单展示该纸袋图样，但此弹7图及正文未写单购价格、满赠门槛或领取方式，须向摊主确认。",
+      "sourceImage": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-angel-bag.webp",
+        "alt": "妄想天使纸袋（规则待确认） · 原摊宣独立裁图",
+        "sourceWidth": 312,
+        "sourceHeight": 232,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-1.webp"
+      },
+      "priceLabel": "获取方式待确认"
+    },
+    {
+      "id": "b07-noah-lidu-postcard-set",
+      "name": "丽都日常明信片套组",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安",
+        "雨果",
+        "莱特",
+        "浅羽悠真",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "11号",
+        "扳机",
+        "零号·安比",
+        "席德",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅"
+      ],
+      "price": 30,
+      "unit": "套",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。标题明确套组30元，未公布单张价格；图示6张清晰画面及1张模糊未公开画面，实际套组张数未用文字确认，保留原图模糊区。",
+      "sourceImage": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-lidu-postcard-set.webp",
+        "alt": "丽都日常明信片套组 · 原摊宣独立裁图",
+        "sourceWidth": 923,
+        "sourceHeight": 793,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-2.webp"
+      },
+      "sourceKey": "b07-lvtu-part4",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-noah-lidu-postcard-set"
+      }
+    },
+    {
+      "id": "b07-noah-beach-badge-alice",
+      "name": "沙滩怪谈屋·艾丽丝大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾丽丝"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。",
+      "sourceImage": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-beach-badge-alice.webp",
+        "alt": "沙滩怪谈屋·艾丽丝大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 141,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-noah-beach-badge-yuzuha",
+      "name": "沙滩怪谈屋·柚叶大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "柚叶"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。",
+      "sourceImage": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-beach-badge-yuzuha.webp",
+        "alt": "沙滩怪谈屋·柚叶大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 141,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-noah-beach-alice-stand",
+      "name": "沙滩怪谈屋·艾丽丝双层亚克力立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "艾丽丝"
+      ],
+      "price": 45,
+      "unit": "套",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。15.5cm，底座与主体整体保留。",
+      "sourceImage": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-beach-alice-stand.webp",
+        "alt": "沙滩怪谈屋·艾丽丝双层亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 248,
+        "sourceHeight": 209,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-noah-beach-instax-set",
+      "name": "沙滩怪谈屋拍立得套组",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "艾丽丝",
+        "柚叶"
+      ],
+      "price": 10,
+      "unit": "套",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。6.5×10cm，图示2角色及背面；菜单标套组10元，未标单卖价格。",
+      "sourceImage": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-beach-instax-set.webp",
+        "alt": "沙滩怪谈屋拍立得套组 · 原摊宣独立裁图",
+        "sourceWidth": 312,
+        "sourceHeight": 162,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-noah-beach-scroll",
+      "name": "沙滩怪谈屋影像级绢布挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "艾丽丝",
+        "柚叶"
+      ],
+      "price": 55,
+      "unit": "幅",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。40×70cm。",
+      "sourceImage": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-beach-scroll.webp",
+        "alt": "沙滩怪谈屋影像级绢布挂画 · 原摊宣独立裁图",
+        "sourceWidth": 417,
+        "sourceHeight": 310,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-noah-beach-lenticular",
+      "name": "沙滩怪谈屋立体光栅卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾丽丝",
+        "柚叶"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。10×15cm。",
+      "sourceImage": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-beach-lenticular.webp",
+        "alt": "沙滩怪谈屋立体光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 178,
+        "sourceHeight": 127,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-noah-beach-shikishi",
+      "name": "沙滩怪谈屋亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "艾丽丝",
+        "柚叶"
+      ],
+      "price": 45,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。14×29cm。",
+      "sourceImage": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-beach-shikishi.webp",
+        "alt": "沙滩怪谈屋亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 477,
+        "sourceHeight": 223,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-noah-beach-bag",
+      "name": "沙滩怪谈屋纸袋（规则待确认）",
+      "category": "包袋",
+      "acquisition": "unknown",
+      "characters": [
+        "艾丽丝",
+        "柚叶"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。菜单展示该纸袋图样，但此弹7图及正文未写单购价格、满赠门槛或领取方式，须向摊主确认。",
+      "sourceImage": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-beach-bag.webp",
+        "alt": "沙滩怪谈屋纸袋（规则待确认） · 原摊宣独立裁图",
+        "sourceWidth": 388,
+        "sourceHeight": 291,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-3.webp"
+      },
+      "priceLabel": "获取方式待确认"
+    },
+    {
+      "id": "b07-noah-obol-badge-seed",
+      "name": "奥波勒斯小队·Seed大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Seed"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。原图英文名可见，保留原文，未推断中文名。",
+      "sourceImage": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-obol-badge-seed.webp",
+        "alt": "奥波勒斯小队·Seed大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 151,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-noah-obol-badge-trigger",
+      "name": "奥波勒斯小队·Trigger大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Trigger"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。原图英文名可见，保留原文，未推断中文名。",
+      "sourceImage": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-obol-badge-trigger.webp",
+        "alt": "奥波勒斯小队·Trigger大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-noah-obol-badge-orphie",
+      "name": "奥波勒斯小队·Orphie大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Orphie"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。原图英文名可见，保留原文，未推断中文名。",
+      "sourceImage": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-obol-badge-orphie.webp",
+        "alt": "奥波勒斯小队·Orphie大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 152,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-noah-obol-instax-set",
+      "name": "奥波勒斯小队拍立得套组",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "扳机",
+        "奥菲丝",
+        "席德"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。6.5×10cm，图示3角色及背面；菜单标套组12元，未标单卖价格。",
+      "sourceImage": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-obol-instax-set.webp",
+        "alt": "奥波勒斯小队拍立得套组 · 原摊宣独立裁图",
+        "sourceWidth": 523,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-noah-obol-scroll",
+      "name": "奥波勒斯小队影像级绢布挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "price": 55,
+      "unit": "幅",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。40×70cm。",
+      "sourceImage": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-obol-scroll.webp",
+        "alt": "奥波勒斯小队影像级绢布挂画 · 原摊宣独立裁图",
+        "sourceWidth": 353,
+        "sourceHeight": 660,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-noah-obol-shikishi",
+      "name": "奥波勒斯小队亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "price": 45,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。14×29cm。",
+      "sourceImage": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-obol-shikishi.webp",
+        "alt": "奥波勒斯小队亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 183,
+        "sourceHeight": 272,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-noah-obol-lenticular",
+      "name": "奥波勒斯小队立体光栅卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。10×15cm。",
+      "sourceImage": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-obol-lenticular.webp",
+        "alt": "奥波勒斯小队立体光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 190,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-noah-obol-bag",
+      "name": "奥波勒斯小队纸袋（规则待确认）",
+      "category": "包袋",
+      "acquisition": "unknown",
+      "characters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。菜单展示该纸袋图样，但此弹7图及正文未写单购价格、满赠门槛或领取方式，须向摊主确认。",
+      "sourceImage": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-obol-bag.webp",
+        "alt": "奥波勒斯小队纸袋（规则待确认） · 原摊宣独立裁图",
+        "sourceWidth": 218,
+        "sourceHeight": 280,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-4.webp"
+      },
+      "priceLabel": "获取方式待确认"
+    },
+    {
+      "id": "b07-noah-mockingbird-badge-vivian",
+      "name": "反舌鸟·薇薇安大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。",
+      "sourceImage": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-mockingbird-badge-vivian.webp",
+        "alt": "反舌鸟·薇薇安大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-noah-mockingbird-badge-hugo",
+      "name": "反舌鸟·雨果大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。",
+      "sourceImage": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-mockingbird-badge-hugo.webp",
+        "alt": "反舌鸟·雨果大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 223,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-noah-mockingbird-instax-set",
+      "name": "反舌鸟拍立得套组",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安",
+        "雨果"
+      ],
+      "price": 10,
+      "unit": "套",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。6.5×10cm，图示2角色及背面；菜单标套组10元，未标单卖价格。",
+      "sourceImage": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-mockingbird-instax-set.webp",
+        "alt": "反舌鸟拍立得套组 · 原摊宣独立裁图",
+        "sourceWidth": 359,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-noah-mockingbird-scroll",
+      "name": "反舌鸟影像级绢布挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安",
+        "雨果"
+      ],
+      "price": 55,
+      "unit": "幅",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。40×70cm。",
+      "sourceImage": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-mockingbird-scroll.webp",
+        "alt": "反舌鸟影像级绢布挂画 · 原摊宣独立裁图",
+        "sourceWidth": 341,
+        "sourceHeight": 642,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-noah-mockingbird-shikishi",
+      "name": "反舌鸟亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安",
+        "雨果"
+      ],
+      "price": 45,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。14×29cm。",
+      "sourceImage": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-mockingbird-shikishi.webp",
+        "alt": "反舌鸟亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 160,
+        "sourceHeight": 236,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-noah-mockingbird-lenticular",
+      "name": "反舌鸟多变光栅卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安",
+        "雨果"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。10×15cm。",
+      "sourceImage": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-mockingbird-lenticular.webp",
+        "alt": "反舌鸟多变光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 126,
+        "sourceHeight": 186,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-noah-mockingbird-bag",
+      "name": "反舌鸟纸袋（规则待确认）",
+      "category": "包袋",
+      "acquisition": "unknown",
+      "characters": [
+        "薇薇安",
+        "雨果"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。菜单展示该纸袋图样，但此弹7图及正文未写单购价格、满赠门槛或领取方式，须向摊主确认。",
+      "sourceImage": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-mockingbird-bag.webp",
+        "alt": "反舌鸟纸袋（规则待确认） · 原摊宣独立裁图",
+        "sourceWidth": 229,
+        "sourceHeight": 300,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-5.webp"
+      },
+      "priceLabel": "获取方式待确认"
+    },
+    {
+      "id": "b07-noah-armwrestling-badge",
+      "name": "扳手腕·莱特烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。原图标签称“大椭圆烫色双闪徽章”，图示为圆角长方形；保留材质与价格，实际形状以实物为准。",
+      "sourceImage": 6,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-armwrestling-badge.webp",
+        "alt": "扳手腕·莱特烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 309,
+        "sourceHeight": 200,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-noah-armwrestling-instax",
+      "name": "扳手腕·莱特拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。6.5×10cm。背面不另列制品，独立裁图采用正面。",
+      "sourceImage": 6,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-armwrestling-instax.webp",
+        "alt": "扳手腕·莱特拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 188,
+        "sourceHeight": 129,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-noah-armwrestling-lenticular",
+      "name": "扳手腕·莱特多变光栅卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。10×15cm。",
+      "sourceImage": 6,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-armwrestling-lenticular.webp",
+        "alt": "扳手腕·莱特多变光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 227,
+        "sourceHeight": 154,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-noah-armwrestling-scroll",
+      "name": "扳手腕·莱特影像级绢布挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 55,
+      "unit": "幅",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。40×70cm。",
+      "sourceImage": 6,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-armwrestling-scroll.webp",
+        "alt": "扳手腕·莱特影像级绢布挂画 · 原摊宣独立裁图",
+        "sourceWidth": 461,
+        "sourceHeight": 340,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-noah-armwrestling-shikishi",
+      "name": "扳手腕·莱特亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 45,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。14×29cm。",
+      "sourceImage": 6,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-armwrestling-shikishi.webp",
+        "alt": "扳手腕·莱特亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 507,
+        "sourceHeight": 240,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-noah-armwrestling-bag",
+      "name": "扳手腕·莱特纸袋（规则待确认）",
+      "category": "包袋",
+      "acquisition": "unknown",
+      "characters": [
+        "莱特"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。菜单展示该纸袋图样，但此弹7图及正文未写单购价格、满赠门槛或领取方式，须向摊主确认。",
+      "sourceImage": 6,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-armwrestling-bag.webp",
+        "alt": "扳手腕·莱特纸袋（规则待确认） · 原摊宣独立裁图",
+        "sourceWidth": 380,
+        "sourceHeight": 286,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-6.webp"
+      },
+      "priceLabel": "获取方式待确认"
+    },
+    {
+      "id": "b07-noah-section6-miyabi-badge",
+      "name": "对空六课·星见雅大椭圆烫色双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 23,
+      "unit": "枚",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。",
+      "sourceImage": 7,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-section6-miyabi-badge.webp",
+        "alt": "对空六课·星见雅大椭圆烫色双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 156,
+        "sourceHeight": 216,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-noah-section6-stand",
+      "name": "对空六课·星见雅与苍角立牌（价格待确认）",
+      "category": "立牌",
+      "acquisition": "unknown",
+      "characters": [
+        "星见雅",
+        "苍角"
+      ],
+      "price": null,
+      "unit": "套",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。图中可见双人立牌图样及底座，没有对应名称规格价格文字，品类据外观记录，获取方式和售价待摊主确认。",
+      "sourceImage": 7,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-section6-stand.webp",
+        "alt": "对空六课·星见雅与苍角立牌（价格待确认） · 原摊宣独立裁图",
+        "sourceWidth": 283,
+        "sourceHeight": 271,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-7.webp"
+      },
+      "priceLabel": "价格及获取方式待确认"
+    },
+    {
+      "id": "b07-noah-section6-miyabi-instax",
+      "name": "对空六课·星见雅拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。6.5×10cm，同张正背面整体保留。",
+      "sourceImage": 7,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-section6-miyabi-instax.webp",
+        "alt": "对空六课·星见雅拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 190,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-noah-section6-lenticular",
+      "name": "对空六课立体光栅卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。10×15cm。",
+      "sourceImage": 7,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-section6-lenticular.webp",
+        "alt": "对空六课立体光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-noah-section6-scroll",
+      "name": "对空六课影像级绢布挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "price": 55,
+      "unit": "幅",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。40×70cm。",
+      "sourceImage": 7,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-section6-scroll.webp",
+        "alt": "对空六课影像级绢布挂画 · 原摊宣独立裁图",
+        "sourceWidth": 354,
+        "sourceHeight": 668,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-noah-section6-shikishi",
+      "name": "对空六课亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "price": 45,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。14×29cm。",
+      "sourceImage": 7,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-section6-shikishi.webp",
+        "alt": "对空六课亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 207,
+        "sourceHeight": 308,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-noah-section6-harumasa-clearcard",
+      "name": "对空六课·浅羽悠真亚克力透卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "寰宇诺亚旧作，本届B07旅涂剧社寄售。10×15cm。",
+      "sourceImage": 7,
+      "creatorName": "寰宇诺亚",
+      "sourceAuthor": "旅涂剧社",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b0408fb000000002a024449?xsec_token=ABUWWNxvjB5Ua7yyS67SO81TExPAy-oMGIAv9WtouhozI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part4/products/b07-noah-section6-harumasa-clearcard.webp",
+        "alt": "对空六课·浅羽悠真亚克力透卡 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 294,
+        "sourcePoster": "assets/b07-lvtu-part4/menu-7.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "acquisition/price",
+      "productIds": [
+        "b07-noah-angel-bag",
+        "b07-noah-beach-bag",
+        "b07-noah-obol-bag",
+        "b07-noah-mockingbird-bag",
+        "b07-noah-armwrestling-bag",
+        "b07-noah-section6-stand"
+      ],
+      "reason": "5款纸袋及对空六课双人立牌仅展示图片，未写价格和领取条件。"
+    },
+    {
+      "field": "characters",
+      "reason": "妄想天使和奥波勒斯徽章按原图英文名保存，中文名未推断。"
+    },
+    {
+      "field": "contents",
+      "productIds": [
+        "b07-noah-lidu-postcard-set"
+      ],
+      "reason": "明信片套组一张设计被原作者模糊，保留实际原图状态；总张数无文字确认。"
+    }
+  ],
+  "counts": {
+    "products": 45,
+    "sale": 39,
+    "unknown": 6,
+    "exactCrops": 45,
+    "savedOriginals": 7
+  },
+  "method": "每件实际商品或套组均裁自本届B07摊宣原图；保留原图、来源URL、裁切坐标、哈希及逐像素核验。"
+}

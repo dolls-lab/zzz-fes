@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-26",
+  "booths": 36,
+  "verifiedBooths": 35,
+  "menuBooths": 32,
+  "entries": 4217,
+  "productImages": 4203,
+  "missingImages": 14,
+  "bundledImages": 4533,
+  "characters": 92,
+  "aliasGroups": 35,
+  "withCharacterLabels": 3322,
+  "withoutCharacterLabels": 895,
+  "multiCharacterEntries": 437,
+  "giftPrograms": 70,
+  "totalGiftProgramsIncludingPending": 97,
+  "pendingMenuBooths": [
+    "A02",
+    "D03",
+    "D06",
+    "D08"
+  ],
+  "tests": {
+    "pass": 58,
+    "fail": 0
+  },
+  "uiReport": "ui-check-2026-11-26.json",
+  "offlineAssetReferences": "all passed",
+  "uniqueProductIds": "passed"
+}

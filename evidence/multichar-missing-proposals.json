@@ -1,0 +1,517 @@
+{
+  "date": "2026-11-26",
+  "scope": "显式双人/合影但漏标或误标的候选；未改dist或catalogue。",
+  "proposals": [
+    {
+      "id": "a06-maomaotou-p5-shell-badge-1",
+      "booth": "A06",
+      "name": "壳·双人图示款1·58亮银吧唧",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-badge-1.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图黑长发白发箍/红装的耀嘉音与金发黑衣伊芙琳同框；与A01明确命名的两人单品对照。原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a01/products/a01-p1-badge-astra.webp",
+        "dist/assets/a01/products/a01-p1-badge-evelyn.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-2",
+      "booth": "A06",
+      "name": "壳·双人图示款2·58亮银吧唧",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-badge-2.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图金发猫耳蓝瞳爱丽丝与红发短发浮波柚叶同框；与A01明确命名的单品对照。原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a01/products/a01-p1-badge-alice.webp",
+        "dist/assets/a01/products/a01-p1-badge-yuzuha.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-3",
+      "booth": "A06",
+      "name": "壳·双人图示款3·58亮银吧唧",
+      "oldCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "newCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-badge-3.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图白毛狼希人莱卡恩和金发雨果同框，当前两人标签正确。"
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-4",
+      "booth": "A06",
+      "name": "壳·双人图示款4·58亮银吧唧",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-badge-4.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "金发蝙蝠饰克拉蕾与蓝绿发眼镜洛克茜同框；对照A05命名挂件及C02血僵组原菜单，原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-1.webp",
+        "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-2.webp",
+        "dist/assets/c02-thoyadoggy/menu-2.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-1",
+      "booth": "A06",
+      "name": "壳·双人图示款1·烫色邮票",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-stamp-1.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图黑长发白发箍/红装的耀嘉音与金发黑衣伊芙琳同框；与A01明确命名的两人单品对照。原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a01/products/a01-p1-badge-astra.webp",
+        "dist/assets/a01/products/a01-p1-badge-evelyn.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-2",
+      "booth": "A06",
+      "name": "壳·双人图示款2·烫色邮票",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-stamp-2.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图金发猫耳蓝瞳爱丽丝与红发短发浮波柚叶同框；与A01明确命名的单品对照。原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a01/products/a01-p1-badge-alice.webp",
+        "dist/assets/a01/products/a01-p1-badge-yuzuha.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-3",
+      "booth": "A06",
+      "name": "壳·双人图示款3·烫色邮票",
+      "oldCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "newCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-stamp-3.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图白毛狼希人莱卡恩和金发雨果同框，当前两人标签正确。"
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-4",
+      "booth": "A06",
+      "name": "壳·双人图示款4·烫色邮票",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-stamp-4.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "金发蝙蝠饰克拉蕾与蓝绿发眼镜洛克茜同框；对照A05命名挂件及C02血僵组原菜单，原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-1.webp",
+        "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-2.webp",
+        "dist/assets/c02-thoyadoggy/menu-2.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-1",
+      "booth": "A06",
+      "name": "壳·双人图示款1·实色板挂件",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-charm-1.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图黑长发白发箍/红装的耀嘉音与金发黑衣伊芙琳同框；与A01明确命名的两人单品对照。原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a01/products/a01-p1-badge-astra.webp",
+        "dist/assets/a01/products/a01-p1-badge-evelyn.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-2",
+      "booth": "A06",
+      "name": "壳·双人图示款2·实色板挂件",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-charm-2.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图金发猫耳蓝瞳爱丽丝与红发短发浮波柚叶同框；与A01明确命名的单品对照。原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a01/products/a01-p1-badge-alice.webp",
+        "dist/assets/a01/products/a01-p1-badge-yuzuha.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-3",
+      "booth": "A06",
+      "name": "壳·双人图示款3·实色板挂件",
+      "oldCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "newCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-charm-3.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "原图白毛狼希人莱卡恩和金发雨果同框，当前两人标签正确。"
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-4",
+      "booth": "A06",
+      "name": "壳·双人图示款4·实色板挂件",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p5-shell-charm-4.webp",
+        "dist/assets/a06-maomaotou/frame-05.webp"
+      ],
+      "reason": "金发蝙蝠饰克拉蕾与蓝绿发眼镜洛克茜同框；对照A05命名挂件及C02血僵组原菜单，原标雨果是误认。",
+      "comparisonEvidence": [
+        "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-1.webp",
+        "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-2.webp",
+        "dist/assets/c02-thoyadoggy/menu-2.webp"
+      ]
+    },
+    {
+      "id": "c06-p10-animal-left",
+      "booth": "C06",
+      "name": "小动物厚立·左图双人款",
+      "oldCharacters": [],
+      "newCharacters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/c06/products/c06-p10-animal-left.webp",
+        "dist/assets/c06/menu-10.webp"
+      ],
+      "reason": "原菜单明确标「血僵组小动物厚立」；黄色吸血鬼小动物与蓝绿眼镜小动物对应克拉蕾和洛克茜，与C02明确命名血僵组对照。",
+      "comparisonEvidence": [
+        "dist/assets/c02-thoyadoggy/menu-2.webp",
+        "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-1.webp",
+        "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-2.webp"
+      ]
+    },
+    {
+      "id": "c07-via-exchange-butterfly",
+      "booth": "C07",
+      "name": "双人蝴蝶形无料",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/c07-via/products/c07-via-exchange-butterfly.webp",
+        "dist/assets/c07-via/menu-2.webp"
+      ],
+      "reason": "左右均印YeShunguang，为棕发/白发两种形态；补角色名但不把同一角色的不同形态拆成两个人。"
+    },
+    {
+      "id": "kkomda-blanket-phaethon",
+      "booth": "D09",
+      "name": "牛奶羊羔绒毛毯·法厄同进阶攻略款",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "伊埃斯"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/d09-kkomda/products/kkomda-blanket-phaethon.webp",
+        "dist/assets/d09-kkomda/menu-3.webp"
+      ],
+      "reason": "大画面明确为灰发哲、黑发铃与橙面罩邦布伊埃斯。",
+      "uncertainty": "周围四个较小装饰人物未可靠识别；只填已确认人物，不推断全部角色。"
+    },
+    {
+      "id": "d05-noah-archive-robot-folder",
+      "booth": "D05",
+      "name": "机器人合影旧版·文件夹",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/d05-noah/products/d05-noah-archive-robot-folder.webp",
+        "dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "reason": "原图该列标题为「随便观」，可见黄袍熊猫潘引壶、中央金发虎耳橘福福、右方棕发叶释渊和前景白发仪玄。机器人是旧转录误认；不按阵营补入未出现角色。",
+      "newName": "随便观合影旧版·文件夹",
+      "comparisonEvidence": [
+        "evidence/d05-noah-part4/review/archive-robot.webp",
+        "dist/assets/b09-xumengmeng/products/b09-xmm-paper21-3.webp"
+      ]
+    },
+    {
+      "id": "d05-noah-archive-robot-postcard",
+      "booth": "D05",
+      "name": "机器人合影旧版·逆向明信片",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/d05-noah/products/d05-noah-archive-robot-postcard.webp",
+        "dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "reason": "原图该列标题为「随便观」，可见黄袍熊猫潘引壶、中央金发虎耳橘福福、右方棕发叶释渊和前景白发仪玄。机器人是旧转录误认；不按阵营补入未出现角色。",
+      "newName": "随便观合影旧版·逆向明信片",
+      "comparisonEvidence": [
+        "evidence/d05-noah-part4/review/archive-robot.webp",
+        "dist/assets/b09-xumengmeng/products/b09-xmm-paper21-3.webp"
+      ]
+    },
+    {
+      "id": "d05-noah-archive-robot-poster",
+      "booth": "D05",
+      "name": "机器人合影旧版·艺术微喷海报",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/d05-noah/products/d05-noah-archive-robot-poster.webp",
+        "dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "reason": "原图该列标题为「随便观」，可见黄袍熊猫潘引壶、中央金发虎耳橘福福、右方棕发叶释渊和前景白发仪玄。机器人是旧转录误认；不按阵营补入未出现角色。",
+      "newName": "随便观合影旧版·艺术微喷海报",
+      "comparisonEvidence": [
+        "evidence/d05-noah-part4/review/archive-robot.webp",
+        "dist/assets/b09-xumengmeng/products/b09-xmm-paper21-3.webp"
+      ]
+    },
+    {
+      "id": "b07-maguazuo-badge58-0",
+      "booth": "B07",
+      "name": "蕾米尔双人款·58mm双闪徽章",
+      "oldCharacters": [
+        "蕾米埃尔"
+      ],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part2/products/b07-maguazuo-badge58-0.webp",
+        "dist/assets/b07-lvtu-part2/menu-8.webp"
+      ],
+      "reason": "白衣、黑衣均是蕾米埃尔，原图上写REMIELLE；同一角色不同装扮同框，不增加另一姓名。"
+    },
+    {
+      "id": "c02-thoya-p21-stand",
+      "booth": "C02",
+      "name": "图21双人组（系列名待核）·立牌",
+      "oldCharacters": [
+        "叶瞬光"
+      ],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/c02-thoyadoggy/products/c02-thoya-p21-stand.webp",
+        "dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "原图系列标题为「溟光组」，明信片印YE SHUNGUANG；作者微博也标#绝区零叶瞬光#及#溟光组#，为叶瞬光棕发/白发形态同框，现有角色标签正确。",
+      "sourceUrls": [
+        "https://www.weibo.com/u/7560785004?lpage=profileRecom"
+      ],
+      "suggestedNameReview": "可将「图21双人组（系列名待核）」改成原菜单「溟光组」，但不是第二位不同角色。"
+    },
+    {
+      "id": "c02-thoya-p21-postcard",
+      "booth": "C02",
+      "name": "图21双人组（系列名待核）·明信片",
+      "oldCharacters": [
+        "叶瞬光"
+      ],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/c02-thoyadoggy/products/c02-thoya-p21-postcard.webp",
+        "dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "原图系列标题为「溟光组」，明信片印YE SHUNGUANG；作者微博也标#绝区零叶瞬光#及#溟光组#，为叶瞬光棕发/白发形态同框，现有角色标签正确。",
+      "sourceUrls": [
+        "https://www.weibo.com/u/7560785004?lpage=profileRecom"
+      ],
+      "suggestedNameReview": "可将「图21双人组（系列名待核）」改成原菜单「溟光组」，但不是第二位不同角色。"
+    },
+    {
+      "id": "c02-thoya-p21-badge",
+      "booth": "C02",
+      "name": "图21双人组（系列名待核）·吧唧",
+      "oldCharacters": [
+        "叶瞬光"
+      ],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/c02-thoyadoggy/products/c02-thoya-p21-badge.webp",
+        "dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "原图系列标题为「溟光组」，明信片印YE SHUNGUANG；作者微博也标#绝区零叶瞬光#及#溟光组#，为叶瞬光棕发/白发形态同框，现有角色标签正确。",
+      "sourceUrls": [
+        "https://www.weibo.com/u/7560785004?lpage=profileRecom"
+      ],
+      "suggestedNameReview": "可将「图21双人组（系列名待核）」改成原菜单「溟光组」，但不是第二位不同角色。"
+    },
+    {
+      "id": "c02-thoya-p21-set",
+      "booth": "C02",
+      "name": "图21双人组（系列名待核）·SET",
+      "oldCharacters": [
+        "叶瞬光"
+      ],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/c02-thoyadoggy/products/c02-thoya-p21-set.webp",
+        "dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "原图系列标题为「溟光组」，明信片印YE SHUNGUANG；作者微博也标#绝区零叶瞬光#及#溟光组#，为叶瞬光棕发/白发形态同框，现有角色标签正确。",
+      "sourceUrls": [
+        "https://www.weibo.com/u/7560785004?lpage=profileRecom"
+      ],
+      "suggestedNameReview": "可将「图21双人组（系列名待核）」改成原菜单「溟光组」，但不是第二位不同角色。"
+    },
+    {
+      "id": "c04-bc-clear-card-group",
+      "booth": "C04",
+      "name": "亚克力透卡·多人款",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "dist/assets/c04-blackcat/products/c04-bc-clear-card-group.webp",
+        "dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "已看单品和原菜单，确有多人Q版，但人物太小，不能可靠命名；不按附近系列或发色套入阵营名单。"
+    }
+  ],
+  "summary": {
+    "reviewed": 24,
+    "characterChanges": 15,
+    "nameCorrections": 3,
+    "uncertain": 1
+  },
+  "skipped": [
+    {
+      "id": "c08-hj-clear-photo-gift",
+      "reason": "图样未公开，无图不猜。"
+    },
+    {
+      "ids": "C02 p11 12项、B01罗斯凯利法银发合影",
+      "reason": "由另一子任务核对。"
+    }
+  ]
+}

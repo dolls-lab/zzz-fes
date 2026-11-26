@@ -1,0 +1,33 @@
+{
+  "eventConfirmed": true,
+  "candidateEvent": {
+    "name": "绝区零 2026 FES｜布梦嘉年华",
+    "startDate": "2026-11-27",
+    "endDate": "2026-11-29",
+    "city": "杭州",
+    "officialAnnouncementUrl": "https://zzz.mihoyo.com/news/167278",
+    "status": "用户确认今年的，对应2026年；摊位须另行逐条核验"
+  },
+  "collectionStatus": "2026-11-25已通过登录的Codex内置浏览器核对D09的原帖、作者主页和正式摊宣4张原图；其他摊位与区域目录尚未完成",
+  "verifiedBooths": [{
+    "number": "D09",
+    "name": "邦布帮 & KKOMDA",
+    "creatorName": "邦布帮",
+    "xhsId": "9855319759",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/6551d9ff000000000202a20c",
+    "noteId": "6afd32aa000000002b0182ac",
+    "noteUrl": "https://www.xiaohongshu.com/explore/6afd32aa000000002b0182ac?xsec_token=ABuZ6pRNiy--a04FXEmayWZ1p3S1aM4WkczERp8K4uopU=&xsec_source=pc_user",
+    "checkedAt": "2026-11-25",
+    "productGroups": 20,
+    "saleOptions": 44,
+    "giftTypes": 4,
+    "evidence": ["evidence/d09/menu-1.webp", "evidence/d09/menu-2.webp", "evidence/d09/menu-3.webp", "evidence/d09/menu-4.webp"],
+    "status": "主页显示小红书号；正文和原图确认日期/地点/摊号/制品价格。未核实实时库存，不代表主办方认证。"
+  }],
+  "regions": [
+    { "area": "A", "officialAccount": null, "announcementUrl": null, "status": "待核实区域与公告账号" },
+    { "area": "B", "officialAccount": null, "announcementUrl": null, "status": "待核实区域与公告账号" },
+    { "area": "C", "officialAccount": null, "announcementUrl": null, "status": "待核实区域与公告账号" },
+    { "area": "D", "officialAccount": null, "announcementUrl": null, "status": "待核实区域与公告账号" }
+  ]
+}

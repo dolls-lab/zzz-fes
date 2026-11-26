@@ -1,0 +1,8434 @@
+{
+  "boothFacts": {
+    "number": "A06",
+    "zone": "A",
+    "name": "猫猫头工作室",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "猫猫头工作室",
+      "xhsId": "95123565487",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/662dc63e000000001c014a52",
+      "verifiedAt": "2026-11-25"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/662dc63e000000001c014a52/6b0553b9000000002b026aeb?xsec_token=ABilI8RkEyDYET4YyD4-TuWV-bwWgiBbZ8Gp_Ik5vsgAQ=&xsec_source=pc_user",
+    "sourceImageCount": 1,
+    "menuFrameCount": 6,
+    "note": "第一弹摊宣为视频：原始MP4、封面及完整菜单帧2–7均本地保留；尚未把预告的第二弹当成已公开菜单。"
+  },
+  "products": [
+    {
+      "id": "a06-maomaotou-p2-game-set-1",
+      "name": "游戏天使企划·南宫羽单人SET",
+      "category": "套装",
+      "price": 52,
+      "unit": "套",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "单人SET赠游戏机票；原图明确套餐价。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        48,
+        23,
+        235,
+        193
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-instant-1",
+      "name": "游戏天使企划·南宫羽·水波纹拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        48,
+        23,
+        235,
+        193
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-stamp-1",
+      "name": "游戏天使企划·南宫羽·蛋形小票",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        919,
+        351,
+        1008,
+        450
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-badges-1",
+      "name": "游戏天使企划·南宫羽·双闪吧唧套组",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        241,
+        373,
+        456,
+        517
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-stand-1",
+      "name": "游戏天使企划·南宫羽·游戏机满版立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        49,
+        529,
+        378,
+        664
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-set-2",
+      "name": "游戏天使企划·爱芮单人SET",
+      "category": "套装",
+      "price": 52,
+      "unit": "套",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "单人SET赠游戏机票；原图明确套餐价。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        48,
+        200,
+        235,
+        360
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-instant-2",
+      "name": "游戏天使企划·爱芮·水波纹拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        48,
+        200,
+        235,
+        360
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-stamp-2",
+      "name": "游戏天使企划·爱芮·蛋形小票",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        881,
+        433,
+        975,
+        526
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-badges-2",
+      "name": "游戏天使企划·爱芮·双闪吧唧套组",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        460,
+        373,
+        674,
+        517
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-stand-2",
+      "name": "游戏天使企划·爱芮·游戏机满版立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        380,
+        529,
+        701,
+        664
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-set-3",
+      "name": "游戏天使企划·千夏单人SET",
+      "category": "套装",
+      "price": 52,
+      "unit": "套",
+      "characters": [
+        "千夏"
+      ],
+      "note": "单人SET赠游戏机票；原图明确套餐价。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        48,
+        362,
+        236,
+        521
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-instant-3",
+      "name": "游戏天使企划·千夏·水波纹拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        48,
+        362,
+        236,
+        521
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-stamp-3",
+      "name": "游戏天使企划·千夏·蛋形小票",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        967,
+        431,
+        1043,
+        533
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-badges-3",
+      "name": "游戏天使企划·千夏·双闪吧唧套组",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        674,
+        373,
+        883,
+        517
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-stand-3",
+      "name": "游戏天使企划·千夏·游戏机满版立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原图同款正反/组合展示保留为一个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        704,
+        529,
+        1031,
+        664
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-gift-ticket-1",
+      "name": "游戏天使企划·南宫羽·赠游戏机票",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "购买对应角色单人SET赠送；非独立售卖，单人SET价格52元。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        244,
+        21,
+        382,
+        362
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-gift-ticket-2",
+      "name": "游戏天使企划·爱芮·赠游戏机票",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "购买对应角色单人SET赠送；非独立售卖，单人SET价格52元。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        382,
+        21,
+        522,
+        362
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-game-gift-ticket-3",
+      "name": "游戏天使企划·千夏·赠游戏机票",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "购买对应角色单人SET赠送；非独立售卖，单人SET价格52元。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        523,
+        21,
+        665,
+        362
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-rug",
+      "name": "今天的妄想天使·细沙绒地毯",
+      "category": "生活用品",
+      "price": 40,
+      "unit": "",
+      "characters": [],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        466,
+        690,
+        622,
+        824
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-sponge",
+      "name": "今天的妄想天使·洗碗棉",
+      "category": "生活用品",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        660,
+        693,
+        797,
+        823
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-stamp",
+      "name": "今天的妄想天使·烫色邮票",
+      "category": "卡片",
+      "price": 2,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        868,
+        695,
+        1035,
+        798
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-wheel-manual",
+      "name": "三小只拯救世界·亚克力大转盘·手摇版",
+      "category": "摆件",
+      "price": 98,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "两种驱动版本按原图分别定价；共用原帖展示图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        50,
+        764,
+        301,
+        1104
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-wheel-motor",
+      "name": "三小只拯救世界·亚克力大转盘·电机版",
+      "category": "摆件",
+      "price": 108,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "两种驱动版本按原图分别定价；共用原帖展示图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        50,
+        764,
+        301,
+        1104
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-street",
+      "name": "烫色立体街景明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "大转盘赠送特典；也可单独购买10元。展示正反为一件。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        308,
+        994,
+        627,
+        1108
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-tin",
+      "name": "罐装妄想",
+      "category": "套装",
+      "price": 30,
+      "unit": "套",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "每套含变色光栅卡×1、亚克力厚摆×3、丙烯酸贴纸×3、转印贴及小铁罐。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        645,
+        843,
+        1035,
+        1111
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-lenticular",
+      "name": "罐装妄想·变色光栅卡单购",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [],
+      "note": "同张光栅卡的两种视角，未拆成两个购买项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        775,
+        844,
+        902,
+        1017
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-live-card",
+      "name": "幸福直播间·双面对裱逆向镭射明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "原图展示双面及小窗效果。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        111,
+        1141,
+        503,
+        1387
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-live-charm",
+      "name": "幸福直播间·7cm炫彩板挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        519,
+        1151,
+        767,
+        1385
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p2-live-badge",
+      "name": "幸福直播间·大长方衍彩白墨吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 2,
+      "sourceFile": "frame-02.webp",
+      "box": [
+        773,
+        1150,
+        1038,
+        1385
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-waltz-set",
+      "name": "薇薇安·幻梦圆舞曲SET",
+      "category": "套装",
+      "price": 75,
+      "unit": "套",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "SET赠送贴纸。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        347,
+        185,
+        738,
+        380
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-waltz-gem",
+      "name": "薇薇安·幻梦圆舞曲·亚克力宝石",
+      "category": "挂件",
+      "price": 20,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原帖视频菜单图；同款多视角保留在同一裁图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        489,
+        43,
+        737,
+        213
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-waltz-stamp",
+      "name": "薇薇安·幻梦圆舞曲·逆向星星邮票",
+      "category": "卡片",
+      "price": 2,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原帖视频菜单图；同款多视角保留在同一裁图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        89,
+        154,
+        338,
+        350
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-waltz-badge",
+      "name": "薇薇安·幻梦圆舞曲·心形双闪吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原帖视频菜单图；同款多视角保留在同一裁图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        349,
+        186,
+        561,
+        370
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-waltz-postcard",
+      "name": "薇薇安·幻梦圆舞曲·烫色蕾丝明信片",
+      "category": "明信片",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原帖视频菜单图；同款多视角保留在同一裁图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        63,
+        364,
+        297,
+        596
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-waltz-stand",
+      "name": "薇薇安·幻梦圆舞曲·坐姿满版立牌",
+      "category": "摆件",
+      "price": 30,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原帖视频菜单图；同款多视角保留在同一裁图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        338,
+        387,
+        731,
+        593
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-set-1",
+      "name": "校园时光·叶瞬光SET",
+      "category": "套装",
+      "price": 55,
+      "unit": "套",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "SET赠送贴纸。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        47,
+        615,
+        226,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-scent-1",
+      "name": "校园时光·叶瞬光·香片挂件",
+      "category": "挂件",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        144,
+        774,
+        224,
+        850
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-badge-1",
+      "name": "校园时光·叶瞬光·大长方吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        53,
+        1024,
+        177,
+        1170
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-instant-1",
+      "name": "校园时光·叶瞬光·水波纹拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        604,
+        613,
+        801,
+        754
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-id-1",
+      "name": "校园时光·叶瞬光·证件照",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        460,
+        1045,
+        642,
+        1168
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-stand-1",
+      "name": "校园时光·叶瞬光·满版立牌",
+      "category": "摆件",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        47,
+        615,
+        226,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-set-2",
+      "name": "校园时光·星见雅SET",
+      "category": "套装",
+      "price": 55,
+      "unit": "套",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "SET赠送贴纸。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        229,
+        615,
+        412,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-scent-2",
+      "name": "校园时光·星见雅·香片挂件",
+      "category": "挂件",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        335,
+        776,
+        410,
+        850
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-badge-2",
+      "name": "校园时光·星见雅·大长方吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        182,
+        1024,
+        301,
+        1170
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-instant-2",
+      "name": "校园时光·星见雅·水波纹拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        604,
+        754,
+        801,
+        892
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-id-2",
+      "name": "校园时光·星见雅·证件照",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        643,
+        1045,
+        831,
+        1168
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-stand-2",
+      "name": "校园时光·星见雅·满版立牌",
+      "category": "摆件",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        229,
+        615,
+        412,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-set-3",
+      "name": "校园时光·薇薇安SET",
+      "category": "套装",
+      "price": 55,
+      "unit": "套",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "SET赠送贴纸。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        415,
+        615,
+        599,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-scent-3",
+      "name": "校园时光·薇薇安·香片挂件",
+      "category": "挂件",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        521,
+        770,
+        599,
+        851
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-badge-3",
+      "name": "校园时光·薇薇安·大长方吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        313,
+        1024,
+        452,
+        1170
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-instant-3",
+      "name": "校园时光·薇薇安·水波纹拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        604,
+        889,
+        801,
+        1021
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-id-3",
+      "name": "校园时光·薇薇安·证件照",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        835,
+        1045,
+        1038,
+        1168
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-school-stand-3",
+      "name": "校园时光·薇薇安·满版立牌",
+      "category": "摆件",
+      "price": 28,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "未拆开同款正反面或连续证件照。视频中部分工艺对应位置待核，图片展示该角色原帖主图，具体外形以清晰摊宣为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        415,
+        615,
+        599,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-flower-stamp-1",
+      "name": "Flower Story·薇薇安·花形邮票",
+      "category": "卡片",
+      "price": 2,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        65,
+        1274,
+        200,
+        1428
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-flower-badge-1",
+      "name": "Flower Story·薇薇安·长方吧唧",
+      "category": "徽章",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        382,
+        1261,
+        496,
+        1433
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-flower-photo-1",
+      "name": "Flower Story·薇薇安·拍立得",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原图标注为赠送对应款；小字领取条件无法可靠辨清，不承诺无条件领取。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        762,
+        1257,
+        884,
+        1438
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-flower-stamp-2",
+      "name": "Flower Story·铃·花形邮票",
+      "category": "卡片",
+      "price": 2,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        217,
+        1281,
+        364,
+        1429
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-flower-badge-2",
+      "name": "Flower Story·铃·长方吧唧",
+      "category": "徽章",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        507,
+        1264,
+        617,
+        1433
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-flower-photo-2",
+      "name": "Flower Story·铃·拍立得",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "原图标注为赠送对应款；小字领取条件无法可靠辨清，不承诺无条件领取。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        896,
+        1257,
+        1025,
+        1438
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p3-flower-charm",
+      "name": "Flower Story·铃·亚克力挂件",
+      "category": "挂件",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 3,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        616,
+        1242,
+        744,
+        1431
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-many-stand",
+      "name": "18 ON WORK·1.0好多布多插立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        748,
+        28,
+        1034,
+        297
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-many-ticket",
+      "name": "18 ON WORK·1.0触银银卡镭射票",
+      "category": "卡片",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        575,
+        27,
+        825,
+        150
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-many-card",
+      "name": "18 ON WORK·1.0好多布烫色方卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        599,
+        143,
+        756,
+        296
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-robin-charms",
+      "name": "18 ON WORK·1.0罗宾巴特挂件",
+      "category": "挂件",
+      "price": 5,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        345,
+        197,
+        583,
+        296
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-work-card",
+      "name": "18 ON WORK·2.0加班布光栅方卡",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        584,
+        318,
+        734,
+        511
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-work-stand",
+      "name": "18 ON WORK·2.0加班布满版立牌",
+      "category": "摆件",
+      "price": 28,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        742,
+        320,
+        1028,
+        632
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-lowdps-stand",
+      "name": "18 ON WORK·3.0缺少输出满版立牌",
+      "category": "摆件",
+      "price": 33,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        707,
+        665,
+        1030,
+        880
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-lowdps-stamp",
+      "name": "18 ON WORK·3.0缺少输出三联邮票",
+      "category": "卡片",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        580,
+        669,
+        705,
+        851
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-parking-shaker",
+      "name": "18 ON WORK·侧方停车摇摇乐",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        427,
+        855,
+        536,
+        953
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-parking-mat",
+      "name": "18 ON WORK·侧方停车鼠标垫",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        323,
+        852,
+        429,
+        983
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-gamepad-stamp",
+      "name": "18 ON WORK·游戏手柄烫色邮票",
+      "category": "卡片",
+      "price": 3,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        504,
+        938,
+        608,
+        1010
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-towel",
+      "name": "18 ON WORK·FES限定·超细纤维长毛巾",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "",
+      "characters": [],
+      "note": "邦布系列；原图未逐一标出各邦布名称，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        609,
+        890,
+        1030,
+        1086
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-set-1",
+      "name": "18 ON WORK·1.0迷你吧唧端盒",
+      "category": "徽章",
+      "price": 28,
+      "unit": "盒",
+      "characters": [],
+      "note": "端盒按整体定价；单个随机款另列偏好项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        299,
+        26,
+        577,
+        215
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-1-1",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款1",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        299,
+        28,
+        392,
+        122
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-1-2",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款2",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        394,
+        26,
+        485,
+        121
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-1-3",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款3",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        487,
+        26,
+        575,
+        124
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-1-4",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款4",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        299,
+        124,
+        392,
+        215
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-1-5",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款5",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        394,
+        124,
+        485,
+        215
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-1-6",
+      "name": "18 ON WORK·1.0迷你吧唧·图示款6",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        487,
+        124,
+        577,
+        215
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-set-2",
+      "name": "18 ON WORK·2.0迷你吧唧端盒",
+      "category": "徽章",
+      "price": 30,
+      "unit": "盒",
+      "characters": [],
+      "note": "端盒按整体定价；单个随机款另列偏好项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        297,
+        322,
+        582,
+        612
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-2-1",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款1",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        298,
+        322,
+        393,
+        419
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-2-2",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款2",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        392,
+        322,
+        488,
+        419
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-2-3",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款3",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        488,
+        322,
+        582,
+        419
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-2-4",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款4",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        297,
+        422,
+        391,
+        516
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-2-5",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款5",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        393,
+        420,
+        488,
+        516
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-2-6",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款6",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        489,
+        419,
+        580,
+        517
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-2-7",
+      "name": "18 ON WORK·2.0迷你吧唧·图示款7",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        299,
+        518,
+        393,
+        612
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-set-3",
+      "name": "18 ON WORK·3.0迷你吧唧端盒",
+      "category": "徽章",
+      "price": 30,
+      "unit": "盒",
+      "characters": [],
+      "note": "端盒按整体定价；单个随机款另列偏好项。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        298,
+        667,
+        582,
+        847
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-3-1",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款1",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        298,
+        668,
+        394,
+        758
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-3-2",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款2",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        396,
+        667,
+        488,
+        759
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-3-3",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款3",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        489,
+        667,
+        582,
+        759
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-3-4",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款4",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        299,
+        757,
+        394,
+        847
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-3-5",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款5",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        396,
+        757,
+        488,
+        847
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-boo-random-3-6",
+      "name": "18 ON WORK·3.0迷你吧唧·图示款6",
+      "category": "徽章",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "5元/抽，随机抽取；此项仅标记目标图案，不代表可指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        489,
+        757,
+        582,
+        847
+      ],
+      "priceLabel": "5元/抽（随机）"
+    },
+    {
+      "id": "a06-maomaotou-p4-work-single-1",
+      "name": "18 ON WORK·2.0单布立牌·图示款1",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "5–6cm。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        384,
+        529,
+        476,
+        636
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-work-single-2",
+      "name": "18 ON WORK·2.0单布立牌·图示款2",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "5–6cm。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        464,
+        528,
+        554,
+        635
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-work-single-3",
+      "name": "18 ON WORK·2.0单布立牌·图示款3",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "5–6cm。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        548,
+        527,
+        644,
+        635
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-work-single-4",
+      "name": "18 ON WORK·2.0单布立牌·图示款4",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "5–6cm。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        623,
+        532,
+        720,
+        637
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-work-single-5",
+      "name": "18 ON WORK·2.0单布立牌·图示款5",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "5–6cm。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        714,
+        527,
+        802,
+        637
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-lowdps-single-1",
+      "name": "18 ON WORK·3.0单布立牌·图示款1",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "5–6cm。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        319,
+        996,
+        410,
+        1128
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-lowdps-single-2",
+      "name": "18 ON WORK·3.0单布立牌·图示款2",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "5–6cm。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        409,
+        997,
+        506,
+        1128
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-lowdps-single-3",
+      "name": "18 ON WORK·3.0单布立牌·图示款3",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "5–6cm。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        506,
+        995,
+        594,
+        1129
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamp-1",
+      "name": "六分甜水果店·烫色邮票·图示款1",
+      "category": "卡片",
+      "price": 3,
+      "unit": "张",
+      "characters": [],
+      "note": "3元/张；四张合购10元另列套组。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        55,
+        1263,
+        167,
+        1423
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamp-2",
+      "name": "六分甜水果店·烫色邮票·图示款2",
+      "category": "卡片",
+      "price": 3,
+      "unit": "张",
+      "characters": [],
+      "note": "3元/张；四张合购10元另列套组。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        166,
+        1263,
+        272,
+        1423
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamp-3",
+      "name": "六分甜水果店·烫色邮票·图示款3",
+      "category": "卡片",
+      "price": 3,
+      "unit": "张",
+      "characters": [],
+      "note": "3元/张；四张合购10元另列套组。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        270,
+        1263,
+        383,
+        1423
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamp-4",
+      "name": "六分甜水果店·烫色邮票·图示款4",
+      "category": "卡片",
+      "price": 3,
+      "unit": "张",
+      "characters": [],
+      "note": "3元/张；四张合购10元另列套组。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        383,
+        1263,
+        497,
+        1423
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamps-set",
+      "name": "六分甜水果店·烫色邮票四张套组",
+      "category": "卡片",
+      "price": 10,
+      "unit": "套",
+      "characters": [],
+      "note": "四张合购10元。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        55,
+        1263,
+        497,
+        1423
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-uncle-phone",
+      "name": "手机支架满版立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [],
+      "note": "该区角色名称及部分工艺小字无法可靠辨清，保留图示，不猜填角色。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        554,
+        1180,
+        697,
+        1434
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-uncle-squeeze",
+      "name": "硅胶可捏毛绒吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [],
+      "note": "该区角色名称及部分工艺小字无法可靠辨清，保留图示，不猜填角色。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        684,
+        1170,
+        876,
+        1305
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p4-uncle-omamori",
+      "name": "御守（含挂绳）",
+      "category": "挂件",
+      "price": 3,
+      "unit": "",
+      "characters": [],
+      "note": "该区角色名称及部分工艺小字无法可靠辨清，保留图示，不猜填角色。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 4,
+      "sourceFile": "frame-04.webp",
+      "box": [
+        766,
+        1297,
+        880,
+        1429
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-1",
+      "name": "壳·双人图示款1·58亮银吧唧",
+      "category": "徽章",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        54,
+        43,
+        191,
+        173
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-1",
+      "name": "壳·双人图示款1·烫色邮票",
+      "category": "卡片",
+      "price": 3,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        170,
+        43,
+        324,
+        179
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-1",
+      "name": "壳·双人图示款1·实色板挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        304,
+        32,
+        439,
+        200
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-2",
+      "name": "壳·双人图示款2·58亮银吧唧",
+      "category": "徽章",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        567,
+        36,
+        702,
+        175
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-2",
+      "name": "壳·双人图示款2·烫色邮票",
+      "category": "卡片",
+      "price": 3,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        456,
+        46,
+        602,
+        186
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-2",
+      "name": "壳·双人图示款2·实色板挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        681,
+        16,
+        830,
+        194
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-3",
+      "name": "壳·双人图示款3·58亮银吧唧",
+      "category": "徽章",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        166,
+        219,
+        306,
+        340
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-3",
+      "name": "壳·双人图示款3·烫色邮票",
+      "category": "卡片",
+      "price": 3,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        289,
+        238,
+        418,
+        374
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-3",
+      "name": "壳·双人图示款3·实色板挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        47,
+        194,
+        190,
+        339
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-4",
+      "name": "壳·双人图示款4·58亮银吧唧",
+      "category": "徽章",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        666,
+        248,
+        805,
+        381
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-4",
+      "name": "壳·双人图示款4·烫色邮票",
+      "category": "卡片",
+      "price": 3,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        558,
+        219,
+        694,
+        337
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-4",
+      "name": "壳·双人图示款4·实色板挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "双人作品；未能确认的另一角色未猜填，图示保留供核对。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        423,
+        215,
+        578,
+        389
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-star-badge",
+      "name": "绳匠·明日星·双闪吧唧",
+      "category": "徽章",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        932,
+        176,
+        1040,
+        313
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-star-stamp",
+      "name": "绳匠·明日星·烫色邮票",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        830,
+        219,
+        955,
+        388
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-star-coaster",
+      "name": "绳匠·明日星·亚克力杯垫",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        925,
+        325,
+        1040,
+        443
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-snow-card",
+      "name": "雪景狼血·明信片",
+      "category": "明信片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        50,
+        468,
+        309,
+        643
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-snow-mat",
+      "name": "雪景狼血·加厚毛绒鼠标垫",
+      "category": "生活用品",
+      "price": 20,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        316,
+        483,
+        608,
+        647
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-black-boo",
+      "name": "雪景系列·黑色邦布图示款",
+      "category": "挂件",
+      "price": 5,
+      "unit": "",
+      "characters": [],
+      "note": "原图标5元；款名小字不清。正反图为同一件。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        613,
+        508,
+        751,
+        646
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-cola-1",
+      "name": "可乐挂件·莱卡恩",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "原图15元/个。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        768,
+        469,
+        901,
+        644
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-cola-2",
+      "name": "可乐挂件·雨果",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "原图15元/个。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        903,
+        479,
+        1034,
+        646
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-schoolwolf-badge",
+      "name": "校园时光·狼血·58双闪吧唧一对",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "按原图展示的配对或双面单位录入，不拆售。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        97,
+        705,
+        397,
+        876
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-schoolwolf-photo",
+      "name": "校园时光·狼血·触感银双面拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "按原图展示的配对或双面单位录入，不拆售。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        415,
+        702,
+        616,
+        880
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-schoolwolf-stamp",
+      "name": "校园时光·狼血·书本形烫色邮票",
+      "category": "卡片",
+      "price": 3,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "按原图展示的配对或双面单位录入，不拆售。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        640,
+        702,
+        808,
+        874
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-schoolwolf-cards",
+      "name": "校园时光·狼血·双面PVC小卡一对",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "按原图展示的配对或双面单位录入，不拆售。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        811,
+        700,
+        1040,
+        877
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-xmas-charm",
+      "name": "圣诞快乐·狼血·10cm花圈挂件",
+      "category": "挂件",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "原图正反/配对展示按同一购买项保留。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        85,
+        944,
+        268,
+        1149
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-xmas-stand",
+      "name": "圣诞快乐·狼血·15cm满版立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "原图正反/配对展示按同一购买项保留。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        275,
+        933,
+        574,
+        1149
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-xmas-badge",
+      "name": "圣诞快乐·狼血·58双闪吧唧一对",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "原图正反/配对展示按同一购买项保留。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        575,
+        954,
+        889,
+        1138
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-xmas-stamp",
+      "name": "圣诞快乐·狼血·烫色圣诞树邮票",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "note": "原图正反/配对展示按同一购买项保留。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        889,
+        936,
+        1038,
+        1148
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-harumasa-stamp",
+      "name": "浅羽悠真·弓张弧影·心肺邮票",
+      "category": "卡片",
+      "price": 2,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "双面展示不拆为两件。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        183,
+        1250,
+        283,
+        1380
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-harumasa-badge",
+      "name": "浅羽悠真·弓张弧影·双闪吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "双面展示不拆为两件。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        305,
+        1215,
+        533,
+        1396
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-harumasa-card",
+      "name": "浅羽悠真·弓张弧影·烫色方卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "双面展示不拆为两件。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        567,
+        1215,
+        735,
+        1389
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-harumasa-instant",
+      "name": "浅羽悠真·弓张弧影·触感银拍立得",
+      "category": "卡片",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "双面展示不拆为两件。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 5,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        753,
+        1211,
+        1039,
+        1392
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-01-stand",
+      "name": "全员盲抽系列·哲（图示01）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        226,
+        115,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-01-badge",
+      "name": "全员盲抽系列·哲（图示01）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        307,
+        115,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-01-card",
+      "name": "全员盲抽系列·哲（图示01）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        376,
+        115,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-02-stand",
+      "name": "全员盲抽系列·铃（图示02）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        226,
+        186,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-02-badge",
+      "name": "全员盲抽系列·铃（图示02）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        307,
+        186,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-02-card",
+      "name": "全员盲抽系列·铃（图示02）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        376,
+        186,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-03-stand",
+      "name": "全员盲抽系列·妮可（图示03）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "妮可"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        226,
+        257,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-03-badge",
+      "name": "全员盲抽系列·妮可（图示03）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "妮可"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        307,
+        257,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-03-card",
+      "name": "全员盲抽系列·妮可（图示03）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "妮可"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        376,
+        257,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-04-stand",
+      "name": "全员盲抽系列·猫又（图示04）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "猫又"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        226,
+        328,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-04-badge",
+      "name": "全员盲抽系列·猫又（图示04）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "猫又"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        307,
+        328,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-04-card",
+      "name": "全员盲抽系列·猫又（图示04）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "猫又"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        376,
+        328,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-05-stand",
+      "name": "全员盲抽系列·比利（图示05）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "比利"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        226,
+        400,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-05-badge",
+      "name": "全员盲抽系列·比利（图示05）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "比利"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        307,
+        400,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-05-card",
+      "name": "全员盲抽系列·比利（图示05）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "比利"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        376,
+        400,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-06-stand",
+      "name": "全员盲抽系列·安比（图示06）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "安比"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        226,
+        471,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-06-badge",
+      "name": "全员盲抽系列·安比（图示06）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "安比"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        307,
+        471,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-06-card",
+      "name": "全员盲抽系列·安比（图示06）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "安比"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        376,
+        471,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-07-stand",
+      "name": "全员盲抽系列·莱卡恩（图示07）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        226,
+        542,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-07-badge",
+      "name": "全员盲抽系列·莱卡恩（图示07）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        307,
+        542,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-07-card",
+      "name": "全员盲抽系列·莱卡恩（图示07）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        376,
+        542,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-08-stand",
+      "name": "全员盲抽系列·艾莲（图示08）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        226,
+        613,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-08-badge",
+      "name": "全员盲抽系列·艾莲（图示08）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        307,
+        613,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-08-card",
+      "name": "全员盲抽系列·艾莲（图示08）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        376,
+        613,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-09-stand",
+      "name": "全员盲抽系列·丽娜（图示09）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "丽娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        226,
+        684,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-09-badge",
+      "name": "全员盲抽系列·丽娜（图示09）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "丽娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        307,
+        684,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-09-card",
+      "name": "全员盲抽系列·丽娜（图示09）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "丽娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        376,
+        684,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-10-stand",
+      "name": "全员盲抽系列·可琳（图示10）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "可琳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        226,
+        755,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-10-badge",
+      "name": "全员盲抽系列·可琳（图示10）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "可琳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        307,
+        755,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-10-card",
+      "name": "全员盲抽系列·可琳（图示10）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "可琳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        376,
+        755,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-11-stand",
+      "name": "全员盲抽系列·珂蕾妲（图示11）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        226,
+        826,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-11-badge",
+      "name": "全员盲抽系列·珂蕾妲（图示11）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        307,
+        826,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-11-card",
+      "name": "全员盲抽系列·珂蕾妲（图示11）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        376,
+        826,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-12-stand",
+      "name": "全员盲抽系列·格莉丝（图示12）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "格莉丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        226,
+        897,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-12-badge",
+      "name": "全员盲抽系列·格莉丝（图示12）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "格莉丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        307,
+        897,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-12-card",
+      "name": "全员盲抽系列·格莉丝（图示12）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "格莉丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        376,
+        897,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-13-stand",
+      "name": "全员盲抽系列·本（图示13）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "本"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        226,
+        968,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-13-badge",
+      "name": "全员盲抽系列·本（图示13）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "本"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        307,
+        968,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-13-card",
+      "name": "全员盲抽系列·本（图示13）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "本"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        376,
+        968,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-14-stand",
+      "name": "全员盲抽系列·安东（图示14）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "安东"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        968,
+        226,
+        1039,
+        307
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-14-badge",
+      "name": "全员盲抽系列·安东（图示14）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "安东"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        968,
+        307,
+        1039,
+        373
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-14-card",
+      "name": "全员盲抽系列·安东（图示14）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "安东"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        968,
+        376,
+        1039,
+        484
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-15-stand",
+      "name": "全员盲抽系列·朱鸢（图示15）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "朱鸢"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        528,
+        115,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-15-badge",
+      "name": "全员盲抽系列·朱鸢（图示15）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "朱鸢"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        613,
+        115,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-15-card",
+      "name": "全员盲抽系列·朱鸢（图示15）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "朱鸢"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        683,
+        115,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-16-stand",
+      "name": "全员盲抽系列·青衣（图示16）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "青衣"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        528,
+        186,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-16-badge",
+      "name": "全员盲抽系列·青衣（图示16）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "青衣"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        613,
+        186,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-16-card",
+      "name": "全员盲抽系列·青衣（图示16）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "青衣"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        683,
+        186,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-17-stand",
+      "name": "全员盲抽系列·简（图示17）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "简"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        528,
+        257,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-17-badge",
+      "name": "全员盲抽系列·简（图示17）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "简"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        613,
+        257,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-17-card",
+      "name": "全员盲抽系列·简（图示17）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "简"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        683,
+        257,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-18-stand",
+      "name": "全员盲抽系列·赛斯（图示18）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        528,
+        328,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-18-badge",
+      "name": "全员盲抽系列·赛斯（图示18）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        613,
+        328,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-18-card",
+      "name": "全员盲抽系列·赛斯（图示18）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        683,
+        328,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-19-stand",
+      "name": "全员盲抽系列·凯撒（图示19）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "凯撒"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        528,
+        400,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-19-badge",
+      "name": "全员盲抽系列·凯撒（图示19）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "凯撒"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        613,
+        400,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-19-card",
+      "name": "全员盲抽系列·凯撒（图示19）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "凯撒"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        683,
+        400,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-20-stand",
+      "name": "全员盲抽系列·露西（图示20）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "露西"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        528,
+        471,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-20-badge",
+      "name": "全员盲抽系列·露西（图示20）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "露西"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        613,
+        471,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-20-card",
+      "name": "全员盲抽系列·露西（图示20）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "露西"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        683,
+        471,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-21-stand",
+      "name": "全员盲抽系列·派派（图示21）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "派派"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        528,
+        542,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-21-badge",
+      "name": "全员盲抽系列·派派（图示21）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "派派"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        613,
+        542,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-21-card",
+      "name": "全员盲抽系列·派派（图示21）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "派派"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        683,
+        542,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-22-stand",
+      "name": "全员盲抽系列·莱特（图示22）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "莱特"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        528,
+        613,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-22-badge",
+      "name": "全员盲抽系列·莱特（图示22）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "莱特"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        613,
+        613,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-22-card",
+      "name": "全员盲抽系列·莱特（图示22）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "莱特"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        683,
+        613,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-23-stand",
+      "name": "全员盲抽系列·柏妮思（图示23）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "柏妮思"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        528,
+        684,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-23-badge",
+      "name": "全员盲抽系列·柏妮思（图示23）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "柏妮思"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        613,
+        684,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-23-card",
+      "name": "全员盲抽系列·柏妮思（图示23）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "柏妮思"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        683,
+        684,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-24-stand",
+      "name": "全员盲抽系列·波可娜（图示24）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "波可娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        528,
+        755,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-24-badge",
+      "name": "全员盲抽系列·波可娜（图示24）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "波可娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        613,
+        755,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-24-card",
+      "name": "全员盲抽系列·波可娜（图示24）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "波可娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        683,
+        755,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-25-stand",
+      "name": "全员盲抽系列·星见雅（图示25）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        528,
+        826,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-25-badge",
+      "name": "全员盲抽系列·星见雅（图示25）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        613,
+        826,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-25-card",
+      "name": "全员盲抽系列·星见雅（图示25）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        683,
+        826,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-26-stand",
+      "name": "全员盲抽系列·浅羽悠真（图示26）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        528,
+        897,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-26-badge",
+      "name": "全员盲抽系列·浅羽悠真（图示26）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        613,
+        897,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-26-card",
+      "name": "全员盲抽系列·浅羽悠真（图示26）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        683,
+        897,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-27-stand",
+      "name": "全员盲抽系列·月城柳（图示27）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        528,
+        968,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-27-badge",
+      "name": "全员盲抽系列·月城柳（图示27）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        613,
+        968,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-27-card",
+      "name": "全员盲抽系列·月城柳（图示27）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        683,
+        968,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-28-stand",
+      "name": "全员盲抽系列·苍角（图示28）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "苍角"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        968,
+        528,
+        1039,
+        610
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-28-badge",
+      "name": "全员盲抽系列·苍角（图示28）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "苍角"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        968,
+        613,
+        1039,
+        679
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-28-card",
+      "name": "全员盲抽系列·苍角（图示28）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "苍角"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        968,
+        683,
+        1039,
+        790
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-29-stand",
+      "name": "全员盲抽系列·11号（图示29）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "11号"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        834,
+        115,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-29-badge",
+      "name": "全员盲抽系列·11号（图示29）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "11号"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        920,
+        115,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-29-card",
+      "name": "全员盲抽系列·11号（图示29）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "11号"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        987,
+        115,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-30-stand",
+      "name": "全员盲抽系列·零号·安比（图示30）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "零号·安比"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        834,
+        186,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-30-badge",
+      "name": "全员盲抽系列·零号·安比（图示30）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "零号·安比"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        920,
+        186,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-30-card",
+      "name": "全员盲抽系列·零号·安比（图示30）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "零号·安比"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        987,
+        186,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-31-stand",
+      "name": "全员盲抽系列·扳机（图示31）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "扳机"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        834,
+        257,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-31-badge",
+      "name": "全员盲抽系列·扳机（图示31）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "扳机"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        920,
+        257,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-31-card",
+      "name": "全员盲抽系列·扳机（图示31）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "扳机"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        987,
+        257,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-32-stand",
+      "name": "全员盲抽系列·伊芙琳（图示32）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        834,
+        328,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-32-badge",
+      "name": "全员盲抽系列·伊芙琳（图示32）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        920,
+        328,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-32-card",
+      "name": "全员盲抽系列·伊芙琳（图示32）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        987,
+        328,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-33-stand",
+      "name": "全员盲抽系列·耀嘉音（图示33）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        834,
+        400,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-33-badge",
+      "name": "全员盲抽系列·耀嘉音（图示33）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        920,
+        400,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-33-card",
+      "name": "全员盲抽系列·耀嘉音（图示33）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        987,
+        400,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-34-stand",
+      "name": "全员盲抽系列·雨果（图示34）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        834,
+        471,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-34-badge",
+      "name": "全员盲抽系列·雨果（图示34）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        920,
+        471,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-34-card",
+      "name": "全员盲抽系列·雨果（图示34）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        987,
+        471,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-35-stand",
+      "name": "全员盲抽系列·薇薇安（图示35）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        834,
+        542,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-35-badge",
+      "name": "全员盲抽系列·薇薇安（图示35）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        920,
+        542,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-35-card",
+      "name": "全员盲抽系列·薇薇安（图示35）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        987,
+        542,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-36-stand",
+      "name": "全员盲抽系列·哲（图示36）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        834,
+        613,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-36-badge",
+      "name": "全员盲抽系列·哲（图示36）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        920,
+        613,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-36-card",
+      "name": "全员盲抽系列·哲（图示36）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        987,
+        613,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-37-stand",
+      "name": "全员盲抽系列·铃（图示37）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        834,
+        684,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-37-badge",
+      "name": "全员盲抽系列·铃（图示37）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        920,
+        684,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-37-card",
+      "name": "全员盲抽系列·铃（图示37）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        987,
+        684,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-38-stand",
+      "name": "全员盲抽系列·仪玄（图示38）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        834,
+        755,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-38-badge",
+      "name": "全员盲抽系列·仪玄（图示38）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        920,
+        755,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-38-card",
+      "name": "全员盲抽系列·仪玄（图示38）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        987,
+        755,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-39-stand",
+      "name": "全员盲抽系列·潘引壶（图示39）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "潘引壶"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        834,
+        826,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-39-badge",
+      "name": "全员盲抽系列·潘引壶（图示39）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "潘引壶"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        920,
+        826,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-39-card",
+      "name": "全员盲抽系列·潘引壶（图示39）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "潘引壶"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        987,
+        826,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-40-stand",
+      "name": "全员盲抽系列·橘福福（图示40）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        834,
+        897,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-40-badge",
+      "name": "全员盲抽系列·橘福福（图示40）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        920,
+        897,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-40-card",
+      "name": "全员盲抽系列·橘福福（图示40）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        987,
+        897,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-41-stand",
+      "name": "全员盲抽系列·叶瞬光（图示41）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        834,
+        968,
+        917
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-41-badge",
+      "name": "全员盲抽系列·叶瞬光（图示41）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        920,
+        968,
+        981
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-41-card",
+      "name": "全员盲抽系列·叶瞬光（图示41）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        987,
+        968,
+        1096
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-42-stand",
+      "name": "全员盲抽系列·席德（图示42）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "席德"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        1145,
+        115,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-42-badge",
+      "name": "全员盲抽系列·席德（图示42）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "席德"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        1227,
+        115,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-42-card",
+      "name": "全员盲抽系列·席德（图示42）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "席德"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        44,
+        1296,
+        115,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-43-stand",
+      "name": "全员盲抽系列·奥菲丝（图示43）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "奥菲丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        1145,
+        186,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-43-badge",
+      "name": "全员盲抽系列·奥菲丝（图示43）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "奥菲丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        1227,
+        186,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-43-card",
+      "name": "全员盲抽系列·奥菲丝（图示43）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "奥菲丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        115,
+        1296,
+        186,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-44-stand",
+      "name": "全员盲抽系列·浮波柚叶（图示44）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        1145,
+        257,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-44-badge",
+      "name": "全员盲抽系列·浮波柚叶（图示44）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        1227,
+        257,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-44-card",
+      "name": "全员盲抽系列·浮波柚叶（图示44）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        186,
+        1296,
+        257,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-45-stand",
+      "name": "全员盲抽系列·爱丽丝（图示45）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        1145,
+        328,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-45-badge",
+      "name": "全员盲抽系列·爱丽丝（图示45）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        1227,
+        328,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-45-card",
+      "name": "全员盲抽系列·爱丽丝（图示45）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        257,
+        1296,
+        328,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-46-stand",
+      "name": "全员盲抽系列·真斗（图示46）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "真斗"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        1145,
+        400,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-46-badge",
+      "name": "全员盲抽系列·真斗（图示46）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "真斗"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        1227,
+        400,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-46-card",
+      "name": "全员盲抽系列·真斗（图示46）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "真斗"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        328,
+        1296,
+        400,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-47-stand",
+      "name": "全员盲抽系列·伊德海莉（图示47）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "伊德海莉"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        1145,
+        471,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-47-badge",
+      "name": "全员盲抽系列·伊德海莉（图示47）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "伊德海莉"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        1227,
+        471,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-47-card",
+      "name": "全员盲抽系列·伊德海莉（图示47）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "伊德海莉"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        400,
+        1296,
+        471,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-48-stand",
+      "name": "全员盲抽系列·卢西娅（图示48）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "卢西娅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        1145,
+        542,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-48-badge",
+      "name": "全员盲抽系列·卢西娅（图示48）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "卢西娅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        1227,
+        542,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-48-card",
+      "name": "全员盲抽系列·卢西娅（图示48）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "卢西娅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        471,
+        1296,
+        542,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-49-stand",
+      "name": "全员盲抽系列·照（图示49）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        1145,
+        613,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-49-badge",
+      "name": "全员盲抽系列·照（图示49）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        1227,
+        613,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-49-card",
+      "name": "全员盲抽系列·照（图示49）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        542,
+        1296,
+        613,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-50-stand",
+      "name": "全员盲抽系列·琉音（图示50）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "琉音"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        1145,
+        684,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-50-badge",
+      "name": "全员盲抽系列·琉音（图示50）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "琉音"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        1227,
+        684,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-50-card",
+      "name": "全员盲抽系列·琉音（图示50）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "琉音"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        613,
+        1296,
+        684,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-51-stand",
+      "name": "全员盲抽系列·般岳（图示51）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "般岳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        1145,
+        755,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-51-badge",
+      "name": "全员盲抽系列·般岳（图示51）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "般岳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        1227,
+        755,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-51-card",
+      "name": "全员盲抽系列·般岳（图示51）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "般岳"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        684,
+        1296,
+        755,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-52-stand",
+      "name": "全员盲抽系列·爱芮（图示52）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        1145,
+        826,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-52-badge",
+      "name": "全员盲抽系列·爱芮（图示52）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        1227,
+        826,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-52-card",
+      "name": "全员盲抽系列·爱芮（图示52）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        755,
+        1296,
+        826,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-53-stand",
+      "name": "全员盲抽系列·千夏（图示53）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        1145,
+        897,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-53-badge",
+      "name": "全员盲抽系列·千夏（图示53）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        1227,
+        897,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-53-card",
+      "name": "全员盲抽系列·千夏（图示53）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        826,
+        1296,
+        897,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-54-stand",
+      "name": "全员盲抽系列·南宫羽（图示54）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        1145,
+        968,
+        1225
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p6-all-54-badge",
+      "name": "全员盲抽系列·南宫羽（图示54）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        1227,
+        968,
+        1291
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-54-card",
+      "name": "全员盲抽系列·南宫羽（图示54）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 6,
+      "sourceFile": "frame-06.webp",
+      "box": [
+        897,
+        1296,
+        968,
+        1400
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-55-stand",
+      "name": "全员盲抽系列·普罗米娅（图示55）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        44,
+        39,
+        115,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-55-badge",
+      "name": "全员盲抽系列·普罗米娅（图示55）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        44,
+        120,
+        115,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-55-card",
+      "name": "全员盲抽系列·普罗米娅（图示55）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        44,
+        190,
+        115,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-56-stand",
+      "name": "全员盲抽系列·角色待核·图示56·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。角色标签受视频分辨率影响尚未核实，未猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        115,
+        39,
+        186,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-56-badge",
+      "name": "全员盲抽系列·角色待核·图示56·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。角色标签受视频分辨率影响尚未核实，未猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        115,
+        120,
+        186,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-56-card",
+      "name": "全员盲抽系列·角色待核·图示56·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。角色标签受视频分辨率影响尚未核实，未猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        115,
+        190,
+        186,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-57-stand",
+      "name": "全员盲抽系列·星辉·比利（图示57）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "星辉·比利"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        186,
+        39,
+        257,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-57-badge",
+      "name": "全员盲抽系列·星辉·比利（图示57）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "星辉·比利"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        186,
+        120,
+        257,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-57-card",
+      "name": "全员盲抽系列·星辉·比利（图示57）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "星辉·比利"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        186,
+        190,
+        257,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-58-stand",
+      "name": "全员盲抽系列·诺姆（图示58）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "诺姆"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        257,
+        39,
+        328,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-58-badge",
+      "name": "全员盲抽系列·诺姆（图示58）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "诺姆"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        257,
+        120,
+        328,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-58-card",
+      "name": "全员盲抽系列·诺姆（图示58）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "诺姆"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        257,
+        190,
+        328,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-59-stand",
+      "name": "全员盲抽系列·维琳娜（图示59）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        328,
+        39,
+        400,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-59-badge",
+      "name": "全员盲抽系列·维琳娜（图示59）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        328,
+        120,
+        400,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-59-card",
+      "name": "全员盲抽系列·维琳娜（图示59）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        328,
+        190,
+        400,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-60-stand",
+      "name": "全员盲抽系列·角色待核·图示60·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。角色标签受视频分辨率影响尚未核实，未猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        400,
+        39,
+        471,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-60-badge",
+      "name": "全员盲抽系列·角色待核·图示60·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。角色标签受视频分辨率影响尚未核实，未猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        400,
+        120,
+        471,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-60-card",
+      "name": "全员盲抽系列·角色待核·图示60·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。角色标签受视频分辨率影响尚未核实，未猜填。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        400,
+        190,
+        471,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-61-stand",
+      "name": "全员盲抽系列·蕾米埃尔（图示61）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        471,
+        39,
+        542,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-61-badge",
+      "name": "全员盲抽系列·蕾米埃尔（图示61）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        471,
+        120,
+        542,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-61-card",
+      "name": "全员盲抽系列·蕾米埃尔（图示61）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        471,
+        190,
+        542,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-62-stand",
+      "name": "全员盲抽系列·希希芙（图示62）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "希希芙"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        542,
+        39,
+        613,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-62-badge",
+      "name": "全员盲抽系列·希希芙（图示62）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "希希芙"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        542,
+        120,
+        613,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-62-card",
+      "name": "全员盲抽系列·希希芙（图示62）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "希希芙"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        542,
+        190,
+        613,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-63-stand",
+      "name": "全员盲抽系列·哲（图示63）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        613,
+        39,
+        684,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-63-badge",
+      "name": "全员盲抽系列·哲（图示63）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        613,
+        120,
+        684,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-63-card",
+      "name": "全员盲抽系列·哲（图示63）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "哲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        613,
+        190,
+        684,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-64-stand",
+      "name": "全员盲抽系列·铃（图示64）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        684,
+        39,
+        755,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-64-badge",
+      "name": "全员盲抽系列·铃（图示64）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        684,
+        120,
+        755,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-64-card",
+      "name": "全员盲抽系列·铃（图示64）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "铃"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        684,
+        190,
+        755,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-65-stand",
+      "name": "全员盲抽系列·佩洛伊斯（图示65）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "佩洛伊斯"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        755,
+        39,
+        826,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-65-badge",
+      "name": "全员盲抽系列·佩洛伊斯（图示65）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "佩洛伊斯"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        755,
+        120,
+        826,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-65-card",
+      "name": "全员盲抽系列·佩洛伊斯（图示65）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "佩洛伊斯"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        755,
+        190,
+        826,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-66-stand",
+      "name": "全员盲抽系列·洛克茜（图示66）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        826,
+        39,
+        897,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-66-badge",
+      "name": "全员盲抽系列·洛克茜（图示66）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        826,
+        120,
+        897,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-66-card",
+      "name": "全员盲抽系列·洛克茜（图示66）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "洛克茜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        826,
+        190,
+        897,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-67-stand",
+      "name": "全员盲抽系列·克拉蕾（图示67）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        897,
+        39,
+        968,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-67-badge",
+      "name": "全员盲抽系列·克拉蕾（图示67）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        897,
+        120,
+        968,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-67-card",
+      "name": "全员盲抽系列·克拉蕾（图示67）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "克拉蕾"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        897,
+        190,
+        968,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-68-stand",
+      "name": "全员盲抽系列·菲欧妮（图示68）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        968,
+        39,
+        1039,
+        118
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-68-badge",
+      "name": "全员盲抽系列·菲欧妮（图示68）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        968,
+        120,
+        1039,
+        187
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-68-card",
+      "name": "全员盲抽系列·菲欧妮（图示68）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        968,
+        190,
+        1039,
+        300
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-69-stand",
+      "name": "全员盲抽系列·赛维里安（图示69）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        44,
+        328,
+        115,
+        406
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-69-badge",
+      "name": "全员盲抽系列·赛维里安（图示69）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        44,
+        408,
+        115,
+        477
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-69-card",
+      "name": "全员盲抽系列·赛维里安（图示69）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        44,
+        482,
+        115,
+        592
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-70-stand",
+      "name": "全员盲抽系列·艾尔妲（图示70）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        115,
+        328,
+        186,
+        406
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-70-badge",
+      "name": "全员盲抽系列·艾尔妲（图示70）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        115,
+        408,
+        186,
+        477
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-70-card",
+      "name": "全员盲抽系列·艾尔妲（图示70）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        115,
+        482,
+        186,
+        592
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-71-stand",
+      "name": "全员盲抽系列·林德薇恩（图示71）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        186,
+        328,
+        257,
+        406
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-71-badge",
+      "name": "全员盲抽系列·林德薇恩（图示71）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        186,
+        408,
+        257,
+        477
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-71-card",
+      "name": "全员盲抽系列·林德薇恩（图示71）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        186,
+        482,
+        257,
+        592
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-72-stand",
+      "name": "全员盲抽系列·德蕾琪娜（图示72）·拼图立牌（指定）",
+      "category": "摆件",
+      "price": 8,
+      "unit": "",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        257,
+        328,
+        328,
+        406
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-all-72-badge",
+      "name": "全员盲抽系列·德蕾琪娜（图示72）·迷你吧唧",
+      "category": "徽章",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。厂家印刷范围制作失误的瑕疵款，1元/抽；仅标目标，不保证抽到。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        257,
+        408,
+        328,
+        477
+      ],
+      "priceLabel": "1元/抽（随机瑕疵款）"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-72-card",
+      "name": "全员盲抽系列·德蕾琪娜（图示72）·镭射小卡（指定）",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款4元计算；随机另为10元4抽，小卡新旧厂混发，存在工艺差异。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        257,
+        482,
+        328,
+        592
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-flat-1",
+      "name": "喫茶TIME·星见雅·平面图示款（工艺名称待核）",
+      "category": "其他",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        189,
+        604,
+        285,
+        701
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-stand-1",
+      "name": "喫茶TIME·星见雅·立体摆件（25元款）",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        42,
+        690,
+        218,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-coaster-1",
+      "name": "喫茶TIME·星见雅·PU皮杯垫",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        96,
+        854,
+        229,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-charm-1",
+      "name": "喫茶TIME·星见雅·挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        96,
+        854,
+        229,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-badge-1",
+      "name": "喫茶TIME·星见雅·75双闪吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        96,
+        854,
+        229,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-card-1",
+      "name": "喫茶TIME·星见雅·烫色方卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        96,
+        994,
+        229,
+        1108
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-flat-2",
+      "name": "喫茶TIME·浅羽悠真·平面图示款（工艺名称待核）",
+      "category": "其他",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        285,
+        604,
+        381,
+        701
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-stand-2",
+      "name": "喫茶TIME·浅羽悠真·立体摆件（25元款）",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        217,
+        692,
+        368,
+        859
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-coaster-2",
+      "name": "喫茶TIME·浅羽悠真·PU皮杯垫",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        229,
+        854,
+        366,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-charm-2",
+      "name": "喫茶TIME·浅羽悠真·挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        229,
+        854,
+        366,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-badge-2",
+      "name": "喫茶TIME·浅羽悠真·75双闪吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        229,
+        854,
+        366,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-card-2",
+      "name": "喫茶TIME·浅羽悠真·烫色方卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        229,
+        994,
+        366,
+        1108
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-flat-3",
+      "name": "喫茶TIME·莱卡恩·平面图示款（工艺名称待核）",
+      "category": "其他",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        381,
+        604,
+        477,
+        701
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-stand-3",
+      "name": "喫茶TIME·莱卡恩·立体摆件（25元款）",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        367,
+        691,
+        508,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-coaster-3",
+      "name": "喫茶TIME·莱卡恩·PU皮杯垫",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        366,
+        854,
+        502,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-charm-3",
+      "name": "喫茶TIME·莱卡恩·挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        366,
+        854,
+        502,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-badge-3",
+      "name": "喫茶TIME·莱卡恩·75双闪吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        366,
+        854,
+        502,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-card-3",
+      "name": "喫茶TIME·莱卡恩·烫色方卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        366,
+        994,
+        502,
+        1108
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-flat-4",
+      "name": "喫茶TIME·雨果·平面图示款（工艺名称待核）",
+      "category": "其他",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        477,
+        604,
+        573,
+        701
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-stand-4",
+      "name": "喫茶TIME·雨果·立体摆件（25元款）",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        507,
+        692,
+        644,
+        858
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-coaster-4",
+      "name": "喫茶TIME·雨果·PU皮杯垫",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        502,
+        854,
+        629,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-charm-4",
+      "name": "喫茶TIME·雨果·挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        502,
+        854,
+        629,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-badge-4",
+      "name": "喫茶TIME·雨果·75双闪吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        502,
+        854,
+        629,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-card-4",
+      "name": "喫茶TIME·雨果·烫色方卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        502,
+        994,
+        629,
+        1108
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-flat-5",
+      "name": "喫茶TIME·艾莲·平面图示款（工艺名称待核）",
+      "category": "其他",
+      "price": 10,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        573,
+        604,
+        669,
+        701
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-stand-5",
+      "name": "喫茶TIME·艾莲·立体摆件（25元款）",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        642,
+        690,
+        784,
+        860
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-coaster-5",
+      "name": "喫茶TIME·艾莲·PU皮杯垫",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        629,
+        854,
+        767,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-charm-5",
+      "name": "喫茶TIME·艾莲·挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。部分工艺小字模糊，未补写尺寸材质。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        629,
+        854,
+        767,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-badge-5",
+      "name": "喫茶TIME·艾莲·75双闪吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。该工艺未另放单独实物照片，此裁图为同款原帖圆形主图，具体边缘/配件以作者为准。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        629,
+        854,
+        767,
+        999
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-tea-card-5",
+      "name": "喫茶TIME·艾莲·烫色方卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "喫茶TIME；原视频菜单对应角色图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        629,
+        994,
+        767,
+        1108
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-1",
+      "name": "新艾利都画册·明信片·图示款1",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        256,
+        1183,
+        412,
+        1308
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-2",
+      "name": "新艾利都画册·明信片·图示款2",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        412,
+        1183,
+        568,
+        1308
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-3",
+      "name": "新艾利都画册·明信片·图示款3",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        568,
+        1183,
+        725,
+        1308
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-4",
+      "name": "新艾利都画册·明信片·图示款4",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        725,
+        1183,
+        881,
+        1308
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-5",
+      "name": "新艾利都画册·明信片·图示款5",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        881,
+        1183,
+        1039,
+        1308
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-6",
+      "name": "新艾利都画册·明信片·图示款6",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        256,
+        1314,
+        412,
+        1436
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-7",
+      "name": "新艾利都画册·明信片·图示款7",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        412,
+        1314,
+        568,
+        1436
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-8",
+      "name": "新艾利都画册·明信片·图示款8",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        568,
+        1314,
+        725,
+        1436
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-9",
+      "name": "新艾利都画册·明信片·图示款9",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        725,
+        1314,
+        881,
+        1436
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-10",
+      "name": "新艾利都画册·明信片·图示款10",
+      "category": "明信片",
+      "price": 4,
+      "unit": "",
+      "characters": [],
+      "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        881,
+        1314,
+        1039,
+        1436
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-stamp-set",
+      "name": "新艾利都画册·烫色邮票SET",
+      "category": "卡片",
+      "price": 10,
+      "unit": "套",
+      "characters": [],
+      "note": "菜单标SET；多张共同作为套组，不拆为单买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        44,
+        1177,
+        248,
+        1437
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-fold-book",
+      "name": "绳环仙踪·折叠打卡册",
+      "category": "册本",
+      "price": 12,
+      "unit": "",
+      "characters": [],
+      "note": "菜单标价12元，未能从视频中可靠对应其独立商品图；等待补充清晰原图。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceFrame": 7,
+      "sourceFile": "frame-07.webp",
+      "box": null
+    }
+  ],
+  "checkedAt": "2026-11-26",
+  "reviewStatus": "first-pass-with-explicit-unknowns",
+  "unreadable": [
+    {
+      "field": "全员系列部分角色",
+      "note": "未可靠辨清的标签保留编号及图片，角色数组为空，位置详见unknownGridCharacters。"
+    },
+    {
+      "field": "喫茶TIME工艺与共用图",
+      "note": "部分小字受视频压缩影响，保留已读价格并在单品说明标出待核项；挂件/徽章共用原帖圆形主图。"
+    },
+    {
+      "field": "折叠打卡册图片",
+      "note": "可读价格12元，但无法对应可靠独立图，暂缺图。"
+    },
+    {
+      "field": "视频菜单外商品",
+      "note": "原帖正文预告第二弹；尚未采集，不能视为本作者全部公开商品。"
+    }
+  ],
+  "unknownGridCharacters": {
+    "56": {
+      "frame": 7,
+      "band": 1,
+      "column": 2
+    },
+    "60": {
+      "frame": 7,
+      "band": 1,
+      "column": 6
+    }
+  }
+}

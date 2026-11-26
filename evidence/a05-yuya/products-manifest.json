@@ -1,0 +1,682 @@
+[
+  {
+    "productId": "a05-yuya-p2-gift-bag",
+    "source": "evidence/a05-yuya/menu-2.webp",
+    "sourcePoster": "assets/a05-yuya/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 89,
+      "y": 198,
+      "width": 306,
+      "height": 458
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p2-gift-bag.webp",
+    "dimensions": {
+      "width": 306,
+      "height": 458
+    }
+  },
+  {
+    "productId": "a05-yuya-p2-stamp-service",
+    "source": "evidence/a05-yuya/menu-2.webp",
+    "sourcePoster": "assets/a05-yuya/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 615,
+      "y": 349,
+      "width": 349,
+      "height": 479
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p2-stamp-service.webp",
+    "dimensions": {
+      "width": 349,
+      "height": 479
+    }
+  },
+  {
+    "productId": "a05-yuya-p2-gift-sketch",
+    "source": "evidence/a05-yuya/menu-2.webp",
+    "sourcePoster": "assets/a05-yuya/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 85,
+      "y": 803,
+      "width": 260,
+      "height": 253
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p2-gift-sketch.webp",
+    "dimensions": {
+      "width": 260,
+      "height": 253
+    }
+  },
+  {
+    "productId": "a05-yuya-p2-follow-origami",
+    "source": "evidence/a05-yuya/menu-2.webp",
+    "sourcePoster": "assets/a05-yuya/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 516,
+      "y": 1089,
+      "width": 485,
+      "height": 266
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p2-follow-origami.webp",
+    "dimensions": {
+      "width": 485,
+      "height": 266
+    }
+  },
+  {
+    "productId": "a05-yuya-p3-board-1",
+    "source": "evidence/a05-yuya/menu-3.webp",
+    "sourcePoster": "assets/a05-yuya/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 29,
+      "y": 118,
+      "width": 363,
+      "height": 411
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p3-board-1.webp",
+    "dimensions": {
+      "width": 363,
+      "height": 411
+    }
+  },
+  {
+    "productId": "a05-yuya-p3-board-2",
+    "source": "evidence/a05-yuya/menu-3.webp",
+    "sourcePoster": "assets/a05-yuya/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 371,
+      "y": 116,
+      "width": 333,
+      "height": 337
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p3-board-2.webp",
+    "dimensions": {
+      "width": 333,
+      "height": 337
+    }
+  },
+  {
+    "productId": "a05-yuya-p3-board-3",
+    "source": "evidence/a05-yuya/menu-3.webp",
+    "sourcePoster": "assets/a05-yuya/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 650,
+      "y": 119,
+      "width": 397,
+      "height": 410
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p3-board-3.webp",
+    "dimensions": {
+      "width": 397,
+      "height": 410
+    }
+  },
+  {
+    "productId": "a05-yuya-p3-board-set",
+    "source": "evidence/a05-yuya/menu-3.webp",
+    "sourcePoster": "assets/a05-yuya/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 29,
+      "y": 115,
+      "width": 1019,
+      "height": 416
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p3-board-set.webp",
+    "dimensions": {
+      "width": 1019,
+      "height": 416
+    }
+  },
+  {
+    "productId": "a05-yuya-p3-badge-1",
+    "source": "evidence/a05-yuya/menu-3.webp",
+    "sourcePoster": "assets/a05-yuya/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 301,
+      "y": 837,
+      "width": 235,
+      "height": 237
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p3-badge-1.webp",
+    "dimensions": {
+      "width": 235,
+      "height": 237
+    }
+  },
+  {
+    "productId": "a05-yuya-p3-badge-2",
+    "source": "evidence/a05-yuya/menu-3.webp",
+    "sourcePoster": "assets/a05-yuya/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 540,
+      "y": 840,
+      "width": 235,
+      "height": 236
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p3-badge-2.webp",
+    "dimensions": {
+      "width": 235,
+      "height": 236
+    }
+  },
+  {
+    "productId": "a05-yuya-p3-badge-3",
+    "source": "evidence/a05-yuya/menu-3.webp",
+    "sourcePoster": "assets/a05-yuya/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 777,
+      "y": 837,
+      "width": 236,
+      "height": 238
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p3-badge-3.webp",
+    "dimensions": {
+      "width": 236,
+      "height": 238
+    }
+  },
+  {
+    "productId": "a05-yuya-p3-badge-set",
+    "source": "evidence/a05-yuya/menu-3.webp",
+    "sourcePoster": "assets/a05-yuya/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 301,
+      "y": 837,
+      "width": 712,
+      "height": 239
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p3-badge-set.webp",
+    "dimensions": {
+      "width": 712,
+      "height": 239
+    }
+  },
+  {
+    "productId": "a05-yuya-p4-transfer-sheet-1",
+    "source": "evidence/a05-yuya/menu-4.webp",
+    "sourcePoster": "assets/a05-yuya/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 50,
+      "y": 125,
+      "width": 327,
+      "height": 460
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p4-transfer-sheet-1.webp",
+    "dimensions": {
+      "width": 327,
+      "height": 460
+    }
+  },
+  {
+    "productId": "a05-yuya-p4-transfer-sheet-2",
+    "source": "evidence/a05-yuya/menu-4.webp",
+    "sourcePoster": "assets/a05-yuya/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 360,
+      "y": 74,
+      "width": 380,
+      "height": 545
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p4-transfer-sheet-2.webp",
+    "dimensions": {
+      "width": 380,
+      "height": 545
+    }
+  },
+  {
+    "productId": "a05-yuya-p4-thick-stand-1",
+    "source": "evidence/a05-yuya/menu-4.webp",
+    "sourcePoster": "assets/a05-yuya/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 348,
+      "y": 747,
+      "width": 232,
+      "height": 296
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p4-thick-stand-1.webp",
+    "dimensions": {
+      "width": 232,
+      "height": 296
+    }
+  },
+  {
+    "productId": "a05-yuya-p4-thick-stand-2",
+    "source": "evidence/a05-yuya/menu-4.webp",
+    "sourcePoster": "assets/a05-yuya/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 580,
+      "y": 748,
+      "width": 219,
+      "height": 290
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p4-thick-stand-2.webp",
+    "dimensions": {
+      "width": 219,
+      "height": 290
+    }
+  },
+  {
+    "productId": "a05-yuya-p4-thick-stand-3",
+    "source": "evidence/a05-yuya/menu-4.webp",
+    "sourcePoster": "assets/a05-yuya/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 804,
+      "y": 749,
+      "width": 253,
+      "height": 290
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p4-thick-stand-3.webp",
+    "dimensions": {
+      "width": 253,
+      "height": 290
+    }
+  },
+  {
+    "productId": "a05-yuya-p4-free-square-sticker",
+    "source": "evidence/a05-yuya/menu-4.webp",
+    "sourcePoster": "assets/a05-yuya/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 109,
+      "y": 1124,
+      "width": 239,
+      "height": 241
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p4-free-square-sticker.webp",
+    "dimensions": {
+      "width": 239,
+      "height": 241
+    }
+  },
+  {
+    "productId": "a05-yuya-p5-lowell-brothers",
+    "source": "evidence/a05-yuya/menu-5.webp",
+    "sourcePoster": "assets/a05-yuya/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 96,
+      "y": 139,
+      "width": 342,
+      "height": 442
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p5-lowell-brothers.webp",
+    "dimensions": {
+      "width": 342,
+      "height": 442
+    }
+  },
+  {
+    "productId": "a05-yuya-p5-slender-shadow-buckle",
+    "source": "evidence/a05-yuya/menu-5.webp",
+    "sourcePoster": "assets/a05-yuya/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 565,
+      "y": 646,
+      "width": 492,
+      "height": 266
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p5-slender-shadow-buckle.webp",
+    "dimensions": {
+      "width": 492,
+      "height": 266
+    }
+  },
+  {
+    "productId": "a05-yuya-p5-fabric-charm-1",
+    "source": "evidence/a05-yuya/menu-5.webp",
+    "sourcePoster": "assets/a05-yuya/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 93,
+      "y": 941,
+      "width": 279,
+      "height": 266
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-1.webp",
+    "dimensions": {
+      "width": 279,
+      "height": 266
+    }
+  },
+  {
+    "productId": "a05-yuya-p5-fabric-charm-2",
+    "source": "evidence/a05-yuya/menu-5.webp",
+    "sourcePoster": "assets/a05-yuya/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 395,
+      "y": 941,
+      "width": 202,
+      "height": 266
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p5-fabric-charm-2.webp",
+    "dimensions": {
+      "width": 202,
+      "height": 266
+    }
+  },
+  {
+    "productId": "a05-yuya-p6-lucky-omamori",
+    "source": "evidence/a05-yuya/menu-6.webp",
+    "sourcePoster": "assets/a05-yuya/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 647,
+      "y": 92,
+      "width": 285,
+      "height": 386
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p6-lucky-omamori.webp",
+    "dimensions": {
+      "width": 285,
+      "height": 386
+    }
+  },
+  {
+    "productId": "a05-yuya-p6-anby-charm",
+    "source": "evidence/a05-yuya/menu-6.webp",
+    "sourcePoster": "assets/a05-yuya/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 95,
+      "y": 563,
+      "width": 190,
+      "height": 334
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p6-anby-charm.webp",
+    "dimensions": {
+      "width": 190,
+      "height": 334
+    }
+  },
+  {
+    "productId": "a05-yuya-p6-anby-magnet",
+    "source": "evidence/a05-yuya/menu-6.webp",
+    "sourcePoster": "assets/a05-yuya/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 306,
+      "y": 619,
+      "width": 191,
+      "height": 276
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p6-anby-magnet.webp",
+    "dimensions": {
+      "width": 191,
+      "height": 276
+    }
+  },
+  {
+    "productId": "a05-yuya-p6-shaker-charm-1",
+    "source": "evidence/a05-yuya/menu-6.webp",
+    "sourcePoster": "assets/a05-yuya/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 75,
+      "y": 915,
+      "width": 248,
+      "height": 291
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p6-shaker-charm-1.webp",
+    "dimensions": {
+      "width": 248,
+      "height": 291
+    }
+  },
+  {
+    "productId": "a05-yuya-p6-shaker-charm-2",
+    "source": "evidence/a05-yuya/menu-6.webp",
+    "sourcePoster": "assets/a05-yuya/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 373,
+      "y": 915,
+      "width": 249,
+      "height": 290
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p6-shaker-charm-2.webp",
+    "dimensions": {
+      "width": 249,
+      "height": 290
+    }
+  },
+  {
+    "productId": "a05-yuya-p6-shaker-charm-3",
+    "source": "evidence/a05-yuya/menu-6.webp",
+    "sourcePoster": "assets/a05-yuya/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 673,
+      "y": 913,
+      "width": 248,
+      "height": 290
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p6-shaker-charm-3.webp",
+    "dimensions": {
+      "width": 248,
+      "height": 290
+    }
+  },
+  {
+    "productId": "a05-yuya-p7-cotton-paper-magnet-1",
+    "source": "evidence/a05-yuya/menu-7.webp",
+    "sourcePoster": "assets/a05-yuya/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 208,
+      "y": 135,
+      "width": 221,
+      "height": 224
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p7-cotton-paper-magnet-1.webp",
+    "dimensions": {
+      "width": 221,
+      "height": 224
+    }
+  },
+  {
+    "productId": "a05-yuya-p7-cotton-paper-magnet-2",
+    "source": "evidence/a05-yuya/menu-7.webp",
+    "sourcePoster": "assets/a05-yuya/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 76,
+      "y": 327,
+      "width": 217,
+      "height": 221
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p7-cotton-paper-magnet-2.webp",
+    "dimensions": {
+      "width": 217,
+      "height": 221
+    }
+  },
+  {
+    "productId": "a05-yuya-p7-cotton-paper-magnet-3",
+    "source": "evidence/a05-yuya/menu-7.webp",
+    "sourcePoster": "assets/a05-yuya/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 334,
+      "y": 334,
+      "width": 224,
+      "height": 221
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p7-cotton-paper-magnet-3.webp",
+    "dimensions": {
+      "width": 224,
+      "height": 221
+    }
+  },
+  {
+    "productId": "a05-yuya-p7-cotton-paper-magnet-set",
+    "source": "evidence/a05-yuya/menu-7.webp",
+    "sourcePoster": "assets/a05-yuya/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 75,
+      "y": 134,
+      "width": 485,
+      "height": 422
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p7-cotton-paper-magnet-set.webp",
+    "dimensions": {
+      "width": 485,
+      "height": 422
+    }
+  },
+  {
+    "productId": "a05-yuya-p7-belle-gold-card",
+    "source": "evidence/a05-yuya/menu-7.webp",
+    "sourcePoster": "assets/a05-yuya/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 663,
+      "y": 569,
+      "width": 350,
+      "height": 354
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p7-belle-gold-card.webp",
+    "dimensions": {
+      "width": 350,
+      "height": 354
+    }
+  },
+  {
+    "productId": "a05-yuya-p7-obol-sticker-set",
+    "source": "evidence/a05-yuya/menu-7.webp",
+    "sourcePoster": "assets/a05-yuya/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1440
+    },
+    "crop": {
+      "x": 90,
+      "y": 869,
+      "width": 442,
+      "height": 428
+    },
+    "output": "dist/assets/a05-yuya/products/a05-yuya-p7-obol-sticker-set.webp",
+    "dimensions": {
+      "width": 442,
+      "height": 428
+    }
+  }
+]

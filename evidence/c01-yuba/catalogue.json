@@ -1,0 +1,278 @@
+{
+  "boothFacts": {
+    "number": "C01",
+    "zone": "C",
+    "name": "鱼爸养生小铺",
+    "formalBoothName": "",
+    "event": "绝区零 FES 2026｜布梦嘉年华",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "venue": "杭州大会展中心",
+    "creator": {
+      "name": "鱼爸养生小铺",
+      "xhsId": "278495770",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5b289438f7e8b90bd7242018",
+      "verifiedAt": "2026-11-25"
+    },
+    "artistCredit": "鱼鹅BABA",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b289438f7e8b90bd7242018/6b05275e000000002601077b?xsec_token=ABilI8RkEyDYET4YyD4-TuWfRfKW4JMsWWQRddWjihws8=&xsec_source=pc_user",
+    "sourceImageCount": 1,
+    "note": "正文确认摊位号、日期、地点和画师署名；正式摊位名称字段未见，当前展示名使用发布账号。"
+  },
+  "products": [
+    {
+      "id": "c01-yuba-badge",
+      "name": "烫色双闪吧唧",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "63×93mm；原图同一商品的图案及效果展示，不拆成多个款式。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-badge.webp",
+        "alt": "烫色双闪吧唧（原帖局部）",
+        "sourceWidth": 253,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-postcard",
+      "name": "烫色明信片",
+      "category": "明信片",
+      "price": 6,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "140×100mm；正反相关展示作为一张明信片保留。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-postcard.webp",
+        "alt": "烫色明信片（原帖局部）",
+        "sourceWidth": 256,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-mica-charm",
+      "name": "烫色云母板划片挂件",
+      "category": "挂件",
+      "price": 40,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "69×106mm；原图效果与图案展示不另建商品。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-mica-charm.webp",
+        "alt": "烫色云母板划片挂件（原帖局部）",
+        "sourceWidth": 225,
+        "sourceHeight": 224,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-shell-board",
+      "name": "贝壳光双闪色纸",
+      "category": "色纸",
+      "price": 35,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "136×240mm。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-shell-board.webp",
+        "alt": "贝壳光双闪色纸（原帖局部）",
+        "sourceWidth": 149,
+        "sourceHeight": 243,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-stand",
+      "name": "立牌",
+      "category": "摆件",
+      "price": 45,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "200mm；人物与配套部件作为一件立牌保留。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-stand.webp",
+        "alt": "立牌（原帖局部）",
+        "sourceWidth": 249,
+        "sourceHeight": 197,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-shell-clear-card",
+      "name": "贝壳光透卡",
+      "category": "卡片",
+      "price": 8,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "140×100mm。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-shell-clear-card.webp",
+        "alt": "贝壳光透卡（原帖局部）",
+        "sourceWidth": 150,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-hanging-art",
+      "name": "挂画",
+      "category": "海报",
+      "price": 45,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "400×700mm。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-hanging-art.webp",
+        "alt": "挂画（原帖局部）",
+        "sourceWidth": 135,
+        "sourceHeight": 224,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-gift-card",
+      "name": "小卡·赠品",
+      "category": "卡片",
+      "price": null,
+      "unit": "",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "原图08区列小卡、购物袋并标赠；没有说明购买门槛、领取数量或是否只随套组附送。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-gift-card.webp",
+        "alt": "小卡·赠品（原帖局部）",
+        "sourceWidth": 170,
+        "sourceHeight": 107,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-gift-bag",
+      "name": "购物袋·赠品",
+      "category": "生活用品",
+      "price": null,
+      "unit": "",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "原图08区列小卡、购物袋并标赠；没有说明购买门槛、领取数量或是否只随套组附送。两面展示不拆为两只袋子。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-gift-bag.webp",
+        "alt": "购物袋·赠品（原帖局部）",
+        "sourceWidth": 208,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-set-a",
+      "name": "SET A·六件套",
+      "category": "套装",
+      "price": 145,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "菜单明确包含烫色双闪吧唧、烫色明信片、烫色云母板划片挂件、贝壳光双闪色纸、立牌、贝壳光透卡；不含挂画。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-set-a.webp",
+        "alt": "SET A·六件套（原帖局部）",
+        "sourceWidth": 349,
+        "sourceHeight": 289,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    },
+    {
+      "id": "c01-yuba-set-b",
+      "name": "SET B·七件套",
+      "category": "套装",
+      "price": 185,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "菜单明确包含SET A所列六件及挂画；赠品具体领取规则未另写。",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c01-yuba/products/c01-yuba-set-b.webp",
+        "alt": "SET B·七件套（原帖局部）",
+        "sourceWidth": 356,
+        "sourceHeight": 310,
+        "sourcePoster": "assets/c01-yuba/menu-1.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "sourceImage": 1,
+      "field": "赠品领取规则",
+      "note": "小卡与购物袋只标赠，未写门槛、数量及是否限套组。"
+    },
+    {
+      "sourceImage": 1,
+      "field": "正式摊名",
+      "note": "正文与菜单未另标正式摊名，保留账号展示名。"
+    }
+  ],
+  "counts": {
+    "originalImages": 1,
+    "products": 11,
+    "saleProducts": 9,
+    "giftProducts": 2
+  },
+  "checkedAt": "2026-11-25",
+  "extractionNote": "七种单品、两种赠品、两种套组分别记录；同款效果及正反展示未错误拆售。"
+}

@@ -1,0 +1,3338 @@
+{
+  "boothFacts": {
+    "number": "D05",
+    "name": "寰宇诺亚的小摊儿",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "location": "杭州大会展中心",
+    "creator": {
+      "name": "寰宇诺亚",
+      "xhsId": "112415140",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+    "sourceUrls": [
+      "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b050cfc00000000250135fc?xsec_token=ABilI8RkEyDYET4YyD4-TuWWqW6030jxtSUXToIXzMJ_0=&xsec_source=pc_user"
+    ],
+    "description": "布梦嘉年华五弹合集；夜旅社团。B06联合物料按可领取摊位区分；袜子仅展示后续开团。"
+  },
+  "products": [
+    {
+      "id": "d05-noah-hollow-vivian-postcard",
+      "name": "空洞间·薇薇安夕阳列车艺术微喷明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "18×9cm，艺术微喷、羽感纸、哑膜对裱；同页紫/蓝单色图是背面。",
+      "sourceImage": 3,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-vivian-postcard.webp",
+        "alt": "空洞间·薇薇安夕阳列车艺术微喷明信片 · 原摊宣独立裁图",
+        "sourceWidth": 470,
+        "sourceHeight": 237,
+        "sourcePoster": "assets/d05-noah-part1/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-hollow-vivian-cd",
+      "name": "空洞间·薇薇安夕阳列车纸夹CD",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 16,
+      "unit": "张",
+      "note": "13×13cm，珠光纸夹、仿黑胶CD；图为完整包装展开及光盘内容，不是播放音源承诺。",
+      "sourceImage": 4,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-vivian-cd.webp",
+        "alt": "空洞间·薇薇安夕阳列车纸夹CD · 原摊宣独立裁图",
+        "sourceWidth": 992,
+        "sourceHeight": 819,
+        "sourcePoster": "assets/d05-noah-part1/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-hollow-vivian-frame",
+      "name": "空洞间·薇薇安夕阳列车艺术微喷装裱画",
+      "category": "装饰画",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 46,
+      "unit": "张",
+      "note": "25.7×15.3cm，艺术微喷、蚀刻纸/琉光纸、丝绒框装裱。",
+      "sourceImage": 5,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-vivian-frame.webp",
+        "alt": "空洞间·薇薇安夕阳列车艺术微喷装裱画 · 原摊宣独立裁图",
+        "sourceWidth": 697,
+        "sourceHeight": 418,
+        "sourcePoster": "assets/d05-noah-part1/menu-5.webp"
+      }
+    },
+    {
+      "id": "d05-noah-hollow-vivian-acrylic",
+      "name": "空洞间·薇薇安夕阳列车亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 45,
+      "unit": "张",
+      "note": "28×13cm，柯印、包边、闪底、双层印刷。",
+      "sourceImage": 6,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-vivian-acrylic.webp",
+        "alt": "空洞间·薇薇安夕阳列车亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 751,
+        "sourceHeight": 363,
+        "sourcePoster": "assets/d05-noah-part1/menu-6.webp"
+      }
+    },
+    {
+      "id": "d05-noah-hollow-ellen-postcard",
+      "name": "空洞间·艾莲与同学艺术微喷明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "18×9cm，艺术微喷、羽感纸、哑膜对裱；同页紫/蓝单色图是背面。",
+      "sourceImage": 3,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-ellen-postcard.webp",
+        "alt": "空洞间·艾莲与同学艺术微喷明信片 · 原摊宣独立裁图",
+        "sourceWidth": 470,
+        "sourceHeight": 235,
+        "sourcePoster": "assets/d05-noah-part1/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-hollow-ellen-cd",
+      "name": "空洞间·艾莲与同学纸夹CD",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 16,
+      "unit": "张",
+      "note": "13×13cm，珠光纸夹、仿黑胶CD；图为完整包装展开及光盘内容，不是播放音源承诺。",
+      "sourceImage": 4,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-ellen-cd.webp",
+        "alt": "空洞间·艾莲与同学纸夹CD · 原摊宣独立裁图",
+        "sourceWidth": 992,
+        "sourceHeight": 791,
+        "sourcePoster": "assets/d05-noah-part1/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-hollow-ellen-frame",
+      "name": "空洞间·艾莲与同学艺术微喷装裱画",
+      "category": "装饰画",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 46,
+      "unit": "张",
+      "note": "25.7×15.3cm，艺术微喷、蚀刻纸/琉光纸、丝绒框装裱。",
+      "sourceImage": 5,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-ellen-frame.webp",
+        "alt": "空洞间·艾莲与同学艺术微喷装裱画 · 原摊宣独立裁图",
+        "sourceWidth": 697,
+        "sourceHeight": 418,
+        "sourcePoster": "assets/d05-noah-part1/menu-5.webp"
+      }
+    },
+    {
+      "id": "d05-noah-hollow-ellen-acrylic",
+      "name": "空洞间·艾莲与同学亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 45,
+      "unit": "张",
+      "note": "28×13cm，柯印、包边、闪底、双层印刷。",
+      "sourceImage": 6,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-ellen-acrylic.webp",
+        "alt": "空洞间·艾莲与同学亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 751,
+        "sourceHeight": 363,
+        "sourcePoster": "assets/d05-noah-part1/menu-6.webp"
+      }
+    },
+    {
+      "id": "d05-noah-hollow-bag",
+      "name": "空洞间主题满赠纸袋",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "薇薇安",
+        "艾莲"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "第一弹明确消费满40元赠；图示两种画面，未明确是同袋双面还是可选款，暂整体保留。第四弹联合图又列D05纸袋40/89满赠，未分别标对应门槛，领取时以现场确认为准。",
+      "sourceImage": 2,
+      "sourcePart": 1,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6afef602000000002500872b?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRneDJuMQwBwOO26V-S5BTc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-hollow-bag.webp",
+        "alt": "空洞间主题满赠纸袋 · 原摊宣独立裁图",
+        "sourceWidth": 940,
+        "sourceHeight": 387,
+        "sourcePoster": "assets/d05-noah-part1/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-hugo-badge",
+      "name": "2026FES·雨果双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "58mm圆，柯式印刷、烫浮雕镭射银、缎彩白闪底；同页折页背卡为设计参考。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-hugo-badge.webp",
+        "alt": "2026FES·雨果双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 181,
+        "sourceHeight": 183,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-hugo-postcard",
+      "name": "2026FES·雨果明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "150×100mm，烫银云彩、触感膜。叠放为同一款正背面示意，工艺参考图不重复计款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-hugo-postcard.webp",
+        "alt": "2026FES·雨果明信片 · 原摊宣独立裁图",
+        "sourceWidth": 235,
+        "sourceHeight": 264,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-hugo-shikishi",
+      "name": "2026FES·雨果滚边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "140×140mm，烫银斜沙、滚边银斜沙、触感膜。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-hugo-shikishi.webp",
+        "alt": "2026FES·雨果滚边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 172,
+        "sourceHeight": 172,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-hugo-brick",
+      "name": "2026FES·雨果亚克力砖",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 35,
+      "unit": "个",
+      "note": "100×100×10mm，双层印刷、烫贝壳光、抛光；大图红色烫色工艺参考不另计一款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-hugo-brick.webp",
+        "alt": "2026FES·雨果亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 200,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-hugo-stand",
+      "name": "2026FES·雨果立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "高185mm内，底座85×40mm，单插、双层印刷；底座随主体完整保留。",
+      "sourceImage": 4,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-hugo-stand.webp",
+        "alt": "2026FES·雨果立牌 · 原摊宣独立裁图",
+        "sourceWidth": 179,
+        "sourceHeight": 456,
+        "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-velina-badge",
+      "name": "2026FES·Velina双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Velina"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "58mm圆，柯式印刷、烫浮雕镭射银、缎彩白闪底；同页折页背卡为设计参考。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-velina-badge.webp",
+        "alt": "2026FES·Velina双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 183,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-velina-postcard",
+      "name": "2026FES·Velina明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "Velina"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "150×100mm，烫银云彩、触感膜。叠放为同一款正背面示意，工艺参考图不重复计款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-velina-postcard.webp",
+        "alt": "2026FES·Velina明信片 · 原摊宣独立裁图",
+        "sourceWidth": 165,
+        "sourceHeight": 195,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-velina-shikishi",
+      "name": "2026FES·Velina滚边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "Velina"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "140×140mm，烫银斜沙、滚边银斜沙、触感膜。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-velina-shikishi.webp",
+        "alt": "2026FES·Velina滚边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 169,
+        "sourceHeight": 172,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-velina-brick",
+      "name": "2026FES·Velina亚克力砖",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "Velina"
+      ],
+      "price": 35,
+      "unit": "个",
+      "note": "100×100×10mm，双层印刷、烫贝壳光、抛光；大图红色烫色工艺参考不另计一款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-velina-brick.webp",
+        "alt": "2026FES·Velina亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 200,
+        "sourceHeight": 199,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-velina-stand",
+      "name": "2026FES·Velina立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "Velina"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "高185mm内，底座85×40mm，单插、双层印刷；底座随主体完整保留。",
+      "sourceImage": 4,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-velina-stand.webp",
+        "alt": "2026FES·Velina立牌 · 原摊宣独立裁图",
+        "sourceWidth": 181,
+        "sourceHeight": 409,
+        "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-vivian-badge",
+      "name": "2026FES·薇薇安双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "58mm圆，柯式印刷、烫浮雕镭射银、缎彩白闪底；同页折页背卡为设计参考。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-vivian-badge.webp",
+        "alt": "2026FES·薇薇安双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 182,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-vivian-postcard",
+      "name": "2026FES·薇薇安明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "150×100mm，烫银云彩、触感膜。叠放为同一款正背面示意，工艺参考图不重复计款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-vivian-postcard.webp",
+        "alt": "2026FES·薇薇安明信片 · 原摊宣独立裁图",
+        "sourceWidth": 237,
+        "sourceHeight": 262,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-vivian-shikishi",
+      "name": "2026FES·薇薇安滚边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "140×140mm，烫银斜沙、滚边银斜沙、触感膜。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-vivian-shikishi.webp",
+        "alt": "2026FES·薇薇安滚边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 171,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-vivian-brick",
+      "name": "2026FES·薇薇安亚克力砖",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 35,
+      "unit": "个",
+      "note": "100×100×10mm，双层印刷、烫贝壳光、抛光；大图红色烫色工艺参考不另计一款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-vivian-brick.webp",
+        "alt": "2026FES·薇薇安亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 200,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-vivian-stand",
+      "name": "2026FES·薇薇安立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "高185mm内，底座85×40mm，单插、双层印刷；底座随主体完整保留。",
+      "sourceImage": 4,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-vivian-stand.webp",
+        "alt": "2026FES·薇薇安立牌 · 原摊宣独立裁图",
+        "sourceWidth": 235,
+        "sourceHeight": 455,
+        "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-claret-badge",
+      "name": "2026FES·Claret双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Claret"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "58mm圆，柯式印刷、烫浮雕镭射银、缎彩白闪底；同页折页背卡为设计参考。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-claret-badge.webp",
+        "alt": "2026FES·Claret双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 185,
+        "sourceHeight": 182,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-claret-postcard",
+      "name": "2026FES·Claret明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "Claret"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "150×100mm，烫银云彩、触感膜。叠放为同一款正背面示意，工艺参考图不重复计款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-claret-postcard.webp",
+        "alt": "2026FES·Claret明信片 · 原摊宣独立裁图",
+        "sourceWidth": 165,
+        "sourceHeight": 193,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-claret-shikishi",
+      "name": "2026FES·Claret滚边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "Claret"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "140×140mm，烫银斜沙、滚边银斜沙、触感膜。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-claret-shikishi.webp",
+        "alt": "2026FES·Claret滚边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 172,
+        "sourceHeight": 172,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-claret-brick",
+      "name": "2026FES·Claret亚克力砖",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "Claret"
+      ],
+      "price": 35,
+      "unit": "个",
+      "note": "100×100×10mm，双层印刷、烫贝壳光、抛光；大图红色烫色工艺参考不另计一款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-claret-brick.webp",
+        "alt": "2026FES·Claret亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 202,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-claret-stand",
+      "name": "2026FES·Claret立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "Claret"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "高185mm内，底座85×40mm，单插、双层印刷；底座随主体完整保留。",
+      "sourceImage": 4,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-claret-stand.webp",
+        "alt": "2026FES·Claret立牌 · 原摊宣独立裁图",
+        "sourceWidth": 328,
+        "sourceHeight": 410,
+        "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-norma-badge",
+      "name": "2026FES·Norma双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "Norma"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "58mm圆，柯式印刷、烫浮雕镭射银、缎彩白闪底；同页折页背卡为设计参考。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-norma-badge.webp",
+        "alt": "2026FES·Norma双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 182,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-norma-postcard",
+      "name": "2026FES·Norma明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "Norma"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "150×100mm，烫银云彩、触感膜。叠放为同一款正背面示意，工艺参考图不重复计款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-norma-postcard.webp",
+        "alt": "2026FES·Norma明信片 · 原摊宣独立裁图",
+        "sourceWidth": 169,
+        "sourceHeight": 195,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-norma-shikishi",
+      "name": "2026FES·Norma滚边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "Norma"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "140×140mm，烫银斜沙、滚边银斜沙、触感膜。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-norma-shikishi.webp",
+        "alt": "2026FES·Norma滚边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 172,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-norma-brick",
+      "name": "2026FES·Norma亚克力砖",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "Norma"
+      ],
+      "price": 35,
+      "unit": "个",
+      "note": "100×100×10mm，双层印刷、烫贝壳光、抛光；大图红色烫色工艺参考不另计一款。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-norma-brick.webp",
+        "alt": "2026FES·Norma亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 199,
+        "sourceHeight": 199,
+        "sourcePoster": "assets/d05-noah-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-norma-stand",
+      "name": "2026FES·Norma立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "Norma"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "高185mm内，底座85×40mm，单插、双层印刷；底座随主体完整保留。",
+      "sourceImage": 4,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-norma-stand.webp",
+        "alt": "2026FES·Norma立牌 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 405,
+        "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-group-postcard",
+      "name": "2026FES五人背图明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "Velina",
+        "薇薇安",
+        "Claret",
+        "Norma"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "150×100mm，烫银云彩、触感膜；正背两张展示为一件。",
+      "sourceImage": 4,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-group-postcard.webp",
+        "alt": "2026FES五人背图明信片 · 原摊宣独立裁图",
+        "sourceWidth": 524,
+        "sourceHeight": 526,
+        "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-group-poster",
+      "name": "2026FES五人背图A3海报",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "Velina",
+        "薇薇安",
+        "Claret",
+        "Norma"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "A3，布纹纸。",
+      "sourceImage": 4,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-group-poster.webp",
+        "alt": "2026FES五人背图A3海报 · 原摊宣独立裁图",
+        "sourceWidth": 371,
+        "sourceHeight": 514,
+        "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-group-scroll",
+      "name": "2026FES五人背图挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "Velina",
+        "薇薇安",
+        "Claret",
+        "Norma"
+      ],
+      "price": 55,
+      "unit": "副",
+      "note": "50×70cm，柔光段、铝杆；与A3纸海报不同制品。",
+      "sourceImage": 4,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-group-scroll.webp",
+        "alt": "2026FES五人背图挂画 · 原摊宣独立裁图",
+        "sourceWidth": 412,
+        "sourceHeight": 526,
+        "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-group-micro",
+      "name": "2026FES五人艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "Velina",
+        "薇薇安",
+        "Claret",
+        "Norma"
+      ],
+      "price": 24,
+      "unit": "副",
+      "note": "14×21cm，艺术微喷、镭射银滚边。",
+      "sourceImage": 2,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-group-micro.webp",
+        "alt": "2026FES五人艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 434,
+        "sourceHeight": 601,
+        "sourcePoster": "assets/d05-noah-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-group-acrylic",
+      "name": "2026FES五人亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "Velina",
+        "薇薇安",
+        "Claret",
+        "Norma"
+      ],
+      "price": 38,
+      "unit": "副",
+      "note": "14×21cm，柯式印刷、双层景深、镭射银包边、白葱底纸；分层工艺图不另计制品。",
+      "sourceImage": 2,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-group-acrylic.webp",
+        "alt": "2026FES五人亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 466,
+        "sourceHeight": 693,
+        "sourcePoster": "assets/d05-noah-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-fes-bag",
+      "name": "2026FES五人纸袋（满40赠）",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "雨果",
+        "Velina",
+        "薇薇安",
+        "Claret",
+        "Norma"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "FES限定；第二弹明确消费满40元附送，白卡纸袋，尺寸原图写250×200×10mm。图为同袋正背面；第四弹联合图列D05纸袋40/89满赠未逐袋分配，现场核实。",
+      "sourceImage": 2,
+      "sourcePart": 2,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fes-bag.webp",
+        "alt": "2026FES五人纸袋（满40赠） · 原摊宣独立裁图",
+        "sourceWidth": 723,
+        "sourceHeight": 610,
+        "sourcePoster": "assets/d05-noah-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-birthday-badge-set",
+      "name": "绳匠周年徽章套组（铃与哲）",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲"
+      ],
+      "price": 26,
+      "unit": "套",
+      "note": "58mm圆，触感银、浮雕哑金烫色；两枚一套，未列单枚售价，背卡示意不另计。",
+      "sourceImage": 2,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-birthday-badge-set.webp",
+        "alt": "绳匠周年徽章套组（铃与哲） · 原摊宣独立裁图",
+        "sourceWidth": 328,
+        "sourceHeight": 151,
+        "sourcePoster": "assets/d05-noah-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-birthday-instax",
+      "name": "绳匠周年拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "100×68mm，逆向镭射银；正背面为同一张。",
+      "sourceImage": 2,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-birthday-instax.webp",
+        "alt": "绳匠周年拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 268,
+        "sourceHeight": 189,
+        "sourcePoster": "assets/d05-noah-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-birthday-micro",
+      "name": "绳匠周年艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲"
+      ],
+      "price": 24,
+      "unit": "张",
+      "note": "13.2×21cm，哑金滚边。",
+      "sourceImage": 2,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-birthday-micro.webp",
+        "alt": "绳匠周年艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 208,
+        "sourceHeight": 324,
+        "sourcePoster": "assets/d05-noah-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-birthday-acrylic",
+      "name": "绳匠周年亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲"
+      ],
+      "price": 38,
+      "unit": "张",
+      "note": "13×23cm，双层印刷、哑金包边、银葱底纸；分层工艺示意不另计。",
+      "sourceImage": 2,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-birthday-acrylic.webp",
+        "alt": "绳匠周年亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 167,
+        "sourceHeight": 294,
+        "sourcePoster": "assets/d05-noah-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-birthday-scroll",
+      "name": "绳匠周年挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲"
+      ],
+      "price": 65,
+      "unit": "张",
+      "note": "50×80cm，柔光段、铝杆。",
+      "sourceImage": 2,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-birthday-scroll.webp",
+        "alt": "绳匠周年挂画 · 原摊宣独立裁图",
+        "sourceWidth": 232,
+        "sourceHeight": 335,
+        "sourcePoster": "assets/d05-noah-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-bonsai-micro",
+      "name": "金发角色盆栽图艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福",
+        "潘引壶"
+      ],
+      "price": 24,
+      "unit": "张",
+      "note": "13.2×21cm，哑金/亮红滚边；本页未标该图角色名，按场景区分。",
+      "sourceImage": 2,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bonsai-micro.webp",
+        "alt": "金发角色盆栽图艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 209,
+        "sourceHeight": 323,
+        "sourcePoster": "assets/d05-noah-part3/menu-2.webp"
+      },
+      "sourceKey": "d05-noah",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-bonsai-micro"
+      }
+    },
+    {
+      "id": "d05-noah-fione-micro",
+      "name": "菲欧妮·黑枝马戏团艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 24,
+      "unit": "张",
+      "note": "210×132mm，琉光纸、亮红滚边。第三弹也有相同画面与售价，合并为本项，使用第四弹清晰大图。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-fione-micro.webp",
+        "alt": "菲欧妮·黑枝马戏团艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 214,
+        "sourceHeight": 331,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-remielle-diner-postcard",
+      "name": "蕾米埃尔餐厅主题·明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "15×10cm，触感膜、烫色。小缩略图为工艺参考，主图正背同一张。",
+      "sourceImage": 3,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-remielle-diner-postcard.webp",
+        "alt": "蕾米埃尔餐厅主题·明信片 · 原摊宣独立裁图",
+        "sourceWidth": 258,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/d05-noah-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-remielle-diner-badge",
+      "name": "蕾米埃尔餐厅主题·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "80mm大正方，柯印。",
+      "sourceImage": 3,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-remielle-diner-badge.webp",
+        "alt": "蕾米埃尔餐厅主题·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 171,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/d05-noah-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-remielle-diner-micro",
+      "name": "蕾米埃尔餐厅主题·艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 28,
+      "unit": "张",
+      "note": "25.4×14cm，艺术微喷、镭射银滚边。",
+      "sourceImage": 3,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-remielle-diner-micro.webp",
+        "alt": "蕾米埃尔餐厅主题·艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 334,
+        "sourceHeight": 190,
+        "sourcePoster": "assets/d05-noah-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-remielle-diner-acrylic",
+      "name": "蕾米埃尔餐厅主题·亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 35,
+      "unit": "张",
+      "note": "23×13cm，柯印、双层印刷、镭射银包边、幻彩珠光蓝底纸。",
+      "sourceImage": 3,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-remielle-diner-acrylic.webp",
+        "alt": "蕾米埃尔餐厅主题·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 327,
+        "sourceHeight": 187,
+        "sourcePoster": "assets/d05-noah-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-remielle-diner-scroll",
+      "name": "蕾米埃尔餐厅主题·挂画",
+      "category": "挂画",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 65,
+      "unit": "张",
+      "note": "80×45cm，柔光段、铝杆。",
+      "sourceImage": 3,
+      "sourcePart": 3,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b0179f400000000260134c0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFaKmb0QM1VaSvo5MMAuIZg=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-remielle-diner-scroll.webp",
+        "alt": "蕾米埃尔餐厅主题·挂画 · 原摊宣独立裁图",
+        "sourceWidth": 320,
+        "sourceHeight": 229,
+        "sourcePoster": "assets/d05-noah-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-dessert-postcard",
+      "name": "非委托日·希希芙甜点烫色明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "冷烫镭射银；希希芙款178×100mm，其余160×100mm；叠放为同款正背面。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-cissia-dessert-postcard.webp",
+        "alt": "非委托日·希希芙甜点烫色明信片 · 原摊宣独立裁图",
+        "sourceWidth": 269,
+        "sourceHeight": 190,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-meal-postcard",
+      "name": "非委托日·希希芙蛋包饭烫色明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "冷烫镭射银；希希芙款178×100mm，其余160×100mm；叠放为同款正背面。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-cissia-meal-postcard.webp",
+        "alt": "非委托日·希希芙蛋包饭烫色明信片 · 原摊宣独立裁图",
+        "sourceWidth": 270,
+        "sourceHeight": 187,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-anton-postcard",
+      "name": "非委托日·安东便当烫色明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "安东"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "冷烫镭射银；希希芙款178×100mm，其余160×100mm；叠放为同款正背面。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-anton-postcard.webp",
+        "alt": "非委托日·安东便当烫色明信片 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 241,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-billy-postcard",
+      "name": "非委托日·比利购物烫色明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "比利"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "冷烫镭射银；希希芙款178×100mm，其余160×100mm；叠放为同款正背面。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-billy-postcard.webp",
+        "alt": "非委托日·比利购物烫色明信片 · 原摊宣独立裁图",
+        "sourceWidth": 267,
+        "sourceHeight": 250,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-dessert-micro",
+      "name": "非委托日·希希芙甜点艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 28,
+      "unit": "张",
+      "note": "254×140mm，琉光纸、镭射银滚边。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-cissia-dessert-micro.webp",
+        "alt": "非委托日·希希芙甜点艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 320,
+        "sourceHeight": 182,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-meal-micro",
+      "name": "非委托日·希希芙蛋包饭艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 28,
+      "unit": "张",
+      "note": "254×140mm，琉光纸、镭射金滚边。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-cissia-meal-micro.webp",
+        "alt": "非委托日·希希芙蛋包饭艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 320,
+        "sourceHeight": 183,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-billy-micro",
+      "name": "非委托日·比利购物艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "比利"
+      ],
+      "price": 24,
+      "unit": "张",
+      "note": "210×132mm，蚀刻纸、镭射银滚边。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-billy-micro.webp",
+        "alt": "非委托日·比利购物艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 259,
+        "sourceHeight": 401,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-dessert-acrylic",
+      "name": "非委托日·希希芙甜点亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 38,
+      "unit": "张",
+      "note": "230×130mm，柯印、双层景深。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-cissia-dessert-acrylic.webp",
+        "alt": "非委托日·希希芙甜点亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 554,
+        "sourceHeight": 317,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-meal-acrylic",
+      "name": "非委托日·希希芙蛋包饭亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 38,
+      "unit": "张",
+      "note": "230×130mm，柯印、双层景深。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-dayoff-cissia-meal-acrylic.webp",
+        "alt": "非委托日·希希芙蛋包饭亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 554,
+        "sourceHeight": 320,
+        "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-promeia-badge",
+      "name": "黑枝马戏团·普罗米娅双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "price": 6,
+      "unit": "个",
+      "note": "58×58mm，柯式印刷、烫银光炬、反光透胶。原图单价明确6元；暗色工艺层参考不另计。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-promeia-badge.webp",
+        "alt": "黑枝马戏团·普罗米娅双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-promeia-instax",
+      "name": "黑枝马戏团·普罗米娅对裱拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "100×65mm，逆向镭射银对裱；同款正背面一起展示。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-promeia-instax.webp",
+        "alt": "黑枝马戏团·普罗米娅对裱拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 191,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-promeia-film",
+      "name": "黑枝马戏团·普罗米娅纸夹胶片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "price": 12,
+      "unit": "份",
+      "note": "125×60mm，菲林胶片、柯式印刷；纸夹与抽出胶片为同一份。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-promeia-film.webp",
+        "alt": "黑枝马戏团·普罗米娅纸夹胶片 · 原摊宣独立裁图",
+        "sourceWidth": 266,
+        "sourceHeight": 279,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-promeia-micro",
+      "name": "黑枝马戏团·普罗米娅艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "price": 24,
+      "unit": "张",
+      "note": "210×132mm，琉光纸及不同滚边；按清晰菜单中文字保留角色名。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-promeia-micro.webp",
+        "alt": "黑枝马戏团·普罗米娅艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 212,
+        "sourceHeight": 329,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-zhao-badge",
+      "name": "黑枝马戏团·照双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "照"
+      ],
+      "price": 6,
+      "unit": "个",
+      "note": "58×58mm，柯式印刷、烫银光炬、反光透胶。原图单价明确6元；暗色工艺层参考不另计。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-zhao-badge.webp",
+        "alt": "黑枝马戏团·照双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 187,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-zhao-instax",
+      "name": "黑枝马戏团·照对裱拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "照"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "100×65mm，逆向镭射银对裱；同款正背面一起展示。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-zhao-instax.webp",
+        "alt": "黑枝马戏团·照对裱拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 201,
+        "sourceHeight": 219,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-zhao-film",
+      "name": "黑枝马戏团·照纸夹胶片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "照"
+      ],
+      "price": 12,
+      "unit": "份",
+      "note": "125×60mm，菲林胶片、柯式印刷；纸夹与抽出胶片为同一份。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-zhao-film.webp",
+        "alt": "黑枝马戏团·照纸夹胶片 · 原摊宣独立裁图",
+        "sourceWidth": 261,
+        "sourceHeight": 276,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-zhao-micro",
+      "name": "黑枝马戏团·照艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "照"
+      ],
+      "price": 24,
+      "unit": "张",
+      "note": "210×132mm，琉光纸及不同滚边；按清晰菜单中文字保留角色名。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-zhao-micro.webp",
+        "alt": "黑枝马戏团·照艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 212,
+        "sourceHeight": 329,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-dialyn-badge",
+      "name": "黑枝马戏团·琉音双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "琉音"
+      ],
+      "price": 6,
+      "unit": "个",
+      "note": "58×58mm，柯式印刷、烫银光炬、反光透胶。原图单价明确6元；暗色工艺层参考不另计。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-dialyn-badge.webp",
+        "alt": "黑枝马戏团·琉音双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 185,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-dialyn-instax",
+      "name": "黑枝马戏团·琉音对裱拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "琉音"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "100×65mm，逆向镭射银对裱；同款正背面一起展示。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-dialyn-instax.webp",
+        "alt": "黑枝马戏团·琉音对裱拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 187,
+        "sourceHeight": 219,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-dialyn-film",
+      "name": "黑枝马戏团·琉音纸夹胶片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "琉音"
+      ],
+      "price": 12,
+      "unit": "份",
+      "note": "125×60mm，菲林胶片、柯式印刷；纸夹与抽出胶片为同一份。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-dialyn-film.webp",
+        "alt": "黑枝马戏团·琉音纸夹胶片 · 原摊宣独立裁图",
+        "sourceWidth": 265,
+        "sourceHeight": 247,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-dialyn-micro",
+      "name": "黑枝马戏团·琉音艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "琉音"
+      ],
+      "price": 24,
+      "unit": "张",
+      "note": "210×132mm，琉光纸及不同滚边；按清晰菜单中文字保留角色名。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-dialyn-micro.webp",
+        "alt": "黑枝马戏团·琉音艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 212,
+        "sourceHeight": 328,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-banyue-badge",
+      "name": "黑枝马戏团·般岳双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "般岳"
+      ],
+      "price": 6,
+      "unit": "个",
+      "note": "58×58mm，柯式印刷、烫银光炬、反光透胶。原图单价明确6元；暗色工艺层参考不另计。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-banyue-badge.webp",
+        "alt": "黑枝马戏团·般岳双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 185,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-banyue-film",
+      "name": "黑枝马戏团·般岳纸夹胶片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "般岳"
+      ],
+      "price": 12,
+      "unit": "份",
+      "note": "125×60mm，菲林胶片、柯式印刷；纸夹与抽出胶片为同一份。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-banyue-film.webp",
+        "alt": "黑枝马戏团·般岳纸夹胶片 · 原摊宣独立裁图",
+        "sourceWidth": 270,
+        "sourceHeight": 252,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-circus-banyue-micro",
+      "name": "黑枝马戏团·般岳艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "般岳"
+      ],
+      "price": 24,
+      "unit": "张",
+      "note": "210×132mm，琉光纸及不同滚边；按清晰菜单中文字保留角色名。",
+      "sourceImage": 4,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-circus-banyue-micro.webp",
+        "alt": "黑枝马戏团·般岳艺术微喷色纸 · 原摊宣独立裁图",
+        "sourceWidth": 212,
+        "sourceHeight": 328,
+        "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+      }
+    },
+    {
+      "id": "d05-noah-archive-ellen-badge",
+      "name": "艾莲旧版·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "往期制品菜单明确在本次D05售卖；尺寸与细小工艺字未能可靠辨清。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-ellen-badge.webp",
+        "alt": "艾莲旧版·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 73,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-archive-ellen-folder",
+      "name": "艾莲旧版·文件夹",
+      "category": "文件夹",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。正背面为一件完整制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-ellen-folder.webp",
+        "alt": "艾莲旧版·文件夹 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-ellen-postcard",
+      "name": "艾莲旧版·逆向明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。正背面为一件完整制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-ellen-postcard.webp",
+        "alt": "艾莲旧版·逆向明信片 · 原摊宣独立裁图",
+        "sourceWidth": 221,
+        "sourceHeight": 67,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-ellen-poster",
+      "name": "艾莲旧版·艺术微喷海报",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。菜单共用同一画面示意，海报12元与亚克力色纸48元为不同制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-ellen-poster.webp",
+        "alt": "艾莲旧版·艺术微喷海报 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-ellen-acrylic",
+      "name": "艾莲旧版·亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 48,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。菜单共用同一画面示意，海报12元与亚克力色纸48元为不同制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-ellen-acrylic.webp",
+        "alt": "艾莲旧版·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-ellen-fold-gift",
+      "name": "艾莲旧版·配套折页卡赠品",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "艾莲"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "原菜单与徽章同栏并标“赠”，具体购买条件未展开；未列单卖售价，领取时向摊主确认。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-ellen-fold-gift.webp",
+        "alt": "艾莲旧版·配套折页卡赠品 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-memory-badge",
+      "name": "记忆碎片·大椭圆双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "往期制品菜单明确在本次D05售卖；尺寸与细小工艺字未能可靠辨清。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-memory-badge.webp",
+        "alt": "记忆碎片·大椭圆双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 93,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-archive-memory-folder",
+      "name": "记忆碎片·文件夹",
+      "category": "文件夹",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。正背面为一件完整制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-memory-folder.webp",
+        "alt": "记忆碎片·文件夹 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-memory-postcard",
+      "name": "记忆碎片·逆向明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。正背面为一件完整制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-memory-postcard.webp",
+        "alt": "记忆碎片·逆向明信片 · 原摊宣独立裁图",
+        "sourceWidth": 221,
+        "sourceHeight": 67,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-memory-poster",
+      "name": "记忆碎片·艺术微喷海报",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。菜单共用同一画面示意，海报12元与亚克力色纸48元为不同制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-memory-poster.webp",
+        "alt": "记忆碎片·艺术微喷海报 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-memory-acrylic",
+      "name": "记忆碎片·亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 48,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。菜单共用同一画面示意，海报12元与亚克力色纸48元为不同制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-memory-acrylic.webp",
+        "alt": "记忆碎片·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-memory-fold-gift",
+      "name": "记忆碎片·配套折页卡赠品",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "份",
+      "note": "原菜单与徽章同栏并标“赠”，具体购买条件未展开；未列单卖售价，领取时向摊主确认。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-memory-fold-gift.webp",
+        "alt": "记忆碎片·配套折页卡赠品 · 原摊宣独立裁图",
+        "sourceWidth": 121,
+        "sourceHeight": 90,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-memory-fold-gift"
+      }
+    },
+    {
+      "id": "d05-noah-archive-tea-badge",
+      "name": "午茶时间·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "青衣"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "往期制品菜单明确在本次D05售卖；尺寸与细小工艺字未能可靠辨清。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-tea-badge.webp",
+        "alt": "午茶时间·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 73,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-archive-tea-folder",
+      "name": "午茶时间·文件夹",
+      "category": "文件夹",
+      "acquisition": "sale",
+      "characters": [
+        "青衣",
+        "赛斯"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。正背面为一件完整制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-tea-folder.webp",
+        "alt": "午茶时间·文件夹 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-tea-folder"
+      }
+    },
+    {
+      "id": "d05-noah-archive-tea-postcard",
+      "name": "午茶时间·逆向明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "青衣",
+        "赛斯"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。正背面为一件完整制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-tea-postcard.webp",
+        "alt": "午茶时间·逆向明信片 · 原摊宣独立裁图",
+        "sourceWidth": 221,
+        "sourceHeight": 67,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-tea-postcard"
+      }
+    },
+    {
+      "id": "d05-noah-archive-tea-poster",
+      "name": "午茶时间·艺术微喷海报",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "青衣",
+        "赛斯"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。菜单共用同一画面示意，海报12元与亚克力色纸48元为不同制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-tea-poster.webp",
+        "alt": "午茶时间·艺术微喷海报 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-tea-poster"
+      }
+    },
+    {
+      "id": "d05-noah-archive-tea-acrylic",
+      "name": "午茶时间·亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "青衣",
+        "赛斯"
+      ],
+      "price": 48,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。菜单共用同一画面示意，海报12元与亚克力色纸48元为不同制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-tea-acrylic.webp",
+        "alt": "午茶时间·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-tea-acrylic"
+      }
+    },
+    {
+      "id": "d05-noah-archive-tea-fold-gift",
+      "name": "午茶时间·配套折页卡赠品",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "份",
+      "note": "原菜单与徽章同栏并标“赠”，具体购买条件未展开；未列单卖售价，领取时向摊主确认。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-tea-fold-gift.webp",
+        "alt": "午茶时间·配套折页卡赠品 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-tea-fold-gift"
+      }
+    },
+    {
+      "id": "d05-noah-archive-puzzle-badge",
+      "name": "回忆拼图·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "往期制品菜单明确在本次D05售卖；尺寸与细小工艺字未能可靠辨清。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-puzzle-badge.webp",
+        "alt": "回忆拼图·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 73,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-archive-puzzle-folder",
+      "name": "回忆拼图·文件夹",
+      "category": "文件夹",
+      "acquisition": "sale",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。正背面为一件完整制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-puzzle-folder.webp",
+        "alt": "回忆拼图·文件夹 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-puzzle-folder"
+      }
+    },
+    {
+      "id": "d05-noah-archive-puzzle-postcard",
+      "name": "回忆拼图·逆向明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。正背面为一件完整制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-puzzle-postcard.webp",
+        "alt": "回忆拼图·逆向明信片 · 原摊宣独立裁图",
+        "sourceWidth": 221,
+        "sourceHeight": 67,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-puzzle-postcard"
+      }
+    },
+    {
+      "id": "d05-noah-archive-puzzle-poster",
+      "name": "回忆拼图·艺术微喷海报",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。菜单共用同一画面示意，海报12元与亚克力色纸48元为不同制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-puzzle-poster.webp",
+        "alt": "回忆拼图·艺术微喷海报 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-puzzle-poster"
+      }
+    },
+    {
+      "id": "d05-noah-archive-puzzle-acrylic",
+      "name": "回忆拼图·亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "price": 48,
+      "unit": "张",
+      "note": "往期制品菜单公开售价；细小尺寸工艺未可靠辨清。菜单共用同一画面示意，海报12元与亚克力色纸48元为不同制品。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-puzzle-acrylic.webp",
+        "alt": "回忆拼图·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-puzzle-acrylic"
+      }
+    },
+    {
+      "id": "d05-noah-archive-puzzle-fold-gift",
+      "name": "回忆拼图·配套折页卡赠品",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "份",
+      "note": "原菜单与徽章同栏并标“赠”，具体购买条件未展开；未列单卖售价，领取时向摊主确认。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-puzzle-fold-gift.webp",
+        "alt": "回忆拼图·配套折页卡赠品 · 原摊宣独立裁图",
+        "sourceWidth": 119,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-puzzle-fold-gift"
+      }
+    },
+    {
+      "id": "d05-noah-archive-angels-folder",
+      "name": "妄想天使·文件夹",
+      "category": "文件夹",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "往期制品菜单；正背面为同一件，具体尺寸工艺字太小，未猜填。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-angels-folder.webp",
+        "alt": "妄想天使·文件夹 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 77,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-angels-postcard",
+      "name": "妄想天使·逆向明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "往期制品菜单；正背面为同一件，具体尺寸工艺字太小，未猜填。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-angels-postcard.webp",
+        "alt": "妄想天使·逆向明信片 · 原摊宣独立裁图",
+        "sourceWidth": 223,
+        "sourceHeight": 67,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-angels-poster",
+      "name": "妄想天使·艺术微喷海报",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "往期制品菜单；正背面为同一件，具体尺寸工艺字太小，未猜填。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-angels-poster.webp",
+        "alt": "妄想天使·艺术微喷海报 · 原摊宣独立裁图",
+        "sourceWidth": 176,
+        "sourceHeight": 103,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-angels-acrylic",
+      "name": "妄想天使·亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 48,
+      "unit": "张",
+      "note": "菜单与12元纸海报共用画面示意，48元为亚克力色纸。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-angels-acrylic.webp",
+        "alt": "妄想天使·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 176,
+        "sourceHeight": 103,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-robot-folder",
+      "name": "随便观合影旧版·文件夹",
+      "category": "文件夹",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "往期制品菜单；正背面为同一件，具体尺寸工艺字太小，未猜填。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-robot-folder.webp",
+        "alt": "随便观合影旧版·文件夹 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 77,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-robot-postcard",
+      "name": "随便观合影旧版·逆向明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "往期制品菜单；正背面为同一件，具体尺寸工艺字太小，未猜填。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-robot-postcard.webp",
+        "alt": "随便观合影旧版·逆向明信片 · 原摊宣独立裁图",
+        "sourceWidth": 223,
+        "sourceHeight": 67,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-robot-poster",
+      "name": "随便观合影旧版·艺术微喷海报",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "往期制品菜单；正背面为同一件，具体尺寸工艺字太小，未猜填。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-robot-poster.webp",
+        "alt": "随便观合影旧版·艺术微喷海报 · 原摊宣独立裁图",
+        "sourceWidth": 176,
+        "sourceHeight": 101,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-lucy-badge",
+      "name": "露西旧版·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "露西"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "往期菜单，具体细小工艺尺寸未辨清。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-lucy-badge.webp",
+        "alt": "露西旧版·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 77,
+        "sourceHeight": 77,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-archive-lucy-lenticular",
+      "name": "露西旧版·光栅卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "露西"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "原图并列为光栅卡不同角度及背面，不拆成额外款。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-lucy-lenticular.webp",
+        "alt": "露西旧版·光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 204,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-archive-lucy-fold-gift",
+      "name": "露西旧版·配套折页卡赠品",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "露西"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "原菜单与徽章同栏标“赠”；具体随购条件未展开，现场确认。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-lucy-fold-gift.webp",
+        "alt": "露西旧版·配套折页卡赠品 · 原摊宣独立裁图",
+        "sourceWidth": 120,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "d05-noah-archive-action-shark",
+      "name": "逆向明信片·鲨鱼款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "往期菜单；原图按鲨鱼、坠落、突刺区分，具体角色名未标。正背面展示为一件。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-action-shark.webp",
+        "alt": "逆向明信片·鲨鱼款 · 原摊宣独立裁图",
+        "sourceWidth": 214,
+        "sourceHeight": 66,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-archive-action-fall",
+      "name": "逆向明信片·坠落款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 8,
+      "unit": "张",
+      "note": "往期菜单；原图按鲨鱼、坠落、突刺区分，具体角色名未标。正背面展示为一件。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-action-fall.webp",
+        "alt": "逆向明信片·坠落款 · 原摊宣独立裁图",
+        "sourceWidth": 214,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-action-fall"
+      }
+    },
+    {
+      "id": "d05-noah-archive-action-thrust",
+      "name": "逆向明信片·突刺款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 8,
+      "unit": "张",
+      "note": "往期菜单；原图按鲨鱼、坠落、突刺区分，具体角色名未标。正背面展示为一件。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-archive-action-thrust.webp",
+        "alt": "逆向明信片·突刺款 · 原摊宣独立裁图",
+        "sourceWidth": 214,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/d05-noah-part4/menu-3.webp"
+      },
+      "imageStatus": "low_resolution",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-archive-action-thrust"
+      }
+    },
+    {
+      "id": "d05-noah-bangboo-menu-1",
+      "name": "BANGBOO’S MENU明信片·布丁菜单",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。插画署名染式咖啡；菜单未写单张尺寸。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-1.webp",
+        "alt": "BANGBOO’S MENU明信片·布丁菜单 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-bangboo-menu-2",
+      "name": "BANGBOO’S MENU明信片·咖啡菜单",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。插画署名染式咖啡；菜单未写单张尺寸。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-2.webp",
+        "alt": "BANGBOO’S MENU明信片·咖啡菜单 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-bangboo-menu-3",
+      "name": "BANGBOO’S MENU明信片·彩色饮料菜单",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。插画署名染式咖啡；菜单未写单张尺寸。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-3.webp",
+        "alt": "BANGBOO’S MENU明信片·彩色饮料菜单 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-bangboo-menu-4",
+      "name": "BANGBOO’S MENU明信片·吐司饮料菜单",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。插画署名染式咖啡；菜单未写单张尺寸。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-4.webp",
+        "alt": "BANGBOO’S MENU明信片·吐司饮料菜单 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-bangboo-menu-5",
+      "name": "BANGBOO’S MENU明信片·串烧菜单",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。插画署名染式咖啡；菜单未写单张尺寸。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-5.webp",
+        "alt": "BANGBOO’S MENU明信片·串烧菜单 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-bangboo-menu-6",
+      "name": "BANGBOO’S MENU明信片·玉米卷菜单",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。插画署名染式咖啡；菜单未写单张尺寸。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-6.webp",
+        "alt": "BANGBOO’S MENU明信片·玉米卷菜单 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-bangboo-menu-7",
+      "name": "BANGBOO’S MENU明信片·法棍菜单",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。插画署名染式咖啡；菜单未写单张尺寸。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-7.webp",
+        "alt": "BANGBOO’S MENU明信片·法棍菜单 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-bangboo-menu-8",
+      "name": "BANGBOO’S MENU明信片·焦糖布丁菜单",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。插画署名染式咖啡；菜单未写单张尺寸。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-8.webp",
+        "alt": "BANGBOO’S MENU明信片·焦糖布丁菜单 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "d05-noah-bangboo-photo-card",
+      "name": "小邦布合影透卡",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。原图说明是美食邦布企划的组合技，插画染式咖啡。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-photo-card.webp",
+        "alt": "小邦布合影透卡 · 原摊宣独立裁图",
+        "sourceWidth": 140,
+        "sourceHeight": 179,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "d05-noah-tall-bunny-coaster-happy",
+      "name": "高耳姬PU皮杯垫特典·开心款",
+      "category": "杯垫",
+      "acquisition": "gift",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "FES现场预订高耳姬努努，并向天才阿松老师出示记录即可领取；是否可自选两种图案未写。并非无条件免费杯垫。原图未标B06限定。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-tall-bunny-coaster-happy.webp",
+        "alt": "高耳姬PU皮杯垫特典·开心款 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "d05-noah-tall-bunny-coaster-glasses",
+      "name": "高耳姬PU皮杯垫特典·眼镜款",
+      "category": "杯垫",
+      "acquisition": "gift",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "FES现场预订高耳姬努努，并向天才阿松老师出示记录即可领取；是否可自选两种图案未写。并非无条件免费杯垫。原图未标B06限定。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-tall-bunny-coaster-glasses.webp",
+        "alt": "高耳姬PU皮杯垫特典·眼镜款 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 124,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "d05-noah-bangboo-menu-bag",
+      "name": "BANGBOO’S MENU纸袋（消费即赠）",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "联合图明确任意摊位消费即赠；图示正背两面整体保留，数量及材质尺寸未写。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-menu-bag.webp",
+        "alt": "BANGBOO’S MENU纸袋（消费即赠） · 原摊宣独立裁图",
+        "sourceWidth": 202,
+        "sourceHeight": 150,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "d05-noah-bangboo-pillow-orange",
+      "name": "小邦布抱枕·橙色装束款",
+      "category": "抱枕",
+      "acquisition": "gift",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "消费满89元赠，数量较少；联合图未限定单摊。图示三款，是否可选及累赠规则未写，现场确认。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-pillow-orange.webp",
+        "alt": "小邦布抱枕·橙色装束款 · 原摊宣独立裁图",
+        "sourceWidth": 103,
+        "sourceHeight": 148,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "d05-noah-bangboo-pillow-white",
+      "name": "小邦布抱枕·白色款",
+      "category": "抱枕",
+      "acquisition": "gift",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "消费满89元赠，数量较少；联合图未限定单摊。图示三款，是否可选及累赠规则未写，现场确认。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-pillow-white.webp",
+        "alt": "小邦布抱枕·白色款 · 原摊宣独立裁图",
+        "sourceWidth": 107,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "d05-noah-bangboo-pillow-shark",
+      "name": "小邦布抱枕·鲨鱼款",
+      "category": "抱枕",
+      "acquisition": "gift",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "消费满89元赠，数量较少；联合图未限定单摊。图示三款，是否可选及累赠规则未写，现场确认。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-bangboo-pillow-shark.webp",
+        "alt": "小邦布抱枕·鲨鱼款 · 原摊宣独立裁图",
+        "sourceWidth": 139,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "d05-noah-montefio-gift-activity",
+      "name": "蒙特夫特供纪念品随机领取",
+      "category": "活动",
+      "acquisition": "free",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "次",
+      "note": "与蒙特夫集团犬匠联合合作的纪念品活动。原图说明每位绳匠将带上“萝卜”进行一次“开箱”，从中随机获取一枚专属战利品，款式仍在开放中。图为活动公告，网格插画与问号不是已确定独立实物；具体载体、全部款式及额外条件未写。同时关注所在摊位画师与社团任一平台账号（D05为寰宇诺亚及夜旅），并加入QQ群，之后在摊位上/侧方出示给工作人员可领取2份；多关注可多领取1份。无特殊标注限定的无料/特典两个摊位皆可领取，也欢迎展前互换。",
+      "sourceImage": 1,
+      "sourcePart": 4,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-montefio-gift-activity.webp",
+        "alt": "蒙特夫特供纪念品随机领取 · 原摊宣独立裁图",
+        "sourceWidth": 739,
+        "sourceHeight": 335,
+        "sourcePoster": "assets/d05-noah-part4/menu-1.webp"
+      }
+    },
+    {
+      "id": "d05-noah-socks-sunbringer",
+      "name": "SUNBRINGER印象袜",
+      "category": "服饰",
+      "acquisition": "unknown",
+      "characters": [
+        "SUNBRINGER"
+      ],
+      "price": null,
+      "unit": "款",
+      "note": "本次FES D05带来实物展示，后续开团制作；未声明现场出售。照片展示正反视图，原图未写售价、尺码。",
+      "sourceImage": 1,
+      "sourcePart": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b050cfc00000000250135fc?xsec_token=ABilI8RkEyDYET4YyD4-TuWWqW6030jxtSUXToIXzMJ_0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-socks-sunbringer.webp",
+        "alt": "SUNBRINGER印象袜 · 原摊宣独立裁图",
+        "sourceWidth": 209,
+        "sourceHeight": 315,
+        "sourcePoster": "assets/d05-noah-part5/menu-1.webp"
+      },
+      "priceLabel": "仅展示·后续开团",
+      "imageStatus": "source_photo"
+    },
+    {
+      "id": "d05-noah-socks-yeshunguang",
+      "name": "叶瞬光印象袜",
+      "category": "服饰",
+      "acquisition": "unknown",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": null,
+      "unit": "款",
+      "note": "本次FES D05带来实物展示，后续开团制作；未声明现场出售。照片展示正反视图，原图未写售价、尺码。",
+      "sourceImage": 1,
+      "sourcePart": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b050cfc00000000250135fc?xsec_token=ABilI8RkEyDYET4YyD4-TuWWqW6030jxtSUXToIXzMJ_0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-socks-yeshunguang.webp",
+        "alt": "叶瞬光印象袜 · 原摊宣独立裁图",
+        "sourceWidth": 212,
+        "sourceHeight": 315,
+        "sourcePoster": "assets/d05-noah-part5/menu-1.webp"
+      },
+      "priceLabel": "仅展示·后续开团",
+      "imageStatus": "source_photo"
+    },
+    {
+      "id": "d05-noah-socks-ellen",
+      "name": "艾莲印象袜",
+      "category": "服饰",
+      "acquisition": "unknown",
+      "characters": [
+        "艾莲"
+      ],
+      "price": null,
+      "unit": "款",
+      "note": "本次FES D05带来实物展示，后续开团制作；未声明现场出售。照片展示正反视图，原图未写售价、尺码。",
+      "sourceImage": 1,
+      "sourcePart": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b050cfc00000000250135fc?xsec_token=ABilI8RkEyDYET4YyD4-TuWWqW6030jxtSUXToIXzMJ_0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-socks-ellen.webp",
+        "alt": "艾莲印象袜 · 原摊宣独立裁图",
+        "sourceWidth": 212,
+        "sourceHeight": 315,
+        "sourcePoster": "assets/d05-noah-part5/menu-1.webp"
+      },
+      "priceLabel": "仅展示·后续开团",
+      "imageStatus": "source_photo"
+    },
+    {
+      "id": "d05-noah-socks-tiger",
+      "name": "神秘虎破王印象袜",
+      "category": "服饰",
+      "acquisition": "unknown",
+      "characters": [],
+      "price": null,
+      "unit": "款",
+      "note": "本次FES D05带来实物展示，后续开团制作；未声明现场出售。犬匠合作款实物图；角色/图案名称按原帖标注。",
+      "sourceImage": 1,
+      "sourcePart": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b050cfc00000000250135fc?xsec_token=ABilI8RkEyDYET4YyD4-TuWWqW6030jxtSUXToIXzMJ_0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-socks-tiger.webp",
+        "alt": "神秘虎破王印象袜 · 原摊宣独立裁图",
+        "sourceWidth": 217,
+        "sourceHeight": 315,
+        "sourcePoster": "assets/d05-noah-part5/menu-1.webp"
+      },
+      "priceLabel": "仅展示·后续开团",
+      "imageStatus": "source_photo",
+      "sourceKey": "d05-noah",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d05-noah-socks-tiger"
+      }
+    },
+    {
+      "id": "d05-noah-socks-bangboo-pair",
+      "name": "洛克布＆克拉布袜子",
+      "category": "服饰",
+      "acquisition": "unknown",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "款",
+      "note": "本次FES D05带来实物展示，后续开团制作；未声明现场出售。天才阿松合作；原图明确设计中，只有设计示意，尚非成品实拍。",
+      "sourceImage": 1,
+      "sourcePart": 5,
+      "creatorName": "寰宇诺亚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b050cfc00000000250135fc?xsec_token=ABilI8RkEyDYET4YyD4-TuWWqW6030jxtSUXToIXzMJ_0=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d05-noah/products/d05-noah-socks-bangboo-pair.webp",
+        "alt": "洛克布＆克拉布袜子 · 原摊宣独立裁图",
+        "sourceWidth": 250,
+        "sourceHeight": 326,
+        "sourcePoster": "assets/d05-noah-part5/menu-1.webp"
+      },
+      "priceLabel": "仅展示·后续开团",
+      "imageStatus": "design_preview"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "characters",
+      "reason": "Velina、Claret、Norma、SUNBRINGER只保留清晰英文名；旧品未标姓名的画面按系列或场景命名。"
+    },
+    {
+      "field": "priceRule",
+      "productIds": [
+        "d05-noah-hollow-bag",
+        "d05-noah-fes-bag"
+      ],
+      "reason": "第一、二弹各写满40赠纸袋，第四弹联合页写D05纸袋40/89满赠但未逐款分配，保留来源差异，现场确认。"
+    },
+    {
+      "field": "specification",
+      "reason": "往期菜单细字尺寸工艺无法可靠识别，售价及完整图案可读，未猜填。部分原图以同一画面同时示意纸海报与亚克力色纸，已按两种商品/售价分别录入。"
+    },
+    {
+      "field": "acquisition",
+      "reason": "旧版配套折页卡只有“赠”字，具体条件未展开；联合物料部分可选规则未写。蒙特夫纪念品作为随机活动记录，不把插画网格和问号拆成商品。"
+    },
+    {
+      "field": "image",
+      "reason": "洛克布＆克拉布袜子处于设计中，保留设计预览并注明；其余袜子使用实际实拍近图。"
+    }
+  ],
+  "deduplicated": [
+    {
+      "kept": "d05-noah-fione-micro",
+      "duplicateSource": "evidence/d05-noah-part3/menu-2.webp",
+      "reason": "同一菲欧妮图，24元微喷色纸，13.2×21cm与210×132mm等价。"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "reason": "B06限定的BANGBOO菜单海报、妄想萃取企划物料、邦布后室电影明信片及怪谈工牌未挂到D05；可作为B06后续补充来源。"
+    }
+  ],
+  "counts": {
+    "sale": 106,
+    "gift": 13,
+    "free": 10,
+    "unknown": 5,
+    "products": 134,
+    "exactCrops": 134,
+    "savedOriginals": 18
+  },
+  "method": "18张原图保留；所有独立图片来自实际原图矩形裁剪，逐像素核对。跨弹去重，不对不同销售摊位作全局去重。"
+}

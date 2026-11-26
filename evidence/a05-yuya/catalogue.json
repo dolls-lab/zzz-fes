@@ -1,0 +1,819 @@
+{
+  "boothFacts": {
+    "number": "A05",
+    "zone": "A",
+    "name": "YUYA🐟",
+    "formalBoothName": "",
+    "coverTitle": "请支持妄想天使",
+    "event": "绝区零 2026 FES",
+    "venue": "杭州大会展中心",
+    "dates": [],
+    "creator": {
+      "name": "YUYA🐟",
+      "xhsId": "4223544852",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/6119380700000000200296d5",
+      "verifiedAt": "2026-11-25"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6af26e82000000002b01ca75?xsec_token=AB0VLh0bHJaIq7-TL-TeUD_GV0dYLlSsczKV528aOw9N0=&xsec_source=",
+    "sourceImageCount": 7,
+    "note": "A05 和杭州大会展中心均由封面标注。封面请支持妄想天使未明确标为正式摊名，展示名暂用账号；创作者ID印刷末字未可靠辨清。正文说暂定菜单、后续可能小改，二编更新满赠及上调签绘金额。"
+  },
+  "products": [
+    {
+      "id": "a05-yuya-p2-gift-bag",
+      "name": "妄想天使塑料手提袋·满赠",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": null,
+      "unit": "",
+      "note": "当前更新菜单：消费满 25 元赠，23×33cm；25 元为消费门槛，不是袋子售价。",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p2-gift-bag.webp",
+        "alt": "妄想天使塑料手提袋·满赠（原帖局部）",
+        "sourceWidth": 306,
+        "sourceHeight": 458,
+        "sourcePoster": "assets/a05-yuya/menu-2.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p2-stamp-service",
+      "name": "妄想天使超大印章·购买后可盖",
+      "category": "印章",
+      "acquisition": "gift",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": null,
+      "unit": "",
+      "note": "当前更新菜单：购买任意制品可盖 9×12cm 印章。是盖章服务，不是赠送印章本体；是否需自备承印物未说明。",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p2-stamp-service.webp",
+        "alt": "妄想天使超大印章·购买后可盖（原帖局部）",
+        "sourceWidth": 349,
+        "sourceHeight": 479,
+        "sourcePoster": "assets/a05-yuya/menu-2.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p2-gift-sketch",
+      "name": "自选神秘签绘·满赠",
+      "category": "签绘",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "",
+      "note": "二编更新菜单门槛为满 98 元赠，每日提供 20 份、数量有限。98 元为消费门槛，不是单售价。原帖仅展示问号占位图，没有签绘实物图片或角色清单；此裁图原样保留占位示意。",
+      "sourceImage": 2,
+      "imageStatus": "placeholder",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p2-gift-sketch.webp",
+        "alt": "自选神秘签绘·满赠（原帖问号示意，非实物）",
+        "sourceWidth": 260,
+        "sourceHeight": 253,
+        "sourcePoster": "assets/a05-yuya/menu-2.webp"
+      },
+      "sourceKey": "a05-yuya",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af26e82000000002b01ca75?xsec_token=AB0VLh0bHJaIq7-TL-TeUD_GV0dYLlSsczKV528aOw9N0=&xsec_source=",
+      "creatorName": "YUYA🐟",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a05-yuya-p2-gift-sketch"
+      }
+    },
+    {
+      "id": "a05-yuya-p2-follow-origami",
+      "name": "铃妹＆妄想天使·东西南北折纸",
+      "category": "纸品",
+      "acquisition": "gift",
+      "characters": [
+        "铃",
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "关注赠一张；原帖展示展开/成品相关图示，未拆为两种独立赠品。",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p2-follow-origami.webp",
+        "alt": "铃妹＆妄想天使·东西南北折纸（原帖局部）",
+        "sourceWidth": 485,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/a05-yuya/menu-2.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p3-board-1",
+      "name": "妄想天使亚克力双闪色纸·爱芮款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "14×14cm；三款全收优惠 50 元。原帖陈列略有交叠，裁图保留实际可见部分。",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p3-board-1.webp",
+        "alt": "妄想天使亚克力双闪色纸·爱芮款（原帖局部）",
+        "sourceWidth": 363,
+        "sourceHeight": 411,
+        "sourcePoster": "assets/a05-yuya/menu-3.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p3-board-2",
+      "name": "妄想天使亚克力双闪色纸·千夏款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "14×14cm；三款全收优惠 50 元。原帖陈列略有交叠，裁图保留实际可见部分。",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p3-board-2.webp",
+        "alt": "妄想天使亚克力双闪色纸·千夏款（原帖局部）",
+        "sourceWidth": 333,
+        "sourceHeight": 337,
+        "sourcePoster": "assets/a05-yuya/menu-3.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p3-board-3",
+      "name": "妄想天使亚克力双闪色纸·南宫羽款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "14×14cm；三款全收优惠 50 元。原帖陈列略有交叠，裁图保留实际可见部分。",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p3-board-3.webp",
+        "alt": "妄想天使亚克力双闪色纸·南宫羽款（原帖局部）",
+        "sourceWidth": 397,
+        "sourceHeight": 410,
+        "sourcePoster": "assets/a05-yuya/menu-3.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p3-board-set",
+      "name": "妄想天使亚克力双闪色纸·三款全收",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 50,
+      "unit": "套",
+      "note": "原帖我全都要价格 50 元；含图示三款，单张价格 20 元。",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p3-board-set.webp",
+        "alt": "妄想天使亚克力双闪色纸·三款全收（原帖局部）",
+        "sourceWidth": 1019,
+        "sourceHeight": 416,
+        "sourcePoster": "assets/a05-yuya/menu-3.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p3-badge-1",
+      "name": "妄想天使双闪徽章·爱芮款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "65mm；三款全收优惠 25 元。",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p3-badge-1.webp",
+        "alt": "妄想天使双闪徽章·爱芮款（原帖局部）",
+        "sourceWidth": 235,
+        "sourceHeight": 237,
+        "sourcePoster": "assets/a05-yuya/menu-3.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p3-badge-2",
+      "name": "妄想天使双闪徽章·千夏款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "65mm；三款全收优惠 25 元。",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p3-badge-2.webp",
+        "alt": "妄想天使双闪徽章·千夏款（原帖局部）",
+        "sourceWidth": 235,
+        "sourceHeight": 236,
+        "sourcePoster": "assets/a05-yuya/menu-3.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p3-badge-3",
+      "name": "妄想天使双闪徽章·南宫羽款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "65mm；三款全收优惠 25 元。",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p3-badge-3.webp",
+        "alt": "妄想天使双闪徽章·南宫羽款（原帖局部）",
+        "sourceWidth": 236,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/a05-yuya/menu-3.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p3-badge-set",
+      "name": "妄想天使双闪徽章·三款全收",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 25,
+      "unit": "套",
+      "note": "65mm；原帖我全都要价格 25 元，单个 10 元。",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p3-badge-set.webp",
+        "alt": "妄想天使双闪徽章·三款全收（原帖局部）",
+        "sourceWidth": 712,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/a05-yuya/menu-3.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p4-transfer-sheet-1",
+      "name": "妄想日常系列转印贴·图示左款",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "两张图示为不同图案，每张 15 元；本条目为原图左侧。",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p4-transfer-sheet-1.webp",
+        "alt": "妄想日常系列转印贴·图示左款（原帖局部）",
+        "sourceWidth": 327,
+        "sourceHeight": 460,
+        "sourcePoster": "assets/a05-yuya/menu-4.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p4-transfer-sheet-2",
+      "name": "妄想日常系列转印贴·图示右款",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "两张图示为不同图案，每张 15 元；本条目为原图右侧。",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p4-transfer-sheet-2.webp",
+        "alt": "妄想日常系列转印贴·图示右款（原帖局部）",
+        "sourceWidth": 380,
+        "sourceHeight": 545,
+        "sourcePoster": "assets/a05-yuya/menu-4.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p4-thick-stand-1",
+      "name": "彩窗亚克力厚立牌·爱芮款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "6cm。",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p4-thick-stand-1.webp",
+        "alt": "彩窗亚克力厚立牌·爱芮款（原帖局部）",
+        "sourceWidth": 232,
+        "sourceHeight": 296,
+        "sourcePoster": "assets/a05-yuya/menu-4.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p4-thick-stand-2",
+      "name": "彩窗亚克力厚立牌·千夏款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "6cm。",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p4-thick-stand-2.webp",
+        "alt": "彩窗亚克力厚立牌·千夏款（原帖局部）",
+        "sourceWidth": 219,
+        "sourceHeight": 290,
+        "sourcePoster": "assets/a05-yuya/menu-4.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p4-thick-stand-3",
+      "name": "彩窗亚克力厚立牌·南宫羽款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "6cm。",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p4-thick-stand-3.webp",
+        "alt": "彩窗亚克力厚立牌·南宫羽款（原帖局部）",
+        "sourceWidth": 253,
+        "sourceHeight": 290,
+        "sourcePoster": "assets/a05-yuya/menu-4.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p4-free-square-sticker",
+      "name": "南宫羽似乎有些触动·方贴纸",
+      "category": "贴纸",
+      "acquisition": "free",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 0,
+      "unit": "",
+      "note": "原帖明确写这个是无料；未另列领取条件或限量规则。",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p4-free-square-sticker.webp",
+        "alt": "南宫羽似乎有些触动·方贴纸（原帖局部）",
+        "sourceWidth": 239,
+        "sourceHeight": 241,
+        "sourcePoster": "assets/a05-yuya/menu-4.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p5-lowell-brothers",
+      "name": "洛威尔兄弟（幼年）立牌",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安",
+        "赛斯"
+      ],
+      "price": 22,
+      "unit": "个",
+      "note": "10cm；原帖展示组合成品、拆分人物和底座，作为同一件立牌保留，不拆售人物或底座。",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p5-lowell-brothers.webp",
+        "alt": "洛威尔兄弟（幼年）立牌（原帖局部）",
+        "sourceWidth": 342,
+        "sourceHeight": 442,
+        "sourcePoster": "assets/a05-yuya/menu-5.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p5-slender-shadow-buckle",
+      "name": "瘦长邦影皮革收纳扣",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "瘦长邦影"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "原帖多只实物和正反图案共同展示，同一名称下未标不同款式，保留为一个商品条目。",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p5-slender-shadow-buckle.webp",
+        "alt": "瘦长邦影皮革收纳扣（原帖局部）",
+        "sourceWidth": 492,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/a05-yuya/menu-5.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p5-fabric-charm-1",
+      "name": "克拉蕾充棉织唛挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "克拉蕾"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "6cm；名称按原图标题转录。",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p5-fabric-charm-1.webp",
+        "alt": "克拉蕾充棉织唛挂件（原帖局部）",
+        "sourceWidth": 279,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/a05-yuya/menu-5.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p5-fabric-charm-2",
+      "name": "洛克茜充棉织唛挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "洛克茜"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "6cm；名称按原图标题转录。",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p5-fabric-charm-2.webp",
+        "alt": "洛克茜充棉织唛挂件（原帖局部）",
+        "sourceWidth": 202,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/a05-yuya/menu-5.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p6-lucky-omamori",
+      "name": "菲欧妮好运刺绣御守",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "原帖左侧为正反面示意，右侧为实物；本图取原帖实物展示，不拆成两款。",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p6-lucky-omamori.webp",
+        "alt": "菲欧妮好运刺绣御守（原帖局部）",
+        "sourceWidth": 285,
+        "sourceHeight": 386,
+        "sourcePoster": "assets/a05-yuya/menu-6.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p6-anby-charm",
+      "name": "安比彩窗亚克力双面滴胶挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "6cm。",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p6-anby-charm.webp",
+        "alt": "安比彩窗亚克力双面滴胶挂件（原帖局部）",
+        "sourceWidth": 190,
+        "sourceHeight": 334,
+        "sourcePoster": "assets/a05-yuya/menu-6.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p6-anby-magnet",
+      "name": "安比彩窗亚克力滴胶冰箱贴",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "price": 8,
+      "unit": "个",
+      "note": "",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p6-anby-magnet.webp",
+        "alt": "安比彩窗亚克力滴胶冰箱贴（原帖局部）",
+        "sourceWidth": 191,
+        "sourceHeight": 276,
+        "sourcePoster": "assets/a05-yuya/menu-6.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p6-shaker-charm-1",
+      "name": "仿吸塑亚克力摇摇乐挂件·千夏款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 26,
+      "unit": "个",
+      "note": "原帖标注往期余量；实时库存未确认。",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p6-shaker-charm-1.webp",
+        "alt": "仿吸塑亚克力摇摇乐挂件·千夏款（原帖局部）",
+        "sourceWidth": 248,
+        "sourceHeight": 291,
+        "sourcePoster": "assets/a05-yuya/menu-6.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p6-shaker-charm-2",
+      "name": "仿吸塑亚克力摇摇乐挂件·爱芮款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 26,
+      "unit": "个",
+      "note": "原帖标注往期余量；实时库存未确认。",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p6-shaker-charm-2.webp",
+        "alt": "仿吸塑亚克力摇摇乐挂件·爱芮款（原帖局部）",
+        "sourceWidth": 249,
+        "sourceHeight": 290,
+        "sourcePoster": "assets/a05-yuya/menu-6.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p6-shaker-charm-3",
+      "name": "仿吸塑亚克力摇摇乐挂件·南宫羽款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 26,
+      "unit": "个",
+      "note": "原帖标注往期余量；实时库存未确认。",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p6-shaker-charm-3.webp",
+        "alt": "仿吸塑亚克力摇摇乐挂件·南宫羽款（原帖局部）",
+        "sourceWidth": 248,
+        "sourceHeight": 290,
+        "sourcePoster": "assets/a05-yuya/menu-6.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p7-cotton-paper-magnet-1",
+      "name": "棉纸冰箱贴·千夏款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "往期余量；三款全收优惠 25 元。",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p7-cotton-paper-magnet-1.webp",
+        "alt": "棉纸冰箱贴·千夏款（原帖局部）",
+        "sourceWidth": 221,
+        "sourceHeight": 224,
+        "sourcePoster": "assets/a05-yuya/menu-7.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p7-cotton-paper-magnet-2",
+      "name": "棉纸冰箱贴·爱芮款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "往期余量；三款全收优惠 25 元。",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p7-cotton-paper-magnet-2.webp",
+        "alt": "棉纸冰箱贴·爱芮款（原帖局部）",
+        "sourceWidth": 217,
+        "sourceHeight": 221,
+        "sourcePoster": "assets/a05-yuya/menu-7.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p7-cotton-paper-magnet-3",
+      "name": "棉纸冰箱贴·南宫羽款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "往期余量；三款全收优惠 25 元。",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p7-cotton-paper-magnet-3.webp",
+        "alt": "棉纸冰箱贴·南宫羽款（原帖局部）",
+        "sourceWidth": 224,
+        "sourceHeight": 221,
+        "sourcePoster": "assets/a05-yuya/menu-7.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p7-cotton-paper-magnet-set",
+      "name": "棉纸冰箱贴·妄想天使三款全收",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 25,
+      "unit": "套",
+      "note": "往期余量；原帖我全都要 25 元/套，单个 10 元。",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p7-cotton-paper-magnet-set.webp",
+        "alt": "棉纸冰箱贴·妄想天使三款全收（原帖局部）",
+        "sourceWidth": 485,
+        "sourceHeight": 422,
+        "sourcePoster": "assets/a05-yuya/menu-7.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p7-belle-gold-card",
+      "name": "铃·触感膜烫金方卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "10cm；原帖标注往期余量。",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p7-belle-gold-card.webp",
+        "alt": "铃·触感膜烫金方卡（原帖局部）",
+        "sourceWidth": 350,
+        "sourceHeight": 354,
+        "sourcePoster": "assets/a05-yuya/menu-7.webp"
+      }
+    },
+    {
+      "id": "a05-yuya-p7-obol-sticker-set",
+      "name": "奥波勒斯小队 PVC 贴纸·10枚入",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "往期余量；原帖明确 10 枚入，展示五种图案，但未逐款列明数量分配，不拆成单枚售卖。",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/a05-yuya/products/a05-yuya-p7-obol-sticker-set.webp",
+        "alt": "奥波勒斯小队 PVC 贴纸·10枚入（原帖局部）",
+        "sourceWidth": 442,
+        "sourceHeight": 428,
+        "sourcePoster": "assets/a05-yuya/menu-7.webp"
+      }
+    }
+  ],
+  "giftRules": {
+    "sourceImage": 2,
+    "version": "当前原帖二编后的满赠须知",
+    "rules": [
+      {
+        "condition": "消费满25元",
+        "reward": "23×33cm塑料手提袋"
+      },
+      {
+        "condition": "购买任意",
+        "reward": "可盖9×12cm印章，不是赠印章本体"
+      },
+      {
+        "condition": "消费满98元",
+        "reward": "自选神秘签绘",
+        "limit": "每日20份"
+      },
+      {
+        "condition": "关注",
+        "reward": "铃妹＆妄想天使东西南北折纸一张"
+      }
+    ]
+  },
+  "unreadable": [
+    {
+      "sourceImage": 1,
+      "field": "正式摊位名",
+      "note": "只可确认账号、A05及封面宣传标题；未明确出现摊位名称字段。"
+    },
+    {
+      "sourceImage": 1,
+      "field": "印刷创作者ID末字",
+      "note": "可读 YUYA鱼，末字未可靠确认；不替代已核实的小红书用户名。"
+    },
+    {
+      "sourceImage": 2,
+      "field": "神秘签绘实物与角色",
+      "note": "原帖仅展示问号示意；未补绘、未推定款式。"
+    },
+    {
+      "sourceImage": 2,
+      "field": "赠品叠加及盖章承印物",
+      "note": "未说明各门槛是否叠加，以及是否需自带纸张。"
+    }
+  ],
+  "counts": {
+    "originalImages": 7,
+    "products": 34,
+    "saleProducts": 29,
+    "giftProducts": 4,
+    "freeProducts": 1
+  },
+  "extractionNote": "按原帖单件、套组优惠和赠品条件分别建条目。所有小图均为本地原帖精确裁图；神秘签绘只有原帖问号示意，已明确标注。",
+  "checkedAt": "2026-11-25"
+}

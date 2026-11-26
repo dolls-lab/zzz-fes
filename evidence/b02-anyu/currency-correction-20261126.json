@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-26",
+  "authority": "用户明确说明摊宣丁尼是人民币的可爱称法，按原数值人民币计价。",
+  "changes": [
+    {
+      "id": "b02-anyu-video-shop-wise",
+      "oldPrice": null,
+      "price": 28,
+      "sourceLabel": "28 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-video-shop-belle",
+      "oldPrice": null,
+      "price": 28,
+      "sourceLabel": "28 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-video-shop-set",
+      "oldPrice": null,
+      "price": 52,
+      "sourceLabel": "52 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-school-belle",
+      "oldPrice": null,
+      "price": 16,
+      "sourceLabel": "16 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-school-wise",
+      "oldPrice": null,
+      "price": 16,
+      "sourceLabel": "16 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-photo-1",
+      "oldPrice": null,
+      "price": 10,
+      "sourceLabel": "10 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-photo-2",
+      "oldPrice": null,
+      "price": 10,
+      "sourceLabel": "10 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-photo-3",
+      "oldPrice": null,
+      "price": 10,
+      "sourceLabel": "10 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-shining-proxies",
+      "oldPrice": null,
+      "price": 20,
+      "sourceLabel": "20 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-toast-plate",
+      "oldPrice": null,
+      "price": 40,
+      "sourceLabel": "40 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-magnetic-lightbox",
+      "oldPrice": null,
+      "price": 28,
+      "sourceLabel": "28 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-food-pair",
+      "oldPrice": null,
+      "price": 12,
+      "sourceLabel": "12 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-burger-proxies",
+      "oldPrice": null,
+      "price": 24,
+      "sourceLabel": "24 丁尼（原帖）"
+    },
+    {
+      "id": "b02-anyu-green-apple-roxy",
+      "oldPrice": null,
+      "price": 15,
+      "sourceLabel": "15 丁尼（原帖）"
+    }
+  ],
+  "namesIDsImagesPreserved": true
+}

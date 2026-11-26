@@ -1,0 +1,19 @@
+{
+  "boothFacts": {
+    "number": "D08",
+    "name": "哈米伦中天有限公司",
+    "creator": {
+      "name": "哈米伦的弄笛者",
+      "xhsId": "7137128699",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/659fb8d8000000001f038d2a"
+    }
+  },
+  "status": "awaiting_product_menu",
+  "products": [],
+  "unreadable": [
+    {
+      "field": "products_and_prices",
+      "reason": "已核实作者本人参展公告；未见可核实的逐款商品菜单或价格。保留原帖和原图，等待进一步菜单。"
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "boothFacts": {
+    "number": "B07",
+    "name": "旅涂剧社"
+  },
+  "products": [
+    {
+      "id": "b07-coria-school-badge0",
+      "name": "稚梦童心·爱芮·吧唧",
+      "sourceImage": 1,
+      "box": [
+        51,
+        271,
+        231,
+        458
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-badge1",
+      "name": "稚梦童心·千夏·吧唧",
+      "sourceImage": 1,
+      "box": [
+        244,
+        272,
+        425,
+        459
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-badge2",
+      "name": "稚梦童心·南宫羽·吧唧",
+      "sourceImage": 1,
+      "box": [
+        431,
+        272,
+        616,
+        460
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-photo0",
+      "name": "稚梦童心·爱芮·拍立得",
+      "sourceImage": 1,
+      "box": [
+        65,
+        478,
+        247,
+        675
+      ],
+      "price": null,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-photo1",
+      "name": "稚梦童心·千夏·拍立得",
+      "sourceImage": 1,
+      "box": [
+        257,
+        478,
+        434,
+        675
+      ],
+      "price": null,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-photo2",
+      "name": "稚梦童心·南宫羽·拍立得",
+      "sourceImage": 1,
+      "box": [
+        442,
+        478,
+        625,
+        675
+      ],
+      "price": null,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-key0",
+      "name": "稚梦童心·爱芮·钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        50,
+        687,
+        230,
+        1009
+      ],
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-key1",
+      "name": "稚梦童心·千夏·钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        240,
+        687,
+        414,
+        1009
+      ],
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-key2",
+      "name": "稚梦童心·南宫羽·钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        439,
+        687,
+        613,
+        1009
+      ],
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-stand0",
+      "name": "稚梦童心·爱芮·立牌",
+      "sourceImage": 1,
+      "box": [
+        675,
+        459,
+        853,
+        820
+      ],
+      "price": null,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-stand1",
+      "name": "稚梦童心·千夏·立牌",
+      "sourceImage": 1,
+      "box": [
+        842,
+        600,
+        1034,
+        962
+      ],
+      "price": null,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-stand2",
+      "name": "稚梦童心·南宫羽·立牌",
+      "sourceImage": 1,
+      "box": [
+        679,
+        786,
+        870,
+        1149
+      ],
+      "price": null,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-paper",
+      "name": "稚梦童心·纸质色纸",
+      "sourceImage": 1,
+      "box": [
+        623,
+        157,
+        961,
+        387
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "前后摆放的两种材质色纸有遮挡。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-school-acrylic",
+      "name": "稚梦童心·亚克力色纸",
+      "sourceImage": 1,
+      "box": [
+        710,
+        218,
+        1046,
+        448
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-court-remielle0",
+      "name": "宫廷系列·蕾米埃尔·吧唧",
+      "sourceImage": 3,
+      "box": [
+        58,
+        354,
+        265,
+        558
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-court-remielle1",
+      "name": "宫廷系列·蕾米埃尔·拍立得",
+      "sourceImage": 3,
+      "box": [
+        294,
+        315,
+        511,
+        562
+      ],
+      "price": null,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-court-remielle2",
+      "name": "宫廷系列·蕾米埃尔·钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        554,
+        205,
+        746,
+        569
+      ],
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-court-remielle3",
+      "name": "宫廷系列·蕾米埃尔·立牌",
+      "sourceImage": 3,
+      "box": [
+        774,
+        152,
+        998,
+        566
+      ],
+      "price": null,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-court-phoenix0",
+      "name": "宫廷系列·菲欧妮·吧唧",
+      "sourceImage": 3,
+      "box": [
+        64,
+        789,
+        274,
+        1005
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-court-phoenix1",
+      "name": "宫廷系列·菲欧妮·拍立得",
+      "sourceImage": 3,
+      "box": [
+        290,
+        730,
+        518,
+        1010
+      ],
+      "price": null,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-court-phoenix2",
+      "name": "宫廷系列·菲欧妮·色纸",
+      "sourceImage": 3,
+      "box": [
+        555,
+        730,
+        744,
+        1008
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-court-phoenix3",
+      "name": "宫廷系列·菲欧妮·立牌",
+      "sourceImage": 3,
+      "box": [
+        767,
+        641,
+        1005,
+        1015
+      ],
+      "price": null,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-claw-photo",
+      "name": "娃娃机系列·千夏·拍立得",
+      "sourceImage": 4,
+      "box": [
+        58,
+        363,
+        308,
+        538
+      ],
+      "price": null,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-claw-clear",
+      "name": "娃娃机系列·千夏·透卡",
+      "sourceImage": 4,
+      "box": [
+        315,
+        362,
+        570,
+        538
+      ],
+      "price": null,
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-claw-badge-v",
+      "name": "娃娃机系列·千夏·吧唧",
+      "sourceImage": 4,
+      "box": [
+        580,
+        313,
+        779,
+        515
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "竖版。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-claw-badge-h",
+      "name": "娃娃机系列·千夏·吧唧",
+      "sourceImage": 4,
+      "box": [
+        749,
+        368,
+        1035,
+        556
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "横版。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-claw-key",
+      "name": "娃娃机系列·千夏·钥匙扣",
+      "sourceImage": 4,
+      "box": [
+        78,
+        682,
+        338,
+        999
+      ],
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-claw-stand",
+      "name": "娃娃机系列·千夏·立牌",
+      "sourceImage": 4,
+      "box": [
+        346,
+        687,
+        707,
+        999
+      ],
+      "price": null,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "原图下方误标烫色拍立得，按可见有底座的摆台外观归类，品类待摊主核对。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-claw-shikishi",
+      "name": "娃娃机系列·千夏·色纸",
+      "sourceImage": 4,
+      "box": [
+        748,
+        640,
+        961,
+        1004
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "亚克力色纸。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-holiday-badge0",
+      "name": "假日闲暇·爱芮·双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        44,
+        331,
+        193,
+        487
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-holiday-badge1",
+      "name": "假日闲暇·南宫羽·双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        186,
+        331,
+        339,
+        487
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-holiday-badge2",
+      "name": "假日闲暇·千夏·双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        333,
+        334,
+        489,
+        487
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-holiday-acrylic",
+      "name": "假日闲暇·妄想天使·亚克力色纸",
+      "sourceImage": 5,
+      "box": [
+        504,
+        305,
+        790,
+        479
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "原图两张色纸有重叠，保留可见部分。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-holiday-paper",
+      "name": "假日闲暇·妄想天使·纸质色纸",
+      "sourceImage": 5,
+      "box": [
+        754,
+        339,
+        1042,
+        486
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-yeshunguang-badge-heart",
+      "name": "假日闲暇·叶瞬光·爱心双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        40,
+        631,
+        209,
+        779
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "部分商品在原摊宣中重叠，未修补被遮挡区域。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-yeshunguang-badge-round",
+      "name": "假日闲暇·叶瞬光·圆形双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        201,
+        628,
+        359,
+        780
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "部分商品在原摊宣中重叠，未修补被遮挡区域。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-yeshunguang-stand",
+      "name": "假日闲暇·叶瞬光·19cm立牌",
+      "sourceImage": 5,
+      "box": [
+        326,
+        591,
+        625,
+        792
+      ],
+      "price": null,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "部分商品在原摊宣中重叠，未修补被遮挡区域。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-yeshunguang-acrylic",
+      "name": "假日闲暇·叶瞬光·亚克力色纸",
+      "sourceImage": 5,
+      "box": [
+        620,
+        635,
+        869,
+        787
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "部分商品在原摊宣中重叠，未修补被遮挡区域。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-yeshunguang-paper",
+      "name": "假日闲暇·叶瞬光·纸质色纸",
+      "sourceImage": 5,
+      "box": [
+        790,
+        645,
+        1038,
+        783
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": "部分商品在原摊宣中重叠，未修补被遮挡区域。 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-aria-heart",
+      "name": "假日闲暇·爱芮·爱心双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        336,
+        894,
+        502,
+        1039
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-aria-acrylic",
+      "name": "假日闲暇·爱芮·亚克力色纸",
+      "sourceImage": 5,
+      "box": [
+        585,
+        865,
+        748,
+        1028
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "不愿透露姓名的Coria",
+      "note": " 本篇菜单未标价格；系列标SET，但单款能否拆买未注明。"
+    },
+    {
+      "id": "b07-coria-free-badge",
+      "name": "到摊无料双闪徽章·薇薇安",
+      "sourceImage": 2,
+      "box": [
+        60,
+        226,
+        303,
+        473
+      ],
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "free",
+      "characters": [
+        "薇薇安"
+      ],
+      "unit": "个",
+      "creatorName": "旅涂剧社",
+      "note": "共500个；图中未写额外领取条件。"
+    },
+    {
+      "id": "b07-coria-free-bag",
+      "name": "到摊无料纸袋",
+      "sourceImage": 2,
+      "box": [
+        643,
+        175,
+        1002,
+        488
+      ],
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "free",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "旅涂剧社",
+      "note": "第2弹第2页明确写“交换即领纸袋一份”；同一纸袋正反两面展示，不计两个款。"
+    },
+    {
+      "id": "b07-coria-gift30",
+      "name": "满30赠珠光明信片",
+      "sourceImage": 2,
+      "box": [
+        64,
+        656,
+        402,
+        857
+      ],
+      "price": null,
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "挽昼"
+      ],
+      "unit": "个",
+      "creatorName": "旅涂剧社",
+      "note": "赠1张，共500张。是否跨作者累计、是否叠加原图未说明。"
+    },
+    {
+      "id": "b07-coria-gift100",
+      "name": "满100赠一次性纸杯十个",
+      "sourceImage": 2,
+      "box": [
+        427,
+        652,
+        799,
+        930
+      ],
+      "price": null,
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "挽昼"
+      ],
+      "unit": "个",
+      "creatorName": "旅涂剧社",
+      "note": "赠10个一套，共100套。是否跨作者累计、是否叠加原图未说明。"
+    },
+    {
+      "id": "b07-coria-gift150",
+      "name": "满150赠20×30cm小挂画",
+      "sourceImage": 2,
+      "box": [
+        831,
+        647,
+        1001,
+        922
+      ],
+      "price": null,
+      "category": "挂画",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "unit": "个",
+      "creatorName": "旅涂剧社",
+      "note": "赠1幅，共100幅。是否跨作者累计、是否叠加原图未说明。"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "prices",
+      "reason": "Coria本篇五张原图均未标商品价格，所有售价留空。"
+    },
+    {
+      "field": "series_set",
+      "reason": "系列以SET标注，但未明确强制套售或是否可拆；单图目标供收藏，购买方式待确认。"
+    }
+  ]
+}

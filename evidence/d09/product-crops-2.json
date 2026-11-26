@@ -1,0 +1,14 @@
+[
+  {"productId":"freeze-frame-postcards","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":171,"y":487,"width":312,"height":244}},
+  {"productId":"remember-light-postcards","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":611,"y":488,"width":276,"height":249}},
+  {"productId":"remiel-feather-card","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":264,"y":923,"width":108,"height":305}},
+  {"productId":"coffin-badges","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":607,"y":959,"width":281,"height":247}},
+  {"productId":"2027-calendar","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":176,"y":1416,"width":301,"height":278}},
+  {"productId":"coaster-1","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":747,"y":1432,"width":148,"height":130}},
+  {"productId":"coaster-2","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":611,"y":1432,"width":143,"height":130}},
+  {"productId":"coaster-3","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":679,"y":1561,"width":148,"height":133}},
+  {"productId":"angels-shikishi","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":176,"y":1904,"width":303,"height":224}},
+  {"productId":"angels-badge-card-set","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":614,"y":1904,"width":272,"height":231}},
+  {"productId":"perois-belle-ticket","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":249,"y":2343,"width":153,"height":283}},
+  {"productId":"eous-luggage-tag","src":"assets/d09/menu-2.webp","sourceWidth":1080,"sourceHeight":2728,"crop":{"x":617,"y":2338,"width":271,"height":272}}
+]

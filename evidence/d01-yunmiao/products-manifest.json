@@ -1,0 +1,768 @@
+{
+  "records": [
+    {
+      "id": "d01-ym-badge-target-harumasa",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 196,
+        "y": 277,
+        "width": 252,
+        "height": 401
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-badge-target-harumasa.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        252,
+        401
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "8a0c389c4b01f13e5abf7747d4e435c70c50830f9cb21c93c18bd65649136ded",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-photo-target-harumasa",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 175,
+        "y": 1590,
+        "width": 260,
+        "height": 400
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-photo-target-harumasa.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        260,
+        400
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "77396df23af9858493f4a38dd7bbac71784f82162a68801535e2db2a0f04eb1e",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-stand-harumasa",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-4.webp",
+      "crop": {
+        "x": 132,
+        "y": 230,
+        "width": 395,
+        "height": 561
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-stand-harumasa.webp",
+      "sourceSize": [
+        1080,
+        2248
+      ],
+      "outputSize": [
+        395,
+        561
+      ],
+      "sourceSha256": "982fb10c03f17b05161896364c1a6135b6cc62b217adb51a913d12656cf37e72",
+      "outputSha256": "7d859f14d883b62943bf75baf63ebd47363cd51857471962588f1bfb57b73078",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-badge-target-lighter",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 488,
+        "y": 277,
+        "width": 250,
+        "height": 402
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-badge-target-lighter.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        250,
+        402
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "b2bd9a2d5aad6bbd0bb4bf192df0bba2c07b6dc5dd50b548c5ab2d3ee4ce4fa2",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-photo-target-lighter",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 565,
+        "y": 1590,
+        "width": 260,
+        "height": 400
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-photo-target-lighter.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        260,
+        400
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "af022f5a0fb92d8d7fec9f5df2cd517ae3c2b1887b489e390de2e5e82bc300b6",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-stand-lighter",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-4.webp",
+      "crop": {
+        "x": 553,
+        "y": 230,
+        "width": 395,
+        "height": 562
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-stand-lighter.webp",
+      "sourceSize": [
+        1080,
+        2248
+      ],
+      "outputSize": [
+        395,
+        562
+      ],
+      "sourceSha256": "982fb10c03f17b05161896364c1a6135b6cc62b217adb51a913d12656cf37e72",
+      "outputSha256": "9ec0251c76961526c312620f861ce0c8004eeddb8f842ba2e358d4931d41e1b0",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-badge-target-severian",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 341,
+        "y": 692,
+        "width": 253,
+        "height": 405
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-badge-target-severian.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        253,
+        405
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "ab4d2e3c977a08f7e3d12b2bc20e2c20e226a51c89c60400ebbd6fba9961ca90",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-photo-target-severian",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 175,
+        "y": 2030,
+        "width": 260,
+        "height": 398
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-photo-target-severian.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        260,
+        398
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "3966d1ffd8c7e6adababad0783918f144a1b9ccf6b4acc85ad0333eb3f190170",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-stand-severian",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-4.webp",
+      "crop": {
+        "x": 132,
+        "y": 816,
+        "width": 396,
+        "height": 563
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-stand-severian.webp",
+      "sourceSize": [
+        1080,
+        2248
+      ],
+      "outputSize": [
+        396,
+        563
+      ],
+      "sourceSha256": "982fb10c03f17b05161896364c1a6135b6cc62b217adb51a913d12656cf37e72",
+      "outputSha256": "6b2f83014aace6bd29dae5c041c792861713f5a0120c72d19120df4ad06ce005",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-badge-target-hugo",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 632,
+        "y": 691,
+        "width": 252,
+        "height": 405
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-badge-target-hugo.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        252,
+        405
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "e5bb2b2cc7500b019fe769179dd79cda7777e6672b13c2b461f8783bc058c7ae",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-photo-target-hugo",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 565,
+        "y": 2030,
+        "width": 260,
+        "height": 398
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-photo-target-hugo.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        260,
+        398
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "2e7e067675645f51a977d4d7f97c58f2da5be48aedd95d1e1c1adebc72ddfb1b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-stand-hugo",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-4.webp",
+      "crop": {
+        "x": 553,
+        "y": 816,
+        "width": 395,
+        "height": 563
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-stand-hugo.webp",
+      "sourceSize": [
+        1080,
+        2248
+      ],
+      "outputSize": [
+        395,
+        563
+      ],
+      "sourceSha256": "982fb10c03f17b05161896364c1a6135b6cc62b217adb51a913d12656cf37e72",
+      "outputSha256": "561783461291679fd4dc733a74d3fab7c8d18711c2c73bc599aecd636b559764",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-badge-box",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 196,
+        "y": 277,
+        "width": 689,
+        "height": 820
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-badge-box.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        689,
+        820
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "20f00d39c8d43b93a75298348c812adcdbb31e71aebcf28b7f21e6a30e8fc54f",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-photo-box",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-3.webp",
+      "crop": {
+        "x": 173,
+        "y": 1571,
+        "width": 750,
+        "height": 868
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-photo-box.webp",
+      "sourceSize": [
+        1080,
+        2632
+      ],
+      "outputSize": [
+        750,
+        868
+      ],
+      "sourceSha256": "58a816a9e8338c87169a8d37595344495fa7016f5eb41481f09013cce44bc836",
+      "outputSha256": "26494d5eec7180eb4b6a66c0dba7faa906f826d6a1e005f5e004677d11b8ecce",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-stand-set",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-4.webp",
+      "crop": {
+        "x": 132,
+        "y": 230,
+        "width": 817,
+        "height": 1149
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-stand-set.webp",
+      "sourceSize": [
+        1080,
+        2248
+      ],
+      "outputSize": [
+        817,
+        1149
+      ],
+      "sourceSha256": "982fb10c03f17b05161896364c1a6135b6cc62b217adb51a913d12656cf37e72",
+      "outputSha256": "2b978de40a7f4a0ea6c77d7bf63330e124a06d5feaa3ffb2d70fa9c38d36da56",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-foil-card-gift",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-4.webp",
+      "crop": {
+        "x": 178,
+        "y": 1638,
+        "width": 725,
+        "height": 395
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-foil-card-gift.webp",
+      "sourceSize": [
+        1080,
+        2248
+      ],
+      "outputSize": [
+        725,
+        395
+      ],
+      "sourceSha256": "982fb10c03f17b05161896364c1a6135b6cc62b217adb51a913d12656cf37e72",
+      "outputSha256": "3aad693ef667196dbcc1ee3bf6c37947bfdb824e8d6b2943d5b213547ab3d578",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-5.webp",
+      "crop": {
+        "x": 162,
+        "y": 242,
+        "width": 758,
+        "height": 571
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-postcard.webp",
+      "sourceSize": [
+        1080,
+        2512
+      ],
+      "outputSize": [
+        758,
+        571
+      ],
+      "sourceSha256": "c32f3e3cda8d1e96c9fd7928ce57667cff4147fa73537a287927a8ec75b87221",
+      "outputSha256": "4fb8f21099eec894c8a166c7e43e4d7f6293cef36191d8fff258a7ab91bc6dd2",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-5.webp",
+      "crop": {
+        "x": 151,
+        "y": 1358,
+        "width": 779,
+        "height": 487
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-shikishi.webp",
+      "sourceSize": [
+        1080,
+        2512
+      ],
+      "outputSize": [
+        779,
+        487
+      ],
+      "sourceSha256": "c32f3e3cda8d1e96c9fd7928ce57667cff4147fa73537a287927a8ec75b87221",
+      "outputSha256": "b75a39ca38614abe61368e2ba2abd396c914015af3272856291fd53e4081b14f",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-bag-sale",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-6.webp",
+      "crop": {
+        "x": 196,
+        "y": 470,
+        "width": 691,
+        "height": 551
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-bag-sale.webp",
+      "sourceSize": [
+        1080,
+        4092
+      ],
+      "outputSize": [
+        691,
+        551
+      ],
+      "sourceSha256": "eed8013b1d5d111f9a80c1527f65a9d032fdd598780d0db9546377d3c74db1b4",
+      "outputSha256": "c198f7a737817594e948e136d9aeb4642bd5ed6990b228af65d4ad0d38d18c0c",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-bag-gift",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-6.webp",
+      "crop": {
+        "x": 196,
+        "y": 470,
+        "width": 691,
+        "height": 551
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-bag-gift.webp",
+      "sourceSize": [
+        1080,
+        4092
+      ],
+      "outputSize": [
+        691,
+        551
+      ],
+      "sourceSha256": "eed8013b1d5d111f9a80c1527f65a9d032fdd598780d0db9546377d3c74db1b4",
+      "outputSha256": "c198f7a737817594e948e136d9aeb4642bd5ed6990b228af65d4ad0d38d18c0c",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-poster-sale",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-6.webp",
+      "crop": {
+        "x": 140,
+        "y": 1586,
+        "width": 802,
+        "height": 502
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-poster-sale.webp",
+      "sourceSize": [
+        1080,
+        4092
+      ],
+      "outputSize": [
+        802,
+        502
+      ],
+      "sourceSha256": "eed8013b1d5d111f9a80c1527f65a9d032fdd598780d0db9546377d3c74db1b4",
+      "outputSha256": "aa199a935cc68f39d20dd816deb7858783645d1cac348c8bdce20523db31c6ec",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-poster-gift",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-6.webp",
+      "crop": {
+        "x": 140,
+        "y": 1586,
+        "width": 802,
+        "height": 502
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-poster-gift.webp",
+      "sourceSize": [
+        1080,
+        4092
+      ],
+      "outputSize": [
+        802,
+        502
+      ],
+      "sourceSha256": "eed8013b1d5d111f9a80c1527f65a9d032fdd598780d0db9546377d3c74db1b4",
+      "outputSha256": "aa199a935cc68f39d20dd816deb7858783645d1cac348c8bdce20523db31c6ec",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-character-set-harumasa",
+      "kind": "component_overview",
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-character-set-harumasa.webp",
+      "outputSize": [
+        1200,
+        800
+      ],
+      "components": [
+        {
+          "productId": "d01-ym-badge-target-harumasa",
+          "src": "assets/d01-yunmiao/products/d01-ym-badge-target-harumasa.webp",
+          "x": 83,
+          "y": 15,
+          "width": 233,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-photo-target-harumasa",
+          "src": "assets/d01-yunmiao/products/d01-ym-photo-target-harumasa.webp",
+          "x": 480,
+          "y": 15,
+          "width": 240,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-stand-harumasa",
+          "src": "assets/d01-yunmiao/products/d01-ym-stand-harumasa.webp",
+          "x": 869,
+          "y": 15,
+          "width": 261,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-postcard",
+          "src": "assets/d01-yunmiao/products/d01-ym-postcard.webp",
+          "x": 15,
+          "y": 460,
+          "width": 370,
+          "height": 279
+        },
+        {
+          "productId": "d01-ym-shikishi",
+          "src": "assets/d01-yunmiao/products/d01-ym-shikishi.webp",
+          "x": 415,
+          "y": 484,
+          "width": 370,
+          "height": 231
+        }
+      ],
+      "outputSha256": "36c2520fb0d85d469a4b69cbdf0e853b28d5a611d2b9a4f3ab501205ee8adb61",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-character-set-lighter",
+      "kind": "component_overview",
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-character-set-lighter.webp",
+      "outputSize": [
+        1200,
+        800
+      ],
+      "components": [
+        {
+          "productId": "d01-ym-badge-target-lighter",
+          "src": "assets/d01-yunmiao/products/d01-ym-badge-target-lighter.webp",
+          "x": 85,
+          "y": 15,
+          "width": 230,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-photo-target-lighter",
+          "src": "assets/d01-yunmiao/products/d01-ym-photo-target-lighter.webp",
+          "x": 480,
+          "y": 15,
+          "width": 240,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-stand-lighter",
+          "src": "assets/d01-yunmiao/products/d01-ym-stand-lighter.webp",
+          "x": 870,
+          "y": 15,
+          "width": 260,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-postcard",
+          "src": "assets/d01-yunmiao/products/d01-ym-postcard.webp",
+          "x": 15,
+          "y": 460,
+          "width": 370,
+          "height": 279
+        },
+        {
+          "productId": "d01-ym-shikishi",
+          "src": "assets/d01-yunmiao/products/d01-ym-shikishi.webp",
+          "x": 415,
+          "y": 484,
+          "width": 370,
+          "height": 231
+        }
+      ],
+      "outputSha256": "2b80d3f1d049a36ddbb3964d6637cb5f2db73057c61bf77fba2047fecdc7e346",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-character-set-severian",
+      "kind": "component_overview",
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-character-set-severian.webp",
+      "outputSize": [
+        1200,
+        800
+      ],
+      "components": [
+        {
+          "productId": "d01-ym-badge-target-severian",
+          "src": "assets/d01-yunmiao/products/d01-ym-badge-target-severian.webp",
+          "x": 84,
+          "y": 15,
+          "width": 231,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-photo-target-severian",
+          "src": "assets/d01-yunmiao/products/d01-ym-photo-target-severian.webp",
+          "x": 479,
+          "y": 15,
+          "width": 242,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-stand-severian",
+          "src": "assets/d01-yunmiao/products/d01-ym-stand-severian.webp",
+          "x": 870,
+          "y": 15,
+          "width": 260,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-postcard",
+          "src": "assets/d01-yunmiao/products/d01-ym-postcard.webp",
+          "x": 15,
+          "y": 460,
+          "width": 370,
+          "height": 279
+        },
+        {
+          "productId": "d01-ym-shikishi",
+          "src": "assets/d01-yunmiao/products/d01-ym-shikishi.webp",
+          "x": 415,
+          "y": 484,
+          "width": 370,
+          "height": 231
+        }
+      ],
+      "outputSha256": "f5a2ba3a67467857cb9ff1b39d6fa71b663edc4ded0c918328d081e582e35233",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-character-set-hugo",
+      "kind": "component_overview",
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-character-set-hugo.webp",
+      "outputSize": [
+        1200,
+        800
+      ],
+      "components": [
+        {
+          "productId": "d01-ym-badge-target-hugo",
+          "src": "assets/d01-yunmiao/products/d01-ym-badge-target-hugo.webp",
+          "x": 85,
+          "y": 15,
+          "width": 230,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-photo-target-hugo",
+          "src": "assets/d01-yunmiao/products/d01-ym-photo-target-hugo.webp",
+          "x": 479,
+          "y": 15,
+          "width": 242,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-stand-hugo",
+          "src": "assets/d01-yunmiao/products/d01-ym-stand-hugo.webp",
+          "x": 870,
+          "y": 15,
+          "width": 260,
+          "height": 370
+        },
+        {
+          "productId": "d01-ym-postcard",
+          "src": "assets/d01-yunmiao/products/d01-ym-postcard.webp",
+          "x": 15,
+          "y": 460,
+          "width": 370,
+          "height": 279
+        },
+        {
+          "productId": "d01-ym-shikishi",
+          "src": "assets/d01-yunmiao/products/d01-ym-shikishi.webp",
+          "x": 415,
+          "y": 484,
+          "width": 370,
+          "height": 231
+        }
+      ],
+      "outputSha256": "ee07c1bae1f2eb4c6a163a5a8e37e20e3ab795f3009f6db9bd8745c77b97887d",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-promo-free",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-2.webp",
+      "crop": {
+        "x": 299,
+        "y": 847,
+        "width": 486,
+        "height": 647
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-promo-free.webp",
+      "sourceSize": [
+        1080,
+        3884
+      ],
+      "outputSize": [
+        486,
+        647
+      ],
+      "sourceSha256": "21b2230f747aa19de8c4a1e6f61d48d48e01b9d2170749a4b408d47c154427b0",
+      "outputSha256": "270796fd3dd3b854b252c23a641783f8bf8abdccf0a65f421e20ef3ae4e6155d",
+      "pixelMatch": true
+    },
+    {
+      "id": "d01-ym-design-free",
+      "kind": "exact_crop",
+      "source": "evidence/d01-yunmiao/menu-2.webp",
+      "crop": {
+        "x": 246,
+        "y": 2146,
+        "width": 591,
+        "height": 446
+      },
+      "output": "dist/assets/d01-yunmiao/products/d01-ym-design-free.webp",
+      "sourceSize": [
+        1080,
+        3884
+      ],
+      "outputSize": [
+        591,
+        446
+      ],
+      "sourceSha256": "21b2230f747aa19de8c4a1e6f61d48d48e01b9d2170749a4b408d47c154427b0",
+      "outputSha256": "aa1d14f0e1c19ab1ca8caaaa5b23580b5f83d9681b23ae6a12ace8932f9f5dbc",
+      "pixelMatch": true
+    }
+  ]
+}

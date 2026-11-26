@@ -1,0 +1,506 @@
+[
+  {
+    "id": "b07-lxae-crimson-badge0",
+    "source": "menu-1.webp",
+    "box": [
+      67,
+      321,
+      282,
+      622
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-crimson-badge0.webp",
+    "sha256": "720fef2553828bfcde10c6a590bbff8af94575ab14d477b72d863a1833d3c1f7"
+  },
+  {
+    "id": "b07-lxae-crimson-badge1",
+    "source": "menu-1.webp",
+    "box": [
+      294,
+      315,
+      505,
+      620
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-crimson-badge1.webp",
+    "sha256": "8b29d52c210cb10d9cca3f24704f6354241a33a49d06c6d4bfeb46ed36670e0e"
+  },
+  {
+    "id": "b07-lxae-crimson-key0",
+    "source": "menu-1.webp",
+    "box": [
+      523,
+      230,
+      767,
+      621
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-crimson-key0.webp",
+    "sha256": "bef7d1b4f7af95d421de21906378378d8dedcb917771451d8920746506543d0c"
+  },
+  {
+    "id": "b07-lxae-crimson-key1",
+    "source": "menu-1.webp",
+    "box": [
+      757,
+      197,
+      1014,
+      624
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-crimson-key1.webp",
+    "sha256": "5f847230e7d56f4b9a037a4d28ae44c3fc568d6eab8010cae75407b7b28eae51"
+  },
+  {
+    "id": "b07-lxae-crimson-stand",
+    "source": "menu-1.webp",
+    "box": [
+      378,
+      658,
+      688,
+      1072
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-crimson-stand.webp",
+    "sha256": "ce7987006711a0fa2a408890fcbe892e0333fc0d24bb12187013cab78212612f"
+  },
+  {
+    "id": "b07-lxae-shikishi0",
+    "source": "menu-2.webp",
+    "box": [
+      102,
+      327,
+      572,
+      640
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-shikishi0.webp",
+    "sha256": "2a81f5152d6fd40cdc25436e203e5daf6463003d3e4241f3d21c07381327408e"
+  },
+  {
+    "id": "b07-lxae-shikishi1",
+    "source": "menu-2.webp",
+    "box": [
+      102,
+      642,
+      571,
+      960
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-shikishi1.webp",
+    "sha256": "3ff9345d47e7a25ac9b5bfc842857e690af55fe8c29d4e547b7e6f9267b7f792"
+  },
+  {
+    "id": "b07-lxae-shikishi2",
+    "source": "menu-2.webp",
+    "box": [
+      650,
+      404,
+      987,
+      901
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-shikishi2.webp",
+    "sha256": "94cfd858cec0988d91e5e5accc6fa23569f43eff5e7995052912f7bd463612c6"
+  },
+  {
+    "id": "b07-lxae-candy-badge",
+    "source": "menu-3.webp",
+    "box": [
+      185,
+      262,
+      475,
+      546
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-candy-badge.webp",
+    "sha256": "fc52e0e917a590b05b291bd8f1b70aebc73a4dd1248f56d7b2bd10cbda25f3a4"
+  },
+  {
+    "id": "b07-lxae-candy-key",
+    "source": "menu-3.webp",
+    "box": [
+      576,
+      174,
+      862,
+      547
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-candy-key.webp",
+    "sha256": "ecbe32b447e6d0ad3adcfaf7adf14016d79275941b6d5bc1bbc2014421119387"
+  },
+  {
+    "id": "b07-lxae-candy-stand",
+    "source": "menu-3.webp",
+    "box": [
+      60,
+      658,
+      341,
+      935
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-candy-stand.webp",
+    "sha256": "b258076c3b1c52b825710aaaa6be2307a949f1c10ed596156bb3f24ec6214f26"
+  },
+  {
+    "id": "b07-lxae-candy-paper",
+    "source": "menu-3.webp",
+    "box": [
+      394,
+      655,
+      678,
+      935
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-candy-paper.webp",
+    "sha256": "59301b32cd2f9fe3e6a06aa45633d625a0d7f636c8506126c0a3b3e11ac75936"
+  },
+  {
+    "id": "b07-lxae-candy-acrylic",
+    "source": "menu-3.webp",
+    "box": [
+      720,
+      655,
+      1005,
+      936
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-candy-acrylic.webp",
+    "sha256": "8c2a2679306a45aca011589f54fcd0390ea82afb3a40182979dced5b4158fd15"
+  },
+  {
+    "id": "b07-lxae-ring0",
+    "source": "menu-4.webp",
+    "box": [
+      148,
+      228,
+      370,
+      557
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-ring0.webp",
+    "sha256": "8eb805a3bcbf7b7da001f9bb64ef439df277ec9ce67df16ee08d68c461aa843e"
+  },
+  {
+    "id": "b07-lxae-ring1",
+    "source": "menu-4.webp",
+    "box": [
+      415,
+      226,
+      642,
+      559
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-ring1.webp",
+    "sha256": "ac82fb0f6d81a7a2a33e5bdba05742a657743d50eeca0567d38a494a320ef9b5"
+  },
+  {
+    "id": "b07-lxae-ring2",
+    "source": "menu-4.webp",
+    "box": [
+      690,
+      225,
+      920,
+      560
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-ring2.webp",
+    "sha256": "5672298cba0117ee9524d2ee7a392698a4984d79be8f98e988e5af818ab98ace"
+  },
+  {
+    "id": "b07-lxae-halloween",
+    "source": "menu-4.webp",
+    "box": [
+      362,
+      705,
+      716,
+      1032
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-halloween.webp",
+    "sha256": "1588467d3308ecfaee3e62eaabeb55461b6ce672cb063d27eb475fcf85ec9fc2"
+  },
+  {
+    "id": "b07-lxae-q-key0",
+    "source": "menu-5.webp",
+    "box": [
+      222,
+      139,
+      436,
+      470
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key0.webp",
+    "sha256": "3b8dcbab4223e20958ac69b60537755edefbc1a28d03fcf4fd8489035bb52eb5"
+  },
+  {
+    "id": "b07-lxae-q-key1",
+    "source": "menu-5.webp",
+    "box": [
+      439,
+      137,
+      636,
+      467
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key1.webp",
+    "sha256": "75b4d7157284f426ee48de333fd97108c2a6b1b35de5bafcaf5b7c009e8a8ef7"
+  },
+  {
+    "id": "b07-lxae-q-key2",
+    "source": "menu-5.webp",
+    "box": [
+      661,
+      137,
+      801,
+      466
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key2.webp",
+    "sha256": "bc20bea6d0d317457479a4123ad7a4e19e191ba06214b0ac5332d194656af90f"
+  },
+  {
+    "id": "b07-lxae-q-key3",
+    "source": "menu-5.webp",
+    "box": [
+      166,
+      444,
+      328,
+      684
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key3.webp",
+    "sha256": "501a6f3645405ec47d863d9bc5c3123fd185144cd04ebf422a5fca0506a31724"
+  },
+  {
+    "id": "b07-lxae-q-key4",
+    "source": "menu-5.webp",
+    "box": [
+      345,
+      439,
+      521,
+      686
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key4.webp",
+    "sha256": "59c5b34af0b346820d9e1b6dbc95bcef2f48e1d46e480f9e15b64cc98a4b1f71"
+  },
+  {
+    "id": "b07-lxae-q-key5",
+    "source": "menu-5.webp",
+    "box": [
+      523,
+      439,
+      721,
+      688
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key5.webp",
+    "sha256": "2d613eec346b55b8361966e9882de9c778db0eadab111609f07ca399231e6202"
+  },
+  {
+    "id": "b07-lxae-q-key6",
+    "source": "menu-5.webp",
+    "box": [
+      720,
+      439,
+      922,
+      683
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key6.webp",
+    "sha256": "08d8561e05f87c591dbda83598c4308e9ca1c5b812862359b680c4945ec55bb9"
+  },
+  {
+    "id": "b07-lxae-q-key7",
+    "source": "menu-5.webp",
+    "box": [
+      237,
+      580,
+      436,
+      820
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp",
+    "sha256": "b48a319f7d739803daec5c679393b24dcc2cff4b13a8b3dc63313772b950db67"
+  },
+  {
+    "id": "b07-lxae-q-key8",
+    "source": "menu-5.webp",
+    "box": [
+      428,
+      582,
+      632,
+      826
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key8.webp",
+    "sha256": "604d52b2b48d743be1346cca7edf82529fd7a3a349b17b761aec51f5accf6328"
+  },
+  {
+    "id": "b07-lxae-q-key9",
+    "source": "menu-5.webp",
+    "box": [
+      623,
+      580,
+      811,
+      824
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key9.webp",
+    "sha256": "5a4dcb2d9fe15e37b128d2669a0ba732425f0290bc260bab5fe39386812212ce"
+  },
+  {
+    "id": "b07-lxae-q-key10",
+    "source": "menu-5.webp",
+    "box": [
+      822,
+      580,
+      994,
+      821
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key10.webp",
+    "sha256": "b6ed7e1684beae670fc537698037f79bd01e4dd6e62b15418a51197eafd9ef75"
+  },
+  {
+    "id": "b07-lxae-q-key11",
+    "source": "menu-5.webp",
+    "box": [
+      117,
+      766,
+      308,
+      1024
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key11.webp",
+    "sha256": "b989fc792769e254e5ee8ac3d8dbe53ca7172e9ae8f0a5c2565820ae31e245fd"
+  },
+  {
+    "id": "b07-lxae-q-key12",
+    "source": "menu-5.webp",
+    "box": [
+      326,
+      767,
+      510,
+      1026
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key12.webp",
+    "sha256": "4b1b0ff124f15cc2ec4cd5c7f9a2d5c905f3bafcfc5b916ca47c5dcacc45c694"
+  },
+  {
+    "id": "b07-lxae-q-key13",
+    "source": "menu-5.webp",
+    "box": [
+      515,
+      774,
+      756,
+      1025
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key13.webp",
+    "sha256": "cbb0614b240a08bad58a9435e52919cadb62625ccb69a37fece2678da81067dc"
+  },
+  {
+    "id": "b07-lxae-q-key14",
+    "source": "menu-5.webp",
+    "box": [
+      784,
+      770,
+      923,
+      1025
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-key14.webp",
+    "sha256": "808af5c38c6ec843ebf6e2a226a400809618552b06942c214083c2dd0028c71f"
+  },
+  {
+    "id": "b07-lxae-q-stand0",
+    "source": "menu-6.webp",
+    "box": [
+      201,
+      258,
+      435,
+      490
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-stand0.webp",
+    "sha256": "e3204e33d6ff5670d5580954952682a6cc8e6ff7473187dc877a72cbca6f97df"
+  },
+  {
+    "id": "b07-lxae-q-stand1",
+    "source": "menu-6.webp",
+    "box": [
+      447,
+      257,
+      688,
+      492
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-stand1.webp",
+    "sha256": "15e809cf8f8ac59a6be8ba4400e0caa064e74a6b54354b89a1b0b614436e1276"
+  },
+  {
+    "id": "b07-lxae-q-stand2",
+    "source": "menu-6.webp",
+    "box": [
+      708,
+      256,
+      884,
+      490
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-stand2.webp",
+    "sha256": "30edc609e1023fcfb7214627c97c0368030d5c11e566e1ab42351d7976979598"
+  },
+  {
+    "id": "b07-lxae-q-brick0",
+    "source": "menu-6.webp",
+    "box": [
+      107,
+      566,
+      318,
+      773
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-brick0.webp",
+    "sha256": "742f1906afe0415e0b979b26feae31497073ac992de9727a4c434be3102d6c31"
+  },
+  {
+    "id": "b07-lxae-q-brick1",
+    "source": "menu-6.webp",
+    "box": [
+      329,
+      565,
+      541,
+      773
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-brick1.webp",
+    "sha256": "489d25a2b34b38fde9a8bde2bf3dfcb4c26341df711c1df2f0a0fd61881bbd29"
+  },
+  {
+    "id": "b07-lxae-q-brick2",
+    "source": "menu-6.webp",
+    "box": [
+      551,
+      566,
+      760,
+      773
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-brick2.webp",
+    "sha256": "734eecc1fa60f9a591ee20be0020fdb3ea22ca6422c6687baa7534fde8ec9e65"
+  },
+  {
+    "id": "b07-lxae-q-brick3",
+    "source": "menu-6.webp",
+    "box": [
+      773,
+      566,
+      986,
+      773
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-brick3.webp",
+    "sha256": "031aeee08ab852a202cd23b58f099d9e4ef7db4f7beeebc090a70fbce52a94ba"
+  },
+  {
+    "id": "b07-lxae-q-brick4",
+    "source": "menu-6.webp",
+    "box": [
+      219,
+      786,
+      432,
+      995
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-brick4.webp",
+    "sha256": "db26a2e965ffdbcd6571ddb137f595f75d38cc087f8557d3ecbc69051c357ac2"
+  },
+  {
+    "id": "b07-lxae-q-brick5",
+    "source": "menu-6.webp",
+    "box": [
+      442,
+      786,
+      655,
+      995
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-brick5.webp",
+    "sha256": "688627ddc4d2cb93a8b6bf4e5fc89263b842763fa2dd14fa6ff2a7ba3113002f"
+  },
+  {
+    "id": "b07-lxae-q-brick6",
+    "source": "menu-6.webp",
+    "box": [
+      663,
+      786,
+      876,
+      995
+    ],
+    "file": "assets/b07-lvtu-part3/products/b07-lxae-q-brick6.webp",
+    "sha256": "0ad8f945a6ac877accb3530a233f271a2ada5c3790fd8e273dff5ea4822756d3"
+  }
+]

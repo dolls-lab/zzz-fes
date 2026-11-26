@@ -1,0 +1,3248 @@
+{
+  "reviewedIds": [
+    "a03-4c-postcard-2",
+    "a03-4c-postcard-set",
+    "a03-4c-polaroid-set",
+    "a03-4c-deskmat-2",
+    "a03-4c-mousepad-12",
+    "a03-4c-gift-120",
+    "a03-4c-gift-240",
+    "a03-4c-gift-360",
+    "a03-ch-videostore",
+    "a03-ch-pancake",
+    "a03-ch-bath",
+    "a03-ch-temple-pen",
+    "a03-ch-temple-calendar",
+    "a03-ch-phone",
+    "a03-ch-hairclip",
+    "a03-ch-impression-clip",
+    "a04-fp-p3-midsummer-badge-01",
+    "a04-fp-p3-midsummer-badge-02",
+    "a04-fp-p3-midsummer-acrylic-01",
+    "a04-fp-p3-midsummer-acrylic-02",
+    "a04-fp-p3-midsummer-postcard-01",
+    "a04-fp-p3-midsummer-postcard-02",
+    "a04-fp-p3-midsummer-wallart-01",
+    "a04-fp-p3-midsummer-wallart-02",
+    "a04-fp-p3-supper-badge-01",
+    "a04-fp-p3-supper-badge-02",
+    "a04-fp-p3-supper-polaroid-01",
+    "a04-fp-p3-supper-polaroid-02",
+    "a04-fp-p3-supper-clearcard-01",
+    "a04-fp-p3-supper-clearcard-02",
+    "a04-fp-p3-season-polaroid-01",
+    "a04-fp-p3-season-polaroid-02",
+    "a04-fp-p3-season-postcard-01",
+    "a04-fp-p3-season-postcard-02",
+    "a04-fp-p3-season-fridge-01",
+    "a04-fp-p3-season-fridge-02",
+    "a04-fp-p3-drift-badge",
+    "a04-fp-p3-drift-polaroid",
+    "a04-fp-p3-drift-shikishi",
+    "a04-fp-p3-dream-badge",
+    "a04-fp-p3-dream-polaroid",
+    "a04-fp-p3-dream-postcard",
+    "a04-fp-p3-writeprotect-charm",
+    "a04-fp-p3-writeprotect-polaroid",
+    "a04-fp-p3-wonder-card-01",
+    "a04-fp-p3-wonder-card-02",
+    "a04-fp-p3-wonder-card-03",
+    "a04-fp-p3-wonder-card-04",
+    "a04-fp-p3-one-badge-01",
+    "a04-fp-p3-one-badge-02",
+    "a04-fp-p3-one-polaroid-01",
+    "a04-fp-p3-one-polaroid-02",
+    "a04-fp-p3-one-polaroid-03",
+    "a04-fp-p3-one-polaroid-04",
+    "a04-fp-p3-pvc-01",
+    "a04-fp-p3-pvc-02",
+    "a04-fp-p3-pvc-03",
+    "a04-fp-p3-pvc-04",
+    "a04-fp-p3-pvc-05",
+    "a04-fp-p3-pvc-06",
+    "a04-fp-p3-pvc-07",
+    "a04-fp-p3-pvc-08",
+    "a04-fp-p3-pvc-09",
+    "a04-fp-p3-pvc-10",
+    "a04-fp-p3-pvc-11",
+    "a04-fp-p3-pvc-12",
+    "a04-fp-p3-pvc-13",
+    "a04-fp-p3-pvc-angel",
+    "a04-fp-p3-summer-box-01",
+    "a04-fp-p3-summer-box-02",
+    "a04-fp-p3-summer-box-03",
+    "a04-fp-p3-summer-box-04",
+    "a04-fp-p3-summer-cardset",
+    "a04-fp-p3-gift-paper",
+    "a04-fp-p3-gift-fes-set",
+    "a04-fp-p3-gift-bag-01",
+    "a04-fp-p3-gift-bag-02",
+    "a04-fp-p3-gift-stand",
+    "a04-fp-p4-relax-postcard",
+    "a04-fp-p4-relax-shikishi",
+    "a04-fp-p4-relax-album",
+    "a04-fp-p4-relax-wallart",
+    "a04-fp-p4-curtain-postcard",
+    "a04-fp-p4-curtain-shikishi",
+    "a04-fp-p4-curtain-film",
+    "a04-fp-p4-curtain-wallart",
+    "a04-fp-p4-hatching-fridge-01",
+    "a04-fp-p4-hatching-fridge-02",
+    "a04-fp-p4-hatching-fridge-03",
+    "a04-fp-p4-hatching-fridge-04",
+    "a04-fp-p4-hatching-charm-01",
+    "a04-fp-p4-hatching-charm-02",
+    "a04-fp-p4-hatching-charm-03",
+    "a04-fp-p4-heartbeat-card-01",
+    "a04-fp-p4-heartbeat-card-02",
+    "a04-fp-p4-heartbeat-card-03",
+    "a04-fp-p4-heartbeat-clearcard-01",
+    "a04-fp-p4-heartbeat-clearcard-02",
+    "a04-fp-p4-heartbeat-clearcard-03",
+    "a04-fp-p4-heartbeat-stand-01",
+    "a04-fp-p4-heartbeat-stand-02",
+    "a04-fp-p4-heartbeat-stand-03",
+    "a04-fp-p4-heartbeat-postcardset",
+    "a04-fp-p4-heartbeat-photostick-01",
+    "a04-fp-p4-heartbeat-photostick-02",
+    "a04-fp-p4-heartbeat-photostick-03",
+    "a04-fp-p4-invite-badge-01",
+    "a04-fp-p4-invite-badge-02",
+    "a04-fp-p4-invite-badge-03",
+    "a04-fp-p4-invite-badge-04",
+    "a04-fp-p4-invite-badge-05",
+    "a04-fp-p4-invite-polaroid-01",
+    "a04-fp-p4-invite-polaroid-02",
+    "a04-fp-p4-invite-polaroid-03",
+    "a04-fp-p4-invite-polaroid-04",
+    "a04-fp-p4-invite-polaroid-05",
+    "a04-fp-p4-invite-stand-01",
+    "a04-fp-p4-invite-stand-02",
+    "a04-fp-p4-invite-stand-03",
+    "a04-fp-p4-invite-stand-04",
+    "a04-fp-p4-invite-stand-05",
+    "a04-fp-p4-invite-qstand-01",
+    "a04-fp-p4-invite-qstand-02",
+    "a04-fp-p4-invite-qstand-03",
+    "a04-fp-p4-invite-qstand-04",
+    "a04-fp-p4-invite-qstand-05",
+    "a04-fp-p4-invite-cardset-01",
+    "a04-fp-p4-invite-cardset-02",
+    "a04-fp-p4-invite-cardset-03",
+    "a04-fp-p4-invite-cardset-04",
+    "a04-fp-p4-invite-cardset-05",
+    "a04-fp-p4-coast-card-01",
+    "a04-fp-p4-coast-card-02",
+    "a04-fp-p4-coast-card-03",
+    "a04-fp-p4-coast-card-04",
+    "a04-fp-p4-coast-card-05",
+    "a04-fp-p4-coast-stand-01",
+    "a04-fp-p4-coast-stand-02",
+    "a04-fp-p4-coast-stand-03",
+    "a04-fp-p4-coast-stand-04",
+    "a04-fp-p4-coast-stand-05",
+    "a04-fp-p4-dance-postcard",
+    "a04-fp-p4-dance-stand",
+    "a04-fp-p4-dance-shikishi",
+    "a04-fp-p4-knight-cardset",
+    "a04-fp-p4-knight-stand",
+    "a04-fp-p4-call-card-01",
+    "a04-fp-p4-call-card-02",
+    "a04-fp-p4-call-card-03",
+    "a04-fp-p4-call-bag-01",
+    "a04-fp-p4-call-bag-02",
+    "a04-fp-p4-call-bag-03",
+    "a04-fp-p4-call-fridgestand-01",
+    "a04-fp-p4-call-fridgestand-02",
+    "a04-fp-p4-call-fridgestand-03",
+    "a04-fp-p4-call-phonechain",
+    "a04-fp-p4-call-charm-01",
+    "a04-fp-p4-call-charm-02",
+    "a04-fp-p4-call-charm-03",
+    "a04-fp-p4-free-arrival-01",
+    "a04-fp-p4-free-arrival-02",
+    "a05-yuya-p2-gift-sketch",
+    "a06-maomaotou-p2-angels-lenticular",
+    "a06-maomaotou-p4-sweet-stamp-1",
+    "a06-maomaotou-p4-sweet-stamp-2",
+    "a06-maomaotou-p4-sweet-stamp-3",
+    "a06-maomaotou-p4-sweet-stamp-4",
+    "a06-maomaotou-p4-sweet-stamps-set",
+    "a06-maomaotou-p4-uncle-phone",
+    "a06-maomaotou-p4-uncle-squeeze",
+    "a06-maomaotou-p4-uncle-omamori",
+    "a06-maomaotou-p7-all-56-stand",
+    "a06-maomaotou-p7-all-56-badge",
+    "a06-maomaotou-p7-all-56-card",
+    "a06-maomaotou-p7-all-60-stand",
+    "a06-maomaotou-p7-all-60-badge",
+    "a06-maomaotou-p7-all-60-card",
+    "a06-maomaotou-p7-city-card-1",
+    "a06-maomaotou-p7-city-card-2",
+    "a06-maomaotou-p7-city-card-4",
+    "a06-maomaotou-p7-city-card-5",
+    "a06-maomaotou-p7-city-card-6",
+    "a06-maomaotou-p7-city-card-7",
+    "a06-maomaotou-p7-city-card-8",
+    "a06-maomaotou-p7-city-card-9",
+    "a06-maomaotou-p7-city-card-10",
+    "a06-maomaotou-p7-city-stamp-set",
+    "a07-hamburger-trio-hot-card",
+    "a07-hamburger-card-holder",
+    "a07-hamburger-green-mini-badge",
+    "a07-hamburger-gift-sketch",
+    "a09-sx-stand",
+    "a09-sx-spoon",
+    "a09-sx-postcard",
+    "a09-sx-shikishi",
+    "a09-sx-acrylic",
+    "a09-sx-gift-print",
+    "a09-sx-gift-follow",
+    "a09-yl-free-mini-dessert-0",
+    "a09-yl-free-mini-dessert-1",
+    "a09-yl-free-mini-dessert-2",
+    "a09-yl-free-mini-dessert-3",
+    "a09-yl-free-mini-dessert-4"
+  ],
+  "proposals": [
+    {
+      "id": "a03-4c-postcard-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-4cfantasy/products/a03-4c-postcard-2.webp",
+        "assets/a03-4cfantasy/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "夏日合图可见红发柚叶、金发兔耳爱丽丝、红发男性真斗及蓝发铃、灰发哲五人；同画面在三种制品重复。"
+    },
+    {
+      "id": "a03-4c-postcard-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲",
+        "雨果",
+        "莱卡恩",
+        "薇薇安",
+        "朱鸢",
+        "青衣",
+        "简·杜",
+        "星见雅",
+        "浅羽悠真",
+        "月城柳",
+        "苍角",
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-4cfantasy/products/a03-4c-postcard-set.webp",
+        "assets/a03-4cfantasy/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "逐张对照套组图中 A-3 至 A-12 的印刷角色姓名与实际人物；两张合图中的角色均保留。"
+    },
+    {
+      "id": "a03-4c-polaroid-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲",
+        "雨果",
+        "莱卡恩",
+        "薇薇安",
+        "朱鸢",
+        "青衣",
+        "简·杜",
+        "星见雅",
+        "浅羽悠真",
+        "月城柳",
+        "苍角",
+        "浮波柚叶",
+        "爱丽丝",
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-4cfantasy/products/a03-4c-polaroid-set.webp",
+        "assets/a03-4cfantasy/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "逐张查看 B-01 至 B-15 的印刷名字和画面；包含仪玄两种画面但只记一个角色。"
+    },
+    {
+      "id": "a03-4c-deskmat-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-4cfantasy/products/a03-4c-deskmat-2.webp",
+        "assets/a03-4cfantasy/menu-4.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "夏日合图可见红发柚叶、金发兔耳爱丽丝、红发男性真斗及蓝发铃、灰发哲五人；同画面在三种制品重复。"
+    },
+    {
+      "id": "a03-4c-mousepad-12",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-4cfantasy/products/a03-4c-mousepad-12.webp",
+        "assets/a03-4cfantasy/menu-5.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "夏日合图可见红发柚叶、金发兔耳爱丽丝、红发男性真斗及蓝发铃、灰发哲五人；同画面在三种制品重复。"
+    },
+    {
+      "id": "a03-4c-gift-120",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲",
+        "雨果",
+        "莱卡恩",
+        "薇薇安",
+        "朱鸢",
+        "青衣",
+        "简·杜",
+        "星见雅",
+        "浅羽悠真",
+        "月城柳",
+        "苍角",
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-4cfantasy/products/a03-4c-gift-120.webp",
+        "assets/a03-4cfantasy/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "逐张对照套组图中 A-3 至 A-12 的印刷角色姓名与实际人物；两张合图中的角色均保留。"
+    },
+    {
+      "id": "a03-4c-gift-240",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲",
+        "雨果",
+        "莱卡恩",
+        "薇薇安",
+        "朱鸢",
+        "青衣",
+        "简·杜",
+        "星见雅",
+        "浅羽悠真",
+        "月城柳",
+        "苍角",
+        "浮波柚叶",
+        "爱丽丝",
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-4cfantasy/products/a03-4c-gift-240.webp",
+        "assets/a03-4cfantasy/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "逐张查看 B-01 至 B-15 的印刷名字和画面；包含仪玄两种画面但只记一个角色。"
+    },
+    {
+      "id": "a03-4c-gift-360",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-4cfantasy/products/a03-4c-gift-360.webp",
+        "assets/a03-4cfantasy/menu-6.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "黑红发、鲨鱼女仆造型，图中同时印有艾莲名字。"
+    },
+    {
+      "id": "a03-ch-videostore",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a03-cuihuoshe/products/a03-ch-videostore.webp",
+        "assets/a03-cuihuoshe/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "图中为建筑、招牌或舞台装置，无可识别的角色人物；不把店铺/场所名称当作角色。"
+    },
+    {
+      "id": "a03-ch-pancake",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a03-cuihuoshe/products/a03-ch-pancake.webp",
+        "assets/a03-cuihuoshe/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "图中为建筑、招牌或舞台装置，无可识别的角色人物；不把店铺/场所名称当作角色。"
+    },
+    {
+      "id": "a03-ch-bath",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a03-cuihuoshe/products/a03-ch-bath.webp",
+        "assets/a03-cuihuoshe/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "图中为建筑、招牌或舞台装置，无可识别的角色人物；不把店铺/场所名称当作角色。"
+    },
+    {
+      "id": "a03-ch-temple-pen",
+      "oldCharacters": [],
+      "newCharacters": [
+        "邦布"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-cuihuoshe/products/a03-ch-temple-pen.webp",
+        "assets/a03-cuihuoshe/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "随便观建筑前实际可见两只长耳屏幕脸邦布。"
+    },
+    {
+      "id": "a03-ch-temple-calendar",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a03-cuihuoshe/products/a03-ch-temple-calendar.webp",
+        "assets/a03-cuihuoshe/menu-3.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "图中为建筑、招牌或舞台装置，无可识别的角色人物；不把店铺/场所名称当作角色。"
+    },
+    {
+      "id": "a03-ch-phone",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a03-cuihuoshe/products/a03-ch-phone.webp",
+        "assets/a03-cuihuoshe/menu-4.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "图中为建筑、招牌或舞台装置，无可识别的角色人物；不把店铺/场所名称当作角色。"
+    },
+    {
+      "id": "a03-ch-hairclip",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a03-cuihuoshe/products/a03-ch-hairclip.webp",
+        "assets/a03-cuihuoshe/menu-4.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "三枚头像分别为黑发南宫羽、粉发爱芮、绿发千夏；图片印有对应罗马字名。"
+    },
+    {
+      "id": "a03-ch-impression-clip",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a03-cuihuoshe/products/a03-ch-impression-clip.webp",
+        "assets/a03-cuihuoshe/menu-4.webp",
+        "evidence/bulk-character-a/contact-00.jpg"
+      ],
+      "reason": "仅猫形、心形与蝴蝶结印象符号，未画出三位角色本人；不据系列名称强贴人物标签。"
+    },
+    {
+      "id": "a04-fp-p3-midsummer-badge-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-midsummer-badge-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "reason": "银灰长发、兽耳、金眼、星形领饰的同一男性；与官方赛维里安形象及本页 Severian Lowell 签名字卡交叉。"
+    },
+    {
+      "id": "a04-fp-p3-midsummer-badge-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-midsummer-badge-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-midsummer-acrylic-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-midsummer-acrylic-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "reason": "银灰长发、兽耳、金眼、星形领饰的同一男性；与官方赛维里安形象及本页 Severian Lowell 签名字卡交叉。"
+    },
+    {
+      "id": "a04-fp-p3-midsummer-acrylic-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-midsummer-acrylic-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-midsummer-postcard-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-midsummer-postcard-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "reason": "银灰长发、兽耳、金眼、星形领饰的同一男性；与官方赛维里安形象及本页 Severian Lowell 签名字卡交叉。"
+    },
+    {
+      "id": "a04-fp-p3-midsummer-postcard-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-midsummer-postcard-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-midsummer-wallart-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-midsummer-wallart-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "reason": "银灰长发、兽耳、金眼、星形领饰的同一男性；与官方赛维里安形象及本页 Severian Lowell 签名字卡交叉。"
+    },
+    {
+      "id": "a04-fp-p3-midsummer-wallart-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-midsummer-wallart-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-supper-badge-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-supper-badge-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "reason": "银灰长发、兽耳、金眼、星形领饰的同一男性；与官方赛维里安形象及本页 Severian Lowell 签名字卡交叉。"
+    },
+    {
+      "id": "a04-fp-p3-supper-badge-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-supper-badge-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-supper-polaroid-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-supper-polaroid-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "reason": "银灰长发、兽耳、金眼、星形领饰的同一男性；与官方赛维里安形象及本页 Severian Lowell 签名字卡交叉。"
+    },
+    {
+      "id": "a04-fp-p3-supper-polaroid-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-supper-polaroid-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-supper-clearcard-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-supper-clearcard-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "reason": "银灰长发、兽耳、金眼、星形领饰的同一男性；与官方赛维里安形象及本页 Severian Lowell 签名字卡交叉。"
+    },
+    {
+      "id": "a04-fp-p3-supper-clearcard-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-supper-clearcard-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-season-polaroid-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-season-polaroid-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-season-polaroid-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-season-polaroid-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-01.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-season-postcard-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-season-postcard-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-season-postcard-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-season-postcard-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-season-fridge-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-season-fridge-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-season-fridge-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-season-fridge-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰与金眼男性，在不同画面及商品中重复。"
+    },
+    {
+      "id": "a04-fp-p3-drift-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-drift-badge.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "深绿黑发、额前墨镜、红围巾、黑色无袖夹克；图内重复的是同一人。"
+    },
+    {
+      "id": "a04-fp-p3-drift-polaroid",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-drift-polaroid.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "深绿黑发、额前墨镜、红围巾、黑色无袖夹克；图内重复的是同一人。"
+    },
+    {
+      "id": "a04-fp-p3-drift-shikishi",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-drift-shikishi.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "深绿黑发、额前墨镜、红围巾、黑色无袖夹克；图内重复的是同一人。"
+    },
+    {
+      "id": "a04-fp-p3-dream-badge",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-dream-badge.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "清醒梦金灰发抱花人物的脸部与姓名不够清晰，二次放大后仍不足以可靠区分，不按相似发色强填。"
+    },
+    {
+      "id": "a04-fp-p3-dream-polaroid",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-dream-polaroid.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "清醒梦金灰发抱花人物的脸部与姓名不够清晰，二次放大后仍不足以可靠区分，不按相似发色强填。"
+    },
+    {
+      "id": "a04-fp-p3-dream-postcard",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-dream-postcard.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "清醒梦金灰发抱花人物的脸部与姓名不够清晰，二次放大后仍不足以可靠区分，不按相似发色强填。"
+    },
+    {
+      "id": "a04-fp-p3-writeprotect-charm",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-writeprotect-charm.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "写保护灰蓝长发兽耳人物缺少可读名字，造型有明显二创变化，无法可靠确认具体人名。"
+    },
+    {
+      "id": "a04-fp-p3-writeprotect-polaroid",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-writeprotect-polaroid.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "写保护灰蓝长发兽耳人物缺少可读名字，造型有明显二创变化，无法可靠确认具体人名。"
+    },
+    {
+      "id": "a04-fp-p3-wonder-card-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-wonder-card-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-wonder-card-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-wonder-card-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-wonder-card-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-wonder-card-03.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-wonder-card-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-wonder-card-04.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-02.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-one-badge-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-one-badge-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-one-badge-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-one-badge-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-one-polaroid-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "线稿为银灰长发兽耳男性，拍立得底部签名可读 Severian Lowell。"
+    },
+    {
+      "id": "a04-fp-p3-one-polaroid-02",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "黄色 the One 线稿未能可靠读出签名；人物特征过淡，暂不填猜测人名。"
+    },
+    {
+      "id": "a04-fp-p3-one-polaroid-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-03.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-one-polaroid-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-04.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-03.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-04.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-05.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-06.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "黑色短发、绿眼与细长鼠尾，确认为简·杜，非青衣。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-07",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-07.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-08",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-08.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-09",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-09.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-10.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-03.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-11",
+      "oldCharacters": [],
+      "newCharacters": [
+        "照"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-11.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "粉色双辫、大兽耳、两侧橙色机械耳饰及蓝绿衣装，对应照；与浮波柚叶的红发绿眼形象有区别。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-12",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-12.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "红发双辫、绿眼，原菜单同款及官方柚叶造型可交叉；非橙发眼罩的珂蕾妲。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-13",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-13.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "金发长兔耳、红橙异色瞳与双束发，是爱丽丝。"
+    },
+    {
+      "id": "a04-fp-p3-pvc-angel",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-pvc-angel.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-summer-box-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-summer-box-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-summer-box-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-summer-box-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-summer-box-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-summer-box-03.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-summer-box-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-summer-box-04.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "查看人物发型、耳形、眼睛、衣饰及同系列清晰款式；采用实际可辨角色，未把普通款编号当作角色名。"
+    },
+    {
+      "id": "a04-fp-p3-summer-cardset",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真",
+        "雨果",
+        "莱卡恩",
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-summer-cardset.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "四张夏日卡片分别为黑蓝发金额带悠真、金发雨果、白狼莱卡恩、绿发墨镜莱特。"
+    },
+    {
+      "id": "a04-fp-p3-gift-paper",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-gift-paper.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "满赠图片展示多种任意纸片套组，无法确认最后获得哪组，不能把示例中的全部角色当作固定商品构成。"
+    },
+    {
+      "id": "a04-fp-p3-gift-fes-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果",
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-gift-fes-set.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "异形牌与杯垫均画出金发雨果、紫发白额发薇薇安两个头像。"
+    },
+    {
+      "id": "a04-fp-p3-gift-bag-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-gift-bag-01.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p3-gift-bag-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-gift-bag-02.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "纸袋正背两幅仲夏晴光插画分别为银灰兽耳赛维里安、黑蓝发金额带浅羽悠真。"
+    },
+    {
+      "id": "a04-fp-p3-gift-stand",
+      "oldCharacters": [],
+      "newCharacters": [
+        "照"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p3-gift-stand.webp",
+        "assets/a04-fangperson/menu-3.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "粉色双辫、大兽耳、两侧橙色机械耳饰及蓝绿衣装，对应照；与浮波柚叶的红发绿眼形象有区别。"
+    },
+    {
+      "id": "a04-fp-p4-relax-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-relax-postcard.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-relax-shikishi",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-relax-shikishi.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-04.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-relax-album",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-relax-album.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-relax-wallart",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-relax-wallart.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-curtain-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-curtain-postcard.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-curtain-shikishi",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-curtain-shikishi.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-curtain-film",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-curtain-film.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-curtain-wallart",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-curtain-wallart.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-hatching-fridge-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-hatching-fridge-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-hatching-fridge-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-hatching-fridge-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-04.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "粉黑机械兔形态为爱芮，和爱芮人形归同一标签。"
+    },
+    {
+      "id": "a04-fp-p4-hatching-charm-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-hatching-charm-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-hatching-charm-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-card-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-card-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-card-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-05.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-clearcard-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-clearcard-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-clearcard-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-stand-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-stand-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-stand-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-postcardset",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-postcardset.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "实际合图可见黑发南宫羽、粉发爱芮、绿发千夏三人；不同画面/形态去重为三人。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-photostick-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-photostick-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-photostick-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-badge-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "金发长兔耳/红耳内、红橙异色瞳及双束发，在成人与Q版中一致，对应爱丽丝。"
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "格莉丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-badge-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-badge-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-badge-04.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "红发双辫、绿眼，成人和Q版一致，是浮波柚叶；不按红发泛归珂蕾妲。"
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-badge-05.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "紫色长发与白色额发、红眼、黑白荷叶裙/紫伞，确认为薇薇安，非丽娜。"
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "格莉丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-06.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "金发长兔耳/红耳内、红橙异色瞳及双束发，在成人与Q版中一致，对应爱丽丝。"
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "紫色长发与白色额发、红眼、黑白荷叶裙/紫伞，确认为薇薇安，非丽娜。"
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-04.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "红发双辫、绿眼，成人和Q版一致，是浮波柚叶；不按红发泛归珂蕾妲。"
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-05.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-stand-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "紫色长发与白色额发、红眼、黑白荷叶裙/紫伞，确认为薇薇安，非丽娜。"
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-stand-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "金发长兔耳/红耳内、红橙异色瞳及双束发，在成人与Q版中一致，对应爱丽丝。"
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-stand-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "红发双辫、绿眼，成人和Q版一致，是浮波柚叶；不按红发泛归珂蕾妲。"
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "格莉丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-stand-04.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-stand-05.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "红发双辫、绿眼，成人和Q版一致，是浮波柚叶；不按红发泛归珂蕾妲。"
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "格莉丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-04.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "金发长兔耳/红耳内、红橙异色瞳及双束发，在成人与Q版中一致，对应爱丽丝。"
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-05.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "紫色长发与白色额发、红眼、黑白荷叶裙/紫伞，确认为薇薇安，非丽娜。"
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "格莉丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-07.jpg"
+      ],
+      "reason": "红发双辫、绿眼，成人和Q版一致，是浮波柚叶；不按红发泛归珂蕾妲。"
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-04.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "金发长兔耳/红耳内、红橙异色瞳及双束发，在成人与Q版中一致，对应爱丽丝。"
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-05.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "紫色长发与白色额发、红眼、黑白荷叶裙/紫伞，确认为薇薇安，非丽娜。"
+    },
+    {
+      "id": "a04-fp-p4-coast-card-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "格莉丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-card-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-coast-card-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-card-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "紫色长发与白色额发、红眼、黑白荷叶裙/紫伞，确认为薇薇安，非丽娜。"
+    },
+    {
+      "id": "a04-fp-p4-coast-card-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-card-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-coast-card-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-card-04.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-coast-card-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-card-05.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "棕色长发、狐狸耳、红色饰结和白红装束，与官方叶瞬光形象交叉；非黑白双色辫发琉音。"
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "格莉丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-stand-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-stand-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "紫色长发与白色额发、红眼、黑白荷叶裙/紫伞，确认为薇薇安，非丽娜。"
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-stand-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "棕色长发、狐狸耳、红色饰结和白红装束，与官方叶瞬光形象交叉；非黑白双色辫发琉音。"
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-stand-04.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-coast-stand-05.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-dance-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-dance-postcard.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-dance-stand",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-dance-stand.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-dance-shikishi",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-dance-shikishi.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-08.jpg"
+      ],
+      "reason": "人物主图与本菜单同一系列的成人/Q版图交叉，发型、耳形、瞳色、道具和服饰一致。"
+    },
+    {
+      "id": "a04-fp-p4-knight-cardset",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-knight-cardset.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "粉色短发、精灵耳、黑白羽翼和蕾米埃尔同一脸型；两种展示均为同一人。"
+    },
+    {
+      "id": "a04-fp-p4-knight-stand",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-knight-stand.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "粉色短发、精灵耳、黑白羽翼和蕾米埃尔同一脸型；两种展示均为同一人。"
+    },
+    {
+      "id": "a04-fp-p4-call-card-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-card-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-card-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-card-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-card-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-card-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-bag-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-bag-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-bag-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-bag-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-bag-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-bag-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-fridgestand-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-fridgestand-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-fridgestand-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-phonechain",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-phonechain.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-charm-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-charm-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-charm-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-charm-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-call-charm-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-call-charm-03.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "根据商品正面主图识别：南宫羽黑发、千夏浅绿发、爱芮粉发/机械形态；不把裁图边缘露出的相邻商品人物算入本款。"
+    },
+    {
+      "id": "a04-fp-p4-free-arrival-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-free-arrival-01.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-09.jpg"
+      ],
+      "reason": "黑蓝发、金色额带、金眼男性持黄色饰物，和本摊悠真系列一致。"
+    },
+    {
+      "id": "a04-fp-p4-free-arrival-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a04-fangperson/products/a04-fp-p4-free-arrival-02.webp",
+        "assets/a04-fangperson/menu-4.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "紫色长发与白色额发、红眼、黑白荷叶裙/紫伞，确认为薇薇安，非丽娜。"
+    },
+    {
+      "id": "a05-yuya-p2-gift-sketch",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a05-yuya/products/a05-yuya-p2-gift-sketch.webp",
+        "assets/a05-yuya/menu-2.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "原图只有问号占位，签绘内容尚未展示，不能识别角色。"
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-lenticular",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-lenticular.webp",
+        "assets/a06-maomaotou/frame-02.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "粉黑机械头与绿色屏幕眼，双表情属于爱芮同一机器人形态。"
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamp-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamp-1.webp",
+        "assets/a06-maomaotou/frame-04.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "逐张查看水果店邮票头像：狐耳黑长发、鲨鱼女仆、灰长发女仆头饰、金发护目镜等可辨特征。"
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamp-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamp-2.webp",
+        "assets/a06-maomaotou/frame-04.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "逐张查看水果店邮票头像：狐耳黑长发、鲨鱼女仆、灰长发女仆头饰、金发护目镜等可辨特征。"
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamp-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "丽娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamp-3.webp",
+        "assets/a06-maomaotou/frame-04.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "逐张查看水果店邮票头像：狐耳黑长发、鲨鱼女仆、灰长发女仆头饰、金发护目镜等可辨特征。"
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamp-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamp-4.webp",
+        "assets/a06-maomaotou/frame-04.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "逐张查看水果店邮票头像：狐耳黑长发、鲨鱼女仆、灰长发女仆头饰、金发护目镜等可辨特征。"
+    },
+    {
+      "id": "a06-maomaotou-p4-sweet-stamps-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅",
+        "艾莲",
+        "丽娜",
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamps-set.webp",
+        "assets/a06-maomaotou/frame-04.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "四枚邮票逐一查看，与对应单枚相同；收录四名不同人物。"
+    },
+    {
+      "id": "a06-maomaotou-p4-uncle-phone",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-phone.webp",
+        "assets/a06-maomaotou/frame-04.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "大叔系列的蓝紫发男性/白胡须捏捏未见可读正式名字；不以相似NPC或同系列关系猜测人名。"
+    },
+    {
+      "id": "a06-maomaotou-p4-uncle-squeeze",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-squeeze.webp",
+        "assets/a06-maomaotou/frame-04.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "大叔系列的蓝紫发男性/白胡须捏捏未见可读正式名字；不以相似NPC或同系列关系猜测人名。"
+    },
+    {
+      "id": "a06-maomaotou-p4-uncle-omamori",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-omamori.webp",
+        "assets/a06-maomaotou/frame-04.webp",
+        "evidence/bulk-character-a/contact-10.jpg"
+      ],
+      "reason": "大叔系列的蓝紫发男性/白胡须捏捏未见可读正式名字；不以相似NPC或同系列关系猜测人名。"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-56-stand",
+      "oldCharacters": [],
+      "newCharacters": [
+        "希希芙"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-all-56-stand.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-10.jpg",
+        "evidence/bulk-character-a/a06-header-focus.png"
+      ],
+      "reason": "frame-07 图示56顶部印有希希芙，金色短发造型；原菜单放大并与主代理交叉读名。"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-56-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "希希芙"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-all-56-badge.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-10.jpg",
+        "evidence/bulk-character-a/a06-header-focus.png"
+      ],
+      "reason": "frame-07 图示56顶部印有希希芙，金色短发造型；原菜单放大并与主代理交叉读名。"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-56-card",
+      "oldCharacters": [],
+      "newCharacters": [
+        "希希芙"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-all-56-card.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-10.jpg",
+        "evidence/bulk-character-a/a06-header-focus.png"
+      ],
+      "reason": "frame-07 图示56顶部印有希希芙，金色短发造型；原菜单放大并与主代理交叉读名。"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-60-stand",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-all-60-stand.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-10.jpg",
+        "evidence/bulk-character-a/a06-header-focus.png"
+      ],
+      "reason": "frame-07 图示60粉短发黑衣人物，顶部同图示61羽翼态均标蕾米埃尔；同角色不同形态。"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-60-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-all-60-badge.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-10.jpg",
+        "evidence/bulk-character-a/a06-header-focus.png"
+      ],
+      "reason": "frame-07 图示60粉短发黑衣人物，顶部同图示61羽翼态均标蕾米埃尔；同角色不同形态。"
+    },
+    {
+      "id": "a06-maomaotou-p7-all-60-card",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-all-60-card.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg",
+        "evidence/bulk-character-a/a06-header-focus.png"
+      ],
+      "reason": "frame-07 图示60粉短发黑衣人物，顶部同图示61羽翼态均标蕾米埃尔；同角色不同形态。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "可琳",
+        "丽娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-1.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "画面左侧绿发女仆可琳，右侧灰白长发女仆丽娜；不是根据画册系列名推全部成员。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-2.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "黑发女仆在海边冲浪，身后明显鲨鱼尾；不是爱芮机械形态。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-4",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-4.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "公园多人画面中人物/动物化服装过小，放大后无法完整可靠区分，暂不填整队角色。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-5.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "左侧灰短发哲、右侧蓝短发铃，兄妹二人同图。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-6",
+      "oldCharacters": [],
+      "newCharacters": [
+        "安比"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-6.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "银灰短发、耳机、绿白衣装与进食场景，和安比造型一致。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-7",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜",
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-7.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "黑短发鼠尾简与银发兽耳赛斯两人，角色的尾部与头部特征可辨。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-8",
+      "oldCharacters": [],
+      "newCharacters": [
+        "朱鸢",
+        "青衣"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-8.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "左侧蓝黑发治安服朱鸢，右侧绿发青衣；双人形象与治安局角色配色、衣饰一致。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-9",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-9.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "夜景多人画面仅能看出几名小型人物，角色五官及衣饰模糊，不能可靠确认全部成员或强填阵营名单。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果",
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-10.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "左侧金发男性雨果、右侧紫发白额发薇薇安两人，和同摊单人画面一致。"
+    },
+    {
+      "id": "a06-maomaotou-p7-city-stamp-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "可琳",
+        "丽娜",
+        "艾莲",
+        "哲",
+        "铃",
+        "安比",
+        "简·杜",
+        "赛斯",
+        "朱鸢",
+        "青衣",
+        "雨果",
+        "薇薇安",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/a06-maomaotou/products/a06-maomaotou-p7-city-stamp-set.webp",
+        "assets/a06-maomaotou/frame-07.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "邮票套组含画册各画面；确认上列成员，公园及夜景两幅低清多人画面尚未可靠逐人识别，不能视为完整名单。"
+    },
+    {
+      "id": "a07-hamburger-trio-hot-card",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a07-hamburger-part2/products/a07-hamburger-trio-hot-card.webp",
+        "assets/a07-hamburger-part2/menu-2.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "白灰发、黑白衣装与帽饰的挽昼Q版，和商品图明确名字对应。"
+    },
+    {
+      "id": "a07-hamburger-card-holder",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a07-hamburger-part2/products/a07-hamburger-card-holder.webp",
+        "assets/a07-hamburger-part2/menu-2.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "仅汉堡熊与薯条装饰的卡套，无人物立绘。"
+    },
+    {
+      "id": "a07-hamburger-green-mini-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "可琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a07-hamburger-part2/products/a07-hamburger-green-mini-badge.webp",
+        "assets/a07-hamburger-part2/menu-2.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "绿发紫眼女仆头像，图片左下可读 Corin Wickes。"
+    },
+    {
+      "id": "a07-hamburger-gift-sketch",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a07-hamburger-part2/products/a07-hamburger-gift-sketch.webp",
+        "assets/a07-hamburger-part2/menu-2.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "问号签绘占位，未展示具体角色。"
+    },
+    {
+      "id": "a09-sx-stand",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a09-shangxue/products/a09-sx-stand.webp",
+        "assets/a09-shangxue/menu-1.webp",
+        "evidence/bulk-character-a/contact-11.jpg"
+      ],
+      "reason": "黑猫形象未有可读人名，仅凭摊位/颜色不足以把印象猫等同具体角色。"
+    },
+    {
+      "id": "a09-sx-spoon",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a09-shangxue/products/a09-sx-spoon.webp",
+        "assets/a09-shangxue/menu-1.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "咖啡勺内的微型图案不够清晰，无法可靠识别具体人物。"
+    },
+    {
+      "id": "a09-sx-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a09-shangxue/products/a09-sx-postcard.webp",
+        "assets/a09-shangxue/menu-1.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰及金眼形象一致，部分画面印有HARUMASA字样。"
+    },
+    {
+      "id": "a09-sx-shikishi",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a09-shangxue/products/a09-sx-shikishi.webp",
+        "assets/a09-shangxue/menu-1.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰及金眼形象一致，部分画面印有HARUMASA字样。"
+    },
+    {
+      "id": "a09-sx-acrylic",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a09-shangxue/products/a09-sx-acrylic.webp",
+        "assets/a09-shangxue/menu-1.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰及金眼形象一致，部分画面印有HARUMASA字样。"
+    },
+    {
+      "id": "a09-sx-gift-print",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a09-shangxue/products/a09-sx-gift-print.webp",
+        "assets/a09-shangxue/menu-1.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰及金眼形象一致，部分画面印有HARUMASA字样。"
+    },
+    {
+      "id": "a09-sx-gift-follow",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a09-shangxue/products/a09-sx-gift-follow.webp",
+        "assets/a09-shangxue/menu-1.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "黑蓝发、金色额带/发饰及金眼形象一致，部分画面印有HARUMASA字样。"
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-0",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a09-yeli/products/a09-yl-free-mini-dessert-0.webp",
+        "assets/a09-yeli/menu-4.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "商品为甜品与印象装饰，未画出可辨认人物，不能仅据主题补角色名。"
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a09-yeli/products/a09-yl-free-mini-dessert-1.webp",
+        "assets/a09-yeli/menu-4.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "商品为甜品与印象装饰，未画出可辨认人物，不能仅据主题补角色名。"
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a09-yeli/products/a09-yl-free-mini-dessert-2.webp",
+        "assets/a09-yeli/menu-4.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "商品为甜品与印象装饰，未画出可辨认人物，不能仅据主题补角色名。"
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a09-yeli/products/a09-yl-free-mini-dessert-3.webp",
+        "assets/a09-yeli/menu-4.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "商品为甜品与印象装饰，未画出可辨认人物，不能仅据主题补角色名。"
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-4",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/a09-yeli/products/a09-yl-free-mini-dessert-4.webp",
+        "assets/a09-yeli/menu-4.webp",
+        "evidence/bulk-character-a/contact-12.jpg"
+      ],
+      "reason": "商品为甜品与印象装饰，未画出可辨认人物，不能仅据主题补角色名。"
+    }
+  ],
+  "extraProposals": [
+    {
+      "id": "a06-maomaotou-p6-all-17-stand",
+      "oldCharacters": [
+        "简·杜"
+      ],
+      "newCharacters": [
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/frame-06.webp",
+        "evidence/bulk-character-a/a06-correction-focus.png"
+      ],
+      "reason": "原菜单图示17标题赛斯、图示18标题简杜；现有两列角色标签互换，依据原菜单文字、银发兽耳/黑短发鼠尾一并修正。"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-17-badge",
+      "oldCharacters": [
+        "简·杜"
+      ],
+      "newCharacters": [
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/frame-06.webp",
+        "evidence/bulk-character-a/a06-correction-focus.png"
+      ],
+      "reason": "原菜单图示17标题赛斯、图示18标题简杜；现有两列角色标签互换，依据原菜单文字、银发兽耳/黑短发鼠尾一并修正。"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-17-card",
+      "oldCharacters": [
+        "简·杜"
+      ],
+      "newCharacters": [
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/frame-06.webp",
+        "evidence/bulk-character-a/a06-correction-focus.png"
+      ],
+      "reason": "原菜单图示17标题赛斯、图示18标题简杜；现有两列角色标签互换，依据原菜单文字、银发兽耳/黑短发鼠尾一并修正。"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-18-stand",
+      "oldCharacters": [
+        "赛斯"
+      ],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/frame-06.webp",
+        "evidence/bulk-character-a/a06-correction-focus.png"
+      ],
+      "reason": "原菜单图示17标题赛斯、图示18标题简杜；现有两列角色标签互换，依据原菜单文字、银发兽耳/黑短发鼠尾一并修正。"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-18-badge",
+      "oldCharacters": [
+        "赛斯"
+      ],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/frame-06.webp",
+        "evidence/bulk-character-a/a06-correction-focus.png"
+      ],
+      "reason": "原菜单图示17标题赛斯、图示18标题简杜；现有两列角色标签互换，依据原菜单文字、银发兽耳/黑短发鼠尾一并修正。"
+    },
+    {
+      "id": "a06-maomaotou-p6-all-18-card",
+      "oldCharacters": [
+        "赛斯"
+      ],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a06-maomaotou/frame-06.webp",
+        "evidence/bulk-character-a/a06-correction-focus.png"
+      ],
+      "reason": "原菜单图示17标题赛斯、图示18标题简杜；现有两列角色标签互换，依据原菜单文字、银发兽耳/黑短发鼠尾一并修正。"
+    },
+    {
+      "id": "a07-santian-lidu-photo-8",
+      "oldCharacters": [
+        "橘福福"
+      ],
+      "newCharacters": [
+        "派派"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a07-santian/products/a07-santian-lidu-photo-8.webp",
+        "evidence/bulk-character-a/reference-board3.jpg"
+      ],
+      "reason": "图上明确印有 Piper Wheel，人物为金发双马尾、机车工装的派派；不是橘福福。"
+    }
+  ],
+  "summary": {
+    "booths": [
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A09"
+    ],
+    "reviewed": 203,
+    "statuses": {
+      "confirmed": 174,
+      "not-character": 12,
+      "uncertain": 16,
+      "partial": 1
+    },
+    "withConfirmedCharacters": 175,
+    "multiCharacterProducts": 28,
+    "extraCorrections": 7,
+    "method": "203张本地单品图逐一查看contact sheet；疑难项查看原菜单和放大图。仅可靠识别提案，所有空项保留具体原因。",
+    "limitations": "多处原图只有低分辨率画面或随机占位；不把团体/阵营名称自动展开成全员，不把同一角色不同形态计为多人。"
+  }
+}

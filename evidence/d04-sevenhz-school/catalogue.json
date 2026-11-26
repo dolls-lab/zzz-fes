@@ -1,0 +1,309 @@
+{
+  "boothFacts": {
+    "number": "D04",
+    "name": "心跳第七次",
+    "nameEvidence": "c09-noon/menu-2.webp：官方同人区摊位详情"
+  },
+  "unreadable": [],
+  "products": [
+    {
+      "id": "d04-school-badge-0",
+      "name": "虹彩甜品·南宫羽·长方双闪吧唧",
+      "sourceImage": 4,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "多层次新幻彩珠光，85×55mm。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-badge-0.webp",
+        "alt": "虹彩甜品·南宫羽·长方双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 336,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-4.webp"
+      }
+    },
+    {
+      "id": "d04-school-badge-1",
+      "name": "虹彩甜品·千夏·长方双闪吧唧",
+      "sourceImage": 4,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "多层次新幻彩珠光，85×55mm。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-badge-1.webp",
+        "alt": "虹彩甜品·千夏·长方双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 217,
+        "sourceHeight": 336,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-4.webp"
+      }
+    },
+    {
+      "id": "d04-school-badge-2",
+      "name": "虹彩甜品·爱芮·长方双闪吧唧",
+      "sourceImage": 4,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "多层次新幻彩珠光，85×55mm。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-badge-2.webp",
+        "alt": "虹彩甜品·爱芮·长方双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 216,
+        "sourceHeight": 336,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-4.webp"
+      }
+    },
+    {
+      "id": "d04-school-mahjong-0",
+      "name": "虹彩甜品·南宫羽·头像景深小麻将",
+      "sourceImage": 5,
+      "price": 8,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "双层厚亚克力，4×4cm；上下为同款正反面。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-mahjong-0.webp",
+        "alt": "虹彩甜品·南宫羽·头像景深小麻将 · 原摊宣独立裁图",
+        "sourceWidth": 180,
+        "sourceHeight": 372,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-5.webp"
+      }
+    },
+    {
+      "id": "d04-school-mahjong-1",
+      "name": "虹彩甜品·爱芮·头像景深小麻将",
+      "sourceImage": 5,
+      "price": 8,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "双层厚亚克力，4×4cm；上下为同款正反面。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-mahjong-1.webp",
+        "alt": "虹彩甜品·爱芮·头像景深小麻将 · 原摊宣独立裁图",
+        "sourceWidth": 181,
+        "sourceHeight": 372,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-5.webp"
+      }
+    },
+    {
+      "id": "d04-school-mahjong-2",
+      "name": "虹彩甜品·千夏·头像景深小麻将",
+      "sourceImage": 5,
+      "price": 8,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "双层厚亚克力，4×4cm；上下为同款正反面。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-mahjong-2.webp",
+        "alt": "虹彩甜品·千夏·头像景深小麻将 · 原摊宣独立裁图",
+        "sourceWidth": 182,
+        "sourceHeight": 372,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-5.webp"
+      }
+    },
+    {
+      "id": "d04-school-ticket",
+      "name": "虹彩甜品·逆向镭射票",
+      "sourceImage": 6,
+      "price": 10,
+      "category": "票根",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "逆向素面镭射票，21×7cm；原图同一品类下展示两面，合为一项。",
+      "unit": "张",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-ticket.webp",
+        "alt": "虹彩甜品·逆向镭射票 · 原摊宣独立裁图",
+        "sourceWidth": 609,
+        "sourceHeight": 425,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-6.webp"
+      }
+    },
+    {
+      "id": "d04-school-shikishi",
+      "name": "虹彩甜品·亚克力双闪色纸",
+      "sourceImage": 7,
+      "price": 25,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "彩烫工艺，25×14cm。",
+      "unit": "张",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-shikishi.webp",
+        "alt": "虹彩甜品·亚克力双闪色纸 · 原摊宣独立裁图",
+        "sourceWidth": 732,
+        "sourceHeight": 394,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-7.webp"
+      }
+    },
+    {
+      "id": "d04-school-charm-0",
+      "name": "虹彩甜品·南宫羽·虹彩亚克力挂件",
+      "sourceImage": 8,
+      "price": 8,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "彩虹板亚克力，5cm。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-charm-0.webp",
+        "alt": "虹彩甜品·南宫羽·虹彩亚克力挂件 · 原摊宣独立裁图",
+        "sourceWidth": 223,
+        "sourceHeight": 250,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-8.webp"
+      }
+    },
+    {
+      "id": "d04-school-charm-1",
+      "name": "虹彩甜品·爱芮·虹彩亚克力挂件",
+      "sourceImage": 8,
+      "price": 8,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "彩虹板亚克力，5cm。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-charm-1.webp",
+        "alt": "虹彩甜品·爱芮·虹彩亚克力挂件 · 原摊宣独立裁图",
+        "sourceWidth": 210,
+        "sourceHeight": 252,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-8.webp"
+      }
+    },
+    {
+      "id": "d04-school-charm-2",
+      "name": "虹彩甜品·千夏·虹彩亚克力挂件",
+      "sourceImage": 8,
+      "price": 8,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "彩虹板亚克力，5cm。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-charm-2.webp",
+        "alt": "虹彩甜品·千夏·虹彩亚克力挂件 · 原摊宣独立裁图",
+        "sourceWidth": 212,
+        "sourceHeight": 250,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-8.webp"
+      }
+    },
+    {
+      "id": "d04-school-gift-costume",
+      "name": "虹彩甜品·角色服装设计稿（满赠）",
+      "sourceImage": 9,
+      "price": null,
+      "category": "图纸",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "《虹彩甜品》《循旧时梦》双企划满50元，赠服设与拼豆图纸；非卖品。",
+      "unit": "张",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-gift-costume.webp",
+        "alt": "虹彩甜品·角色服装设计稿（满赠） · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 248,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-9.webp"
+      }
+    },
+    {
+      "id": "d04-school-gift-beads",
+      "name": "虹彩甜品·角色拼豆图纸（满赠）",
+      "sourceImage": 9,
+      "price": null,
+      "category": "图纸",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "《虹彩甜品》《循旧时梦》双企划满50元，赠服设与拼豆图纸；非卖品。原帖拼豆图纸预览故意模糊，保留原样。",
+      "unit": "张",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b057fde000000002b011f0c?xsec_token=ABilI8RkEyDYET4YyD4-TuWdxKPpKm6yK2r8WWIQoFcc8=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-school/products/d04-school-gift-beads.webp",
+        "alt": "虹彩甜品·角色拼豆图纸（满赠） · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 248,
+        "sourcePoster": "assets/d04-sevenhz-school/menu-9.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 13,
+    "independentProductImages": 13
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

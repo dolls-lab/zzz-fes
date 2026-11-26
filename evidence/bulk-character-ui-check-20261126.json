@@ -1,0 +1,14 @@
+{
+  "browsers": [
+    "Codex in-app browser",
+    "Chrome"
+  ],
+  "url": "http://127.0.0.1:4173/",
+  "checks": [
+    "按铃筛选包含A03 Summer ZZZ五人图",
+    "A03筛选后6条制品分为5个角色组，条目总数不重复",
+    "A01为263条制品，部分识别标记可见",
+    "A04南宫羽组显示南宫羽、爱芮、千夏三人图"
+  ],
+  "personalRecordsModified": false
+}

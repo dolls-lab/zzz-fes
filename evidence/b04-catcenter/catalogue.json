@@ -1,0 +1,3490 @@
+{
+  "boothFacts": {
+    "number": "B04",
+    "name": "猫毛过敏中心",
+    "creatorName": "猫毛过敏中心",
+    "creatorXhsId": "Q983623318",
+    "event": "绝区零FES2026",
+    "coCreators": [
+      "一打柯基",
+      "艾比里德尔",
+      "-茗明竹-"
+    ],
+    "sourcePages": [
+      1,
+      2
+    ]
+  },
+  "products": [
+    {
+      "id": "b04-cat-birthday-blind",
+      "name": "蛋生日·烫色蛋盲抽",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔",
+        "薇薇安",
+        "星见雅",
+        "叶瞬光",
+        "菲欧妮",
+        "艾莲",
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "price": 10,
+      "unit": "袋",
+      "note": "每袋内含3款不重复的5.7×4.5cm珠光纸烫色蛋；盲抽，不代表可指定角色。全场购满80赠1袋。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-blind.webp",
+        "alt": "蛋生日·烫色蛋盲抽 · 原摊宣切图",
+        "sourceWidth": 185,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-cable-01",
+      "name": "蛋生日·数据线扣·款01",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "PU皮；原图叠放，切取该款实际可见部分；右列款的左半段被遮挡，没有补画。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-cable-01.webp",
+        "alt": "蛋生日·数据线扣·款01 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 26,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-cable-02",
+      "name": "蛋生日·数据线扣·款02",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "PU皮；原图叠放，切取该款实际可见部分；右列款的左半段被遮挡，没有补画。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-cable-02.webp",
+        "alt": "蛋生日·数据线扣·款02 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 26,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-cable-03",
+      "name": "蛋生日·数据线扣·款03",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "PU皮；原图叠放，切取该款实际可见部分；右列款的左半段被遮挡，没有补画。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-cable-03.webp",
+        "alt": "蛋生日·数据线扣·款03 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-cable-04",
+      "name": "蛋生日·数据线扣·款04",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "PU皮；原图叠放，切取该款实际可见部分；右列款的左半段被遮挡，没有补画。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-cable-04.webp",
+        "alt": "蛋生日·数据线扣·款04 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 26,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-cable-05",
+      "name": "蛋生日·数据线扣·款05",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "PU皮；原图叠放，切取该款实际可见部分；右列款的左半段被遮挡，没有补画。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-cable-05.webp",
+        "alt": "蛋生日·数据线扣·款05 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 26,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-cable-06",
+      "name": "蛋生日·数据线扣·款06",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "PU皮；原图叠放，切取该款实际可见部分；右列款的左半段被遮挡，没有补画。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-cable-06.webp",
+        "alt": "蛋生日·数据线扣·款06 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 26,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-cable-07",
+      "name": "蛋生日·数据线扣·款07",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "PU皮；原图叠放，切取该款实际可见部分；右列款的左半段被遮挡，没有补画。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-cable-07.webp",
+        "alt": "蛋生日·数据线扣·款07 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 26,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-cable-08",
+      "name": "蛋生日·数据线扣·款08",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 5,
+      "unit": "个",
+      "note": "PU皮；原图叠放，切取该款实际可见部分；右列款的左半段被遮挡，没有补画。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-cable-08.webp",
+        "alt": "蛋生日·数据线扣·款08 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 23,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-charm-01",
+      "name": "蛋生日·挂件·款01",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "CNC切割；不是盲抽蛋中的纸片。切取人物主体，邻近款在原海报有少量重叠。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-charm-01.webp",
+        "alt": "蛋生日·挂件·款01 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 48,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-charm-02",
+      "name": "蛋生日·挂件·款02",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "CNC切割；不是盲抽蛋中的纸片。切取人物主体，邻近款在原海报有少量重叠。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-charm-02.webp",
+        "alt": "蛋生日·挂件·款02 · 原摊宣切图",
+        "sourceWidth": 51,
+        "sourceHeight": 52,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-charm-03",
+      "name": "蛋生日·挂件·款03",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "CNC切割；不是盲抽蛋中的纸片。切取人物主体，邻近款在原海报有少量重叠。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-charm-03.webp",
+        "alt": "蛋生日·挂件·款03 · 原摊宣切图",
+        "sourceWidth": 58,
+        "sourceHeight": 59,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-charm-04",
+      "name": "蛋生日·挂件·款04",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "CNC切割；不是盲抽蛋中的纸片。切取人物主体，邻近款在原海报有少量重叠。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-charm-04.webp",
+        "alt": "蛋生日·挂件·款04 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 60,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-charm-05",
+      "name": "蛋生日·挂件·款05",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "CNC切割；不是盲抽蛋中的纸片。切取人物主体，邻近款在原海报有少量重叠。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-charm-05.webp",
+        "alt": "蛋生日·挂件·款05 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 60,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-charm-06",
+      "name": "蛋生日·挂件·款06",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "CNC切割；不是盲抽蛋中的纸片。切取人物主体，邻近款在原海报有少量重叠。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-charm-06.webp",
+        "alt": "蛋生日·挂件·款06 · 原摊宣切图",
+        "sourceWidth": 54,
+        "sourceHeight": 58,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-charm-07",
+      "name": "蛋生日·挂件·款07",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "CNC切割；不是盲抽蛋中的纸片。切取人物主体，邻近款在原海报有少量重叠。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-charm-07.webp",
+        "alt": "蛋生日·挂件·款07 · 原摊宣切图",
+        "sourceWidth": 51,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-birthday-charm-08",
+      "name": "蛋生日·挂件·款08",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "CNC切割；不是盲抽蛋中的纸片。切取人物主体，邻近款在原海报有少量重叠。据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-birthday-charm-08.webp",
+        "alt": "蛋生日·挂件·款08 · 原摊宣切图",
+        "sourceWidth": 43,
+        "sourceHeight": 67,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-love-stand",
+      "name": "菲欧妮·恋愈·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "整版与组装图是同一商品。18×18cm，CNC切割。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-love-stand.webp",
+        "alt": "菲欧妮·恋愈·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 111,
+        "sourceHeight": 101,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-love-shikishi",
+      "name": "菲欧妮·恋愈·双闪色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-love-shikishi.webp",
+        "alt": "菲欧妮·恋愈·双闪色纸 · 原摊宣切图",
+        "sourceWidth": 57,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-love-lace",
+      "name": "菲欧妮·恋愈·珠光蕾丝卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-love-lace.webp",
+        "alt": "菲欧妮·恋愈·珠光蕾丝卡 · 原摊宣切图",
+        "sourceWidth": 58,
+        "sourceHeight": 78,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-love-heart",
+      "name": "菲欧妮·恋愈·烫色荆棘心",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-love-heart.webp",
+        "alt": "菲欧妮·恋愈·烫色荆棘心 · 原摊宣切图",
+        "sourceWidth": 57,
+        "sourceHeight": 63,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-love-badge",
+      "name": "菲欧妮·恋愈·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-love-badge.webp",
+        "alt": "菲欧妮·恋愈·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 36,
+        "sourceHeight": 39,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-fantasy-stand",
+      "name": "菲欧妮·遐想·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "整版与组装示意为同一件。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-fantasy-stand.webp",
+        "alt": "菲欧妮·遐想·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 114,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-fantasy-shikishi",
+      "name": "菲欧妮·遐想·景深色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 30,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-fantasy-shikishi.webp",
+        "alt": "菲欧妮·遐想·景深色纸 · 原摊宣切图",
+        "sourceWidth": 59,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-fantasy-lace",
+      "name": "菲欧妮·遐想·珠光蕾丝卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-fantasy-lace.webp",
+        "alt": "菲欧妮·遐想·珠光蕾丝卡 · 原摊宣切图",
+        "sourceWidth": 57,
+        "sourceHeight": 77,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-fantasy-badge",
+      "name": "菲欧妮·遐想·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-fantasy-badge.webp",
+        "alt": "菲欧妮·遐想·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 59,
+        "sourceHeight": 50,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-corin-oil-shikishi",
+      "name": "可琳·油画·色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-corin-oil-shikishi.webp",
+        "alt": "可琳·油画·色纸 · 原摊宣切图",
+        "sourceWidth": 44,
+        "sourceHeight": 66,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-corin-oil-badge",
+      "name": "可琳·油画·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "原图左侧被色纸边缘遮挡，保留可见部分。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-corin-oil-badge.webp",
+        "alt": "可琳·油画·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 33,
+        "sourceHeight": 32,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-phoenix-mat-mat",
+      "name": "菲欧妮·异形绒垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-phoenix-mat-mat.webp",
+        "alt": "菲欧妮·异形绒垫 · 原摊宣切图",
+        "sourceWidth": 67,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-night-stand-white",
+      "name": "蕾米埃尔·惑夜·烫色满版立牌·白",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-night-stand-white.webp",
+        "alt": "蕾米埃尔·惑夜·烫色满版立牌·白 · 原摊宣切图",
+        "sourceWidth": 135,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-night-stand-black",
+      "name": "蕾米埃尔·惑夜·烫色满版立牌·黑",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-night-stand-black.webp",
+        "alt": "蕾米埃尔·惑夜·烫色满版立牌·黑 · 原摊宣切图",
+        "sourceWidth": 139,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-night-shikishi-white",
+      "name": "蕾米埃尔·惑夜·景深双闪色纸·白",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 30,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-night-shikishi-white.webp",
+        "alt": "蕾米埃尔·惑夜·景深双闪色纸·白 · 原摊宣切图",
+        "sourceWidth": 64,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-night-shikishi-black",
+      "name": "蕾米埃尔·惑夜·景深双闪色纸·黑",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 30,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-night-shikishi-black.webp",
+        "alt": "蕾米埃尔·惑夜·景深双闪色纸·黑 · 原摊宣切图",
+        "sourceWidth": 68,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-night-lace-set",
+      "name": "蕾米埃尔·惑夜·珠光蕾丝卡组",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 15,
+      "unit": "套",
+      "note": "两张一组，14×10cm，不拆单。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-night-lace-set.webp",
+        "alt": "蕾米埃尔·惑夜·珠光蕾丝卡组 · 原摊宣切图",
+        "sourceWidth": 79,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-night-polaroid-set",
+      "name": "蕾米埃尔·惑夜·双烫拍立得组",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "两张一组，10.6×6.5cm。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-night-polaroid-set.webp",
+        "alt": "蕾米埃尔·惑夜·双烫拍立得组 · 原摊宣切图",
+        "sourceWidth": 65,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-night-badge-set",
+      "name": "蕾米埃尔·惑夜·双闪徽章组",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 24,
+      "unit": "套",
+      "note": "58mm两枚一组，不拆单。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-night-badge-set.webp",
+        "alt": "蕾米埃尔·惑夜·双闪徽章组 · 原摊宣切图",
+        "sourceWidth": 83,
+        "sourceHeight": 43,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-stars-stand",
+      "name": "席德·星空漫步·双插立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 42,
+      "unit": "个",
+      "note": "20cm，CNC切割。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-stars-stand.webp",
+        "alt": "席德·星空漫步·双插立牌 · 原摊宣切图",
+        "sourceWidth": 71,
+        "sourceHeight": 150,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-stars-shell",
+      "name": "席德·星空漫步·贝壳光透卡",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-stars-shell.webp",
+        "alt": "席德·星空漫步·贝壳光透卡 · 原摊宣切图",
+        "sourceWidth": 53,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-stars-badge",
+      "name": "席德·星空漫步·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-stars-badge.webp",
+        "alt": "席德·星空漫步·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 42,
+        "sourceHeight": 49,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-stars-mirrorbadge",
+      "name": "席德·星空漫步·镜面徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 20,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-stars-mirrorbadge.webp",
+        "alt": "席德·星空漫步·镜面徽章 · 原摊宣切图",
+        "sourceWidth": 40,
+        "sourceHeight": 37,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-stars-ticket",
+      "name": "席德·星空漫步·银瓷收藏票",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-stars-ticket.webp",
+        "alt": "席德·星空漫步·银瓷收藏票 · 原摊宣切图",
+        "sourceWidth": 40,
+        "sourceHeight": 106,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-butterfly-stand",
+      "name": "席德·电子蝴蝶·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-butterfly-stand.webp",
+        "alt": "席德·电子蝴蝶·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 156,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-butterfly-shell",
+      "name": "席德·电子蝴蝶·贝壳光透卡",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-butterfly-shell.webp",
+        "alt": "席德·电子蝴蝶·贝壳光透卡 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-butterfly-polaroid",
+      "name": "席德·电子蝴蝶·双烫拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-butterfly-polaroid.webp",
+        "alt": "席德·电子蝴蝶·双烫拍立得 · 原摊宣切图",
+        "sourceWidth": 34,
+        "sourceHeight": 53,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-duo-dream-stamp",
+      "name": "菲欧妮＆普罗米娅·枝语童梦·双烫四联邮票",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮",
+        "普罗米娅"
+      ],
+      "price": 5,
+      "unit": "套",
+      "note": "原图标“四联”，保持整联，不拆为单张邮票。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-duo-dream-stamp.webp",
+        "alt": "菲欧妮＆普罗米娅·枝语童梦·双烫四联邮票 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 50,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-duo-dream-charm-01",
+      "name": "菲欧妮＆普罗米娅·枝语童梦·亚克力挂件·款01",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮",
+        "普罗米娅"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "图示两个人物挂件售价15R，无套组标记；此为左侧款。原图少量重叠。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-duo-dream-charm-01.webp",
+        "alt": "菲欧妮＆普罗米娅·枝语童梦·亚克力挂件·款01 · 原摊宣切图",
+        "sourceWidth": 38,
+        "sourceHeight": 44,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-duo-dream-charm-02",
+      "name": "菲欧妮＆普罗米娅·枝语童梦·亚克力挂件·款02",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮",
+        "普罗米娅"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "图示两个人物挂件售价15R，无套组标记；此为右侧款，原图少量重叠。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-duo-dream-charm-02.webp",
+        "alt": "菲欧妮＆普罗米娅·枝语童梦·亚克力挂件·款02 · 原摊宣切图",
+        "sourceWidth": 34,
+        "sourceHeight": 47,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-duo-dream-badge-01",
+      "name": "菲欧妮＆普罗米娅·枝语童梦·双闪徽章·款01",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮",
+        "普罗米娅"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-duo-dream-badge-01.webp",
+        "alt": "菲欧妮＆普罗米娅·枝语童梦·双闪徽章·款01 · 原摊宣切图",
+        "sourceWidth": 39,
+        "sourceHeight": 43,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-duo-dream-badge-02",
+      "name": "菲欧妮＆普罗米娅·枝语童梦·双闪徽章·款02",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮",
+        "普罗米娅"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-duo-dream-badge-02.webp",
+        "alt": "菲欧妮＆普罗米娅·枝语童梦·双闪徽章·款02 · 原摊宣切图",
+        "sourceWidth": 30,
+        "sourceHeight": 32,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-ruin-mat",
+      "name": "蕾米埃尔·RuinFeather·超大鼠标垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 60,
+      "unit": "张",
+      "note": "40×90cm。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-ruin-mat.webp",
+        "alt": "蕾米埃尔·RuinFeather·超大鼠标垫 · 原摊宣切图",
+        "sourceWidth": 163,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-ruin-badge",
+      "name": "蕾米埃尔·RuinFeather·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-ruin-badge.webp",
+        "alt": "蕾米埃尔·RuinFeather·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 40,
+        "sourceHeight": 34,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-ruin-mirrorbadge",
+      "name": "蕾米埃尔·RuinFeather·镜面徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-ruin-mirrorbadge.webp",
+        "alt": "蕾米埃尔·RuinFeather·镜面徽章 · 原摊宣切图",
+        "sourceWidth": 33,
+        "sourceHeight": 34,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-ruin-polaroid",
+      "name": "蕾米埃尔·RuinFeather·双烫拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-ruin-polaroid.webp",
+        "alt": "蕾米埃尔·RuinFeather·双烫拍立得 · 原摊宣切图",
+        "sourceWidth": 40,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-oldcity-stand",
+      "name": "蕾米埃尔·旧都追忆·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "整版内含大小形象及底座；保持一件完整商品，不拆开。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-stand.webp",
+        "alt": "蕾米埃尔·旧都追忆·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 125,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-oldcity-lace",
+      "name": "蕾米埃尔·旧都追忆·珠光蕾丝卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-lace.webp",
+        "alt": "蕾米埃尔·旧都追忆·珠光蕾丝卡 · 原摊宣切图",
+        "sourceWidth": 50,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-oldcity-ovalbadge",
+      "name": "蕾米埃尔·旧都追忆·椭圆徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 17,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-ovalbadge.webp",
+        "alt": "蕾米埃尔·旧都追忆·椭圆徽章 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 69,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-oldcity-frame",
+      "name": "蕾米埃尔·旧都追忆·双烫相框",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-frame.webp",
+        "alt": "蕾米埃尔·旧都追忆·双烫相框 · 原摊宣切图",
+        "sourceWidth": 32,
+        "sourceHeight": 45,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-oldcity-uv",
+      "name": "蕾米埃尔·旧都追忆·烫色UV拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-uv.webp",
+        "alt": "蕾米埃尔·旧都追忆·烫色UV拍立得 · 原摊宣切图",
+        "sourceWidth": 39,
+        "sourceHeight": 53,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-spring-polaroid",
+      "name": "席德·春日·双烫拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-spring-polaroid.webp",
+        "alt": "席德·春日·双烫拍立得 · 原摊宣切图",
+        "sourceWidth": 54,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-spring-lace",
+      "name": "席德·春日·珠光蕾丝卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-spring-lace.webp",
+        "alt": "席德·春日·珠光蕾丝卡 · 原摊宣切图",
+        "sourceWidth": 51,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-spring-ovalbadge",
+      "name": "席德·春日·椭圆徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-spring-ovalbadge.webp",
+        "alt": "席德·春日·椭圆徽章 · 原摊宣切图",
+        "sourceWidth": 45,
+        "sourceHeight": 48,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-spring-label",
+      "name": "席德·春日·双烫花边标签",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-spring-label.webp",
+        "alt": "席德·春日·双烫花边标签 · 原摊宣切图",
+        "sourceWidth": 50,
+        "sourceHeight": 54,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-chibi-mat",
+      "name": "席德·异形绒垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-chibi-mat.webp",
+        "alt": "席德·异形绒垫 · 原摊宣切图",
+        "sourceWidth": 71,
+        "sourceHeight": 83,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seed-chibi-charm",
+      "name": "席德·云母板挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seed-chibi-charm.webp",
+        "alt": "席德·云母板挂件 · 原摊宣切图",
+        "sourceWidth": 40,
+        "sourceHeight": 46,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-promela-hunt-shikishi-set",
+      "name": "普罗米娅·追猎·双闪色纸（赠双烫拍立得）",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "price": 30,
+      "unit": "套",
+      "note": "原图明示购买色纸赠双烫拍立得，二者保持一个购买选项。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-promela-hunt-shikishi-set.webp",
+        "alt": "普罗米娅·追猎·双闪色纸（赠双烫拍立得） · 原摊宣切图",
+        "sourceWidth": 105,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-promela-hunt-webcard",
+      "name": "普罗米娅·追猎·黑白蛛网纹卡片",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "专用名称小字未能可靠确认；按图示款式描述。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-promela-hunt-webcard.webp",
+        "alt": "普罗米娅·追猎·黑白蛛网纹卡片 · 原摊宣切图",
+        "sourceWidth": 45,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-promela-hunt-mirrorbadge",
+      "name": "普罗米娅·追猎·镜面徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "price": 20,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-promela-hunt-mirrorbadge.webp",
+        "alt": "普罗米娅·追猎·镜面徽章 · 原摊宣切图",
+        "sourceWidth": 45,
+        "sourceHeight": 47,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-wanzhou-day-shikishi",
+      "name": "挽昼·DayWarm·烫色滚边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-wanzhou-day-shikishi.webp",
+        "alt": "挽昼·DayWarm·烫色滚边色纸 · 原摊宣切图",
+        "sourceWidth": 69,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-wanzhou-day-scent",
+      "name": "挽昼·DayWarm·香片",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "price": 5,
+      "unit": "片",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-wanzhou-day-scent.webp",
+        "alt": "挽昼·DayWarm·香片 · 原摊宣切图",
+        "sourceWidth": 49,
+        "sourceHeight": 48,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-wanzhou-day-badge",
+      "name": "挽昼·DayWarm·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-wanzhou-day-badge.webp",
+        "alt": "挽昼·DayWarm·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 44,
+        "sourceHeight": 40,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yixuan-feather-bookmark",
+      "name": "仪玄·青溟羽·烫色羽毛书签",
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 8,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yixuan-feather-bookmark.webp",
+        "alt": "仪玄·青溟羽·烫色羽毛书签 · 原摊宣切图",
+        "sourceWidth": 35,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yixuan-feather-badge",
+      "name": "仪玄·青溟羽·触感银徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yixuan-feather-badge.webp",
+        "alt": "仪玄·青溟羽·触感银徽章 · 原摊宣切图",
+        "sourceWidth": 53,
+        "sourceHeight": 55,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yixuan-feather-polaroid",
+      "name": "仪玄·青溟羽·拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yixuan-feather-polaroid.webp",
+        "alt": "仪玄·青溟羽·拍立得 · 原摊宣切图",
+        "sourceWidth": 40,
+        "sourceHeight": 51,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-lily-stand",
+      "name": "蕾米埃尔·SugarLily·挂坠立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-lily-stand.webp",
+        "alt": "蕾米埃尔·SugarLily·挂坠立牌 · 原摊宣切图",
+        "sourceWidth": 72,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-lily-shikishi",
+      "name": "蕾米埃尔·SugarLily·烫色滚边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-lily-shikishi.webp",
+        "alt": "蕾米埃尔·SugarLily·烫色滚边色纸 · 原摊宣切图",
+        "sourceWidth": 70,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-lily-lace",
+      "name": "蕾米埃尔·SugarLily·珠光蕾丝卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-lily-lace.webp",
+        "alt": "蕾米埃尔·SugarLily·珠光蕾丝卡 · 原摊宣切图",
+        "sourceWidth": 50,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-lily-heartbadge",
+      "name": "蕾米埃尔·SugarLily·爱心徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-lily-heartbadge.webp",
+        "alt": "蕾米埃尔·SugarLily·爱心徽章 · 原摊宣切图",
+        "sourceWidth": 46,
+        "sourceHeight": 45,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-lily-mirrorbadge",
+      "name": "蕾米埃尔·SugarLily·银面徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-lily-mirrorbadge.webp",
+        "alt": "蕾米埃尔·SugarLily·银面徽章 · 原摊宣切图",
+        "sourceWidth": 34,
+        "sourceHeight": 36,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-lily-polaroid",
+      "name": "蕾米埃尔·SugarLily·双烫拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-lily-polaroid.webp",
+        "alt": "蕾米埃尔·SugarLily·双烫拍立得 · 原摊宣切图",
+        "sourceWidth": 39,
+        "sourceHeight": 56,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-chibi-mat",
+      "name": "蕾米埃尔·异形绒垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-chibi-mat.webp",
+        "alt": "蕾米埃尔·异形绒垫 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 79,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-chibi-standcharm",
+      "name": "蕾米埃尔·挂立件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-chibi-standcharm.webp",
+        "alt": "蕾米埃尔·挂立件 · 原摊宣切图",
+        "sourceWidth": 32,
+        "sourceHeight": 46,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-remiel-echo-stamp",
+      "name": "蕾米埃尔·回响·双烫邮票",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-remiel-echo-stamp.webp",
+        "alt": "蕾米埃尔·回响·双烫邮票 · 原摊宣切图",
+        "sourceWidth": 35,
+        "sourceHeight": 49,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-angels-beat-stand",
+      "name": "妄想天使·心跳节奏·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "完整拼装板件，原图含多个人物，不拆为独立角色商品。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-beat-stand.webp",
+        "alt": "妄想天使·心跳节奏·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 123,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-angels-beat-memo",
+      "name": "妄想天使·心跳节奏·异形便利贴",
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "本",
+      "note": "8×8cm，50p。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-beat-memo.webp",
+        "alt": "妄想天使·心跳节奏·异形便利贴 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 62,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      },
+      "sourceKey": "b04-catcenter",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b04-cat-angels-beat-memo"
+      }
+    },
+    {
+      "id": "b04-cat-angels-beat-stamp-set",
+      "name": "妄想天使·心跳节奏·烫色邮票组",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "套",
+      "note": "三张一组。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-beat-stamp-set.webp",
+        "alt": "妄想天使·心跳节奏·烫色邮票组 · 原摊宣切图",
+        "sourceWidth": 97,
+        "sourceHeight": 44,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-chinatsu-cat-stand",
+      "name": "千夏·午后喵约·旋转立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 35,
+      "unit": "个",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-chinatsu-cat-stand.webp",
+        "alt": "千夏·午后喵约·旋转立牌 · 原摊宣切图",
+        "sourceWidth": 45,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-chinatsu-cat-shikishi",
+      "name": "千夏·午后喵约·双闪色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-chinatsu-cat-shikishi.webp",
+        "alt": "千夏·午后喵约·双闪色纸 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 82,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-chinatsu-cat-polaroid",
+      "name": "千夏·午后喵约·银瓷拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-chinatsu-cat-polaroid.webp",
+        "alt": "千夏·午后喵约·银瓷拍立得 · 原摊宣切图",
+        "sourceWidth": 40,
+        "sourceHeight": 56,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-chinatsu-cat-badge",
+      "name": "千夏·午后喵约·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-chinatsu-cat-badge.webp",
+        "alt": "千夏·午后喵约·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 37,
+        "sourceHeight": 37,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-chinatsu-summer-shikishi",
+      "name": "千夏·闲夏呓语·双闪色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-chinatsu-summer-shikishi.webp",
+        "alt": "千夏·闲夏呓语·双闪色纸 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 85,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-chinatsu-summer-postcard",
+      "name": "千夏·闲夏呓语·明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 7,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-chinatsu-summer-postcard.webp",
+        "alt": "千夏·闲夏呓语·明信片 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 59,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-chinatsu-summer-badge",
+      "name": "千夏·闲夏呓语·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-chinatsu-summer-badge.webp",
+        "alt": "千夏·闲夏呓语·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 39,
+        "sourceHeight": 40,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-angels-parfait-parfait-set",
+      "name": "妄想天使·梦想芭菲·双烫芭菲组",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 15,
+      "unit": "套",
+      "note": "原图明示三张一组，55×73mm。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-parfait-parfait-set.webp",
+        "alt": "妄想天使·梦想芭菲·双烫芭菲组 · 原摊宣切图",
+        "sourceWidth": 110,
+        "sourceHeight": 66,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-angels-parfait-stand-set",
+      "name": "妄想天使·梦想芭菲·软糖厚立组",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 24,
+      "unit": "套",
+      "note": "整组三件，5cm，8mm厚，CNC切割，不拆角色。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-parfait-stand-set.webp",
+        "alt": "妄想天使·梦想芭菲·软糖厚立组 · 原摊宣切图",
+        "sourceWidth": 105,
+        "sourceHeight": 45,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-angels-sky-postcard-set",
+      "name": "妄想天使·Angels·明信片组",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 15,
+      "unit": "套",
+      "note": "原图标“明信片组”，保持展示的整组。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-sky-postcard-set.webp",
+        "alt": "妄想天使·Angels·明信片组 · 原摊宣切图",
+        "sourceWidth": 60,
+        "sourceHeight": 68,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-01",
+      "name": "妄想天使·Angels·亚克力透卡·款01",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "8×12cm；图示三款叠放，此图只截取后排款露出的上半部，遮挡部分未补画。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-01.webp",
+        "alt": "妄想天使·Angels·亚克力透卡·款01 · 原摊宣切图",
+        "sourceWidth": 65,
+        "sourceHeight": 19,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-02",
+      "name": "妄想天使·Angels·亚克力透卡·款02",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "8×12cm；图示三款叠放，此图只截取中排款露出的上半部，遮挡部分未补画。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-02.webp",
+        "alt": "妄想天使·Angels·亚克力透卡·款02 · 原摊宣切图",
+        "sourceWidth": 65,
+        "sourceHeight": 18,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-03",
+      "name": "妄想天使·Angels·亚克力透卡·款03",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "8×12cm，图示前排款。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-03.webp",
+        "alt": "妄想天使·Angels·亚克力透卡·款03 · 原摊宣切图",
+        "sourceWidth": 64,
+        "sourceHeight": 45,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-velina-classic-shikishi",
+      "name": "维琳娜·典雅·双闪色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-velina-classic-shikishi.webp",
+        "alt": "维琳娜·典雅·双闪色纸 · 原摊宣切图",
+        "sourceWidth": 64,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-velina-classic-lace",
+      "name": "维琳娜·典雅·珠光蕾丝卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-velina-classic-lace.webp",
+        "alt": "维琳娜·典雅·珠光蕾丝卡 · 原摊宣切图",
+        "sourceWidth": 49,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-velina-classic-window-set",
+      "name": "维琳娜·典雅·双烫菱形花窗组",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "两款花窗一组，不拆单。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-velina-classic-window-set.webp",
+        "alt": "维琳娜·典雅·双烫菱形花窗组 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 77,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-velina-classic-stamp",
+      "name": "维琳娜·典雅·双烫邮票",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-velina-classic-stamp.webp",
+        "alt": "维琳娜·典雅·双烫邮票 · 原摊宣切图",
+        "sourceWidth": 30,
+        "sourceHeight": 46,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yeshunguang-christmas-mat",
+      "name": "叶瞬光·平安夜·异形绒垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yeshunguang-christmas-mat.webp",
+        "alt": "叶瞬光·平安夜·异形绒垫 · 原摊宣切图",
+        "sourceWidth": 93,
+        "sourceHeight": 83,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yeshunguang-christmas-charm",
+      "name": "叶瞬光·平安夜·云母板挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yeshunguang-christmas-charm.webp",
+        "alt": "叶瞬光·平安夜·云母板挂件 · 原摊宣切图",
+        "sourceWidth": 49,
+        "sourceHeight": 55,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yeshunguang-christmas-badge-set",
+      "name": "叶瞬光·平安夜·水晶球徽章组",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 15,
+      "unit": "套",
+      "note": "水晶球与58mm徽章保持一组，原图明确标组。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yeshunguang-christmas-badge-set.webp",
+        "alt": "叶瞬光·平安夜·水晶球徽章组 · 原摊宣切图",
+        "sourceWidth": 79,
+        "sourceHeight": 52,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yan-banquet-cd",
+      "name": "月城柳·晚宴·纸夹CD",
+      "category": "其他制品",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 24,
+      "unit": "份",
+      "note": "原图名称“纸夹CD”，工艺含12cm亚克力；未将它当作可播放音乐CD。底部被徽章预览挡住，截图保留可见区域。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yan-banquet-cd.webp",
+        "alt": "月城柳·晚宴·纸夹CD · 原摊宣切图",
+        "sourceWidth": 69,
+        "sourceHeight": 62,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yan-banquet-polaroid-set",
+      "name": "月城柳·晚宴·拍立得组",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 6,
+      "unit": "套",
+      "note": "同组展示两张且与价格文字叠排，不拆单。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yan-banquet-polaroid-set.webp",
+        "alt": "月城柳·晚宴·拍立得组 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 90,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-yan-banquet-badge",
+      "name": "月城柳·晚宴·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-yan-banquet-badge.webp",
+        "alt": "月城柳·晚宴·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 49,
+        "sourceHeight": 45,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-mat-mat",
+      "name": "薇薇安·异形绒垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-mat-mat.webp",
+        "alt": "薇薇安·异形绒垫 · 原摊宣切图",
+        "sourceWidth": 85,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-night-shikishi",
+      "name": "薇薇安·镜夜花叙·双闪色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-night-shikishi.webp",
+        "alt": "薇薇安·镜夜花叙·双闪色纸 · 原摊宣切图",
+        "sourceWidth": 72,
+        "sourceHeight": 103,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-night-heart",
+      "name": "薇薇安·镜夜花叙·烫色荆棘心",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-night-heart.webp",
+        "alt": "薇薇安·镜夜花叙·烫色荆棘心 · 原摊宣切图",
+        "sourceWidth": 70,
+        "sourceHeight": 68,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-night-ovalbadge",
+      "name": "薇薇安·镜夜花叙·椭圆徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 17,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-night-ovalbadge.webp",
+        "alt": "薇薇安·镜夜花叙·椭圆徽章 · 原摊宣切图",
+        "sourceWidth": 49,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-night-polaroid",
+      "name": "薇薇安·镜夜花叙·逆向拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-night-polaroid.webp",
+        "alt": "薇薇安·镜夜花叙·逆向拍立得 · 原摊宣切图",
+        "sourceWidth": 46,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-night-ticket",
+      "name": "薇薇安·镜夜花叙·银瓷收藏票",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-night-ticket.webp",
+        "alt": "薇薇安·镜夜花叙·银瓷收藏票 · 原摊宣切图",
+        "sourceWidth": 111,
+        "sourceHeight": 39,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-summer-stand",
+      "name": "薇薇安·夏日来电·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "整版及组装图为同一商品，14×21cm。；据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-summer-stand.webp",
+        "alt": "薇薇安·夏日来电·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 208,
+        "sourceHeight": 126,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-summer-lace",
+      "name": "薇薇安·夏日来电·珠光蕾丝卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-summer-lace.webp",
+        "alt": "薇薇安·夏日来电·珠光蕾丝卡 · 原摊宣切图",
+        "sourceWidth": 62,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-summer-badge",
+      "name": "薇薇安·夏日来电·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-summer-badge.webp",
+        "alt": "薇薇安·夏日来电·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 46,
+        "sourceHeight": 44,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-vivian-summer-polaroid",
+      "name": "薇薇安·夏日来电·双烫拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第1页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-vivian-summer-polaroid.webp",
+        "alt": "薇薇安·夏日来电·双烫拍立得 · 原摊宣切图",
+        "sourceWidth": 48,
+        "sourceHeight": 68,
+        "sourcePoster": "assets/b04-catcenter/menu-1.webp"
+      }
+    },
+    {
+      "id": "b04-cat-astra-shine-stand",
+      "name": "耀嘉音·闪耀时刻·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-astra-shine-stand.webp",
+        "alt": "耀嘉音·闪耀时刻·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 68,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-astra-shine-shikishi",
+      "name": "耀嘉音·闪耀时刻·双闪色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-astra-shine-shikishi.webp",
+        "alt": "耀嘉音·闪耀时刻·双闪色纸 · 原摊宣切图",
+        "sourceWidth": 119,
+        "sourceHeight": 82,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-astra-shine-badge",
+      "name": "耀嘉音·闪耀时刻·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-astra-shine-badge.webp",
+        "alt": "耀嘉音·闪耀时刻·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 49,
+        "sourceHeight": 49,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-astra-shine-polaroid",
+      "name": "耀嘉音·闪耀时刻·贝壳光拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-astra-shine-polaroid.webp",
+        "alt": "耀嘉音·闪耀时刻·贝壳光拍立得 · 原摊宣切图",
+        "sourceWidth": 67,
+        "sourceHeight": 44,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-miyabi-break-stand",
+      "name": "星见雅·休憩时刻·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-miyabi-break-stand.webp",
+        "alt": "星见雅·休憩时刻·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 83,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-miyabi-break-photostick",
+      "name": "星见雅·休憩时刻·打卡棒",
+      "category": "拍照道具",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 8,
+      "unit": "个",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-miyabi-break-photostick.webp",
+        "alt": "星见雅·休憩时刻·打卡棒 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-miyabi-break-badge",
+      "name": "星见雅·休憩时刻·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-miyabi-break-badge.webp",
+        "alt": "星见雅·休憩时刻·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 58,
+        "sourceHeight": 52,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-miyabi-break-stamp",
+      "name": "星见雅·休憩时刻·双烫邮票",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-miyabi-break-stamp.webp",
+        "alt": "星见雅·休憩时刻·双烫邮票 · 原摊宣切图",
+        "sourceWidth": 40,
+        "sourceHeight": 49,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-harumasa-letter-postcard",
+      "name": "悠真·Letter Echo·烫色明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "悠真"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-harumasa-letter-postcard.webp",
+        "alt": "悠真·Letter Echo·烫色明信片 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-harumasa-letter-stamp",
+      "name": "悠真·Letter Echo·烫色邮票",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "悠真"
+      ],
+      "price": 1,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-harumasa-letter-stamp.webp",
+        "alt": "悠真·Letter Echo·烫色邮票 · 原摊宣切图",
+        "sourceWidth": 38,
+        "sourceHeight": 50,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-harumasa-letter-polaroid",
+      "name": "悠真·Letter Echo·双烫拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "悠真"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-harumasa-letter-polaroid.webp",
+        "alt": "悠真·Letter Echo·双烫拍立得 · 原摊宣切图",
+        "sourceWidth": 92,
+        "sourceHeight": 60,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-siblings-postcard",
+      "name": "铃＆哲·都市特辑·明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-siblings-postcard.webp",
+        "alt": "铃＆哲·都市特辑·明信片 · 原摊宣切图",
+        "sourceWidth": 53,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-harumasa-pale-postcard-set",
+      "name": "悠真·将坠苍白·烫色明信片组",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "悠真"
+      ],
+      "price": 20,
+      "unit": "套",
+      "note": "10×14cm两张一组，不拆单。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-harumasa-pale-postcard-set.webp",
+        "alt": "悠真·将坠苍白·烫色明信片组 · 原摊宣切图",
+        "sourceWidth": 139,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-ellen-music-stand",
+      "name": "艾莲·轻音乐响·烫色满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-ellen-music-stand.webp",
+        "alt": "艾莲·轻音乐响·烫色满版立牌 · 原摊宣切图",
+        "sourceWidth": 74,
+        "sourceHeight": 139,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-ellen-music-stamp",
+      "name": "艾莲·轻音乐响·双烫邮票",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-ellen-music-stamp.webp",
+        "alt": "艾莲·轻音乐响·双烫邮票 · 原摊宣切图",
+        "sourceWidth": 36,
+        "sourceHeight": 48,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-ellen-music-badge",
+      "name": "艾莲·轻音乐响·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-ellen-music-badge.webp",
+        "alt": "艾莲·轻音乐响·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 52,
+        "sourceHeight": 51,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-ellen-maid-squarecard",
+      "name": "艾莲·鲨鲨女仆·烫色方卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-ellen-maid-squarecard.webp",
+        "alt": "艾莲·鲨鲨女仆·烫色方卡 · 原摊宣切图",
+        "sourceWidth": 74,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-ellen-maid-badge",
+      "name": "艾莲·鲨鲨女仆·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-ellen-maid-badge.webp",
+        "alt": "艾莲·鲨鲨女仆·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 59,
+        "sourceHeight": 58,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-ju-fufu-spring-stand",
+      "name": "橘福福·春意绒绒·双插立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "price": 38,
+      "unit": "个",
+      "note": "18cm，CNC切割。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-ju-fufu-spring-stand.webp",
+        "alt": "橘福福·春意绒绒·双插立牌 · 原摊宣切图",
+        "sourceWidth": 60,
+        "sourceHeight": 142,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-ju-fufu-spring-postcard",
+      "name": "橘福福·春意绒绒·明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-ju-fufu-spring-postcard.webp",
+        "alt": "橘福福·春意绒绒·明信片 · 原摊宣切图",
+        "sourceWidth": 67,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-ju-fufu-spring-badge",
+      "name": "橘福福·春意绒绒·双闪徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-ju-fufu-spring-badge.webp",
+        "alt": "橘福福·春意绒绒·双闪徽章 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 47,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-hugo-clandestine-shell",
+      "name": "雨果·Clandestine·贝壳光透卡",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-hugo-clandestine-shell.webp",
+        "alt": "雨果·Clandestine·贝壳光透卡 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-hugo-clandestine-polaroid",
+      "name": "雨果·Clandestine·双烫拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-hugo-clandestine-polaroid.webp",
+        "alt": "雨果·Clandestine·双烫拍立得 · 原摊宣切图",
+        "sourceWidth": 47,
+        "sourceHeight": 69,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-seth-pastel-set",
+      "name": "赛斯·淡彩·方卡徽章组",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "赛斯"
+      ],
+      "price": 15,
+      "unit": "套",
+      "note": "75mm徽章＋10cm方卡，保持整套，不拆单。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-seth-pastel-set.webp",
+        "alt": "赛斯·淡彩·方卡徽章组 · 原摊宣切图",
+        "sourceWidth": 114,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-group",
+      "name": "入群礼·叶瞬光明信片",
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 0,
+      "unit": "张",
+      "note": "入群赠1张，9×14cm。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-group.webp",
+        "alt": "入群礼·叶瞬光明信片 · 原摊宣切图",
+        "sourceWidth": 111,
+        "sourceHeight": 156,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-purchase",
+      "name": "消费礼·蕾米埃尔明信片",
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 0,
+      "unit": "张",
+      "note": "消费赠1张，10×15cm。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-purchase.webp",
+        "alt": "消费礼·蕾米埃尔明信片 · 原摊宣切图",
+        "sourceWidth": 179,
+        "sourceHeight": 120,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-bag",
+      "name": "满40·牛皮纸袋",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [],
+      "price": 0,
+      "unit": "个",
+      "note": "消费满40赠1个，15×8×21cm。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-bag.webp",
+        "alt": "满40·牛皮纸袋 · 原摊宣切图",
+        "sourceWidth": 104,
+        "sourceHeight": 159,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      },
+      "sourceKey": "b04-catcenter",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b04-cat-gift-bag"
+      }
+    },
+    {
+      "id": "b04-cat-gift-blind",
+      "name": "满80·蛋生日盲抽",
+      "category": "拍立得／卡片",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔",
+        "薇薇安",
+        "星见雅",
+        "叶瞬光",
+        "菲欧妮",
+        "艾莲",
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "price": 0,
+      "unit": "袋",
+      "note": "全场消费满80赠1袋；内含3款不重复的5.7×4.5cm珠光纸烫色蛋，不能按图中角色自选。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-blind.webp",
+        "alt": "满80·蛋生日盲抽 · 原摊宣切图",
+        "sourceWidth": 171,
+        "sourceHeight": 113,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-angels",
+      "name": "购妄想天使·满天星方卡",
+      "category": "拍立得／卡片",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 0,
+      "unit": "张",
+      "note": "购入妄想天使制品赠1张，10×10cm。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-angels.webp",
+        "alt": "购妄想天使·满天星方卡 · 原摊宣切图",
+        "sourceWidth": 152,
+        "sourceHeight": 148,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-cable",
+      "name": "盲抽满50·数据线扣",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔",
+        "薇薇安",
+        "星见雅",
+        "叶瞬光",
+        "菲欧妮",
+        "艾莲",
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "price": 0,
+      "unit": "个",
+      "note": "购入盲抽满50赠1个；图示8款，但赠品是否可自选未写明，保持一个领取选项。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-cable.webp",
+        "alt": "盲抽满50·数据线扣 · 原摊宣切图",
+        "sourceWidth": 237,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-seed-postcard",
+      "name": "席德满50·亮银明信片",
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "席德"
+      ],
+      "price": 0,
+      "unit": "张",
+      "note": "购买席德制品满50赠；10×14cm。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-seed-postcard.webp",
+        "alt": "席德满50·亮银明信片 · 原摊宣切图",
+        "sourceWidth": 97,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-seed-mahjong",
+      "name": "席德满80·亚克力麻将",
+      "category": "摆件",
+      "acquisition": "gift",
+      "characters": [
+        "席德"
+      ],
+      "price": 0,
+      "unit": "个",
+      "note": "购买席德制品满80赠；4×4cm，8mm厚，CNC切割。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-seed-mahjong.webp",
+        "alt": "席德满80·亚克力麻将 · 原摊宣切图",
+        "sourceWidth": 81,
+        "sourceHeight": 85,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-hugo",
+      "name": "购雨果·明信片",
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "雨果"
+      ],
+      "price": 0,
+      "unit": "张",
+      "note": "购入雨果制品赠1张，10×14cm。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-hugo.webp",
+        "alt": "购雨果·明信片 · 原摊宣切图",
+        "sourceWidth": 117,
+        "sourceHeight": 163,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-yan",
+      "name": "月城柳满20·烫色邮票",
+      "category": "拍立得／卡片",
+      "acquisition": "gift",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 0,
+      "unit": "张",
+      "note": "购买月城柳制品满20赠；50×50mm。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-yan.webp",
+        "alt": "月城柳满20·烫色邮票 · 原摊宣切图",
+        "sourceWidth": 133,
+        "sourceHeight": 136,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-gift-fufu",
+      "name": "橘福福满20·烫色邮票",
+      "category": "拍立得／卡片",
+      "acquisition": "gift",
+      "characters": [
+        "橘福福"
+      ],
+      "price": 0,
+      "unit": "张",
+      "note": "购买橘福福制品满20赠；53×55mm。同一赠品在菜单顶部和商品区重复出现，已去重；按第2页完整规则记录。；据正式总菜单第2页。原图裁切，宣图仅供参考，以现场实物为准。",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6afebdc2000000002b013095?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRR_HegPL1pLzYF3uawDWx8=&xsec_source=pc_user",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/b04-catcenter/products/b04-cat-gift-fufu.webp",
+        "alt": "橘福福满20·烫色邮票 · 原摊宣切图",
+        "sourceWidth": 115,
+        "sourceHeight": 125,
+        "sourcePoster": "assets/b04-catcenter/menu-2.webp"
+      }
+    },
+    {
+      "id": "b04-cat-supp-severian-bookmark",
+      "name": "赛维里安·冰霜银烫色长芭菲书签",
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": null,
+      "unit": "枚",
+      "creatorName": "猫毛过敏中心",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6b02a005000000001601b809?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7CD3Tj9xWkL_P4lZ3lJEIE=&xsec_source=pc_user",
+      "sourceImage": null,
+      "note": "作者追加帖明确可点单，不显示在线下菜单实物上；视频暂无可用静态图，售价未写明。",
+      "image": null,
+      "imageStatus": "pending_video_still"
+    }
+  ],
+  "unreadable": [
+    {
+      "page": 1,
+      "field": "蛋生日角色映射",
+      "detail": "角色小字未全部可靠核对，数据线扣和挂件按图示款号编号；盲抽保留整袋。"
+    },
+    {
+      "page": 1,
+      "field": "普罗米娅追猎卡片专用名",
+      "detail": "8R确定，名称小字不清，以黑白蛛网纹卡片描述。"
+    },
+    {
+      "page": 1,
+      "field": "妄想天使透卡、蛋生日数据线扣",
+      "detail": "原图叠放存在遮挡；图片保留可见部分，未重绘不可见部分。"
+    },
+    {
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/660e8028000000000b0312f1/6b02a005000000001601b809?xsec_token=ABiARdW8TY_KwFxv4o6tmLg7CD3Tj9xWkL_P4lZ3lJEIE=&xsec_source=pc_user",
+      "field": "追加书签图片及售价",
+      "detail": "视频无静态图，图片待补，售价未公开。"
+    }
+  ],
+  "counts": {
+    "total": 154,
+    "page1": 118,
+    "page2": 35,
+    "supplement": 1,
+    "cropped": 153,
+    "sale": 143,
+    "gift": 11
+  },
+  "reviewNotes": [
+    "同一套组内所有展示部件保留整体；未把正反面拆成两件。",
+    "两页顶部重复赠品已去重，领取条件以第2页规则为准。",
+    "商品名与角色优先采用菜单文字；无可靠角色名时保留款号。"
+  ]
+}

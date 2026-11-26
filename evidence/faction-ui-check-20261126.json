@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-26",
+  "feature": "阵营筛选与本体/SP/装扮身份合并",
+  "factions": 22,
+  "booths": 36,
+  "products": 4217,
+  "productImages": 4203,
+  "productsWithKnownFaction": 3943,
+  "sourceFiles": [
+    "evidence/factions-base-20261126.json",
+    "evidence/factions-new-20261126.json"
+  ],
+  "mergedForms": [
+    {
+      "identity": "安比",
+      "forms": [
+        "安比",
+        "零号·安比"
+      ]
+    },
+    {
+      "identity": "比利",
+      "forms": [
+        "比利",
+        "星徽·比利"
+      ]
+    }
+  ],
+  "browsingCharacterCount": 80,
+  "validation": {
+    "syntax": "passed",
+    "build": "passed",
+    "tests": {
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "log": "evidence/faction-tests-20261126.tap"
+    },
+    "browser": {
+      "inAppPreviewUpdated": true,
+      "chromePreviewUpdated": true,
+      "obolCharacters": [
+        "11号",
+        "奥菲丝",
+        "扳机",
+        "鬼火",
+        "席德"
+      ],
+      "obolBooths": 8,
+      "obolSoldier11Booths": 5,
+      "cunningHaresCharacters": [
+        "安比",
+        "比利",
+        "猫又",
+        "妮可"
+      ],
+      "invalidCharacterResetOnFactionChange": true,
+      "anbyBooths": 11,
+      "a06AnbyGroup": {
+        "products": 8,
+        "groups": 1,
+        "includesBothBaseAndSoldier0": true
+      },
+      "detailCountsRespectFactionAndCharacter": true,
+      "resetRestoresBooths": 36,
+      "mobileViewport": {
+        "width": 390,
+        "height": 844,
+        "pageWidth": 390,
+        "pageScrollWidth": 390,
+        "factionAndCharacterWidth": 172,
+        "controlsOverlap": false,
+        "overrideReset": true
+      },
+      "javascriptErrors": [],
+      "personalStateNotModified": true
+    }
+  },
+  "notes": [
+    "未知归属不推断，阵营名不作为独立角色。",
+    "安比作为同一人物同时关联狡兔屋与白银小队。",
+    "伊埃斯属于法厄同不表示所有邦布均属于法厄同。",
+    "挽昼各独立人物不按皮肤合并。",
+    "商品原名和原形态标签保留，购物清单和满赠仍按具体原商品条目计算。"
+  ]
+}

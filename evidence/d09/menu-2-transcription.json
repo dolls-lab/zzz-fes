@@ -1,0 +1,16 @@
+{
+  "image": "menu-2.webp",
+  "notice": "实际售卖产品以现场展示为主",
+  "products": [
+    { "name": "世界定格帧明信片套组", "detail": "第三弹（内含6张）", "price": 25, "unit": "套" },
+    { "name": "《记住所有光》明信片套组", "detail": "内含6张", "price": 18, "unit": "套" },
+    { "name": "蕾米埃尔羽毛异形透卡", "price": 18, "unit": "张", "characters": ["蕾米埃尔"] },
+    { "name": "棺材双闪徽章套组", "detail": "克拉蕾&洛克茜", "price": 25, "unit": "套", "characters": ["克拉蕾", "洛克茜"] },
+    { "name": "2027年磁带月历", "detail": "新艾利都事件簿", "price": 22, "unit": "套" },
+    { "name": "挽昼杯垫", "price": 15, "unit": "个", "variants": ["德蕾琪娜款", "林德薇恩款", "艾尔妲款"] },
+    { "name": "妄想天使系列·贝壳光亚克力色纸", "price": 36, "unit": "个" },
+    { "name": "妄想天使系列·徽章+小卡折页套组", "price": 36, "unit": "套" },
+    { "name": "佩洛伊斯-铃 票根", "price": 12, "unit": "张", "characters": ["佩洛伊斯", "铃"] },
+    { "name": "伊埃斯行李牌", "price": 36, "unit": "个", "characters": ["伊埃斯"] }
+  ]
+}

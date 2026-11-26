@@ -1,0 +1,912 @@
+{
+  "boothFacts": {
+    "number": "C07",
+    "name": "一生的请求",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "creator": {
+      "name": "VIA石楠",
+      "xhsId": "94116046294",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600"
+    },
+    "coCreators": [
+      "奥奥orsat"
+    ],
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+    "description": "三天均有留库存；原帖实际图片顺序与正文页码不同，以保存图内容为准。无料满赠全摊通用。"
+  },
+  "products": [
+    {
+      "id": "c07-via-heart-set",
+      "name": "蕾米埃尔心羽邀约系列套组",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 150,
+      "unit": "套",
+      "note": "场贩限定，售完即止；含水晶吧唧、票根、立牌、亚克力砖、塔罗牌、色纸6件。单购合计160元，套组优惠10元。",
+      "sourceImage": 3,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-heart-set.webp",
+        "alt": "蕾米埃尔心羽邀约系列套组 · 原摊宣独立裁图",
+        "sourceWidth": 868,
+        "sourceHeight": 887,
+        "sourcePoster": "assets/c07-via/menu-3.webp"
+      }
+    },
+    {
+      "id": "c07-via-heart-crystal-badge",
+      "name": "心羽邀约·双闪双烫水晶吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "枚",
+      "note": "80×38mm，白瓷闪底、镭射银光柱、贝壳光。",
+      "sourceImage": 4,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-heart-crystal-badge.webp",
+        "alt": "心羽邀约·双闪双烫水晶吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 182,
+        "sourceHeight": 375,
+        "sourcePoster": "assets/c07-via/menu-4.webp"
+      }
+    },
+    {
+      "id": "c07-via-heart-ticket",
+      "name": "心羽邀约·双闪票根",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "60×120mm，白瓷闪底。正背面为同一张。",
+      "sourceImage": 4,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-heart-ticket.webp",
+        "alt": "心羽邀约·双闪票根 · 原摊宣独立裁图",
+        "sourceWidth": 374,
+        "sourceHeight": 341,
+        "sourcePoster": "assets/c07-via/menu-4.webp"
+      }
+    },
+    {
+      "id": "c07-via-heart-stand",
+      "name": "心羽邀约·闪粉板烫色立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 45,
+      "unit": "套",
+      "note": "高170mm，细闪粉板、贝母底板、贝壳光烫色。",
+      "sourceImage": 4,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-heart-stand.webp",
+        "alt": "心羽邀约·闪粉板烫色立牌 · 原摊宣独立裁图",
+        "sourceWidth": 598,
+        "sourceHeight": 605,
+        "sourcePoster": "assets/c07-via/menu-4.webp"
+      }
+    },
+    {
+      "id": "c07-via-heart-brick",
+      "name": "心羽邀约·双闪烫色亚克力砖",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 45,
+      "unit": "块",
+      "note": "80×140×8mm，白瓷底垫纸、贝壳光。",
+      "sourceImage": 4,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-heart-brick.webp",
+        "alt": "心羽邀约·双闪烫色亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 252,
+        "sourceHeight": 439,
+        "sourcePoster": "assets/c07-via/menu-4.webp"
+      }
+    },
+    {
+      "id": "c07-via-heart-tarot",
+      "name": "心羽邀约·白瓷逆向烫色塔罗牌",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "190×80mm，白瓷闪底、逆向磨砂、贝壳光。正背面为同一张。",
+      "sourceImage": 4,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-heart-tarot.webp",
+        "alt": "心羽邀约·白瓷逆向烫色塔罗牌 · 原摊宣独立裁图",
+        "sourceWidth": 516,
+        "sourceHeight": 587,
+        "sourcePoster": "assets/c07-via/menu-4.webp"
+      }
+    },
+    {
+      "id": "c07-via-heart-shikishi",
+      "name": "心羽邀约·双闪烫色亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 30,
+      "unit": "张",
+      "note": "150×100mm，荧凝玉韵闪底、流沙银包边、贝壳光。",
+      "sourceImage": 4,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-heart-shikishi.webp",
+        "alt": "心羽邀约·双闪烫色亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 299,
+        "sourceHeight": 435,
+        "sourcePoster": "assets/c07-via/menu-4.webp"
+      }
+    },
+    {
+      "id": "c07-via-angel-square-badge",
+      "name": "蕾米埃尔·双闪烫色方吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 18,
+      "unit": "枚",
+      "note": "85×55mm，银瓷闪底、贝壳银。",
+      "sourceImage": 5,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-angel-square-badge.webp",
+        "alt": "蕾米埃尔·双闪烫色方吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 231,
+        "sourceHeight": 370,
+        "sourcePoster": "assets/c07-via/menu-5.webp"
+      }
+    },
+    {
+      "id": "c07-via-angel-postcard",
+      "name": "蕾米埃尔·白瓷逆向烫色明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "140×90mm，白瓷闪底、逆向磨砂、贝壳光；正背面为同一张。",
+      "sourceImage": 5,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-angel-postcard.webp",
+        "alt": "蕾米埃尔·白瓷逆向烫色明信片 · 原摊宣独立裁图",
+        "sourceWidth": 525,
+        "sourceHeight": 395,
+        "sourcePoster": "assets/c07-via/menu-5.webp"
+      }
+    },
+    {
+      "id": "c07-via-angel-brick",
+      "name": "蕾米埃尔·双闪烫色亚克力砖",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 45,
+      "unit": "块",
+      "note": "150×97×8mm，白瓷底垫纸、贝壳光。",
+      "sourceImage": 5,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-angel-brick.webp",
+        "alt": "蕾米埃尔·双闪烫色亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 289,
+        "sourceHeight": 446,
+        "sourcePoster": "assets/c07-via/menu-5.webp"
+      }
+    },
+    {
+      "id": "c07-via-angel-shikishi",
+      "name": "蕾米埃尔·双闪烫色亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 30,
+      "unit": "张",
+      "note": "200×120mm，银葱拉丝闪底、流沙银包边、贝壳银。",
+      "sourceImage": 5,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-angel-shikishi.webp",
+        "alt": "蕾米埃尔·双闪烫色亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 269,
+        "sourceHeight": 434,
+        "sourcePoster": "assets/c07-via/menu-5.webp"
+      }
+    },
+    {
+      "id": "c07-via-angel-wide-badge",
+      "name": "蕾米埃尔·双闪烫色大长方吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 18,
+      "unit": "枚",
+      "note": "85×55mm，银葱拉丝闪底、贝壳银。",
+      "sourceImage": 5,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-angel-wide-badge.webp",
+        "alt": "蕾米埃尔·双闪烫色大长方吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 406,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/c07-via/menu-5.webp"
+      }
+    },
+    {
+      "id": "c07-via-angel-wide-brick",
+      "name": "蕾米埃尔·烫色亚克力砖·横版",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 45,
+      "unit": "套",
+      "note": "150×86×6mm，星空底板、贝壳银烫色。原图单位为套。",
+      "sourceImage": 5,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-angel-wide-brick.webp",
+        "alt": "蕾米埃尔·烫色亚克力砖·横版 · 原摊宣独立裁图",
+        "sourceWidth": 568,
+        "sourceHeight": 331,
+        "sourcePoster": "assets/c07-via/menu-5.webp"
+      }
+    },
+    {
+      "id": "c07-via-yeshunguang-badge",
+      "name": "叶瞬光·双闪烫色吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 18,
+      "unit": "枚",
+      "note": "65mm，银葱拉丝、银泼墨。",
+      "sourceImage": 6,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-yeshunguang-badge.webp",
+        "alt": "叶瞬光·双闪烫色吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 327,
+        "sourceHeight": 328,
+        "sourcePoster": "assets/c07-via/menu-6.webp"
+      }
+    },
+    {
+      "id": "c07-via-yeshunguang-ticket",
+      "name": "叶瞬光·双闪票根",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "60×120mm，白瓷闪底；正背面为同一张。",
+      "sourceImage": 6,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-yeshunguang-ticket.webp",
+        "alt": "叶瞬光·双闪票根 · 原摊宣独立裁图",
+        "sourceWidth": 472,
+        "sourceHeight": 459,
+        "sourcePoster": "assets/c07-via/menu-6.webp"
+      }
+    },
+    {
+      "id": "c07-via-yeshunguang-shikishi",
+      "name": "叶瞬光·双闪亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "150×100mm，银葱拉丝。",
+      "sourceImage": 6,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-yeshunguang-shikishi.webp",
+        "alt": "叶瞬光·双闪亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 349,
+        "sourceHeight": 515,
+        "sourcePoster": "assets/c07-via/menu-6.webp"
+      }
+    },
+    {
+      "id": "c07-via-free-coated-remielle",
+      "name": "铜版纸小卡无料·蕾米埃尔",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "来摊任选1张；关注2位画师账号可再取1张。自取无料在摊位右侧窗口；数量有限。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-free-coated-remielle.webp",
+        "alt": "铜版纸小卡无料·蕾米埃尔 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 290,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-free-coated-yeshunguang",
+      "name": "铜版纸小卡无料·叶瞬光",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "来摊任选1张；关注2位画师账号可再取1张。自取无料在摊位右侧窗口；数量有限。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-free-coated-yeshunguang.webp",
+        "alt": "铜版纸小卡无料·叶瞬光 · 原摊宣独立裁图",
+        "sourceWidth": 175,
+        "sourceHeight": 290,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-free-instax-1",
+      "name": "珠光纸拍立得无料·白发款",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "来摊任选1张；关注2位画师账号可再取1张。自取无料在摊位右侧窗口；数量有限。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-free-instax-1.webp",
+        "alt": "珠光纸拍立得无料·白发款 · 原摊宣独立裁图",
+        "sourceWidth": 206,
+        "sourceHeight": 289,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-free-instax-2",
+      "name": "珠光纸拍立得无料·黑发兽耳款",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "星见雅"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "来摊任选1张；关注2位画师账号可再取1张。自取无料在摊位右侧窗口；数量有限。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-free-instax-2.webp",
+        "alt": "珠光纸拍立得无料·黑发兽耳款 · 原摊宣独立裁图",
+        "sourceWidth": 205,
+        "sourceHeight": 289,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-free-instax-3",
+      "name": "珠光纸拍立得无料·蓝白发兽耳款",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [],
+      "price": null,
+      "unit": "张",
+      "note": "来摊任选1张；关注2位画师账号可再取1张。自取无料在摊位右侧窗口；数量有限。此页未写该款角色中文名，按外观选款。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-free-instax-3.webp",
+        "alt": "珠光纸拍立得无料·蓝白发兽耳款 · 原摊宣独立裁图",
+        "sourceWidth": 207,
+        "sourceHeight": 289,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      },
+      "sourceKey": "c07-via",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c07-via-free-instax-3"
+      }
+    },
+    {
+      "id": "c07-via-exchange-round",
+      "name": "Alexandrina Sebastiane圆形无料",
+      "category": "徽章",
+      "acquisition": "free",
+      "characters": [
+        "Alexandrina Sebastiane"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-round.webp",
+        "alt": "Alexandrina Sebastiane圆形无料 · 原摊宣独立裁图",
+        "sourceWidth": 207,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-exchange-butterfly",
+      "name": "双人蝴蝶形无料",
+      "category": "其他",
+      "acquisition": "free",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-butterfly.webp",
+        "alt": "双人蝴蝶形无料 · 原摊宣独立裁图",
+        "sourceWidth": 259,
+        "sourceHeight": 203,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-exchange-harumasa",
+      "name": "浅羽悠真横版无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-harumasa.webp",
+        "alt": "浅羽悠真横版无料 · 原摊宣独立裁图",
+        "sourceWidth": 165,
+        "sourceHeight": 120,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-exchange-hugo-small",
+      "name": "雨果横版无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "雨果"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-hugo-small.webp",
+        "alt": "雨果横版无料 · 原摊宣独立裁图",
+        "sourceWidth": 165,
+        "sourceHeight": 121,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-exchange-severian",
+      "name": "SEVERIAN LOWELL竖版无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "SEVERIAN LOWELL"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-severian.webp",
+        "alt": "SEVERIAN LOWELL竖版无料 · 原摊宣独立裁图",
+        "sourceWidth": 170,
+        "sourceHeight": 245,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-exchange-hugo",
+      "name": "雨果竖版无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "雨果"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-hugo.webp",
+        "alt": "雨果竖版无料 · 原摊宣独立裁图",
+        "sourceWidth": 169,
+        "sourceHeight": 245,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-exchange-alexandrina",
+      "name": "Alexandrina Sebastiane方形无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "Alexandrina Sebastiane"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-alexandrina.webp",
+        "alt": "Alexandrina Sebastiane方形无料 · 原摊宣独立裁图",
+        "sourceWidth": 242,
+        "sourceHeight": 243,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-exchange-genderbend-black",
+      "name": "黑发兽耳角色性转无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "星见雅"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。原图明确“这两个是性转”。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-genderbend-black.webp",
+        "alt": "黑发兽耳角色性转无料 · 原摊宣独立裁图",
+        "sourceWidth": 132,
+        "sourceHeight": 245,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-exchange-genderbend-blond",
+      "name": "金发角色性转无料",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "伊芙琳"
+      ],
+      "price": null,
+      "unit": "份",
+      "note": "关注、点赞、评论、收藏原帖，现场出示给摊主可领取任意1份；也可互换，数量有限送完为止。纯互换可到摊位左侧摊主，不用排队。图示未逐项写实物材质尺寸。原图明确“这两个是性转”。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-exchange-genderbend-blond.webp",
+        "alt": "金发角色性转无料 · 原摊宣独立裁图",
+        "sourceWidth": 132,
+        "sourceHeight": 245,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-lace-stamp-gift",
+      "name": "蕾米埃尔花边邮票（满30赠）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "消费满30元赠；45×65mm，珠光单面，场贩限定。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-lace-stamp-gift.webp",
+        "alt": "蕾米埃尔花边邮票（满30赠） · 原摊宣独立裁图",
+        "sourceWidth": 143,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-gold-stamp-target-severian-blue",
+      "name": "烫金四联邮票·SEVERIAN蓝色款目标款",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "SEVERIAN LOWELL"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "10×10cm，烫金单面四联邮票。消费满50元随机送1张，单笔订单最多积累5张，可互换。此条目仅记录目标图案，不保证获得该款；四联为完整一张，不拆四格。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-gold-stamp-target-severian-blue.webp",
+        "alt": "烫金四联邮票·SEVERIAN蓝色款目标款 · 原摊宣独立裁图",
+        "sourceWidth": 205,
+        "sourceHeight": 206,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      },
+      "priceLabel": "满50元随机赠（目标款）"
+    },
+    {
+      "id": "c07-via-gold-stamp-target-remielle-pink",
+      "name": "烫金四联邮票·蕾米埃尔粉色款目标款",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "10×10cm，烫金单面四联邮票。消费满50元随机送1张，单笔订单最多积累5张，可互换。此条目仅记录目标图案，不保证获得该款；四联为完整一张，不拆四格。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-gold-stamp-target-remielle-pink.webp",
+        "alt": "烫金四联邮票·蕾米埃尔粉色款目标款 · 原摊宣独立裁图",
+        "sourceWidth": 205,
+        "sourceHeight": 206,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      },
+      "priceLabel": "满50元随机赠（目标款）"
+    },
+    {
+      "id": "c07-via-gold-stamp-target-mockingbird",
+      "name": "烫金四联邮票·Mockingbird双人款目标款",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "张",
+      "note": "10×10cm，烫金单面四联邮票。消费满50元随机送1张，单笔订单最多积累5张，可互换。此条目仅记录目标图案，不保证获得该款；四联为完整一张，不拆四格。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-gold-stamp-target-mockingbird.webp",
+        "alt": "烫金四联邮票·Mockingbird双人款目标款 · 原摊宣独立裁图",
+        "sourceWidth": 205,
+        "sourceHeight": 206,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      },
+      "priceLabel": "满50元随机赠（目标款）"
+    },
+    {
+      "id": "c07-via-gold-stamp-target-severian-chibi",
+      "name": "烫金四联邮票·SEVERIAN黑金Q版款目标款",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "SEVERIAN LOWELL"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "10×10cm，烫金单面四联邮票。消费满50元随机送1张，单笔订单最多积累5张，可互换。此条目仅记录目标图案，不保证获得该款；四联为完整一张，不拆四格。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-gold-stamp-target-severian-chibi.webp",
+        "alt": "烫金四联邮票·SEVERIAN黑金Q版款目标款 · 原摊宣独立裁图",
+        "sourceWidth": 205,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      },
+      "priceLabel": "满50元随机赠（目标款）"
+    },
+    {
+      "id": "c07-via-gold-stamp-target-remielle-chibi",
+      "name": "烫金四联邮票·蕾米埃尔Q版款目标款",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "10×10cm，烫金单面四联邮票。消费满50元随机送1张，单笔订单最多积累5张，可互换。此条目仅记录目标图案，不保证获得该款；四联为完整一张，不拆四格。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-gold-stamp-target-remielle-chibi.webp",
+        "alt": "烫金四联邮票·蕾米埃尔Q版款目标款 · 原摊宣独立裁图",
+        "sourceWidth": 205,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      },
+      "priceLabel": "满50元随机赠（目标款）"
+    },
+    {
+      "id": "c07-via-male-bag-gift",
+      "name": "双面男角色场贩纸袋（满120赠）",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "雨果",
+        "SEVERIAN LOWELL"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "一袋双面双角色；购买摊位任意男角色商品累计满120元送1个。与150元纸袋不可叠加领取、二选一。原图尺寸写15×8×21mm，单位疑似错误，未擅自改写。无防水工艺，不能承重过大；每日限量送完为止。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-male-bag-gift.webp",
+        "alt": "双面男角色场贩纸袋（满120赠） · 原摊宣独立裁图",
+        "sourceWidth": 510,
+        "sourceHeight": 408,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-remielle-bag-gift",
+      "name": "蕾米埃尔双面纸袋（满150赠）",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "200×100×250mm，一袋双面双图案，厚卡纸袋。购买摊位任意商品累计满150元送1个，也可10元单购。与120元纸袋不可叠加领取、二选一；每日限量送完为止。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-remielle-bag-gift.webp",
+        "alt": "蕾米埃尔双面纸袋（满150赠） · 原摊宣独立裁图",
+        "sourceWidth": 525,
+        "sourceHeight": 360,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    },
+    {
+      "id": "c07-via-remielle-bag-sale",
+      "name": "蕾米埃尔双面纸袋（单购）",
+      "category": "包袋",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "200×100×250mm，一袋双面双图案，厚卡纸袋。购买摊位任意商品累计满150元送1个，也可10元单购。与120元纸袋不可叠加领取、二选一；每日限量送完为止。赠品数量有限；原图注明赠品不随订单循环叠加，如需多份咨询摊主。",
+      "sourceImage": 2,
+      "creatorName": "VIA石楠",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66b37d39000000001d030600/6b02c928000000002b0037eb?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6neusmVS22tLSQtLxJNiL4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c07-via/products/c07-via-remielle-bag-sale.webp",
+        "alt": "蕾米埃尔双面纸袋（单购） · 原摊宣独立裁图",
+        "sourceWidth": 525,
+        "sourceHeight": 360,
+        "sourcePoster": "assets/c07-via/menu-2.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "characters",
+      "reason": "部分合摊无料未标角色姓名，按外观选款；英文姓名保留，不推断中文名。"
+    },
+    {
+      "field": "size",
+      "productIds": [
+        "c07-via-male-bag-gift"
+      ],
+      "reason": "纸袋尺寸原图写15×8×21mm，疑似单位笔误，待摊主确认。"
+    }
+  ],
+  "counts": {
+    "products": 39,
+    "sale": 17,
+    "gift": 8,
+    "free": 14,
+    "exactCrops": 39,
+    "savedOriginals": 6
+  },
+  "method": "每一可选或随机目标款均有实际独立裁图；双面实物不拆，四联邮票整体保留。"
+}

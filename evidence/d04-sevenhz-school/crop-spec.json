@@ -1,0 +1,265 @@
+{
+  "boothFacts": {
+    "number": "D04",
+    "name": "心跳第七次",
+    "nameEvidence": "c09-noon/menu-2.webp：官方同人区摊位详情"
+  },
+  "products": [
+    {
+      "id": "d04-school-badge-0",
+      "name": "虹彩甜品·南宫羽·长方双闪吧唧",
+      "sourceImage": 4,
+      "box": [
+        109,
+        245,
+        329,
+        581
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "多层次新幻彩珠光，85×55mm。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-badge-1",
+      "name": "虹彩甜品·千夏·长方双闪吧唧",
+      "sourceImage": 4,
+      "box": [
+        344,
+        245,
+        561,
+        581
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "多层次新幻彩珠光，85×55mm。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-badge-2",
+      "name": "虹彩甜品·爱芮·长方双闪吧唧",
+      "sourceImage": 4,
+      "box": [
+        577,
+        246,
+        793,
+        582
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "多层次新幻彩珠光，85×55mm。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-mahjong-0",
+      "name": "虹彩甜品·南宫羽·头像景深小麻将",
+      "sourceImage": 5,
+      "box": [
+        140,
+        232,
+        320,
+        604
+      ],
+      "price": 8,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "双层厚亚克力，4×4cm；上下为同款正反面。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-mahjong-1",
+      "name": "虹彩甜品·爱芮·头像景深小麻将",
+      "sourceImage": 5,
+      "box": [
+        364,
+        232,
+        545,
+        604
+      ],
+      "price": 8,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "双层厚亚克力，4×4cm；上下为同款正反面。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-mahjong-2",
+      "name": "虹彩甜品·千夏·头像景深小麻将",
+      "sourceImage": 5,
+      "box": [
+        588,
+        232,
+        770,
+        604
+      ],
+      "price": 8,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "双层厚亚克力，4×4cm；上下为同款正反面。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-ticket",
+      "name": "虹彩甜品·逆向镭射票",
+      "sourceImage": 6,
+      "box": [
+        149,
+        212,
+        758,
+        637
+      ],
+      "price": 10,
+      "category": "票根",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "逆向素面镭射票，21×7cm；原图同一品类下展示两面，合为一项。",
+      "unit": "张"
+    },
+    {
+      "id": "d04-school-shikishi",
+      "name": "虹彩甜品·亚克力双闪色纸",
+      "sourceImage": 7,
+      "box": [
+        87,
+        216,
+        819,
+        610
+      ],
+      "price": 25,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "彩烫工艺，25×14cm。",
+      "unit": "张"
+    },
+    {
+      "id": "d04-school-charm-0",
+      "name": "虹彩甜品·南宫羽·虹彩亚克力挂件",
+      "sourceImage": 8,
+      "box": [
+        122,
+        284,
+        345,
+        534
+      ],
+      "price": 8,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "彩虹板亚克力，5cm。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-charm-1",
+      "name": "虹彩甜品·爱芮·虹彩亚克力挂件",
+      "sourceImage": 8,
+      "box": [
+        350,
+        284,
+        560,
+        536
+      ],
+      "price": 8,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "彩虹板亚克力，5cm。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-charm-2",
+      "name": "虹彩甜品·千夏·虹彩亚克力挂件",
+      "sourceImage": 8,
+      "box": [
+        566,
+        284,
+        778,
+        534
+      ],
+      "price": 8,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "彩虹板亚克力，5cm。",
+      "unit": "个"
+    },
+    {
+      "id": "d04-school-gift-costume",
+      "name": "虹彩甜品·角色服装设计稿（满赠）",
+      "sourceImage": 9,
+      "box": [
+        104,
+        282,
+        439,
+        530
+      ],
+      "price": null,
+      "category": "图纸",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "《虹彩甜品》《循旧时梦》双企划满50元，赠服设与拼豆图纸；非卖品。",
+      "unit": "张"
+    },
+    {
+      "id": "d04-school-gift-beads",
+      "name": "虹彩甜品·角色拼豆图纸（满赠）",
+      "sourceImage": 9,
+      "box": [
+        456,
+        282,
+        791,
+        530
+      ],
+      "price": null,
+      "category": "图纸",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "《虹彩甜品》《循旧时梦》双企划满50元，赠服设与拼豆图纸；非卖品。原帖拼豆图纸预览故意模糊，保留原样。",
+      "unit": "张"
+    }
+  ],
+  "unreadable": []
+}

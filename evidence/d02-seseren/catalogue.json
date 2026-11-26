@@ -1,0 +1,614 @@
+{
+  "boothFacts": {
+    "number": "D02",
+    "zone": "D",
+    "name": "那个S什么N的",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "Seseren",
+      "xhsId": "11676399805",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558",
+      "verifiedAt": "2026-11-25"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+    "sourceImageCount": 1,
+    "note": "Seseren最终修订菜单；与SuperApple同摊的独立作者来源。"
+  },
+  "checkedAt": "2026-11-25",
+  "unreadable": [
+    {
+      "field": "部分图示角色与材质",
+      "note": "没有可靠文字或形象依据时未猜填。"
+    }
+  ],
+  "products": [
+    {
+      "id": "d02-seseren-mahjong-fufu",
+      "name": "亚克力麻将·橘福福",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 30,
+      "characters": [
+        "橘福福"
+      ],
+      "note": "可以放笔。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-mahjong-fufu.webp",
+        "alt": "亚克力麻将·橘福福 · 原摊宣独立裁图",
+        "sourceWidth": 151,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-mahjong-cissia",
+      "name": "亚克力麻将·希希芙",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 30,
+      "characters": [
+        "希希芙"
+      ],
+      "note": "可以放笔。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-mahjong-cissia.webp",
+        "alt": "亚克力麻将·希希芙 · 原摊宣独立裁图",
+        "sourceWidth": 136,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-mahjong-norm",
+      "name": "亚克力麻将·诺姆",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 30,
+      "characters": [
+        "诺姆"
+      ],
+      "note": "可以放笔。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-mahjong-norm.webp",
+        "alt": "亚克力麻将·诺姆 · 原摊宣独立裁图",
+        "sourceWidth": 133,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-bangboo-phone",
+      "name": "邦布手机架子钥匙扣",
+      "category": "挂件",
+      "acquisition": "sale",
+      "price": 30,
+      "characters": [
+        "伊埃斯"
+      ],
+      "note": "手机架与钥匙扣为同一商品。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-bangboo-phone.webp",
+        "alt": "邦布手机架子钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 152,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-eous-plush-keychain",
+      "name": "伊埃斯·毛绒钥匙扣",
+      "category": "挂件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "伊埃斯"
+      ],
+      "note": "原图展示正反面，合为同一件。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-eous-plush-keychain.webp",
+        "alt": "伊埃斯·毛绒钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 83,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-shiyou-plush-keychain",
+      "name": "狮耶·毛绒钥匙扣",
+      "category": "挂件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "狮耶"
+      ],
+      "note": "原图展示正反面，合为同一件。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-shiyou-plush-keychain.webp",
+        "alt": "狮耶·毛绒钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-eous-hat",
+      "name": "伊埃斯毛绒帽子",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "price": 120,
+      "characters": [
+        "伊埃斯"
+      ],
+      "note": "可戴60号；原图正反面合为同款。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-eous-hat.webp",
+        "alt": "伊埃斯毛绒帽子 · 原摊宣独立裁图",
+        "sourceWidth": 168,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-fione-accident",
+      "name": "追尾事故菲欧妮",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 30,
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "原文：可以贴在角落里。未标明具体材质。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-fione-accident.webp",
+        "alt": "追尾事故菲欧妮 · 原摊宣独立裁图",
+        "sourceWidth": 131,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-vivian-pillow",
+      "name": "薇薇安立体抱枕",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "price": 120,
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "原图展示两个表情，未标明为两款，保留一个购买项。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-vivian-pillow.webp",
+        "alt": "薇薇安立体抱枕 · 原摊宣独立裁图",
+        "sourceWidth": 215,
+        "sourceHeight": 151,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-dreqina-badge",
+      "name": "德蕾琪娜妈妈·金属徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [],
+      "note": "名称按原摊宣录入。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-dreqina-badge.webp",
+        "alt": "德蕾琪娜妈妈·金属徽章 · 原摊宣独立裁图",
+        "sourceWidth": 79,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-random-play-pull-badge",
+      "name": "Random play 抽拉金属徽章",
+      "category": "徽章",
+      "acquisition": "sale",
+      "price": 50,
+      "characters": [
+        "伊埃斯"
+      ],
+      "note": "",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-random-play-pull-badge.webp",
+        "alt": "Random play 抽拉金属徽章 · 原摊宣独立裁图",
+        "sourceWidth": 105,
+        "sourceHeight": 93,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-cissia-rotating",
+      "name": "被抓住的希希芙·转转亚克力立牌",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "希希芙"
+      ],
+      "note": "",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-cissia-rotating.webp",
+        "alt": "被抓住的希希芙·转转亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 80,
+        "sourceHeight": 140,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-magnetic-phaethon",
+      "name": "磁吸亚克力立牌冰箱贴·铃＆哲",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "铃",
+        "哲"
+      ],
+      "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-magnetic-phaethon.webp",
+        "alt": "磁吸亚克力立牌冰箱贴·铃＆哲 · 原摊宣独立裁图",
+        "sourceWidth": 94,
+        "sourceHeight": 103,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-magnetic-siblings",
+      "name": "磁吸亚克力立牌冰箱贴·叶瞬光＆叶释渊",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "叶瞬光",
+        "叶释渊"
+      ],
+      "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-magnetic-siblings.webp",
+        "alt": "磁吸亚克力立牌冰箱贴·叶瞬光＆叶释渊 · 原摊宣独立裁图",
+        "sourceWidth": 107,
+        "sourceHeight": 106,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-magnetic-zhao-damian",
+      "name": "磁吸亚克力立牌冰箱贴·照＆达米安",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "照",
+        "达米安"
+      ],
+      "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-magnetic-zhao-damian.webp",
+        "alt": "磁吸亚克力立牌冰箱贴·照＆达米安 · 原摊宣独立裁图",
+        "sourceWidth": 108,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-magnetic-corin",
+      "name": "磁吸亚克力立牌冰箱贴·可琳",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "可琳"
+      ],
+      "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-magnetic-corin.webp",
+        "alt": "磁吸亚克力立牌冰箱贴·可琳 · 原摊宣独立裁图",
+        "sourceWidth": 114,
+        "sourceHeight": 106,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-magnetic-alice",
+      "name": "磁吸亚克力立牌冰箱贴·爱丽丝",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "爱丽丝"
+      ],
+      "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-magnetic-alice.webp",
+        "alt": "磁吸亚克力立牌冰箱贴·爱丽丝 · 原摊宣独立裁图",
+        "sourceWidth": 97,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-magnetic-yuzuha-manato",
+      "name": "磁吸亚克力立牌冰箱贴·柚叶＆真斗",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "柚叶",
+        "真斗"
+      ],
+      "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-magnetic-yuzuha-manato.webp",
+        "alt": "磁吸亚克力立牌冰箱贴·柚叶＆真斗 · 原摊宣独立裁图",
+        "sourceWidth": 109,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-magnetic-vivian-hugo",
+      "name": "磁吸亚克力立牌冰箱贴·薇薇安＆雨果",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "薇薇安",
+        "雨果"
+      ],
+      "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-magnetic-vivian-hugo.webp",
+        "alt": "磁吸亚克力立牌冰箱贴·薇薇安＆雨果 · 原摊宣独立裁图",
+        "sourceWidth": 109,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-magnetic-sigrid",
+      "name": "磁吸亚克力立牌冰箱贴·希格莉德",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 35,
+      "characters": [
+        "希格莉德"
+      ],
+      "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-magnetic-sigrid.webp",
+        "alt": "磁吸亚克力立牌冰箱贴·希格莉德 · 原摊宣独立裁图",
+        "sourceWidth": 115,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-eous-toast-badge",
+      "name": "伊埃斯吐司姿势·毛绒吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "price": 25,
+      "characters": [
+        "伊埃斯"
+      ],
+      "note": "",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-eous-toast-badge.webp",
+        "alt": "伊埃斯吐司姿势·毛绒吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 126,
+        "sourceHeight": 119,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-random-play-wallet",
+      "name": "Random play 钱包",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "price": 25,
+      "characters": [
+        "邦布",
+        "哲",
+        "铃"
+      ],
+      "note": "正反面为同一件。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-random-play-wallet.webp",
+        "alt": "Random play 钱包 · 原摊宣独立裁图",
+        "sourceWidth": 208,
+        "sourceHeight": 199,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      },
+      "sourceKey": "d02-seseren",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-seseren-random-play-wallet"
+      }
+    },
+    {
+      "id": "d02-seseren-chop-band-miyabi",
+      "name": "CHOP 乐队多插亚克力立牌·星见雅",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 85,
+      "characters": [
+        "星见雅"
+      ],
+      "note": "代理售卖；85元/款。",
+      "sourceImage": 1,
+      "creatorName": "CHOP（Seseren代理）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-chop-band-miyabi.webp",
+        "alt": "CHOP 乐队多插亚克力立牌·星见雅 · 原摊宣独立裁图",
+        "sourceWidth": 112,
+        "sourceHeight": 144,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-chop-band-ellen",
+      "name": "CHOP 乐队多插亚克力立牌·艾莲",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 85,
+      "characters": [
+        "艾莲"
+      ],
+      "note": "代理售卖；85元/款。",
+      "sourceImage": 1,
+      "creatorName": "CHOP（Seseren代理）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-chop-band-ellen.webp",
+        "alt": "CHOP 乐队多插亚克力立牌·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 114,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-chop-band-harumasa",
+      "name": "CHOP 乐队多插亚克力立牌·浅羽悠真",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 85,
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "代理售卖；85元/款。",
+      "sourceImage": 1,
+      "creatorName": "CHOP（Seseren代理）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-chop-band-harumasa.webp",
+        "alt": "CHOP 乐队多插亚克力立牌·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 118,
+        "sourceHeight": 144,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    },
+    {
+      "id": "d02-seseren-shark-cabinet",
+      "name": "鲨鱼柜·多插立体拼装亚克力立牌",
+      "category": "摆件",
+      "acquisition": "sale",
+      "price": 150,
+      "characters": [
+        "艾莲"
+      ],
+      "note": "代理售卖；可亮灯，纽扣电池CR2032需自行购买；可变光栅板、人物追视眼、立体盒子结构。",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+      "creatorName": "Seseren",
+      "unit": "",
+      "image": {
+        "src": "assets/d02-seseren/products/d02-seseren-shark-cabinet.webp",
+        "alt": "鲨鱼柜·多插立体拼装亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 128,
+        "sourceHeight": 136,
+        "sourcePoster": "assets/d02-seseren/menu-1.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 26,
+    "independentProductImages": 26
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

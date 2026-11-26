@@ -1,0 +1,23 @@
+node_modules/
+.DS_Store
+test-results/
+*.log
+minitool/
+xhs-upload/
+*.zip
+.codex/
+.venv/
+__pycache__/
+# Keep the original menu archive on the local workstation.
+# The public source includes product crops and textual catalogue evidence.
+dist/assets/**/*
+!dist/assets/**/
+!dist/assets/**/products/**
+evidence/**/*.png
+evidence/**/*.jpg
+evidence/**/*.jpeg
+evidence/**/*.webp
+evidence/**/*.gif
+evidence/**/*.mp4
+evidence/**/*.mov
+evidence/**/*.html

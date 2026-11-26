@@ -1,0 +1,19 @@
+{
+  "boothFacts": {
+    "number": "B03",
+    "name": null,
+    "creator": {
+      "name": "世界遗忘我",
+      "xhsId": "shijieyiwangwo",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/660cbcb0000000000d0241f4"
+    }
+  },
+  "status": "awaiting_product_menu",
+  "products": [],
+  "unreadable": [
+    {
+      "field": "products_and_prices",
+      "reason": "已核实作者本人参展公告；未见可核实的逐款商品菜单或价格。保留原帖和原图，等待进一步菜单。"
+    }
+  ]
+}

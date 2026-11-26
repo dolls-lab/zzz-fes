@@ -1,0 +1,1592 @@
+{
+  "boothFacts": {
+    "number": "A08",
+    "name": "摩卡北北",
+    "event": "绝区零FES2026",
+    "venue": "杭州大会展中心",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "creator": {
+      "name": "摩卡北北",
+      "xhsId": "26757899131",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6afe61d60000000018038d5c?xsec_token=ABHykVsuqMbR7nC9d_sa_aVfX0gPxVMsKokAeriwArNNQ=&xsec_source=pc_user",
+    "source": "总表头部明确A08、2026.11.27—29、杭州大会展中心；每件优先链接逐款分篇。"
+  },
+  "products": [
+    {
+      "id": "a08-moka-beauty-vivian-badge-01",
+      "name": "Little Beauty·薇薇安双闪吧唧01·幻彩紫",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "75mm；幻彩紫工艺。右侧为同款工艺效果，不是额外款式。",
+      "sourceImage": 3,
+      "sourcePart": 1,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b02ab0b0000000023011479?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx9Xr7-EKkMn3st-cVfbYDs=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-vivian-badge-01.webp",
+        "alt": "Little Beauty·薇薇安双闪吧唧01·幻彩紫 · 原摊宣独立裁图",
+        "sourceWidth": 357,
+        "sourceHeight": 357,
+        "sourcePoster": "assets/a08-mokabeibei-part1/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-vivian-badge-02",
+      "name": "Little Beauty·薇薇安双闪吧唧02·白瓷",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "75mm；白瓷工艺。",
+      "sourceImage": 3,
+      "sourcePart": 1,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b02ab0b0000000023011479?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx9Xr7-EKkMn3st-cVfbYDs=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-vivian-badge-02.webp",
+        "alt": "Little Beauty·薇薇安双闪吧唧02·白瓷 · 原摊宣独立裁图",
+        "sourceWidth": 354,
+        "sourceHeight": 355,
+        "sourcePoster": "assets/a08-mokabeibei-part1/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-vivian-stand-standing",
+      "name": "Little Beauty·薇薇安满版立牌·持伞站姿",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 37,
+      "unit": "个",
+      "note": "175×215mm；素面镭射。选择组装示意作为商品图；右侧平铺版为同一款。",
+      "sourceImage": 4,
+      "sourcePart": 1,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b02ab0b0000000023011479?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx9Xr7-EKkMn3st-cVfbYDs=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-vivian-stand-standing.webp",
+        "alt": "Little Beauty·薇薇安满版立牌·持伞站姿 · 原摊宣独立裁图",
+        "sourceWidth": 608,
+        "sourceHeight": 993,
+        "sourcePoster": "assets/a08-mokabeibei-part1/menu-4.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-vivian-stand-seated",
+      "name": "Little Beauty·薇薇安满版立牌·气球坐姿",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 35,
+      "unit": "个",
+      "note": "160×215mm；素面镭射。",
+      "sourceImage": 5,
+      "sourcePart": 1,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b02ab0b0000000023011479?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx9Xr7-EKkMn3st-cVfbYDs=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-vivian-stand-seated.webp",
+        "alt": "Little Beauty·薇薇安满版立牌·气球坐姿 · 原摊宣独立裁图",
+        "sourceWidth": 677,
+        "sourceHeight": 741,
+        "sourcePoster": "assets/a08-mokabeibei-part1/menu-5.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-vivian-small-card",
+      "name": "Little Beauty·薇薇安双面小卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "86×54mm；双面。小图完整保留同一张卡的正背面。",
+      "sourceImage": 6,
+      "sourcePart": 1,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b02ab0b0000000023011479?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx9Xr7-EKkMn3st-cVfbYDs=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-vivian-small-card.webp",
+        "alt": "Little Beauty·薇薇安双面小卡 · 原摊宣独立裁图",
+        "sourceWidth": 681,
+        "sourceHeight": 535,
+        "sourcePoster": "assets/a08-mokabeibei-part1/menu-6.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-vivian-clear-card",
+      "name": "Little Beauty·薇薇安透卡",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "75×100mm；透光亚克力。",
+      "sourceImage": 6,
+      "sourcePart": 1,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b02ab0b0000000023011479?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx9Xr7-EKkMn3st-cVfbYDs=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-vivian-clear-card.webp",
+        "alt": "Little Beauty·薇薇安透卡 · 原摊宣独立裁图",
+        "sourceWidth": 702,
+        "sourceHeight": 475,
+        "sourcePoster": "assets/a08-mokabeibei-part1/menu-6.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-vivian-set",
+      "name": "Little Beauty·薇薇安六件套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 112,
+      "unit": "套",
+      "note": "第1弹明确套组112元；图示2款立牌、2枚吧唧、小卡和透卡，共6件。",
+      "sourceImage": 2,
+      "sourcePart": 1,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b02ab0b0000000023011479?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx9Xr7-EKkMn3st-cVfbYDs=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-vivian-set.webp",
+        "alt": "Little Beauty·薇薇安六件套组 · 原摊宣独立裁图",
+        "sourceWidth": 1019,
+        "sourceHeight": 786,
+        "sourcePoster": "assets/a08-mokabeibei-part1/menu-2.webp"
+      },
+      "componentIds": [
+        "a08-moka-beauty-vivian-badge-01",
+        "a08-moka-beauty-vivian-badge-02",
+        "a08-moka-beauty-vivian-stand-standing",
+        "a08-moka-beauty-vivian-stand-seated",
+        "a08-moka-beauty-vivian-small-card",
+        "a08-moka-beauty-vivian-clear-card"
+      ]
+    },
+    {
+      "id": "a08-moka-beauty-jane-badge",
+      "name": "Little Beauty·简双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "75mm；镭射闪点。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b03b758000000002b018874?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gVz0yUXAHNSdfuNfafF2jm4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-jane-badge.webp",
+        "alt": "Little Beauty·简双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 310,
+        "sourceHeight": 310,
+        "sourcePoster": "assets/a08-mokabeibei-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-jane-stand",
+      "name": "Little Beauty·简满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 37,
+      "unit": "个",
+      "note": "175×215mm；素面镭射。",
+      "sourceImage": 3,
+      "sourcePart": 2,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b03b758000000002b018874?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gVz0yUXAHNSdfuNfafF2jm4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-jane-stand.webp",
+        "alt": "Little Beauty·简满版立牌 · 原摊宣独立裁图",
+        "sourceWidth": 451,
+        "sourceHeight": 678,
+        "sourcePoster": "assets/a08-mokabeibei-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-jane-set",
+      "name": "Little Beauty·简立牌吧唧套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 49,
+      "unit": "套",
+      "note": "套组包含该款满版立牌和双闪吧唧各1件，合计49元。",
+      "sourceImage": 2,
+      "sourcePart": 2,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b03b758000000002b018874?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gVz0yUXAHNSdfuNfafF2jm4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-jane-set.webp",
+        "alt": "Little Beauty·简立牌吧唧套组 · 原摊宣独立裁图",
+        "sourceWidth": 1033,
+        "sourceHeight": 824,
+        "sourcePoster": "assets/a08-mokabeibei-part2/menu-2.webp"
+      },
+      "componentIds": [
+        "a08-moka-beauty-jane-badge",
+        "a08-moka-beauty-jane-stand"
+      ]
+    },
+    {
+      "id": "a08-moka-beauty-velina-badge",
+      "name": "Little Beauty·维琳娜双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "75mm；幻彩银杏。",
+      "sourceImage": 3,
+      "sourcePart": 3,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b03e590000000002501c92a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-ga4gos1UgEzvUiQGkcUczW8=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-velina-badge.webp",
+        "alt": "Little Beauty·维琳娜双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 301,
+        "sourceHeight": 301,
+        "sourcePoster": "assets/a08-mokabeibei-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-velina-stand",
+      "name": "Little Beauty·维琳娜满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 37,
+      "unit": "个",
+      "note": "175×215mm；素面镭射。",
+      "sourceImage": 3,
+      "sourcePart": 3,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b03e590000000002501c92a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-ga4gos1UgEzvUiQGkcUczW8=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-velina-stand.webp",
+        "alt": "Little Beauty·维琳娜满版立牌 · 原摊宣独立裁图",
+        "sourceWidth": 340,
+        "sourceHeight": 654,
+        "sourcePoster": "assets/a08-mokabeibei-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-velina-set",
+      "name": "Little Beauty·维琳娜立牌吧唧套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 49,
+      "unit": "套",
+      "note": "满版立牌和双闪吧唧各1件。",
+      "sourceImage": 2,
+      "sourcePart": 3,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b03e590000000002501c92a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-ga4gos1UgEzvUiQGkcUczW8=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-velina-set.webp",
+        "alt": "Little Beauty·维琳娜立牌吧唧套组 · 原摊宣独立裁图",
+        "sourceWidth": 1037,
+        "sourceHeight": 824,
+        "sourcePoster": "assets/a08-mokabeibei-part3/menu-2.webp"
+      },
+      "componentIds": [
+        "a08-moka-beauty-velina-badge",
+        "a08-moka-beauty-velina-stand"
+      ]
+    },
+    {
+      "id": "a08-moka-beauty-miyabi-badge",
+      "name": "Little Beauty·星见雅双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "75mm；幻彩珠光。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b040d6e0000000018029a9d?xsec_token=ABUWWNxvjB5Ua7yyS67SO81QF7dGD5bj5pBZ6I5UCfT0I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-miyabi-badge.webp",
+        "alt": "Little Beauty·星见雅双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 314,
+        "sourceHeight": 312,
+        "sourcePoster": "assets/a08-mokabeibei-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-miyabi-stand",
+      "name": "Little Beauty·星见雅满版立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 37,
+      "unit": "个",
+      "note": "175×215mm；素面镭射。",
+      "sourceImage": 3,
+      "sourcePart": 4,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b040d6e0000000018029a9d?xsec_token=ABUWWNxvjB5Ua7yyS67SO81QF7dGD5bj5pBZ6I5UCfT0I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-miyabi-stand.webp",
+        "alt": "Little Beauty·星见雅满版立牌 · 原摊宣独立裁图",
+        "sourceWidth": 422,
+        "sourceHeight": 717,
+        "sourcePoster": "assets/a08-mokabeibei-part4/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-beauty-miyabi-set",
+      "name": "Little Beauty·星见雅立牌吧唧套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 49,
+      "unit": "套",
+      "note": "满版立牌和双闪吧唧各1件。",
+      "sourceImage": 2,
+      "sourcePart": 4,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b040d6e0000000018029a9d?xsec_token=ABUWWNxvjB5Ua7yyS67SO81QF7dGD5bj5pBZ6I5UCfT0I=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-beauty-miyabi-set.webp",
+        "alt": "Little Beauty·星见雅立牌吧唧套组 · 原摊宣独立裁图",
+        "sourceWidth": 1035,
+        "sourceHeight": 830,
+        "sourcePoster": "assets/a08-mokabeibei-part4/menu-2.webp"
+      },
+      "componentIds": [
+        "a08-moka-beauty-miyabi-badge",
+        "a08-moka-beauty-miyabi-stand"
+      ]
+    },
+    {
+      "id": "a08-moka-newyear-miyabi-badge",
+      "name": "谨贺新年·星见雅双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "75mm。",
+      "sourceImage": 3,
+      "sourcePart": 5,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-badge.webp",
+        "alt": "谨贺新年·星见雅双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 298,
+        "sourceHeight": 300,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-harumasa-badge",
+      "name": "谨贺新年·浅羽悠真双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "75mm。",
+      "sourceImage": 3,
+      "sourcePart": 5,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-badge.webp",
+        "alt": "谨贺新年·浅羽悠真双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 300,
+        "sourceHeight": 300,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-postcard-set",
+      "name": "谨贺新年·双彩明信片两张套装",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "浅羽悠真"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "15×10cm；珠光工艺。每套2张；小图四个面是两张卡的正背面展示。",
+      "sourceImage": 3,
+      "sourcePart": 5,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-postcard-set.webp",
+        "alt": "谨贺新年·双彩明信片两张套装 · 原摊宣独立裁图",
+        "sourceWidth": 735,
+        "sourceHeight": 347,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-harumasa-stand",
+      "name": "谨贺新年·浅羽悠真满版烫金立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 40,
+      "unit": "个",
+      "note": "21.5×17.5cm；柯式印刷，烫金。",
+      "sourceImage": 4,
+      "sourcePart": 5,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-stand.webp",
+        "alt": "谨贺新年·浅羽悠真满版烫金立牌 · 原摊宣独立裁图",
+        "sourceWidth": 363,
+        "sourceHeight": 663,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-4.webp"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-miyabi-stand",
+      "name": "谨贺新年·星见雅满版烫金立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 40,
+      "unit": "个",
+      "note": "21.5×17.5cm；柯式印刷，烫金。",
+      "sourceImage": 4,
+      "sourcePart": 5,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-stand.webp",
+        "alt": "谨贺新年·星见雅满版烫金立牌 · 原摊宣独立裁图",
+        "sourceWidth": 419,
+        "sourceHeight": 644,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-4.webp"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-miyabi-charm",
+      "name": "谨贺新年·星见雅亚克力御守",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "5.7×8cm；双面印刷，附挂绳。FES首发，菜单注明最终规格以实物为准。",
+      "sourceImage": 5,
+      "sourcePart": 5,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-miyabi-charm.webp",
+        "alt": "谨贺新年·星见雅亚克力御守 · 原摊宣独立裁图",
+        "sourceWidth": 319,
+        "sourceHeight": 719,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-5.webp"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-harumasa-charm",
+      "name": "谨贺新年·浅羽悠真亚克力御守",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "5.7×8cm；双面印刷，附挂绳。图中首发文字遮住绳圈顶部，保留原图原貌。",
+      "sourceImage": 5,
+      "sourcePart": 5,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-harumasa-charm.webp",
+        "alt": "谨贺新年·浅羽悠真亚克力御守 · 原摊宣独立裁图",
+        "sourceWidth": 314,
+        "sourceHeight": 719,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-5.webp"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-full-set",
+      "name": "谨贺新年·大全套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "浅羽悠真"
+      ],
+      "price": 150,
+      "unit": "套",
+      "note": "包含双人立牌、双人吧唧、双人御守及明信片1套（2张）；8件实物。",
+      "sourceImage": 2,
+      "sourcePart": 5,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-full-set.webp",
+        "alt": "谨贺新年·大全套组 · 原摊宣独立裁图",
+        "sourceWidth": 877,
+        "sourceHeight": 735,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-2.webp"
+      },
+      "componentIds": [
+        "a08-moka-newyear-harumasa-stand",
+        "a08-moka-newyear-miyabi-stand",
+        "a08-moka-newyear-miyabi-badge",
+        "a08-moka-newyear-harumasa-badge",
+        "a08-moka-newyear-miyabi-charm",
+        "a08-moka-newyear-harumasa-charm",
+        "a08-moka-newyear-postcard-set"
+      ]
+    },
+    {
+      "id": "a08-moka-large-harumasa-badge",
+      "name": "大立牌系列·浅羽悠真双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "75mm；素面镭射。",
+      "sourceImage": 3,
+      "sourcePart": 6,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b04da66000000002b019ee6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ascd04qabv2L0G1YmGODIY=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-large-harumasa-badge.webp",
+        "alt": "大立牌系列·浅羽悠真双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 356,
+        "sourceHeight": 358,
+        "sourcePoster": "assets/a08-mokabeibei-part6/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-large-harumasa-stand",
+      "name": "浅羽悠真多插大立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 46,
+      "unit": "个",
+      "note": "21.5×27cm；双面印刷。多插结构为1件完整商品。",
+      "sourceImage": 3,
+      "sourcePart": 6,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b04da66000000002b019ee6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ascd04qabv2L0G1YmGODIY=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-large-harumasa-stand.webp",
+        "alt": "浅羽悠真多插大立牌 · 原摊宣独立裁图",
+        "sourceWidth": 666,
+        "sourceHeight": 635,
+        "sourcePoster": "assets/a08-mokabeibei-part6/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-large-harumasa-set",
+      "name": "浅羽悠真大立牌吧唧套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 58,
+      "unit": "套",
+      "note": "多插大立牌和双闪吧唧各1件，套组58元。",
+      "sourceImage": 1,
+      "sourcePart": 6,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b04da66000000002b019ee6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ascd04qabv2L0G1YmGODIY=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-large-harumasa-set.webp",
+        "alt": "浅羽悠真大立牌吧唧套组 · 原摊宣独立裁图",
+        "sourceWidth": 1038,
+        "sourceHeight": 665,
+        "sourcePoster": "assets/a08-mokabeibei-part6/menu-1.webp"
+      },
+      "componentIds": [
+        "a08-moka-large-harumasa-badge",
+        "a08-moka-large-harumasa-stand"
+      ]
+    },
+    {
+      "id": "a08-moka-remielle-badge-white",
+      "name": "蕾米埃尔·白瓷双闪吧唧·白色款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "96×63mm；白瓷工艺；FES限定价格。",
+      "sourceImage": 3,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-badge-white.webp",
+        "alt": "蕾米埃尔·白瓷双闪吧唧·白色款 · 原摊宣独立裁图",
+        "sourceWidth": 289,
+        "sourceHeight": 418,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-remielle-lace-card-white",
+      "name": "蕾米埃尔·蕾丝卡·白色款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "140×100mm；白瓷光膜；FES限定价格。",
+      "sourceImage": 3,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-lace-card-white.webp",
+        "alt": "蕾米埃尔·蕾丝卡·白色款 · 原摊宣独立裁图",
+        "sourceWidth": 295,
+        "sourceHeight": 453,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-remielle-large-stand-white",
+      "name": "蕾米埃尔·贝壳光多插大立牌·白色款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 75,
+      "unit": "个",
+      "note": "22×26cm；贝壳光，正文补充大货柯式印刷及前插UV。按菜单最终设计裁图，未使用缺少工艺的打样照片。黑白款可组合；FES限定价格。",
+      "sourceImage": 4,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-large-stand-white.webp",
+        "alt": "蕾米埃尔·贝壳光多插大立牌·白色款 · 原摊宣独立裁图",
+        "sourceWidth": 596,
+        "sourceHeight": 529,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-4.webp"
+      }
+    },
+    {
+      "id": "a08-moka-remielle-single-set-white",
+      "name": "蕾米埃尔·白色三件套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 96,
+      "unit": "套",
+      "note": "同色蕾丝卡、双闪吧唧和多插大立牌各1件；FES限定价格。",
+      "sourceImage": 5,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-single-set-white.webp",
+        "alt": "蕾米埃尔·白色三件套组 · 原摊宣独立裁图",
+        "sourceWidth": 889,
+        "sourceHeight": 509,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-5.webp"
+      },
+      "componentIds": [
+        "a08-moka-remielle-badge-white",
+        "a08-moka-remielle-lace-card-white",
+        "a08-moka-remielle-large-stand-white"
+      ]
+    },
+    {
+      "id": "a08-moka-remielle-badge-black",
+      "name": "蕾米埃尔·白瓷双闪吧唧·黑色款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "96×63mm；白瓷工艺；FES限定价格。",
+      "sourceImage": 3,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-badge-black.webp",
+        "alt": "蕾米埃尔·白瓷双闪吧唧·黑色款 · 原摊宣独立裁图",
+        "sourceWidth": 291,
+        "sourceHeight": 418,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-remielle-lace-card-black",
+      "name": "蕾米埃尔·蕾丝卡·黑色款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "140×100mm；白瓷光膜；FES限定价格。",
+      "sourceImage": 3,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-lace-card-black.webp",
+        "alt": "蕾米埃尔·蕾丝卡·黑色款 · 原摊宣独立裁图",
+        "sourceWidth": 298,
+        "sourceHeight": 453,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-remielle-large-stand-black",
+      "name": "蕾米埃尔·贝壳光多插大立牌·黑色款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 75,
+      "unit": "个",
+      "note": "22×26cm；贝壳光，正文补充大货柯式印刷及前插UV。按菜单最终设计裁图，未使用缺少工艺的打样照片。黑白款可组合；FES限定价格。",
+      "sourceImage": 4,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-large-stand-black.webp",
+        "alt": "蕾米埃尔·贝壳光多插大立牌·黑色款 · 原摊宣独立裁图",
+        "sourceWidth": 588,
+        "sourceHeight": 547,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-4.webp"
+      }
+    },
+    {
+      "id": "a08-moka-remielle-single-set-black",
+      "name": "蕾米埃尔·黑色三件套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 96,
+      "unit": "套",
+      "note": "同色蕾丝卡、双闪吧唧和多插大立牌各1件；FES限定价格。",
+      "sourceImage": 5,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-single-set-black.webp",
+        "alt": "蕾米埃尔·黑色三件套组 · 原摊宣独立裁图",
+        "sourceWidth": 917,
+        "sourceHeight": 539,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-5.webp"
+      },
+      "componentIds": [
+        "a08-moka-remielle-badge-black",
+        "a08-moka-remielle-lace-card-black",
+        "a08-moka-remielle-large-stand-black"
+      ]
+    },
+    {
+      "id": "a08-moka-remielle-dual-stand-set",
+      "name": "蕾米埃尔·黑白大立牌套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 140,
+      "unit": "套",
+      "note": "仅包含黑白多插大立牌各1件，可组合；FES限定价格140元。",
+      "sourceImage": 4,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-dual-stand-set.webp",
+        "alt": "蕾米埃尔·黑白大立牌套组 · 原摊宣独立裁图",
+        "sourceWidth": 1012,
+        "sourceHeight": 1008,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-4.webp"
+      },
+      "componentIds": [
+        "a08-moka-remielle-large-stand-white",
+        "a08-moka-remielle-large-stand-black"
+      ]
+    },
+    {
+      "id": "a08-moka-remielle-double-set",
+      "name": "蕾米埃尔·黑白六件套组",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 182,
+      "unit": "套",
+      "note": "菜单名为双人套组：黑白蕾丝卡各1、黑白双闪吧唧各1、黑白多插大立牌各1，共6件；FES限定价。",
+      "sourceImage": 5,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-double-set.webp",
+        "alt": "蕾米埃尔·黑白六件套组 · 原摊宣独立裁图",
+        "sourceWidth": 1003,
+        "sourceHeight": 983,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-5.webp"
+      },
+      "componentIds": [
+        "a08-moka-remielle-badge-white",
+        "a08-moka-remielle-badge-black",
+        "a08-moka-remielle-lace-card-white",
+        "a08-moka-remielle-lace-card-black",
+        "a08-moka-remielle-large-stand-white",
+        "a08-moka-remielle-large-stand-black"
+      ]
+    },
+    {
+      "id": "a08-moka-remielle-shell-shikishi",
+      "name": "蕾米埃尔·贝壳银亚克力色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 28,
+      "unit": "张",
+      "note": "250×140mm；贝壳银烫色，FES限定价。选用同页无标题遮挡的完整工艺效果图。",
+      "sourceImage": 6,
+      "sourcePart": 7,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b058dec000000002a02b0b4?xsec_token=ABilI8RkEyDYET4YyD4-TuWYVylEWFNPPurZZPFA78UTI=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-shell-shikishi.webp",
+        "alt": "蕾米埃尔·贝壳银亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 577,
+        "sourceHeight": 328,
+        "sourcePoster": "assets/a08-mokabeibei-part7/menu-6.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-stand-nangong",
+      "name": "404系列·满版立牌·南宫羽款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 37,
+      "unit": "个",
+      "note": "17.5×21.5cm；平铺板和组装示意是同一款，保留组装图。",
+      "sourceImage": 2,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-stand-nangong.webp",
+        "alt": "404系列·满版立牌·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 254,
+        "sourceHeight": 478,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-2.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-badge-nangong",
+      "name": "404系列·双闪徽章·南宫羽款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "7.5cm。",
+      "sourceImage": 3,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-badge-nangong.webp",
+        "alt": "404系列·双闪徽章·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 397,
+        "sourceHeight": 397,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-instax-nangong",
+      "name": "404系列·拍立得·南宫羽款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 8,
+      "unit": "个",
+      "note": "7×10cm；同一张卡的正背面展示，未拆为两张。原菜单单位为个。",
+      "sourceImage": 4,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-instax-nangong.webp",
+        "alt": "404系列·拍立得·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 590,
+        "sourceHeight": 476,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-4.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-stand-sunna",
+      "name": "404系列·满版立牌·千夏款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 37,
+      "unit": "个",
+      "note": "17.5×21.5cm；平铺板和组装示意是同一款，保留组装图。",
+      "sourceImage": 2,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-stand-sunna.webp",
+        "alt": "404系列·满版立牌·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 288,
+        "sourceHeight": 481,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-2.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-badge-sunna",
+      "name": "404系列·双闪徽章·千夏款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "7.5cm。",
+      "sourceImage": 3,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-badge-sunna.webp",
+        "alt": "404系列·双闪徽章·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 399,
+        "sourceHeight": 397,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-instax-sunna",
+      "name": "404系列·拍立得·千夏款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 8,
+      "unit": "个",
+      "note": "7×10cm；同一张卡的正背面展示，未拆为两张。原菜单单位为个。",
+      "sourceImage": 4,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-instax-sunna.webp",
+        "alt": "404系列·拍立得·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 564,
+        "sourceHeight": 438,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-4.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-stand-aria",
+      "name": "404系列·满版立牌·爱芮款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 37,
+      "unit": "个",
+      "note": "17.5×21.5cm；平铺板和组装示意是同一款，保留组装图。",
+      "sourceImage": 2,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-stand-aria.webp",
+        "alt": "404系列·满版立牌·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 280,
+        "sourceHeight": 547,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-2.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-badge-aria",
+      "name": "404系列·双闪徽章·爱芮款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 15,
+      "unit": "个",
+      "note": "7.5cm。",
+      "sourceImage": 3,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-badge-aria.webp",
+        "alt": "404系列·双闪徽章·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 397,
+        "sourceHeight": 397,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-3.webp"
+      }
+    },
+    {
+      "id": "a08-moka-404-instax-aria",
+      "name": "404系列·拍立得·爱芮款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 8,
+      "unit": "个",
+      "note": "7×10cm；同一张卡的正背面展示，未拆为两张。原菜单单位为个。",
+      "sourceImage": 4,
+      "sourcePart": 8,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b0656490000000023010760?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mRzZXSr5KLDvDBFYBFvtDDc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-404-instax-aria.webp",
+        "alt": "404系列·拍立得·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 556,
+        "sourceHeight": 452,
+        "sourcePoster": "assets/a08-mokabeibei-part8/menu-4.webp"
+      }
+    },
+    {
+      "id": "a08-moka-z-stand-harumasa",
+      "name": "Z系列·满版立牌·浅羽悠真款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 39,
+      "unit": "个",
+      "note": "价格来自全品总表；当前所存八篇详细菜单未包含此系列，仅保留总表原生像素小图，不虚增尺寸或工艺。",
+      "sourceImage": 1,
+      "sourcePart": 0,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6afe61d60000000018038d5c?xsec_token=ABHykVsuqMbR7nC9d_sa_aVfX0gPxVMsKokAeriwArNNQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-z-stand-harumasa.webp",
+        "alt": "Z系列·满版立牌·浅羽悠真款 · 原摊宣独立裁图",
+        "sourceWidth": 154,
+        "sourceHeight": 186,
+        "sourcePoster": "assets/a08-mokabeibei/menu-1.webp"
+      }
+    },
+    {
+      "id": "a08-moka-z-badge-harumasa",
+      "name": "Z系列·吧唧·浅羽悠真款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "价格来自全品总表；尺寸/工艺未列。",
+      "sourceImage": 1,
+      "sourcePart": 0,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6afe61d60000000018038d5c?xsec_token=ABHykVsuqMbR7nC9d_sa_aVfX0gPxVMsKokAeriwArNNQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-z-badge-harumasa.webp",
+        "alt": "Z系列·吧唧·浅羽悠真款 · 原摊宣独立裁图",
+        "sourceWidth": 88,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a08-mokabeibei/menu-1.webp"
+      }
+    },
+    {
+      "id": "a08-moka-z-stand-miyabi",
+      "name": "Z系列·满版立牌·星见雅款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 39,
+      "unit": "个",
+      "note": "价格来自全品总表；当前所存八篇详细菜单未包含此系列，仅保留总表原生像素小图，不虚增尺寸或工艺。",
+      "sourceImage": 1,
+      "sourcePart": 0,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6afe61d60000000018038d5c?xsec_token=ABHykVsuqMbR7nC9d_sa_aVfX0gPxVMsKokAeriwArNNQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-z-stand-miyabi.webp",
+        "alt": "Z系列·满版立牌·星见雅款 · 原摊宣独立裁图",
+        "sourceWidth": 147,
+        "sourceHeight": 184,
+        "sourcePoster": "assets/a08-mokabeibei/menu-1.webp"
+      }
+    },
+    {
+      "id": "a08-moka-z-badge-miyabi",
+      "name": "Z系列·吧唧·星见雅款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "价格来自全品总表；尺寸/工艺未列。",
+      "sourceImage": 1,
+      "sourcePart": 0,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6afe61d60000000018038d5c?xsec_token=ABHykVsuqMbR7nC9d_sa_aVfX0gPxVMsKokAeriwArNNQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-z-badge-miyabi.webp",
+        "alt": "Z系列·吧唧·星见雅款 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 83,
+        "sourcePoster": "assets/a08-mokabeibei/menu-1.webp"
+      }
+    },
+    {
+      "id": "a08-moka-z-stand-ellen",
+      "name": "Z系列·满版立牌·艾莲款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 39,
+      "unit": "个",
+      "note": "价格来自全品总表；当前所存八篇详细菜单未包含此系列，仅保留总表原生像素小图，不虚增尺寸或工艺。",
+      "sourceImage": 1,
+      "sourcePart": 0,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6afe61d60000000018038d5c?xsec_token=ABHykVsuqMbR7nC9d_sa_aVfX0gPxVMsKokAeriwArNNQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-z-stand-ellen.webp",
+        "alt": "Z系列·满版立牌·艾莲款 · 原摊宣独立裁图",
+        "sourceWidth": 126,
+        "sourceHeight": 184,
+        "sourcePoster": "assets/a08-mokabeibei/menu-1.webp"
+      }
+    },
+    {
+      "id": "a08-moka-z-badge-ellen",
+      "name": "Z系列·吧唧·艾莲款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 15,
+      "unit": "枚",
+      "note": "价格来自全品总表；尺寸/工艺未列。",
+      "sourceImage": 1,
+      "sourcePart": 0,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6afe61d60000000018038d5c?xsec_token=ABHykVsuqMbR7nC9d_sa_aVfX0gPxVMsKokAeriwArNNQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-z-badge-ellen.webp",
+        "alt": "Z系列·吧唧·艾莲款 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/a08-mokabeibei/menu-1.webp"
+      }
+    },
+    {
+      "id": "a08-moka-remielle-random-postcard-gift",
+      "name": "蕾米埃尔随机明信片（消费赠品）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "枚",
+      "note": "购买任何商品均随机赠送蕾米埃尔明信片1枚；预览为黑白2款，原文明确随机，不拆为可自选款。",
+      "sourceImage": 1,
+      "sourcePart": 0,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6afe61d60000000018038d5c?xsec_token=ABHykVsuqMbR7nC9d_sa_aVfX0gPxVMsKokAeriwArNNQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-remielle-random-postcard-gift.webp",
+        "alt": "蕾米埃尔随机明信片（消费赠品） · 原摊宣独立裁图",
+        "sourceWidth": 231,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/a08-mokabeibei/menu-1.webp"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-single-set-miyabi",
+      "name": "谨贺新年·星见雅单人套组",
+      "category": "套装",
+      "price": 69,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "sourcePart": 5,
+      "sourceImage": 2,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "componentIds": [
+        "a08-moka-newyear-miyabi-stand",
+        "a08-moka-newyear-miyabi-badge",
+        "a08-moka-newyear-miyabi-charm"
+      ],
+      "note": "单人套组：该角色立牌、吧唧、御守各1件，不含明信片。总览由3件实际菜单裁图原尺寸排版，非原帖集合照。",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-single-set-miyabi.webp",
+        "alt": "谨贺新年·星见雅单人套组 · 三件真实裁图总览",
+        "sourceWidth": 1317,
+        "sourceHeight": 763,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-2.webp",
+        "kind": "component_overview"
+      }
+    },
+    {
+      "id": "a08-moka-newyear-single-set-harumasa",
+      "name": "谨贺新年·浅羽悠真单人套组",
+      "category": "套装",
+      "price": 69,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "sourcePart": 5,
+      "sourceImage": 2,
+      "creatorName": "摩卡北北",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b043f64000000002a02f9ae?xsec_token=ABUWWNxvjB5Ua7yyS67SO81a_wVfJmTCA8ZfZOw8loM1A=&xsec_source=pc_user",
+      "componentIds": [
+        "a08-moka-newyear-harumasa-stand",
+        "a08-moka-newyear-harumasa-badge",
+        "a08-moka-newyear-harumasa-charm"
+      ],
+      "note": "单人套组：该角色立牌、吧唧、御守各1件，不含明信片。总览由3件实际菜单裁图原尺寸排版，非原帖集合照。",
+      "image": {
+        "src": "assets/a08-mokabeibei/products/a08-moka-newyear-single-set-harumasa.webp",
+        "alt": "谨贺新年·浅羽悠真单人套组 · 三件真实裁图总览",
+        "sourceWidth": 1149,
+        "sourceHeight": 763,
+        "sourcePoster": "assets/a08-mokabeibei-part5/menu-2.webp",
+        "kind": "component_overview"
+      }
+    }
+  ],
+  "posters": [
+    {
+      "part": 0,
+      "page": 1,
+      "src": "assets/a08-mokabeibei/menu-1.webp"
+    },
+    {
+      "part": 1,
+      "page": 1,
+      "src": "assets/a08-mokabeibei-part1/menu-1.webp"
+    },
+    {
+      "part": 1,
+      "page": 2,
+      "src": "assets/a08-mokabeibei-part1/menu-2.webp"
+    },
+    {
+      "part": 1,
+      "page": 3,
+      "src": "assets/a08-mokabeibei-part1/menu-3.webp"
+    },
+    {
+      "part": 1,
+      "page": 4,
+      "src": "assets/a08-mokabeibei-part1/menu-4.webp"
+    },
+    {
+      "part": 1,
+      "page": 5,
+      "src": "assets/a08-mokabeibei-part1/menu-5.webp"
+    },
+    {
+      "part": 1,
+      "page": 6,
+      "src": "assets/a08-mokabeibei-part1/menu-6.webp"
+    },
+    {
+      "part": 2,
+      "page": 1,
+      "src": "assets/a08-mokabeibei-part2/menu-1.webp"
+    },
+    {
+      "part": 2,
+      "page": 2,
+      "src": "assets/a08-mokabeibei-part2/menu-2.webp"
+    },
+    {
+      "part": 2,
+      "page": 3,
+      "src": "assets/a08-mokabeibei-part2/menu-3.webp"
+    },
+    {
+      "part": 3,
+      "page": 1,
+      "src": "assets/a08-mokabeibei-part3/menu-1.webp"
+    },
+    {
+      "part": 3,
+      "page": 2,
+      "src": "assets/a08-mokabeibei-part3/menu-2.webp"
+    },
+    {
+      "part": 3,
+      "page": 3,
+      "src": "assets/a08-mokabeibei-part3/menu-3.webp"
+    },
+    {
+      "part": 4,
+      "page": 1,
+      "src": "assets/a08-mokabeibei-part4/menu-1.webp"
+    },
+    {
+      "part": 4,
+      "page": 2,
+      "src": "assets/a08-mokabeibei-part4/menu-2.webp"
+    },
+    {
+      "part": 4,
+      "page": 3,
+      "src": "assets/a08-mokabeibei-part4/menu-3.webp"
+    },
+    {
+      "part": 5,
+      "page": 1,
+      "src": "assets/a08-mokabeibei-part5/menu-1.webp"
+    },
+    {
+      "part": 5,
+      "page": 2,
+      "src": "assets/a08-mokabeibei-part5/menu-2.webp"
+    },
+    {
+      "part": 5,
+      "page": 3,
+      "src": "assets/a08-mokabeibei-part5/menu-3.webp"
+    },
+    {
+      "part": 5,
+      "page": 4,
+      "src": "assets/a08-mokabeibei-part5/menu-4.webp"
+    },
+    {
+      "part": 5,
+      "page": 5,
+      "src": "assets/a08-mokabeibei-part5/menu-5.webp"
+    },
+    {
+      "part": 6,
+      "page": 1,
+      "src": "assets/a08-mokabeibei-part6/menu-1.webp"
+    },
+    {
+      "part": 6,
+      "page": 2,
+      "src": "assets/a08-mokabeibei-part6/menu-2.webp"
+    },
+    {
+      "part": 6,
+      "page": 3,
+      "src": "assets/a08-mokabeibei-part6/menu-3.webp"
+    },
+    {
+      "part": 7,
+      "page": 1,
+      "src": "assets/a08-mokabeibei-part7/menu-1.webp"
+    },
+    {
+      "part": 7,
+      "page": 2,
+      "src": "assets/a08-mokabeibei-part7/menu-2.webp"
+    },
+    {
+      "part": 7,
+      "page": 3,
+      "src": "assets/a08-mokabeibei-part7/menu-3.webp"
+    },
+    {
+      "part": 7,
+      "page": 4,
+      "src": "assets/a08-mokabeibei-part7/menu-4.webp"
+    },
+    {
+      "part": 7,
+      "page": 5,
+      "src": "assets/a08-mokabeibei-part7/menu-5.webp"
+    },
+    {
+      "part": 7,
+      "page": 6,
+      "src": "assets/a08-mokabeibei-part7/menu-6.webp"
+    },
+    {
+      "part": 7,
+      "page": 7,
+      "src": "assets/a08-mokabeibei-part7/menu-7.webp"
+    },
+    {
+      "part": 7,
+      "page": 8,
+      "src": "assets/a08-mokabeibei-part7/menu-8.webp"
+    },
+    {
+      "part": 7,
+      "page": 9,
+      "src": "assets/a08-mokabeibei-part7/menu-9.webp"
+    },
+    {
+      "part": 8,
+      "page": 1,
+      "src": "assets/a08-mokabeibei-part8/menu-1.webp"
+    },
+    {
+      "part": 8,
+      "page": 2,
+      "src": "assets/a08-mokabeibei-part8/menu-2.webp"
+    },
+    {
+      "part": 8,
+      "page": 3,
+      "src": "assets/a08-mokabeibei-part8/menu-3.webp"
+    },
+    {
+      "part": 8,
+      "page": 4,
+      "src": "assets/a08-mokabeibei-part8/menu-4.webp"
+    }
+  ],
+  "unreadable": [
+    {
+      "productIds": [
+        "a08-moka-z-stand-harumasa",
+        "a08-moka-z-stand-miyabi",
+        "a08-moka-z-stand-ellen",
+        "a08-moka-z-badge-harumasa",
+        "a08-moka-z-badge-miyabi",
+        "a08-moka-z-badge-ellen"
+      ],
+      "field": "higher_resolution_and_specs",
+      "reason": "现有八篇详细菜单未含Z系列；六款均有总表独立小图和明确价格，尺寸工艺待补。"
+    }
+  ],
+  "counts": {
+    "products": 56,
+    "independentProductImages": 56,
+    "sale": 55,
+    "gift": 1,
+    "free": 0,
+    "exactCropImages": 54,
+    "componentOverviewImages": 2,
+    "savedOriginals": 37
+  },
+  "method": "全品总表与8篇36张分篇图交叉核对，按实际购买选项去重；54张原生像素裁图及2张三件套组总览逐像素验证。原始水印保留，打样照片不充当最终设计。",
+  "deduplication": "总表与分篇同款合并；同款暗色工艺、正背面、组装及平铺图不重复计数。新增分篇明确标价的12个套组选项。"
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "roles": {
+    "reviewed": 207,
+    "changed": 93
+  },
+  "booths": 36,
+  "visibleProducts": 4112,
+  "componentOptions": 113,
+  "images": 4211,
+  "withoutImage": 14,
+  "productNamesPreserved": true,
+  "identification": {
+    "previously-tagged": 3906,
+    "not-shown": 15,
+    "partial": 35,
+    "confirmed": 78,
+    "not-applicable": 22,
+    "unconfirmed": 56
+  },
+  "priceCurrencyCorrection": "14 B02 items use stated Denny prices as CNY",
+  "setGroupsCorrected": 10
+}

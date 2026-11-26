@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-26",
+  "archive": "/Users/mmj/Projects/redbooks/zzz-fes/zzz-fes-minitool.zip",
+  "files": 4212,
+  "bytes": 202176050,
+  "sha256": "12a3f11f231ee32b9a1c5d40aa5aec1b5a874ac1b858eea3a658b90de97527b2",
+  "zipCrc": "passed",
+  "entrypoint": "minitool/index.html",
+  "includesLocalAssets": true,
+  "productImages": 4211,
+  "fullPosterFilesIncluded": 0,
+  "originalSourceFilesPreserved": true,
+  "update": "207 role records reviewed; 10 sets corrected; Denny treated as CNY; official-agent factions only; event filter removed; process notes hidden."
+}

@@ -1,0 +1,6140 @@
+{
+  "boothFacts": {
+    "number": "C05",
+    "name": "娃娃菜特供粥铺",
+    "event": "绝区零FES2026",
+    "creatorName": "高山娃娃菜",
+    "creatorXhsId": "1151926361",
+    "coCreators": [
+      "阿粥（无糖多冰版）"
+    ],
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ]
+  },
+  "products": [
+    {
+      "id": "c05-wwc-stand-001",
+      "name": "薇薇安·喵喵漂子·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        44,
+        291,
+        135,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-002",
+      "name": "雨果·喵喵周边·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        137,
+        291,
+        215,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-003",
+      "name": "克拉蕾·正正领结·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "克拉蕾"
+      ],
+      "box": [
+        218,
+        291,
+        296,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-004",
+      "name": "维琳娜·饮饮红茶·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "box": [
+        300,
+        291,
+        376,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-005",
+      "name": "诺姆·蹦蹦高高·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "诺姆"
+      ],
+      "box": [
+        381,
+        291,
+        459,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-006",
+      "name": "挽昼·艾尔姐·挽昼·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        462,
+        291,
+        542,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-007",
+      "name": "蕾米埃尔·如果我是DJ·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        544,
+        291,
+        624,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-008",
+      "name": "星见雅·键盘手星见雅·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        628,
+        291,
+        710,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-009",
+      "name": "安比·鼓手安比·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "box": [
+        713,
+        291,
+        792,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-010",
+      "name": "耀嘉音·主唱耀嘉音·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "box": [
+        795,
+        291,
+        877,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-011",
+      "name": "艾莲·贝斯手艾莲·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        880,
+        291,
+        961,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-012",
+      "name": "浅羽悠真·吉他手悠真·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        965,
+        291,
+        1050,
+        439
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-013",
+      "name": "佩洛伊斯·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "佩洛伊斯"
+      ],
+      "box": [
+        4,
+        469,
+        129,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原图独立款名。高清UV印刷、高透亚克力、CNC钻石切割。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-014",
+      "name": "哲·新中式哲·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        130,
+        500,
+        216,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-015",
+      "name": "铃·新中式铃·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "box": [
+        218,
+        500,
+        296,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-016",
+      "name": "铃·余烬玫瑰·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "box": [
+        298,
+        500,
+        390,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-017",
+      "name": "哲·代号：獠牙·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        391,
+        500,
+        466,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-018",
+      "name": "哲·浪影闲庭·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        466,
+        500,
+        536,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-019",
+      "name": "铃·夏日晴空·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "box": [
+        538,
+        500,
+        626,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-020",
+      "name": "浮波柚叶·晴空化狸·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "box": [
+        628,
+        500,
+        709,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-021",
+      "name": "蕾米埃尔·影池独舞·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        713,
+        500,
+        793,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-022",
+      "name": "铃·迷你玲宝·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "box": [
+        796,
+        500,
+        876,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-023",
+      "name": "哲·迷你哲宝·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        880,
+        500,
+        961,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-024",
+      "name": "浅羽悠真·少年悠真·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        965,
+        500,
+        1049,
+        648
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-025",
+      "name": "哲·不给摸猫·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        48,
+        714,
+        133,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-026",
+      "name": "浅羽悠真·辣度爆表·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        135,
+        714,
+        215,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-027",
+      "name": "星见雅·黑恶势力·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        217,
+        714,
+        297,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-028",
+      "name": "莱特·鼓手莱特（双插款）·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        299,
+        714,
+        461,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-029",
+      "name": "莱特·暴走族阿特·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        463,
+        714,
+        543,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-030",
+      "name": "浅羽悠真·猫咪系少年·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        545,
+        714,
+        625,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-031",
+      "name": "哲·打工款·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        628,
+        714,
+        708,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-032",
+      "name": "哲·门童哲·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        710,
+        714,
+        794,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-033",
+      "name": "铃·假日甜心·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "box": [
+        796,
+        714,
+        877,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-034",
+      "name": "狛野真斗·菜单款·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "狛野真斗"
+      ],
+      "box": [
+        879,
+        714,
+        960,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-035",
+      "name": "伊德海莉·草莓芭菲·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "伊德海莉"
+      ],
+      "box": [
+        962,
+        714,
+        1045,
+        858
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-036",
+      "name": "浅羽悠真·白情悠真·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        48,
+        925,
+        133,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-037",
+      "name": "浅羽悠真·古装悠真·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        135,
+        925,
+        215,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-038",
+      "name": "浅羽悠真·调任前夕·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        217,
+        925,
+        297,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-039",
+      "name": "浅羽悠真·悠真与猫咪·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        299,
+        925,
+        379,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-040",
+      "name": "浅羽悠真·金牌销售·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        381,
+        925,
+        461,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-041",
+      "name": "莱特·战斗意志·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        463,
+        925,
+        543,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-042",
+      "name": "扳机·目不可及·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "扳机"
+      ],
+      "box": [
+        545,
+        925,
+        625,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-043",
+      "name": "简·杜·黑金诱惑·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "box": [
+        628,
+        925,
+        708,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-044",
+      "name": "简·杜·原装简杜·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "box": [
+        710,
+        925,
+        794,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-045",
+      "name": "赛斯·整备状态·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "赛斯"
+      ],
+      "box": [
+        796,
+        925,
+        877,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-046",
+      "name": "雨果·制服雨果·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        879,
+        925,
+        960,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-047",
+      "name": "薇薇安·制服薇薇安·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        962,
+        925,
+        1045,
+        1073
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-048",
+      "name": "薇薇安·薇薇安啡·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        44,
+        1131,
+        130,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-049",
+      "name": "雨果·悠闲雨果·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        132,
+        1131,
+        212,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-050",
+      "name": "莱卡恩·揪心狼哥·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        214,
+        1131,
+        296,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-051",
+      "name": "莱卡恩·可口可狼·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        298,
+        1131,
+        378,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-052",
+      "name": "艾莲·蜜口可乐·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        380,
+        1131,
+        460,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-053",
+      "name": "雨果·悠闲雨果Pro·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        462,
+        1131,
+        546,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-054",
+      "name": "雨果·贵族雨果·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        548,
+        1131,
+        626,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-055",
+      "name": "雨果·发牌怪盗·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        628,
+        1131,
+        793,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-056",
+      "name": "雨果·mini雨果·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        795,
+        1131,
+        875,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-057",
+      "name": "千夏·mini千夏·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "box": [
+        877,
+        1131,
+        958,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-058",
+      "name": "南宫羽·狂想缪斯·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "box": [
+        960,
+        1131,
+        1045,
+        1279
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-059",
+      "name": "耀嘉音·水晶灯下·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "box": [
+        49,
+        1350,
+        215,
+        1493
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-060",
+      "name": "伊芙琳·心弦夜响·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "box": [
+        217,
+        1350,
+        297,
+        1493
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-061",
+      "name": "卢西亚·快乐小羊·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "卢西亚"
+      ],
+      "box": [
+        299,
+        1350,
+        379,
+        1493
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-062",
+      "name": "般岳·智能体中之龙·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "般岳"
+      ],
+      "box": [
+        381,
+        1350,
+        544,
+        1493
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-063",
+      "name": "叶瞬光·撸会小光·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "box": [
+        546,
+        1350,
+        626,
+        1493
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-064",
+      "name": "艾莲·冬日聚会·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        628,
+        1350,
+        710,
+        1493
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-065",
+      "name": "艾莲·鬼鬼祟祟·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        712,
+        1350,
+        794,
+        1493
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stand-066",
+      "name": "达米安·咔嚓咔嚓·厚亚克力小立牌",
+      "category": "立牌",
+      "price": 18,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "达米安"
+      ],
+      "box": [
+        796,
+        1350,
+        959,
+        1493
+      ],
+      "sourceImage": 1,
+      "sourceFile": "menu-1.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "高清UV印刷、高透亚克力、CNC钻石切割；部分款名小字采用可读简称。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-blanket",
+      "name": "100×150cm双面毛毯",
+      "category": "生活用品",
+      "price": 88,
+      "unit": "条",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        57,
+        87,
+        541,
+        255
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "A/B面为同一条毛毯；亦有全摊消费满399赠送方式。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-canvasbag",
+      "name": "35×30cm双面帆布包",
+      "category": "包袋",
+      "price": 28,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        640,
+        91,
+        795,
+        256
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "双面独立图案为同一个包；全摊消费满259赠送。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-cat-necklace",
+      "name": "镀银悠真猫咪项链",
+      "category": "饰品",
+      "price": 79,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        886,
+        91,
+        998,
+        221
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "4cm镂空镀仿银，配内嵌抽拉绳。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-token-gold",
+      "name": "仿珐琅金属令牌冰箱贴·金款",
+      "category": "生活用品",
+      "price": 108,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        53,
+        289,
+        199,
+        468
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "9cm超大尺寸；角色款名小字待确认。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-token-silver",
+      "name": "仿珐琅金属令牌冰箱贴·银款",
+      "category": "生活用品",
+      "price": 108,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        203,
+        287,
+        351,
+        468
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "9cm超大尺寸；角色款名小字待确认。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-token-set",
+      "name": "仿珐琅金属令牌冰箱贴·两款全套",
+      "category": "生活用品",
+      "price": 180,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        53,
+        287,
+        351,
+        468
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原图All set 180R，两款完整套组，不拆单。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-metalbadge-miyabi",
+      "name": "星见雅·仿珐琅金属徽章",
+      "category": "徽章",
+      "price": 69,
+      "unit": "枚",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        470,
+        296,
+        707,
+        436
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "星见雅款75mm高，另两款50mm高；仿珐琅工艺。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-metalbadge-harumasa",
+      "name": "浅羽悠真·仿珐琅金属徽章",
+      "category": "徽章",
+      "price": 50,
+      "unit": "枚",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        717,
+        296,
+        874,
+        437
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "星见雅款75mm高，另两款50mm高；仿珐琅工艺。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-metalbadge-lycaon",
+      "name": "莱卡恩·仿珐琅金属徽章",
+      "category": "徽章",
+      "price": 50,
+      "unit": "枚",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        886,
+        297,
+        1032,
+        437
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "星见雅款75mm高，另两款50mm高；仿珐琅工艺。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-student-id-01",
+      "name": "莱特·学生证挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        60,
+        508,
+        217,
+        612
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "每款配金属框、丝带；原图叠放，后两款只显示右侧可见部分。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-student-id-02",
+      "name": "哲·学生证挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        217,
+        510,
+        303,
+        613
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "每款配金属框、丝带；原图叠放，后两款只显示右侧可见部分。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-student-id-03",
+      "name": "浅羽悠真·学生证挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        303,
+        510,
+        381,
+        613
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "每款配金属框、丝带；原图叠放，后两款只显示右侧可见部分。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-astra-stand",
+      "name": "耀嘉音·单插立牌",
+      "category": "立牌",
+      "price": 22,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "box": [
+        468,
+        486,
+        558,
+        668
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "主体CNC切割，15cm高。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-pet-sticker-01",
+      "name": "A6尺寸PET满版贴纸·款01",
+      "category": "贴纸",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        57,
+        721,
+        280,
+        884
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "每张整版贴纸作为一款，不把图内各个贴纸图案拆售。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-pet-sticker-02",
+      "name": "A6尺寸PET满版贴纸·款02",
+      "category": "贴纸",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        285,
+        721,
+        503,
+        884
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "每张整版贴纸作为一款，不把图内各个贴纸图案拆售。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-pet-sticker-03",
+      "name": "A6尺寸PET满版贴纸·款03",
+      "category": "贴纸",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        510,
+        721,
+        732,
+        884
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "每张整版贴纸作为一款，不把图内各个贴纸图案拆售。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-pet-sticker-04",
+      "name": "A6尺寸PET满版贴纸·款04",
+      "category": "贴纸",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        738,
+        721,
+        956,
+        884
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "每张整版贴纸作为一款，不把图内各个贴纸图案拆售。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stationery-set",
+      "name": "A6明信片＆贴纸套组（赠活页外壳）",
+      "category": "文具",
+      "price": 69,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        48,
+        929,
+        1040,
+        1506
+      ],
+      "sourceImage": 2,
+      "sourceFile": "menu-2.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "含PET满版贴纸10张、明信片6张、光栅明信片1张、外隔页1张、透明活页外壳1个；赠活页白纸100张。原图明示完整套组，不拆单。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-human-01",
+      "name": "4cm厚亚克力小立牌·人物款01",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        62,
+        78,
+        138,
+        167
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "角色未逐款用文字标明，保留原图款号。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-human-02",
+      "name": "4cm厚亚克力小立牌·人物款02",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        141,
+        80,
+        218,
+        167
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "角色未逐款用文字标明，保留原图款号。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-human-03",
+      "name": "4cm厚亚克力小立牌·人物款03",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        219,
+        80,
+        290,
+        167
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "角色未逐款用文字标明，保留原图款号。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-human-04",
+      "name": "4cm厚亚克力小立牌·人物款04",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        291,
+        81,
+        361,
+        167
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "角色未逐款用文字标明，保留原图款号。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-human-05",
+      "name": "4cm厚亚克力小立牌·人物款05",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        65,
+        173,
+        131,
+        255
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "角色未逐款用文字标明，保留原图款号。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-human-06",
+      "name": "4cm厚亚克力小立牌·人物款06",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        139,
+        173,
+        212,
+        255
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "角色未逐款用文字标明，保留原图款号。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-human-07",
+      "name": "4cm厚亚克力小立牌·人物款07",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        214,
+        173,
+        288,
+        255
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "角色未逐款用文字标明，保留原图款号。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-display-box",
+      "name": "亚克力谷美展示盒",
+      "category": "收纳",
+      "price": 50,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        465,
+        90,
+        641,
+        260
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge-frame-01",
+      "name": "吼吼先生亚克力吧唧谷美·希格特德典藏款",
+      "category": "收纳",
+      "price": 35,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        711,
+        78,
+        838,
+        236
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "适配38mm吧唧；示意装入的吧唧不另算一件商品，是否随盒附送未写明。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge-frame-02",
+      "name": "吼吼先生亚克力吧唧谷美·原装款",
+      "category": "收纳",
+      "price": 35,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        843,
+        81,
+        955,
+        234
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "适配38mm吧唧；示意装入的吧唧不另算一件商品，是否随盒附送未写明。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-bangboo-01",
+      "name": "4cm厚亚克力小立牌·邦布款01",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        63,
+        284,
+        139,
+        377
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-bangboo-02",
+      "name": "4cm厚亚克力小立牌·邦布款02",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        145,
+        284,
+        220,
+        377
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-bangboo-03",
+      "name": "4cm厚亚克力小立牌·邦布款03",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        228,
+        284,
+        307,
+        378
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-bangboo-04",
+      "name": "4cm厚亚克力小立牌·邦布款04",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        61,
+        385,
+        147,
+        465
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-bangboo-05",
+      "name": "4cm厚亚克力小立牌·邦布款05",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        151,
+        397,
+        240,
+        465
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-mini-bangboo-06",
+      "name": "4cm厚亚克力小立牌·邦布款06",
+      "category": "立牌",
+      "price": 10,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        260,
+        386,
+        348,
+        465
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-large-clearcard-01",
+      "name": "大尺寸透卡明信片·款01",
+      "category": "透卡",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        467,
+        298,
+        587,
+        464
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "100×140mm，柯式印刷PVC透卡。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-large-clearcard-02",
+      "name": "大尺寸透卡明信片·款02",
+      "category": "透卡",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        592,
+        298,
+        708,
+        464
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "100×140mm，柯式印刷PVC透卡。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-ellen-silvercard",
+      "name": "艾莲·银卡拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        807,
+        300,
+        995,
+        441
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "两幅图按同一拍立得正反/画面示意记录，原图未标单独两款。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-01",
+      "name": "烫色邮票·原图01款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        58,
+        510,
+        158,
+        599
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-02",
+      "name": "烫色邮票·原图02款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        159,
+        509,
+        296,
+        597
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-03",
+      "name": "烫色邮票·原图03款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        159,
+        598,
+        296,
+        679
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-04",
+      "name": "烫色邮票·原图04款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        297,
+        509,
+        432,
+        598
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-05",
+      "name": "烫色邮票·原图05款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        297,
+        598,
+        432,
+        679
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-06",
+      "name": "烫色邮票·原图06款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        436,
+        509,
+        570,
+        598
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-07",
+      "name": "烫色邮票·原图07款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        436,
+        598,
+        570,
+        679
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-08",
+      "name": "烫色邮票·原图08款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        574,
+        509,
+        709,
+        598
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-09",
+      "name": "烫色邮票·原图09款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        574,
+        598,
+        709,
+        679
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-stamp-10",
+      "name": "烫色邮票·原图10款",
+      "category": "拍立得／卡片",
+      "price": 4,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        710,
+        508,
+        900,
+        638
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge58-01",
+      "name": "哲·58mm柯印双闪吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "枚",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        53,
+        726,
+        179,
+        853
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge58-02",
+      "name": "莱特·58mm柯印双闪吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "枚",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        183,
+        726,
+        309,
+        853
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-bracelet",
+      "name": "对空六课猫咪刺绣手环",
+      "category": "饰品",
+      "price": 22,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        388,
+        715,
+        630,
+        875
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "横置与竖置为同一手环示意，完整一条。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-rubber-charm-01",
+      "name": "Q版悠真·软胶挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        638,
+        766,
+        753,
+        916
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-rubber-charm-02",
+      "name": "悠真猫咪·软胶挂件",
+      "category": "挂件",
+      "price": 15,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        770,
+        773,
+        875,
+        919
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-lenticular-charm",
+      "name": "悠真·戏水光栅挂件",
+      "category": "挂件",
+      "price": 12,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        881,
+        716,
+        1038,
+        863
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-01",
+      "name": "薇薇安·38mm柯印双闪吧唧·01款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        51,
+        947,
+        149,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-02",
+      "name": "雨果·38mm柯印双闪吧唧·02款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        151,
+        947,
+        249,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-03",
+      "name": "克拉蕾·38mm柯印双闪吧唧·03款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "克拉蕾"
+      ],
+      "box": [
+        251,
+        947,
+        349,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-04",
+      "name": "维琳娜·38mm柯印双闪吧唧·04款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "box": [
+        351,
+        947,
+        449,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-05",
+      "name": "诺姆·38mm柯印双闪吧唧·05款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "诺姆"
+      ],
+      "box": [
+        451,
+        947,
+        549,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-06",
+      "name": "挽昼·38mm柯印双闪吧唧·06款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        551,
+        947,
+        649,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-07",
+      "name": "蕾米埃尔·38mm柯印双闪吧唧·07款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        651,
+        947,
+        749,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-08",
+      "name": "哲·38mm柯印双闪吧唧·08款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        751,
+        947,
+        849,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-09",
+      "name": "浅羽悠真·38mm柯印双闪吧唧·09款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        851,
+        947,
+        949,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-10",
+      "name": "星见雅·38mm柯印双闪吧唧·10款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        951,
+        947,
+        1049,
+        1048
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-11",
+      "name": "星见雅·38mm柯印双闪吧唧·11款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        51,
+        1092,
+        149,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-12",
+      "name": "耀嘉音·38mm柯印双闪吧唧·12款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "box": [
+        151,
+        1092,
+        249,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-13",
+      "name": "安比·38mm柯印双闪吧唧·13款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "box": [
+        251,
+        1092,
+        349,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-14",
+      "name": "艾莲·38mm柯印双闪吧唧·14款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        351,
+        1092,
+        449,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-15",
+      "name": "浅羽悠真·38mm柯印双闪吧唧·15款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        451,
+        1092,
+        549,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-16",
+      "name": "爱丽丝·38mm柯印双闪吧唧·16款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "box": [
+        551,
+        1092,
+        649,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-17",
+      "name": "浮波柚叶·38mm柯印双闪吧唧·17款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "box": [
+        651,
+        1092,
+        749,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-18",
+      "name": "蕾米埃尔·38mm柯印双闪吧唧·18款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        751,
+        1092,
+        849,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-19",
+      "name": "哲·38mm柯印双闪吧唧·19款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "box": [
+        851,
+        1092,
+        949,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-20",
+      "name": "铃·38mm柯印双闪吧唧·20款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "box": [
+        951,
+        1092,
+        1049,
+        1193
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-21",
+      "name": "伊芙琳·38mm柯印双闪吧唧·21款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "box": [
+        51,
+        1230,
+        149,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-22",
+      "name": "耀嘉音·38mm柯印双闪吧唧·22款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "box": [
+        151,
+        1230,
+        249,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-23",
+      "name": "雨果·38mm柯印双闪吧唧·23款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        251,
+        1230,
+        349,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-24",
+      "name": "薇薇安·38mm柯印双闪吧唧·24款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        351,
+        1230,
+        449,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-25",
+      "name": "薇薇安·38mm柯印双闪吧唧·25款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        451,
+        1230,
+        549,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-26",
+      "name": "雨果·38mm柯印双闪吧唧·26款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        551,
+        1230,
+        649,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-27",
+      "name": "浅羽悠真·38mm柯印双闪吧唧·27款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        651,
+        1230,
+        749,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-28",
+      "name": "维琳娜·38mm柯印双闪吧唧·28款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "box": [
+        751,
+        1230,
+        849,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-29",
+      "name": "赛维里安·38mm柯印双闪吧唧·29款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "box": [
+        851,
+        1230,
+        949,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-30",
+      "name": "狛野真斗·38mm柯印双闪吧唧·30款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "狛野真斗"
+      ],
+      "box": [
+        951,
+        1230,
+        1049,
+        1331
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-31",
+      "name": "艾莲·38mm柯印双闪吧唧·31款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        51,
+        1366,
+        149,
+        1467
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-32",
+      "name": "莱卡恩·38mm柯印双闪吧唧·32款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        151,
+        1366,
+        249,
+        1467
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-33",
+      "name": "雨果·38mm柯印双闪吧唧·33款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        251,
+        1366,
+        349,
+        1467
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-34",
+      "name": "薇薇安·38mm柯印双闪吧唧·34款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        351,
+        1366,
+        449,
+        1467
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-35",
+      "name": "莱特·38mm柯印双闪吧唧·35款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        451,
+        1366,
+        549,
+        1467
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-36",
+      "name": "简·杜·38mm柯印双闪吧唧·36款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "box": [
+        551,
+        1366,
+        649,
+        1467
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-37",
+      "name": "般岳·38mm柯印双闪吧唧·37款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "般岳"
+      ],
+      "box": [
+        651,
+        1366,
+        749,
+        1467
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-38",
+      "name": "莱西莉亚·38mm柯印双闪吧唧·38款",
+      "category": "徽章",
+      "price": 6,
+      "unit": "款",
+      "acquisition": "sale",
+      "characters": [
+        "莱西莉亚"
+      ],
+      "box": [
+        751,
+        1366,
+        849,
+        1467
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-badge38-fullset",
+      "name": "38mm柯印双闪吧唧·38款全套",
+      "category": "徽章",
+      "price": 190,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        51,
+        947,
+        1048,
+        1468
+      ],
+      "sourceImage": 3,
+      "sourceFile": "menu-3.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
+      "note": "原图All set 190R，38款全套，不拆单；单款另6R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-bag-01",
+      "name": "全摊满52·纸袋·款01",
+      "category": "包袋",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        110,
+        521,
+        328,
+        675
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满52，任意纸袋2选1；该款图示前后两面。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-bag-02",
+      "name": "全摊满52·纸袋·款02",
+      "category": "包袋",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        337,
+        521,
+        557,
+        675
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满52，任意纸袋2选1；该款图示前后两面。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-photostick",
+      "name": "全摊满88·打卡棒",
+      "category": "拍照道具",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        625,
+        478,
+        835,
+        671
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满88赠打卡棒。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-poster-01",
+      "name": "全摊满188·蕾米埃尔海报",
+      "category": "海报／挂画",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        160,
+        757,
+        324,
+        891
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满188，海报5选1；本图保留原海报叠放可见部分。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-poster-02",
+      "name": "全摊满188·挽昼海报",
+      "category": "海报／挂画",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        324,
+        757,
+        477,
+        891
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满188，海报5选1；本图保留原海报叠放可见部分。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-poster-03",
+      "name": "全摊满188·叶瞬光海报",
+      "category": "海报／挂画",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [
+        "叶瞬光"
+      ],
+      "box": [
+        477,
+        757,
+        640,
+        891
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满188，海报5选1；本图保留原海报叠放可见部分。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-poster-04",
+      "name": "全摊满188·星见雅海报",
+      "category": "海报／挂画",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        640,
+        757,
+        803,
+        891
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满188，海报5选1；本图保留原海报叠放可见部分。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-poster-05",
+      "name": "全摊满188·浅羽悠真海报",
+      "category": "海报／挂画",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        803,
+        757,
+        989,
+        891
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满188，海报5选1；本图保留原海报叠放可见部分。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-canvasbag",
+      "name": "全摊满259·双面帆布包",
+      "category": "包袋",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        243,
+        914,
+        472,
+        1187
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满259赠帆布包；图示双面为同一个包，亦可单买28R。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-blanket",
+      "name": "全摊满399·双面毛毯",
+      "category": "生活用品",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        542,
+        982,
+        954,
+        1134
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "全摊消费满399赠毛毯，A/B面同一条；亦可单买88R。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-paper-01",
+      "name": "任意消费无料纸片·款01",
+      "category": "拍立得／卡片",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        157,
+        1257,
+        266,
+        1422
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "任意消费即领取；原图展示三款，领取数量和是否自选未写明。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-paper-02",
+      "name": "任意消费无料纸片·款02",
+      "category": "拍立得／卡片",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        268,
+        1250,
+        362,
+        1395
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "任意消费即领取；原图展示三款，领取数量和是否自选未写明。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-paper-03",
+      "name": "任意消费无料纸片·款03",
+      "category": "拍立得／卡片",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        362,
+        1283,
+        456,
+        1399
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "任意消费即领取；原图展示三款，领取数量和是否自选未写明。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-01",
+      "name": "CNC厚亚克力粒粒·款01",
+      "category": "摆件",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        594,
+        1260,
+        662,
+        1319
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "到摊免费领1个；任意消费或关注平台可任意拿3个；原图角色名单未逐款对应。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-02",
+      "name": "CNC厚亚克力粒粒·款02",
+      "category": "摆件",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        674,
+        1251,
+        733,
+        1323
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "到摊免费领1个；任意消费或关注平台可任意拿3个；原图角色名单未逐款对应。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-03",
+      "name": "CNC厚亚克力粒粒·款03",
+      "category": "摆件",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        554,
+        1325,
+        612,
+        1397
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "到摊免费领1个；任意消费或关注平台可任意拿3个；原图角色名单未逐款对应。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-04",
+      "name": "CNC厚亚克力粒粒·款04",
+      "category": "摆件",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        617,
+        1324,
+        682,
+        1398
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "到摊免费领1个；任意消费或关注平台可任意拿3个；原图角色名单未逐款对应。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-05",
+      "name": "CNC厚亚克力粒粒·款05",
+      "category": "摆件",
+      "price": 0,
+      "unit": "份",
+      "acquisition": "gift",
+      "characters": [],
+      "box": [
+        696,
+        1324,
+        758,
+        1401
+      ],
+      "sourceImage": "第二弹图1",
+      "sourceFile": "supplement-gifts.webp",
+      "creatorName": "高山娃娃菜",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "到摊免费领1个；任意消费或关注平台可任意拿3个；原图角色名单未逐款对应。；新版满赠数量有限、送完即止，每人限1（亚克力粒粒数量另按该项规则）。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-phaethon-noodle",
+      "name": "法厄同·16cm泡面盖吧唧",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "box": [
+        260,
+        91,
+        372,
+        202
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-phaethon-stand",
+      "name": "法厄同·14×10满版立牌",
+      "category": "立牌",
+      "price": 28,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "box": [
+        383,
+        94,
+        525,
+        203
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-phaethon-cup",
+      "name": "法厄同·陶瓷咖啡杯",
+      "category": "生活用品",
+      "price": 38,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "box": [
+        548,
+        106,
+        657,
+        199
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-phaethon-plate",
+      "name": "法厄同·陶瓷吐司盘",
+      "category": "生活用品",
+      "price": 36,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "box": [
+        635,
+        95,
+        732,
+        200
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-phaethon-dinner-set",
+      "name": "法厄同·餐具Set（杯子＋盘子）",
+      "category": "生活用品",
+      "price": 70,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "box": [
+        545,
+        95,
+        732,
+        200
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原图明确餐具Set70，一杯一盘保持组合；单品分别38/36R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dress-coaster-set",
+      "name": "换装游戏·单面纸杯垫一对",
+      "category": "生活用品",
+      "price": 6,
+      "unit": "对",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "box": [
+        783,
+        88,
+        983,
+        198
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "两张一对，不拆单。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-silver-01",
+      "name": "赛维里安·拆礼物触感银小卡",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "box": [
+        68,
+        290,
+        172,
+        397
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-silver-02",
+      "name": "莱卡恩·拆礼物触感银小卡",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        182,
+        290,
+        286,
+        397
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-silver-03",
+      "name": "雨果·拆礼物触感银小卡",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        296,
+        290,
+        400,
+        397
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-silver-04",
+      "name": "莱特·拆礼物触感银小卡",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        409,
+        290,
+        513,
+        397
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-silver-set",
+      "name": "拆礼物·触感银小卡4人Set",
+      "category": "拍立得／卡片",
+      "price": 15,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安",
+        "莱卡恩",
+        "雨果",
+        "莱特"
+      ],
+      "box": [
+        68,
+        290,
+        513,
+        397
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "四个人物各一张，套价15R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-pvc-01",
+      "name": "赛维里安·拆礼物PVC透卡",
+      "category": "透卡",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "box": [
+        613,
+        287,
+        693,
+        405
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "14×9cm。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-pvc-02",
+      "name": "莱卡恩·拆礼物PVC透卡",
+      "category": "透卡",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        700,
+        287,
+        780,
+        405
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "14×9cm。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-pvc-03",
+      "name": "雨果·拆礼物PVC透卡",
+      "category": "透卡",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        786,
+        287,
+        866,
+        405
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "14×9cm。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-pvc-04",
+      "name": "莱特·拆礼物PVC透卡",
+      "category": "透卡",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        872,
+        287,
+        952,
+        405
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "14×9cm。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-unwrap-pvc-set",
+      "name": "拆礼物·PVC透卡4人Set",
+      "category": "透卡",
+      "price": 25,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安",
+        "莱卡恩",
+        "雨果",
+        "莱特"
+      ],
+      "box": [
+        613,
+        287,
+        952,
+        405
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "四个人物各一张，套价25R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-coaster-01",
+      "name": "莱卡恩·镜头签双面纸杯垫",
+      "category": "生活用品",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        63,
+        487,
+        217,
+        594
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示前后两面为同一张杯垫，不拆成两款。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-coaster-02",
+      "name": "浅羽悠真·镜头签双面纸杯垫",
+      "category": "生活用品",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        222,
+        487,
+        376,
+        594
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示前后两面为同一张杯垫，不拆成两款。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-coaster-03",
+      "name": "莱特·镜头签双面纸杯垫",
+      "category": "生活用品",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        380,
+        487,
+        534,
+        594
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示前后两面为同一张杯垫，不拆成两款。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-coaster-04",
+      "name": "叶释渊·镜头签双面纸杯垫",
+      "category": "生活用品",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "叶释渊"
+      ],
+      "box": [
+        538,
+        487,
+        692,
+        594
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示前后两面为同一张杯垫，不拆成两款。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-coaster-05",
+      "name": "雨果·镜头签双面纸杯垫",
+      "category": "生活用品",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        696,
+        487,
+        850,
+        594
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示前后两面为同一张杯垫，不拆成两款。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-coaster-06",
+      "name": "赛维里安·镜头签双面纸杯垫",
+      "category": "生活用品",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "box": [
+        854,
+        487,
+        1008,
+        594
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示前后两面为同一张杯垫，不拆成两款。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-coaster-set",
+      "name": "镜头签·双面纸杯垫6人Set",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩",
+        "浅羽悠真",
+        "莱特",
+        "叶释渊",
+        "雨果",
+        "赛维里安"
+      ],
+      "box": [
+        63,
+        487,
+        1008,
+        594
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "六人物各一张，套价25R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-shikishi-01",
+      "name": "莱卡恩·镜头签透明底烫色色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        71,
+        694,
+        169,
+        793
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-shikishi-02",
+      "name": "浅羽悠真·镜头签透明底烫色色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        173,
+        694,
+        271,
+        793
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-shikishi-03",
+      "name": "莱特·镜头签透明底烫色色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "box": [
+        276,
+        694,
+        374,
+        793
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-shikishi-04",
+      "name": "叶释渊·镜头签透明底烫色色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "叶释渊"
+      ],
+      "box": [
+        378,
+        694,
+        476,
+        793
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-shikishi-05",
+      "name": "雨果·镜头签透明底烫色色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "box": [
+        481,
+        694,
+        579,
+        793
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lens-shikishi-06",
+      "name": "赛维里安·镜头签透明底烫色色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "box": [
+        584,
+        694,
+        682,
+        793
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-soda-laser-set",
+      "name": "汽水·镭射方卡一对",
+      "category": "拍立得／卡片",
+      "price": 10,
+      "unit": "对",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "莱卡恩"
+      ],
+      "box": [
+        763,
+        683,
+        988,
+        809
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "两款一对，图示含正反面，不拆单。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-glory-postcard",
+      "name": "荣耀向我俯首·白瓷明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "box": [
+        72,
+        895,
+        292,
+        1013
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示前后画面不拆为两件。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-glory-badges",
+      "name": "荣耀向我俯首·大椭圆吧唧一对",
+      "category": "徽章",
+      "price": 30,
+      "unit": "对",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "box": [
+        310,
+        897,
+        460,
+        1013
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-glory-decoration",
+      "name": "荣耀向我俯首·水波纹亚克力装饰画",
+      "category": "摆件",
+      "price": 40,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "box": [
+        477,
+        902,
+        689,
+        1011
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "菜单装饰画和鼠标垫共用横幅画面预览，未展示单独成品。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-glory-mousepad",
+      "name": "荣耀向我俯首·70×30鼠标垫",
+      "category": "生活用品",
+      "price": 40,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "box": [
+        477,
+        902,
+        689,
+        1011
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "菜单装饰画和鼠标垫共用横幅画面预览。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-glory-set",
+      "name": "荣耀向我俯首·完整Set",
+      "category": "套组",
+      "price": 110,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "box": [
+        72,
+        895,
+        689,
+        1013
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "含明信片、吧唧一对、亚克力装饰画、鼠标垫；套价110R，完整保留。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lyc-hugo-stand",
+      "name": "莱因絮果·12cm镭射立牌",
+      "category": "立牌",
+      "price": 20,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "box": [
+        821,
+        910,
+        966,
+        1025
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dress-card-set",
+      "name": "换装游戏·双面逆镭滚边小卡一对",
+      "category": "拍立得／卡片",
+      "price": 12,
+      "unit": "对",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "莱卡恩"
+      ],
+      "box": [
+        71,
+        1114,
+        287,
+        1222
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "两款成对购买，正反面不另拆件。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dress-stamp-set",
+      "name": "换装游戏·明信片内嵌邮票一对",
+      "category": "明信片",
+      "price": 15,
+      "unit": "对",
+      "acquisition": "sale",
+      "characters": [
+        "雨果",
+        "莱卡恩"
+      ],
+      "box": [
+        300,
+        1116,
+        529,
+        1223
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示两款内嵌邮票明信片为一对，保持套组。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-fingertip-postcard",
+      "name": "指尖折影·触感银明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        578,
+        1110,
+        734,
+        1219
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原图展示正反面，不拆为两款；角色名未标清。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-fingertip-bookmark",
+      "name": "指尖折影·硫酸纸书签",
+      "category": "书签",
+      "price": 10,
+      "unit": "枚",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        756,
+        1102,
+        855,
+        1226
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "角色名未标清。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-fingertip-badge",
+      "name": "指尖折影·75mm双闪吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "枚",
+      "acquisition": "sale",
+      "characters": [],
+      "box": [
+        883,
+        1111,
+        981,
+        1220
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "角色名未标清。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-postcard-01",
+      "name": "星见雅·光栅明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        72,
+        1315,
+        160,
+        1436
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "叠放两幅图为同款光栅不同视角，不当成两张商品。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-postcard-02",
+      "name": "莱卡恩·光栅明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        166,
+        1315,
+        254,
+        1436
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "叠放两幅图为同款光栅不同视角，不当成两张商品。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-postcard-03",
+      "name": "简·杜·光栅明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "box": [
+        260,
+        1315,
+        348,
+        1436
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "叠放两幅图为同款光栅不同视角，不当成两张商品。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-postcard-04",
+      "name": "柏妮丝·光栅明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "柏妮丝"
+      ],
+      "box": [
+        354,
+        1315,
+        442,
+        1436
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "叠放两幅图为同款光栅不同视角，不当成两张商品。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-postcard-05",
+      "name": "艾莲·光栅明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        448,
+        1315,
+        536,
+        1436
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "叠放两幅图为同款光栅不同视角，不当成两张商品。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-badge-01",
+      "name": "星见雅·光栅吧唧",
+      "category": "徽章",
+      "price": 10,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        546,
+        1317,
+        651,
+        1435
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "同款两个光栅视角示意，不拆成两件；原图相邻款有少量叠放。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-badge-02",
+      "name": "莱卡恩·光栅吧唧",
+      "category": "徽章",
+      "price": 10,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "box": [
+        640,
+        1317,
+        745,
+        1435
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "同款两个光栅视角示意，不拆成两件；原图相邻款有少量叠放。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-badge-03",
+      "name": "简·杜·光栅吧唧",
+      "category": "徽章",
+      "price": 10,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "box": [
+        734,
+        1317,
+        839,
+        1435
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "同款两个光栅视角示意，不拆成两件；原图相邻款有少量叠放。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-badge-04",
+      "name": "柏妮丝·光栅吧唧",
+      "category": "徽章",
+      "price": 10,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "柏妮丝"
+      ],
+      "box": [
+        828,
+        1317,
+        933,
+        1435
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "同款两个光栅视角示意，不拆成两件；原图相邻款有少量叠放。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lenticular-badge-05",
+      "name": "艾莲·光栅吧唧",
+      "category": "徽章",
+      "price": 10,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "box": [
+        922,
+        1317,
+        1027,
+        1435
+      ],
+      "sourceImage": "第二弹图2",
+      "sourceFile": "az-menu-1.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "同款两个光栅视角示意，不拆成两件；原图相邻款有少量叠放。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-badge-01",
+      "name": "挽昼·维罗妮卡75mm双闪吧唧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        267,
+        98,
+        363,
+        201
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-badge-02",
+      "name": "蕾米埃尔·维罗妮卡75mm双闪吧唧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        367,
+        98,
+        463,
+        201
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-badge-03",
+      "name": "叶瞬光·维罗妮卡75mm双闪吧唧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "box": [
+        467,
+        98,
+        563,
+        201
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-badge-04",
+      "name": "星见雅·维罗妮卡75mm双闪吧唧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        567,
+        98,
+        663,
+        201
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-mousepad",
+      "name": "维罗妮卡·70×30鼠标垫",
+      "category": "生活用品",
+      "price": 40,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼",
+        "蕾米埃尔",
+        "叶瞬光",
+        "星见雅"
+      ],
+      "box": [
+        695,
+        94,
+        1010,
+        222
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-decoration-01",
+      "name": "挽昼·维罗妮卡水波纹板亚克力装饰画",
+      "category": "摆件",
+      "price": 40,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        56,
+        298,
+        177,
+        400
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原图各画面略有交叠，保留该款可见区域。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-decoration-02",
+      "name": "蕾米埃尔·维罗妮卡水波纹板亚克力装饰画",
+      "category": "摆件",
+      "price": 40,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        172,
+        298,
+        293,
+        400
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原图各画面略有交叠，保留该款可见区域。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-decoration-03",
+      "name": "叶瞬光·维罗妮卡水波纹板亚克力装饰画",
+      "category": "摆件",
+      "price": 40,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "box": [
+        286,
+        298,
+        407,
+        400
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原图各画面略有交叠，保留该款可见区域。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-decoration-04",
+      "name": "星见雅·维罗妮卡水波纹板亚克力装饰画",
+      "category": "摆件",
+      "price": 40,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        401,
+        298,
+        522,
+        400
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原图各画面略有交叠，保留该款可见区域。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-shikishi-01",
+      "name": "挽昼·维罗妮卡亚克力色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        538,
+        301,
+        656,
+        395
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-shikishi-02",
+      "name": "蕾米埃尔·维罗妮卡亚克力色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        658,
+        301,
+        776,
+        395
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-shikishi-03",
+      "name": "叶瞬光·维罗妮卡亚克力色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "box": [
+        778,
+        301,
+        896,
+        395
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-shikishi-04",
+      "name": "星见雅·维罗妮卡亚克力色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        898,
+        301,
+        1016,
+        395
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-postcard-01",
+      "name": "挽昼·维罗妮卡白瓷双面明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        58,
+        489,
+        177,
+        595
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示双面为同一张明信片。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-postcard-02",
+      "name": "蕾米埃尔·维罗妮卡白瓷双面明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        178,
+        489,
+        297,
+        595
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示双面为同一张明信片。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-postcard-03",
+      "name": "叶瞬光·维罗妮卡白瓷双面明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "box": [
+        298,
+        489,
+        417,
+        595
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示双面为同一张明信片。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-postcard-04",
+      "name": "星见雅·维罗妮卡白瓷双面明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        418,
+        489,
+        537,
+        595
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "图示双面为同一张明信片。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-postcard-set",
+      "name": "维罗妮卡·4人白瓷双面明信片Set",
+      "category": "明信片",
+      "price": 30,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼",
+        "蕾米埃尔",
+        "叶瞬光",
+        "星见雅"
+      ],
+      "box": [
+        58,
+        489,
+        537,
+        595
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "四人物各一张，套价30R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-personset-01",
+      "name": "挽昼·维罗妮卡单人Set",
+      "category": "套组",
+      "price": 85,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        573,
+        488,
+        1003,
+        593
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "含该人物明信片、吧唧、色纸、装饰画；套价85R。此图展示完整套组。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-personset-02",
+      "name": "蕾米埃尔·维罗妮卡单人Set",
+      "category": "套组",
+      "price": 85,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        658,
+        301,
+        776,
+        395
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "含该人物明信片、吧唧、色纸、装饰画；套价85R。原图只单独展示挽昼全套，本条以该人物色纸主图作套组封面，完整构成以文字为准。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-personset-03",
+      "name": "叶瞬光·维罗妮卡单人Set",
+      "category": "套组",
+      "price": 85,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "box": [
+        778,
+        301,
+        896,
+        395
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "含该人物明信片、吧唧、色纸、装饰画；套价85R。原图只单独展示挽昼全套，本条以该人物色纸主图作套组封面，完整构成以文字为准。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-veronica-personset-04",
+      "name": "星见雅·维罗妮卡单人Set",
+      "category": "套组",
+      "price": 85,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "box": [
+        898,
+        301,
+        1016,
+        395
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "含该人物明信片、吧唧、色纸、装饰画；套价85R。原图只单独展示挽昼全套，本条以该人物色纸主图作套组封面，完整构成以文字为准。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lemon-badge",
+      "name": "浅羽悠真·柠檬汽水75mm双闪吧唧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "枚",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        73,
+        714,
+        177,
+        816
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lemon-postcard",
+      "name": "浅羽悠真·柠檬汽水白瓷双面明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        187,
+        709,
+        330,
+        815
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lemon-decoration",
+      "name": "浅羽悠真·柠檬汽水水波纹板亚克力装饰画",
+      "category": "摆件",
+      "price": 40,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        346,
+        712,
+        505,
+        814
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lemon-shikishi",
+      "name": "浅羽悠真·柠檬汽水亚克力双闪色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        518,
+        700,
+        714,
+        828
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-lemon-set",
+      "name": "浅羽悠真·柠檬汽水单人Set",
+      "category": "套组",
+      "price": 85,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "box": [
+        73,
+        700,
+        714,
+        828
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "明信片＋吧唧＋色纸＋装饰画，完整四件套。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-severian-polaroid",
+      "name": "赛维里安·女仆装双烫拍立得",
+      "category": "拍立得／卡片",
+      "price": 5,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "box": [
+        822,
+        704,
+        926,
+        847
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-coaster-01",
+      "name": "薇薇安·甜食日镜面杯垫",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        58,
+        924,
+        149,
+        1022
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-coaster-02",
+      "name": "挽昼·甜食日镜面杯垫",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        151,
+        924,
+        242,
+        1022
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-coaster-03",
+      "name": "维琳娜·甜食日镜面杯垫",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "box": [
+        245,
+        924,
+        336,
+        1022
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-coaster-04",
+      "name": "蕾米埃尔·甜食日镜面杯垫",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        339,
+        924,
+        430,
+        1022
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-coaster-05",
+      "name": "菲欧妮·甜食日镜面杯垫",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "box": [
+        433,
+        924,
+        524,
+        1022
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-card-01",
+      "name": "薇薇安·甜食日白瓷小卡",
+      "category": "拍立得／卡片",
+      "price": 6,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        557,
+        923,
+        648,
+        1023
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "单卡正反面示意。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-card-02",
+      "name": "挽昼·甜食日白瓷小卡",
+      "category": "拍立得／卡片",
+      "price": 6,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        651,
+        923,
+        742,
+        1023
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "单卡正反面示意。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-card-03",
+      "name": "维琳娜·甜食日白瓷小卡",
+      "category": "拍立得／卡片",
+      "price": 6,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "box": [
+        745,
+        923,
+        836,
+        1023
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "单卡正反面示意。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-card-04",
+      "name": "蕾米埃尔·甜食日白瓷小卡",
+      "category": "拍立得／卡片",
+      "price": 6,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        839,
+        923,
+        930,
+        1023
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "单卡正反面示意。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-card-05",
+      "name": "菲欧妮·甜食日白瓷小卡",
+      "category": "拍立得／卡片",
+      "price": 6,
+      "unit": "张",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "box": [
+        933,
+        923,
+        1024,
+        1023
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "单卡正反面示意。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-card-set",
+      "name": "甜食日·5人白瓷小卡Set",
+      "category": "拍立得／卡片",
+      "price": 25,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安",
+        "挽昼",
+        "维琳娜",
+        "蕾米埃尔",
+        "菲欧妮"
+      ],
+      "box": [
+        557,
+        923,
+        1024,
+        1023
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "五人物各一张，套价25R。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-badgecard-01",
+      "name": "薇薇安·甜食日吧唧＋白瓷小卡套组",
+      "category": "套组",
+      "price": 20,
+      "unit": "组",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        78,
+        1124,
+        247,
+        1243
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "一枚吧唧和一张白瓷小卡成组，不拆为可单买的吧唧选项。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-badgecard-02",
+      "name": "挽昼·甜食日吧唧＋白瓷小卡套组",
+      "category": "套组",
+      "price": 20,
+      "unit": "组",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        258,
+        1124,
+        427,
+        1243
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "一枚吧唧和一张白瓷小卡成组，不拆为可单买的吧唧选项。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-badgecard-03",
+      "name": "维琳娜·甜食日吧唧＋白瓷小卡套组",
+      "category": "套组",
+      "price": 20,
+      "unit": "组",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "box": [
+        438,
+        1124,
+        607,
+        1243
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "一枚吧唧和一张白瓷小卡成组，不拆为可单买的吧唧选项。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-badgecard-04",
+      "name": "蕾米埃尔·甜食日吧唧＋白瓷小卡套组",
+      "category": "套组",
+      "price": 20,
+      "unit": "组",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        618,
+        1124,
+        787,
+        1243
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "一枚吧唧和一张白瓷小卡成组，不拆为可单买的吧唧选项。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-badgecard-05",
+      "name": "菲欧妮·甜食日吧唧＋白瓷小卡套组",
+      "category": "套组",
+      "price": 20,
+      "unit": "组",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "box": [
+        798,
+        1124,
+        967,
+        1243
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "一枚吧唧和一张白瓷小卡成组，不拆为可单买的吧唧选项。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-stand-01",
+      "name": "薇薇安·甜食日变色板双插立牌",
+      "category": "立牌",
+      "price": 52,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        59,
+        1321,
+        162,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "每个人物的大/小形象与底座为同一套双插立牌部件，完整保留。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-stand-02",
+      "name": "挽昼·甜食日变色板双插立牌",
+      "category": "立牌",
+      "price": 52,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        159,
+        1321,
+        262,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "每个人物的大/小形象与底座为同一套双插立牌部件，完整保留。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-stand-03",
+      "name": "维琳娜·甜食日变色板双插立牌",
+      "category": "立牌",
+      "price": 52,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "box": [
+        259,
+        1321,
+        362,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "每个人物的大/小形象与底座为同一套双插立牌部件，完整保留。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-stand-04",
+      "name": "蕾米埃尔·甜食日变色板双插立牌",
+      "category": "立牌",
+      "price": 52,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        359,
+        1321,
+        462,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "每个人物的大/小形象与底座为同一套双插立牌部件，完整保留。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-stand-05",
+      "name": "菲欧妮·甜食日变色板双插立牌",
+      "category": "立牌",
+      "price": 52,
+      "unit": "个",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "box": [
+        459,
+        1321,
+        562,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "每个人物的大/小形象与底座为同一套双插立牌部件，完整保留。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-personset-01",
+      "name": "薇薇安·甜食日单人Set",
+      "category": "套组",
+      "price": 95,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "box": [
+        59,
+        1321,
+        162,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "吧唧＋小卡＋镜面杯垫＋双插立牌，套价95R。原图只展示蕾米埃尔全套，本条以对应人物立牌主件作套组封面，完整构成以文字为准。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-personset-02",
+      "name": "挽昼·甜食日单人Set",
+      "category": "套组",
+      "price": 95,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "box": [
+        159,
+        1321,
+        262,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "吧唧＋小卡＋镜面杯垫＋双插立牌，套价95R。原图只展示蕾米埃尔全套，本条以对应人物立牌主件作套组封面，完整构成以文字为准。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-personset-03",
+      "name": "维琳娜·甜食日单人Set",
+      "category": "套组",
+      "price": 95,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "box": [
+        259,
+        1321,
+        362,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "吧唧＋小卡＋镜面杯垫＋双插立牌，套价95R。原图只展示蕾米埃尔全套，本条以对应人物立牌主件作套组封面，完整构成以文字为准。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-personset-04",
+      "name": "蕾米埃尔·甜食日单人Set",
+      "category": "套组",
+      "price": 95,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "box": [
+        600,
+        1310,
+        1010,
+        1448
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "吧唧＋小卡＋镜面杯垫＋双插立牌，套价95R。原图展示完整套组。；原摊宣独立裁图，示意图以现场实物为准。"
+    },
+    {
+      "id": "c05-az-dessert-personset-05",
+      "name": "菲欧妮·甜食日单人Set",
+      "category": "套组",
+      "price": 95,
+      "unit": "套",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "box": [
+        459,
+        1321,
+        562,
+        1445
+      ],
+      "sourceImage": "第二弹图6",
+      "sourceFile": "az-menu-2.webp",
+      "creatorName": "阿粥（无糖多冰版）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
+      "note": "吧唧＋小卡＋镜面杯垫＋双插立牌，套价95R。原图只展示蕾米埃尔全套，本条以对应人物立牌主件作套组封面，完整构成以文字为准。；原摊宣独立裁图，示意图以现场实物为准。"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "部分小立牌款名",
+      "detail": "角色按表头记录，少量设计名小字使用可读简称，原图仍可展开复查。"
+    },
+    {
+      "field": "金属令牌角色款名",
+      "detail": "金款和银款未强行推测角色；售价108R/款、全套180R明确。"
+    }
+  ],
+  "reviewNotes": [
+    "第二弹第3/4/5张与第一弹第1/3/2张逐字节相同，未重复录入。",
+    "满赠条件采用第二弹新版，纸袋门槛更新为52R。",
+    "双面商品保持一件；套组不拆为独立单品。"
+  ]
+}

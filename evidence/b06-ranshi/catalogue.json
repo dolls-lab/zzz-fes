@@ -1,0 +1,899 @@
+{
+  "boothFacts": {
+    "number": "B06",
+    "name": "Level 咖啡厅",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "creator": {
+      "name": "染式咖啡",
+      "xhsId": "KOFF1E",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/64165fbd0000000012010358?channel_type=web_note_detail_r10&parent_page_channel_type=web_profile_board&xsec_token=AB2X0pNEG15Ki8LqVGWVijlhSxl7HbOn04PTUoPu9MVcI=&xsec_source=pc_user"
+    },
+    "creatorVerification": "小红书号KOFF1E由root通过作者主页直接核对。",
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+    "source": "第1张标B06及Level咖啡厅，第3张头部标FES2026及11.27—29；正文确认全勤。",
+    "seriesNaming": "帖子正文称「妄想特调」，满赠PVC透卡条件原文使用「妄想萃取」；保留原文差异。",
+    "otherCreatorMention": "原帖正文另提及极限火花老师的爱芮制品；图片没有逐件注明作者，未据此改写单品作者。"
+  },
+  "products": [
+    {
+      "id": "b06-rs-gift-coaster-aria",
+      "name": "满赠杯垫·爱芮款",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "爱芮"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "PU皮+热转印；10×10cm。购入企划制品满89元，杯垫三选一。未说明是否累计领取。",
+      "sourceImage": 2,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-gift-coaster-aria.webp",
+        "alt": "满赠杯垫·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 260,
+        "sourceHeight": 254,
+        "sourcePoster": "assets/b06-ranshi/menu-2.webp"
+      }
+    },
+    {
+      "id": "b06-rs-gift-coaster-nangong",
+      "name": "满赠杯垫·南宫羽款",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "PU皮+热转印；10×10cm。购入企划制品满89元，杯垫三选一。未说明是否累计领取。",
+      "sourceImage": 2,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-gift-coaster-nangong.webp",
+        "alt": "满赠杯垫·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 256,
+        "sourceHeight": 252,
+        "sourcePoster": "assets/b06-ranshi/menu-2.webp"
+      }
+    },
+    {
+      "id": "b06-rs-gift-coaster-sunna",
+      "name": "满赠杯垫·千夏款",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "千夏"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "PU皮+热转印；10×10cm。购入企划制品满89元，杯垫三选一。未说明是否累计领取。",
+      "sourceImage": 2,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-gift-coaster-sunna.webp",
+        "alt": "满赠杯垫·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 257,
+        "sourceHeight": 253,
+        "sourcePoster": "assets/b06-ranshi/menu-2.webp"
+      }
+    },
+    {
+      "id": "b06-rs-gift-bangboo-postcard",
+      "name": "满赠明信片·邦布图案",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "邦布"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "艺术微喷；15×10cm；任意消费可得。",
+      "sourceImage": 2,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-gift-bangboo-postcard.webp",
+        "alt": "满赠明信片·邦布图案 · 原摊宣独立裁图",
+        "sourceWidth": 614,
+        "sourceHeight": 450,
+        "sourcePoster": "assets/b06-ranshi/menu-2.webp"
+      }
+    },
+    {
+      "id": "b06-rs-gift-pvc-card",
+      "name": "满赠PVC透卡",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "爱芮",
+        "南宫羽",
+        "千夏"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "PVC；65×100mm。领取条件原文：购入「妄想萃取」企划三位角色的任意制品各一个。三角色同框的一张透卡。",
+      "sourceImage": 8,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-gift-pvc-card.webp",
+        "alt": "满赠PVC透卡 · 原摊宣独立裁图",
+        "sourceWidth": 446,
+        "sourceHeight": 563,
+        "sourcePoster": "assets/b06-ranshi/menu-8.webp"
+      }
+    },
+    {
+      "id": "b06-rs-gift-paper-bag",
+      "name": "满赠纸袋",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "爱芮",
+        "南宫羽",
+        "千夏"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "牛皮纸；22×26×10cm。场贩购入企划制品满20元；原图展示纸袋两面，按同一款记录。",
+      "sourceImage": 8,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-gift-paper-bag.webp",
+        "alt": "满赠纸袋 · 原摊宣独立裁图",
+        "sourceWidth": 612,
+        "sourceHeight": 391,
+        "sourcePoster": "assets/b06-ranshi/menu-8.webp"
+      }
+    },
+    {
+      "id": "b06-rs-heart-badge-aria",
+      "name": "妄想特调·心型双闪吧唧·爱芮款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "50×60mm；柯式印刷+银葱底。",
+      "sourceImage": 3,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-heart-badge-aria.webp",
+        "alt": "妄想特调·心型双闪吧唧·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 272,
+        "sourceHeight": 271,
+        "sourcePoster": "assets/b06-ranshi/menu-3.webp"
+      }
+    },
+    {
+      "id": "b06-rs-heart-badge-nangong",
+      "name": "妄想特调·心型双闪吧唧·南宫羽款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "50×60mm；柯式印刷+银葱底。",
+      "sourceImage": 3,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-heart-badge-nangong.webp",
+        "alt": "妄想特调·心型双闪吧唧·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 273,
+        "sourceHeight": 273,
+        "sourcePoster": "assets/b06-ranshi/menu-3.webp"
+      }
+    },
+    {
+      "id": "b06-rs-heart-badge-sunna",
+      "name": "妄想特调·心型双闪吧唧·千夏款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "50×60mm；柯式印刷+银葱底。",
+      "sourceImage": 3,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-heart-badge-sunna.webp",
+        "alt": "妄想特调·心型双闪吧唧·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 272,
+        "sourceHeight": 272,
+        "sourcePoster": "assets/b06-ranshi/menu-3.webp"
+      }
+    },
+    {
+      "id": "b06-rs-instax-aria",
+      "name": "妄想特调·拍立得·爱芮款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 7,
+      "unit": "张",
+      "note": "65×100mm；冷烫浮雕镭射银+平烫特殊色。小图保留同款正背面展示。",
+      "sourceImage": 3,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-instax-aria.webp",
+        "alt": "妄想特调·拍立得·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 307,
+        "sourceHeight": 272,
+        "sourcePoster": "assets/b06-ranshi/menu-3.webp"
+      }
+    },
+    {
+      "id": "b06-rs-instax-nangong",
+      "name": "妄想特调·拍立得·南宫羽款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 7,
+      "unit": "张",
+      "note": "65×100mm；冷烫浮雕镭射银+平烫特殊色。小图保留同款正背面展示。",
+      "sourceImage": 3,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-instax-nangong.webp",
+        "alt": "妄想特调·拍立得·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 306,
+        "sourceHeight": 273,
+        "sourcePoster": "assets/b06-ranshi/menu-3.webp"
+      }
+    },
+    {
+      "id": "b06-rs-instax-sunna",
+      "name": "妄想特调·拍立得·千夏款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 7,
+      "unit": "张",
+      "note": "65×100mm；冷烫浮雕镭射银+平烫特殊色。小图保留同款正背面展示。",
+      "sourceImage": 3,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-instax-sunna.webp",
+        "alt": "妄想特调·拍立得·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 305,
+        "sourceHeight": 277,
+        "sourcePoster": "assets/b06-ranshi/menu-3.webp"
+      }
+    },
+    {
+      "id": "b06-rs-ticket-aria",
+      "name": "妄想特调·票根·爱芮款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "70×140mm；珠光纸+UV。同款的叠放示意按一张票根计价。",
+      "sourceImage": 4,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-ticket-aria.webp",
+        "alt": "妄想特调·票根·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 324,
+        "sourceHeight": 231,
+        "sourcePoster": "assets/b06-ranshi/menu-4.webp"
+      }
+    },
+    {
+      "id": "b06-rs-ticket-nangong",
+      "name": "妄想特调·票根·南宫羽款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "70×140mm；珠光纸+UV。同款的叠放示意按一张票根计价。",
+      "sourceImage": 4,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-ticket-nangong.webp",
+        "alt": "妄想特调·票根·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 324,
+        "sourceHeight": 232,
+        "sourcePoster": "assets/b06-ranshi/menu-4.webp"
+      }
+    },
+    {
+      "id": "b06-rs-ticket-sunna",
+      "name": "妄想特调·票根·千夏款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "70×140mm；珠光纸+UV。同款的叠放示意按一张票根计价。",
+      "sourceImage": 4,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-ticket-sunna.webp",
+        "alt": "妄想特调·票根·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 320,
+        "sourceHeight": 229,
+        "sourcePoster": "assets/b06-ranshi/menu-4.webp"
+      }
+    },
+    {
+      "id": "b06-rs-lenticular-postcard-aria",
+      "name": "妄想特调·光栅明信片·爱芮款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "15×10cm；三变效果光栅+立体。同款叠放和背面展示不另计款式。",
+      "sourceImage": 4,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-lenticular-postcard-aria.webp",
+        "alt": "妄想特调·光栅明信片·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 347,
+        "sourceHeight": 234,
+        "sourcePoster": "assets/b06-ranshi/menu-4.webp"
+      }
+    },
+    {
+      "id": "b06-rs-lenticular-postcard-nangong",
+      "name": "妄想特调·光栅明信片·南宫羽款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "15×10cm；三变效果光栅+立体。同款叠放和背面展示不另计款式。",
+      "sourceImage": 4,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-lenticular-postcard-nangong.webp",
+        "alt": "妄想特调·光栅明信片·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 342,
+        "sourceHeight": 252,
+        "sourcePoster": "assets/b06-ranshi/menu-4.webp"
+      }
+    },
+    {
+      "id": "b06-rs-lenticular-postcard-sunna",
+      "name": "妄想特调·光栅明信片·千夏款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "15×10cm；三变效果光栅+立体。同款叠放和背面展示不另计款式。",
+      "sourceImage": 4,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-lenticular-postcard-sunna.webp",
+        "alt": "妄想特调·光栅明信片·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 334,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/b06-ranshi/menu-4.webp"
+      }
+    },
+    {
+      "id": "b06-rs-framed-print-aria",
+      "name": "妄想特调·丝绒框装裱画·爱芮款",
+      "category": "装饰画",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 42,
+      "unit": "张",
+      "note": "21×15cm；蚀刻纸+艺术微喷，丝绒框。",
+      "sourceImage": 5,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-framed-print-aria.webp",
+        "alt": "妄想特调·丝绒框装裱画·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 337,
+        "sourceHeight": 269,
+        "sourcePoster": "assets/b06-ranshi/menu-5.webp"
+      }
+    },
+    {
+      "id": "b06-rs-framed-print-nangong",
+      "name": "妄想特调·丝绒框装裱画·南宫羽款",
+      "category": "装饰画",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 42,
+      "unit": "张",
+      "note": "21×15cm；蚀刻纸+艺术微喷，丝绒框。",
+      "sourceImage": 5,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-framed-print-nangong.webp",
+        "alt": "妄想特调·丝绒框装裱画·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 340,
+        "sourceHeight": 271,
+        "sourcePoster": "assets/b06-ranshi/menu-5.webp"
+      }
+    },
+    {
+      "id": "b06-rs-framed-print-sunna",
+      "name": "妄想特调·丝绒框装裱画·千夏款",
+      "category": "装饰画",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 42,
+      "unit": "张",
+      "note": "21×15cm；蚀刻纸+艺术微喷，丝绒框。",
+      "sourceImage": 5,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-framed-print-sunna.webp",
+        "alt": "妄想特调·丝绒框装裱画·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 337,
+        "sourceHeight": 274,
+        "sourcePoster": "assets/b06-ranshi/menu-5.webp"
+      }
+    },
+    {
+      "id": "b06-rs-acrylic-block-aria",
+      "name": "妄想特调·亚克力摆台·爱芮款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 52,
+      "unit": "个",
+      "note": "150×100×10mm；DURST印刷。",
+      "sourceImage": 5,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-acrylic-block-aria.webp",
+        "alt": "妄想特调·亚克力摆台·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 361,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/b06-ranshi/menu-5.webp"
+      }
+    },
+    {
+      "id": "b06-rs-acrylic-block-nangong",
+      "name": "妄想特调·亚克力摆台·南宫羽款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 52,
+      "unit": "个",
+      "note": "150×100×10mm；DURST印刷。",
+      "sourceImage": 5,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-acrylic-block-nangong.webp",
+        "alt": "妄想特调·亚克力摆台·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 361,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/b06-ranshi/menu-5.webp"
+      }
+    },
+    {
+      "id": "b06-rs-acrylic-block-sunna",
+      "name": "妄想特调·亚克力摆台·千夏款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 52,
+      "unit": "个",
+      "note": "150×100×10mm；DURST印刷。",
+      "sourceImage": 5,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-acrylic-block-sunna.webp",
+        "alt": "妄想特调·亚克力摆台·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 347,
+        "sourceHeight": 261,
+        "sourcePoster": "assets/b06-ranshi/menu-5.webp"
+      }
+    },
+    {
+      "id": "b06-rs-stamp-card-aria",
+      "name": "妄想特调·邮票·爱芮款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 2,
+      "unit": "张",
+      "note": "60×45mm；镭射银烫色+珠光纸。该条为图示纸质制品，非盖印活动。",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-stamp-card-aria.webp",
+        "alt": "妄想特调·邮票·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 211,
+        "sourceHeight": 292,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp"
+      }
+    },
+    {
+      "id": "b06-rs-stamp-card-nangong",
+      "name": "妄想特调·邮票·南宫羽款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 2,
+      "unit": "张",
+      "note": "60×45mm；镭射银烫色+珠光纸。该条为图示纸质制品，非盖印活动。",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-stamp-card-nangong.webp",
+        "alt": "妄想特调·邮票·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 208,
+        "sourceHeight": 294,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp"
+      }
+    },
+    {
+      "id": "b06-rs-stamp-card-sunna",
+      "name": "妄想特调·邮票·千夏款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 2,
+      "unit": "张",
+      "note": "60×45mm；镭射银烫色+珠光纸。该条为图示纸质制品，非盖印活动。",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-stamp-card-sunna.webp",
+        "alt": "妄想特调·邮票·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 207,
+        "sourceHeight": 292,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp"
+      }
+    },
+    {
+      "id": "b06-rs-thick-acrylic-stand-aria",
+      "name": "妄想特调·厚亚克力立牌·爱芮款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "高约70mm，厚8mm；DURST印刷。",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-aria.webp",
+        "alt": "妄想特调·厚亚克力立牌·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 171,
+        "sourceHeight": 279,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp"
+      }
+    },
+    {
+      "id": "b06-rs-thick-acrylic-stand-nangong",
+      "name": "妄想特调·厚亚克力立牌·南宫羽款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "高约70mm，厚8mm；DURST印刷。",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-nangong.webp",
+        "alt": "妄想特调·厚亚克力立牌·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 181,
+        "sourceHeight": 276,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp"
+      }
+    },
+    {
+      "id": "b06-rs-thick-acrylic-stand-sunna",
+      "name": "妄想特调·厚亚克力立牌·千夏款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "高约70mm，厚8mm；DURST印刷。",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-sunna.webp",
+        "alt": "妄想特调·厚亚克力立牌·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 146,
+        "sourceHeight": 277,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp"
+      }
+    },
+    {
+      "id": "b06-rs-lenticular-postcard-starry",
+      "name": "妄想特调·光栅明信片·星空层款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "南宫羽",
+        "千夏"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "15×10cm。原图特别注明该款无变化效果；不套用角色款的三变说明。",
+      "sourceImage": 4,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-lenticular-postcard-starry.webp",
+        "alt": "妄想特调·光栅明信片·星空层款 · 原摊宣独立裁图",
+        "sourceWidth": 344,
+        "sourceHeight": 246,
+        "sourcePoster": "assets/b06-ranshi/menu-4.webp"
+      }
+    },
+    {
+      "id": "b06-rs-framed-print-starry",
+      "name": "妄想特调·丝绒框装裱画·星空层款",
+      "category": "装饰画",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "南宫羽",
+        "千夏"
+      ],
+      "price": 42,
+      "unit": "张",
+      "note": "21×15cm；艺术微喷，丝绒框；原图特别注明该款为琉光纸。",
+      "sourceImage": 5,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-framed-print-starry.webp",
+        "alt": "妄想特调·丝绒框装裱画·星空层款 · 原摊宣独立裁图",
+        "sourceWidth": 340,
+        "sourceHeight": 274,
+        "sourcePoster": "assets/b06-ranshi/menu-5.webp"
+      }
+    },
+    {
+      "id": "b06-rs-ex-shikishi-aria",
+      "name": "滚边色纸·Aria爱芮款（EX）",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "14×14cm；滚边+烫色。EX单独标价，未列入160元单角色SET的8件内容。",
+      "sourceImage": 7,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-ex-shikishi-aria.webp",
+        "alt": "滚边色纸·Aria爱芮款（EX） · 原摊宣独立裁图",
+        "sourceWidth": 633,
+        "sourceHeight": 632,
+        "sourcePoster": "assets/b06-ranshi/menu-7.webp"
+      }
+    },
+    {
+      "id": "b06-rs-character-set-aria",
+      "name": "妄想特调·单角色SET·爱芮款",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 160,
+      "unit": "套",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "componentIds": [
+        "b06-rs-heart-badge-aria",
+        "b06-rs-instax-aria",
+        "b06-rs-ticket-aria",
+        "b06-rs-lenticular-postcard-aria",
+        "b06-rs-framed-print-aria",
+        "b06-rs-acrylic-block-aria",
+        "b06-rs-stamp-card-aria",
+        "b06-rs-thick-acrylic-stand-aria"
+      ],
+      "note": "包含该角色吧唧、拍立得、票根、明信片、装裱画、摆台、邮票、立牌各1件。总览由这8件的真实裁图排版，不是原帖集合照；不含EX色纸。",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-character-set-aria.webp",
+        "alt": "爱芮单角色SET · 八件真实裁图总览",
+        "sourceWidth": 1520,
+        "sourceHeight": 660,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp",
+        "sourcePosters": [
+          "assets/b06-ranshi/menu-3.webp",
+          "assets/b06-ranshi/menu-4.webp",
+          "assets/b06-ranshi/menu-5.webp",
+          "assets/b06-ranshi/menu-6.webp"
+        ],
+        "kind": "component_overview"
+      }
+    },
+    {
+      "id": "b06-rs-character-set-nangong",
+      "name": "妄想特调·单角色SET·南宫羽款",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 160,
+      "unit": "套",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "componentIds": [
+        "b06-rs-heart-badge-nangong",
+        "b06-rs-instax-nangong",
+        "b06-rs-ticket-nangong",
+        "b06-rs-lenticular-postcard-nangong",
+        "b06-rs-framed-print-nangong",
+        "b06-rs-acrylic-block-nangong",
+        "b06-rs-stamp-card-nangong",
+        "b06-rs-thick-acrylic-stand-nangong"
+      ],
+      "note": "包含该角色吧唧、拍立得、票根、明信片、装裱画、摆台、邮票、立牌各1件。总览由这8件的真实裁图排版，不是原帖集合照；不含EX色纸。",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-character-set-nangong.webp",
+        "alt": "南宫羽单角色SET · 八件真实裁图总览",
+        "sourceWidth": 1520,
+        "sourceHeight": 660,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp",
+        "sourcePosters": [
+          "assets/b06-ranshi/menu-3.webp",
+          "assets/b06-ranshi/menu-4.webp",
+          "assets/b06-ranshi/menu-5.webp",
+          "assets/b06-ranshi/menu-6.webp"
+        ],
+        "kind": "component_overview"
+      }
+    },
+    {
+      "id": "b06-rs-character-set-sunna",
+      "name": "妄想特调·单角色SET·千夏款",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 160,
+      "unit": "套",
+      "sourceImage": 6,
+      "creatorName": "染式咖啡",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6af935290000000024031904?xsec_token=ABgR4TAW9-q3Ko-ieNvX_mpzvqLkQ5wahkz1Wl_h19fLc=&xsec_source=",
+      "componentIds": [
+        "b06-rs-heart-badge-sunna",
+        "b06-rs-instax-sunna",
+        "b06-rs-ticket-sunna",
+        "b06-rs-lenticular-postcard-sunna",
+        "b06-rs-framed-print-sunna",
+        "b06-rs-acrylic-block-sunna",
+        "b06-rs-stamp-card-sunna",
+        "b06-rs-thick-acrylic-stand-sunna"
+      ],
+      "note": "包含该角色吧唧、拍立得、票根、明信片、装裱画、摆台、邮票、立牌各1件。总览由这8件的真实裁图排版，不是原帖集合照；不含EX色纸。",
+      "image": {
+        "src": "assets/b06-ranshi/products/b06-rs-character-set-sunna.webp",
+        "alt": "千夏单角色SET · 八件真实裁图总览",
+        "sourceWidth": 1520,
+        "sourceHeight": 660,
+        "sourcePoster": "assets/b06-ranshi/menu-6.webp",
+        "sourcePosters": [
+          "assets/b06-ranshi/menu-3.webp",
+          "assets/b06-ranshi/menu-4.webp",
+          "assets/b06-ranshi/menu-5.webp",
+          "assets/b06-ranshi/menu-6.webp"
+        ],
+        "kind": "component_overview"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "productIds": [
+        "b06-rs-gift-coaster-aria",
+        "b06-rs-gift-coaster-nangong",
+        "b06-rs-gift-coaster-sunna"
+      ],
+      "field": "repeat_redemption",
+      "reason": "原图写满89元杯垫三选一，没有说明是否累计赠送；不擅自扩充条件。"
+    }
+  ],
+  "counts": {
+    "products": 36,
+    "independentProductImages": 36,
+    "exactCropImages": 33,
+    "componentOverviewImages": 3,
+    "sale": 30,
+    "gift": 6,
+    "free": 0,
+    "activities": 0,
+    "savedOriginals": 8
+  },
+  "method": "逐页人工视觉读取，独立款式精确裁图；重复工艺参考不重复录入。33张原生像素裁图和3张套装组件总览全部验证对应源像素，8张原图完整保留。",
+  "deduplication": "封面不作为商品；工艺部分参考不另计款；同款正背面不拆件；3套单角色SET是明确标价的购买选项并关联8个单品。"
+}

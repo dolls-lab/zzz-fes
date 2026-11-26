@@ -1,0 +1,290 @@
+[
+  {
+    "id": "b08-kkr-lumi-badge-1",
+    "source": "menu-1.webp",
+    "box": [
+      163,
+      224,
+      402,
+      463
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-1.webp",
+    "sha256": "4e7bffdff91477988a11a7cd4dd9682285ba3033d9ce55a341cec7b81238568e"
+  },
+  {
+    "id": "b08-kkr-lumi-badge-2",
+    "source": "menu-1.webp",
+    "box": [
+      419,
+      225,
+      659,
+      463
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-2.webp",
+    "sha256": "b271b27d0fe4aaaad3788e65307752e6e2fab4b836eb956513da16e1e51c44d5"
+  },
+  {
+    "id": "b08-kkr-lumi-badge-3",
+    "source": "menu-1.webp",
+    "box": [
+      673,
+      224,
+      914,
+      463
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-3.webp",
+    "sha256": "835d2d030c2f4a986ffb4b65e9dd98331468ae688e4ce6e2b4feb5bd45996092"
+  },
+  {
+    "id": "b08-kkr-lumi-badge-4",
+    "source": "menu-1.webp",
+    "box": [
+      164,
+      506,
+      404,
+      748
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-4.webp",
+    "sha256": "281fac579af84ca83f39657a3d234651df4dd33e1700abb420ccdc886a8ec2ab"
+  },
+  {
+    "id": "b08-kkr-lumi-badge-5",
+    "source": "menu-1.webp",
+    "box": [
+      420,
+      506,
+      660,
+      748
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-5.webp",
+    "sha256": "f2fd5a4303395e3670d64d8e4109199eee85d8f6823e801a38f184779cb1934f"
+  },
+  {
+    "id": "b08-kkr-lumi-badge-6",
+    "source": "menu-1.webp",
+    "box": [
+      674,
+      506,
+      915,
+      748
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-6.webp",
+    "sha256": "935e69c745ced3e3756dd6ad9bca1d911513043fa93ab4fd1775d281210122b3"
+  },
+  {
+    "id": "b08-kkr-lumi-postcard-1",
+    "source": "menu-1.webp",
+    "box": [
+      111,
+      872,
+      260,
+      1092
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-1.webp",
+    "sha256": "69e55a9dbc18d3535860344c3e84ef1387706fb98ac39126b8a51895ae82210f"
+  },
+  {
+    "id": "b08-kkr-lumi-postcard-2",
+    "source": "menu-1.webp",
+    "box": [
+      263,
+      872,
+      413,
+      1092
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-2.webp",
+    "sha256": "0b9eaaae343fe9a547bb5961478d230108d5144860f85d5dc055b8b31a00065b"
+  },
+  {
+    "id": "b08-kkr-lumi-postcard-3",
+    "source": "menu-1.webp",
+    "box": [
+      416,
+      872,
+      565,
+      1092
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-3.webp",
+    "sha256": "a023aee0efce8106c00a450e135d7d62c6bbc209ec1d12ab0740fb9a5d3d782b"
+  },
+  {
+    "id": "b08-kkr-lumi-postcard-4",
+    "source": "menu-1.webp",
+    "box": [
+      569,
+      872,
+      715,
+      1092
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-4.webp",
+    "sha256": "61ce5fe18fd04389e6b72cf3be13525d84f532470f0638e22df7d40a4317f0d2"
+  },
+  {
+    "id": "b08-kkr-lumi-postcard-5",
+    "source": "menu-1.webp",
+    "box": [
+      718,
+      872,
+      866,
+      1092
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-5.webp",
+    "sha256": "34e3903b9cb89e1389a1a2da0416b6100a81e5d40b15e28779acf130e556a5ed"
+  },
+  {
+    "id": "b08-kkr-lumi-postcard-6",
+    "source": "menu-1.webp",
+    "box": [
+      868,
+      872,
+      1016,
+      1092
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-6.webp",
+    "sha256": "d8c9428ab75a4f1da260656313707696c71bd50e85ee5314767f1b791283e13c"
+  },
+  {
+    "id": "b08-kkr-maid-badge-0",
+    "source": "menu-2.webp",
+    "box": [
+      38,
+      289,
+      333,
+      591
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-maid-badge-0.webp",
+    "sha256": "0dbf2f022b4a31ab325448d8dbca822ca192af1e12b9ca675a500299c76c1f48"
+  },
+  {
+    "id": "b08-kkr-maid-badge-1",
+    "source": "menu-2.webp",
+    "box": [
+      375,
+      289,
+      668,
+      592
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-maid-badge-1.webp",
+    "sha256": "50b454ff13db4fa3a37975c163c7a5107170887b429462edea304da7b302cadc"
+  },
+  {
+    "id": "b08-kkr-maid-badge-2",
+    "source": "menu-2.webp",
+    "box": [
+      710,
+      289,
+      1003,
+      591
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-maid-badge-2.webp",
+    "sha256": "3088aac58cf5555a110c4188aea2f20c53c03b0e8279bd9cebf6fa8db80d2fc7"
+  },
+  {
+    "id": "b08-kkr-lumi-charm-0",
+    "source": "menu-3.webp",
+    "box": [
+      121,
+      286,
+      363,
+      1012
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-charm-0.webp",
+    "sha256": "3770f54c62b74c4520b23e465a73122498d201d9e4a93e54c1d555e64e91992e"
+  },
+  {
+    "id": "b08-kkr-lumi-charm-1",
+    "source": "menu-3.webp",
+    "box": [
+      414,
+      292,
+      653,
+      1012
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-charm-1.webp",
+    "sha256": "6c25d3ab4bb4264362c1fb2169c9bff23d6f272ed8bf02782ef3b97cf4290197"
+  },
+  {
+    "id": "b08-kkr-lumi-charm-2",
+    "source": "menu-3.webp",
+    "box": [
+      705,
+      288,
+      945,
+      1012
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-charm-2.webp",
+    "sha256": "046690978fdcaae57cde080647705c48c7b4a09d9d12ef191738d4e5866eb135"
+  },
+  {
+    "id": "b08-kkr-lumi-stand-6",
+    "source": "menu-4.webp",
+    "box": [
+      98,
+      290,
+      384,
+      610
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-6.webp",
+    "sha256": "a46aa4daa9c4cb9af07d2562384d91f9e9fa51dcfbddff7363686a064ff9d623"
+  },
+  {
+    "id": "b08-kkr-lumi-stand-2",
+    "source": "menu-4.webp",
+    "box": [
+      405,
+      304,
+      685,
+      613
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-2.webp",
+    "sha256": "5bb4852677e9703161a6b29b734da124ea1d7f8fdec22ab209aca0a438163584"
+  },
+  {
+    "id": "b08-kkr-lumi-stand-3",
+    "source": "menu-4.webp",
+    "box": [
+      700,
+      303,
+      992,
+      615
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-3.webp",
+    "sha256": "2f6a6e7fe9432a1a84de188f59ccd03ef7656435b8437cd552f91f66538c2259"
+  },
+  {
+    "id": "b08-kkr-lumi-stand-4",
+    "source": "menu-4.webp",
+    "box": [
+      106,
+      660,
+      385,
+      1001
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-4.webp",
+    "sha256": "54c8543f2429b7820401c61651ed53fd91c047c7eb9d3835d8c1b37a9bb75ff6"
+  },
+  {
+    "id": "b08-kkr-lumi-stand-1",
+    "source": "menu-4.webp",
+    "box": [
+      405,
+      682,
+      677,
+      1001
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-1.webp",
+    "sha256": "4a99cedfb7b071964aad200f5a885ab9320a46ecb31bec76c670267f477a34d8"
+  },
+  {
+    "id": "b08-kkr-lumi-stand-5",
+    "source": "menu-4.webp",
+    "box": [
+      696,
+      668,
+      975,
+      1001
+    ],
+    "file": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-5.webp",
+    "sha256": "92619b64df8d118644b1f05505c362420208c54fade5a75e6bb11bcb484739f9"
+  }
+]

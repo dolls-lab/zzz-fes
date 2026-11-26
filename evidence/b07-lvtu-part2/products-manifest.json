@@ -1,0 +1,938 @@
+[
+  {
+    "id": "b07-maguazuo-summer-badge0",
+    "source": "menu-1.webp",
+    "box": [
+      40,
+      248,
+      164,
+      389
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge0.webp",
+    "sha256": "d7442550fee981472aa7ffe37eb0722053cedb3363971364a2083898d5447109"
+  },
+  {
+    "id": "b07-maguazuo-summer-key0",
+    "source": "menu-1.webp",
+    "box": [
+      40,
+      395,
+      163,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key0.webp",
+    "sha256": "77ecf3a0b02713305eb39cf63393e0547df8a30631f64b62ae5409922b3dc43e"
+  },
+  {
+    "id": "b07-maguazuo-summer-badge1",
+    "source": "menu-1.webp",
+    "box": [
+      161,
+      248,
+      285,
+      389
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge1.webp",
+    "sha256": "f5dbebf9fc74af664411c2ebe9b73fbe5a80c266e8710a0b46a9afb629757a7e"
+  },
+  {
+    "id": "b07-maguazuo-summer-key1",
+    "source": "menu-1.webp",
+    "box": [
+      161,
+      395,
+      284,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key1.webp",
+    "sha256": "bcf10657b3ac697249a0db8c21134ed8998d94d3ce9ee85e31cdc0be38d98d4b"
+  },
+  {
+    "id": "b07-maguazuo-summer-badge2",
+    "source": "menu-1.webp",
+    "box": [
+      282,
+      248,
+      406,
+      389
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge2.webp",
+    "sha256": "4e65d1f913d8ed7b31a207f198cc5f3bb85f7ff638247001503fbeb88259395f"
+  },
+  {
+    "id": "b07-maguazuo-summer-key2",
+    "source": "menu-1.webp",
+    "box": [
+      282,
+      395,
+      405,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key2.webp",
+    "sha256": "49b7fc71d3d3ecae6a929d70267c7856294c83db8c5b22c9e1c86e3fb00678bb"
+  },
+  {
+    "id": "b07-maguazuo-summer-badge3",
+    "source": "menu-1.webp",
+    "box": [
+      403,
+      248,
+      527,
+      389
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge3.webp",
+    "sha256": "f86152870069f4ffc7d22a8d6c9d323ed420f9c5d996234008a63bccc3c4ed57"
+  },
+  {
+    "id": "b07-maguazuo-summer-key3",
+    "source": "menu-1.webp",
+    "box": [
+      403,
+      395,
+      526,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key3.webp",
+    "sha256": "1f8895880a845d7f87bd251b64e08f1aa33a2a33887eaaebb542b45c285e68f0"
+  },
+  {
+    "id": "b07-maguazuo-summer-badge4",
+    "source": "menu-1.webp",
+    "box": [
+      524,
+      248,
+      648,
+      389
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge4.webp",
+    "sha256": "5ae4d847d99702656cc36011cf7408b4a7d5dfd73a9d2c22944bb6ff53847ea7"
+  },
+  {
+    "id": "b07-maguazuo-summer-key4",
+    "source": "menu-1.webp",
+    "box": [
+      524,
+      395,
+      647,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key4.webp",
+    "sha256": "42094622c857062b67d5f86fdfabe9fa318faf89ca0b0fceb606db4020e54696"
+  },
+  {
+    "id": "b07-maguazuo-summer-badge5",
+    "source": "menu-1.webp",
+    "box": [
+      645,
+      248,
+      769,
+      389
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge5.webp",
+    "sha256": "231de584fb238fb0b32436b34db1561192e20037ca6adaf19263c68c5d11d6c6"
+  },
+  {
+    "id": "b07-maguazuo-summer-key5",
+    "source": "menu-1.webp",
+    "box": [
+      645,
+      395,
+      768,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key5.webp",
+    "sha256": "9b16db9596fd395c5bca2d5e58f2b9dff5edf10da0bbb154c7b9642294164d27"
+  },
+  {
+    "id": "b07-maguazuo-summer-badge6",
+    "source": "menu-1.webp",
+    "box": [
+      766,
+      248,
+      890,
+      389
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge6.webp",
+    "sha256": "63a3bdaaa1db6b931e8abb8c5031101a427d6ff6ab5cf5f3481c605a77fc8335"
+  },
+  {
+    "id": "b07-maguazuo-summer-key6",
+    "source": "menu-1.webp",
+    "box": [
+      766,
+      395,
+      889,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key6.webp",
+    "sha256": "911919d7632bf292f5f8017cebfbb08edb2c9f71099fc979ee1d145ebc860736"
+  },
+  {
+    "id": "b07-maguazuo-summer-badge7",
+    "source": "menu-1.webp",
+    "box": [
+      887,
+      248,
+      1011,
+      389
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge7.webp",
+    "sha256": "0288b06d1cb90606ac58b2d9785f525afee358602b8b28ff8947fe42ac68f289"
+  },
+  {
+    "id": "b07-maguazuo-summer-key7",
+    "source": "menu-1.webp",
+    "box": [
+      887,
+      395,
+      1010,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key7.webp",
+    "sha256": "1e44ddf0a2dd94306920d649b704aba0fd5afe4c8ede8330f96b4698e848c52d"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand0",
+    "source": "menu-1.webp",
+    "box": [
+      38,
+      708,
+      161,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand0.webp",
+    "sha256": "19215a9ab2ce2f467ffdd6efc8b12421973e62793e40e812331e0e5248d78be2"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand1",
+    "source": "menu-1.webp",
+    "box": [
+      153,
+      708,
+      267,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand1.webp",
+    "sha256": "4af8d49666636b3099beb867ab22bccb23ce4cfbbafce412171898308d84d5ac"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand2",
+    "source": "menu-1.webp",
+    "box": [
+      246,
+      708,
+      397,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand2.webp",
+    "sha256": "51c91a6fa53d8f7a8a858466a9f3a748b3352461c60a1598f370c19b1c61b28a"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand3",
+    "source": "menu-1.webp",
+    "box": [
+      369,
+      708,
+      518,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand3.webp",
+    "sha256": "116fe918b98a2cb2d6d56974fdaad03972ad1287047df742d3ef8a2be03e8e42"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand4",
+    "source": "menu-1.webp",
+    "box": [
+      493,
+      708,
+      632,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand4.webp",
+    "sha256": "d539b8eed773b9fdde3c67baad92b46f733423a44fed9f79b02e77feeeae54c6"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand5",
+    "source": "menu-1.webp",
+    "box": [
+      614,
+      708,
+      739,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand5.webp",
+    "sha256": "4be3110dd40ec9ddc109f1cdd9e67e281995b2c57ddf955c992ae7b54dbbb267"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand6",
+    "source": "menu-1.webp",
+    "box": [
+      719,
+      708,
+      830,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand6.webp",
+    "sha256": "3762cc4f1ad725cd03ebc266760adc0d579a29bb2672d543f80a29b5a357c5d4"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand7",
+    "source": "menu-1.webp",
+    "box": [
+      817,
+      708,
+      957,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand7.webp",
+    "sha256": "c61306931faf2b6d97808e75e51dcf8dc126d847fafa5f4aafc32ca59f988083"
+  },
+  {
+    "id": "b07-maguazuo-summer-stand8",
+    "source": "menu-1.webp",
+    "box": [
+      933,
+      708,
+      1058,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand8.webp",
+    "sha256": "7f6e95ec8f5e0e6923a5da981cfeb6c26197260e30881beb72d6466c574c2ac4"
+  },
+  {
+    "id": "b07-maguazuo-summer-allin",
+    "source": "menu-1.webp",
+    "box": [
+      40,
+      248,
+      1058,
+      1014
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-allin.webp",
+    "sha256": "4ac48873dc2b3fe6a315213fe3c00ae194d1ee0485f00b1efb8c15984c1a2373"
+  },
+  {
+    "id": "b07-maguazuo-gift-summer-bag",
+    "source": "menu-2.webp",
+    "box": [
+      437,
+      941,
+      690,
+      1127
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-gift-summer-bag.webp",
+    "sha256": "a5a2f581079061d7899b2338468ffb4024fb08786a2ac2f4f14128c8a1237766"
+  },
+  {
+    "id": "b07-maguazuo-edge-photo",
+    "source": "menu-3.webp",
+    "box": [
+      73,
+      282,
+      257,
+      508
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-edge-photo.webp",
+    "sha256": "caf47a148dfffcc623172e611dc8734746aade274ab682a6e851633ca34bc1a6"
+  },
+  {
+    "id": "b07-maguazuo-edge-badge",
+    "source": "menu-3.webp",
+    "box": [
+      269,
+      311,
+      467,
+      508
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-edge-badge.webp",
+    "sha256": "ef1c2bb5ddcfed9f855c94f05f502dfa326f9b37294f5c2e8d6b866a5c58c88b"
+  },
+  {
+    "id": "b07-maguazuo-edge-key",
+    "source": "menu-3.webp",
+    "box": [
+      472,
+      173,
+      665,
+      510
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-edge-key.webp",
+    "sha256": "0f05fb7f55582f5055a35be049302bb75b1825d5f5ba54b7b4d1c9d7a6a4f99f"
+  },
+  {
+    "id": "b07-maguazuo-edge-shikishi",
+    "source": "menu-3.webp",
+    "box": [
+      684,
+      274,
+      1007,
+      495
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-edge-shikishi.webp",
+    "sha256": "04862e27b6cf7264a10f6c896c77ebba7f22de891a73389bd9c08845e8a101c7"
+  },
+  {
+    "id": "b07-maguazuo-silver-photo",
+    "source": "menu-3.webp",
+    "box": [
+      138,
+      698,
+      375,
+      971
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-silver-photo.webp",
+    "sha256": "236ab085a7fbb277f0529eedc7ace7f071e7609c2142222c0b5c3a644321a15d"
+  },
+  {
+    "id": "b07-maguazuo-silver-badge",
+    "source": "menu-3.webp",
+    "box": [
+      458,
+      711,
+      630,
+      969
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-silver-badge.webp",
+    "sha256": "5e48f814248f053634a9c7a2d22226c296ecdafb3b8b8aa409a43f4a76383aa4"
+  },
+  {
+    "id": "b07-maguazuo-silver-shikishi",
+    "source": "menu-3.webp",
+    "box": [
+      692,
+      741,
+      988,
+      947
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-silver-shikishi.webp",
+    "sha256": "73c4c2bd8a566907bd36fc8c9b15c1a4f8ea676017951fb11c63f71cdd4eb0c9"
+  },
+  {
+    "id": "b07-maguazuo-lucky-badge0",
+    "source": "menu-4.webp",
+    "box": [
+      93,
+      314,
+      244,
+      539
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-badge0.webp",
+    "sha256": "aae374158f516216214dd36a5e131652407035e6d3c589448592d1409e69a0e6"
+  },
+  {
+    "id": "b07-maguazuo-lucky-key0",
+    "source": "menu-4.webp",
+    "box": [
+      555,
+      198,
+      688,
+      539
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-key0.webp",
+    "sha256": "790bd07809288098c25c07f42e97aba759df53949ef7c3e9607b03e4f4d07ae0"
+  },
+  {
+    "id": "b07-maguazuo-lucky-badge1",
+    "source": "menu-4.webp",
+    "box": [
+      244,
+      314,
+      393,
+      539
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-badge1.webp",
+    "sha256": "cc7ef1eba8fbb4964fe605b90fbdeafd2644c23cf46c6501d0f773816a9da9c4"
+  },
+  {
+    "id": "b07-maguazuo-lucky-key1",
+    "source": "menu-4.webp",
+    "box": [
+      694,
+      198,
+      829,
+      539
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-key1.webp",
+    "sha256": "ffcfb50a04b4a02eb5193ffbd4474c94fbdd2e230974d7718eeefc83e4535a50"
+  },
+  {
+    "id": "b07-maguazuo-lucky-badge2",
+    "source": "menu-4.webp",
+    "box": [
+      396,
+      314,
+      547,
+      539
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-badge2.webp",
+    "sha256": "6779fe8cd61bc83b1fbfde63b53bddb9da256c38509752b6f06aeffc0f5d5929"
+  },
+  {
+    "id": "b07-maguazuo-lucky-key2",
+    "source": "menu-4.webp",
+    "box": [
+      833,
+      198,
+      968,
+      539
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-key2.webp",
+    "sha256": "df4c97e802a1ef16186790a1e95764a19a8781720fbc6d46ec4d75457f47666e"
+  },
+  {
+    "id": "b07-maguazuo-lucky-shikishi",
+    "source": "menu-4.webp",
+    "box": [
+      140,
+      602,
+      504,
+      808
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-shikishi.webp",
+    "sha256": "1bfd6bb10e6143368e273eafa8486b31b33f1a8894119608d48dc25f4b0261ef"
+  },
+  {
+    "id": "b07-maguazuo-lucky-stand",
+    "source": "menu-4.webp",
+    "box": [
+      531,
+      598,
+      946,
+      814
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-stand.webp",
+    "sha256": "f254d61d7b08d17f39248ff63ec65629ddbb8407dd79b636db16d234cac06d1f"
+  },
+  {
+    "id": "b07-maguazuo-splash-photo",
+    "source": "menu-5.webp",
+    "box": [
+      95,
+      273,
+      343,
+      528
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-photo.webp",
+    "sha256": "64e784c1e953b5af65594660dbccca2e5347c0ee821511fbafd3b3c804df7915"
+  },
+  {
+    "id": "b07-maguazuo-splash-badge",
+    "source": "menu-5.webp",
+    "box": [
+      421,
+      300,
+      652,
+      521
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-badge.webp",
+    "sha256": "98f57bf41b0c6f91831fbb40ca87bb721f524842dd2d281ba7ad28b78768ef01"
+  },
+  {
+    "id": "b07-maguazuo-splash-key0",
+    "source": "menu-5.webp",
+    "box": [
+      717,
+      102,
+      843,
+      523
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-key0.webp",
+    "sha256": "1c3194eb6767bf75bb54def077e8d6c9a70c570a73bb0ffa07c47f51bc7df862"
+  },
+  {
+    "id": "b07-maguazuo-splash-key1",
+    "source": "menu-5.webp",
+    "box": [
+      842,
+      102,
+      959,
+      523
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-key1.webp",
+    "sha256": "8b272d78ad9e84a329cbdeb4bae2b780e6ac9ba5fe63c7308bdd2965f630ed4c"
+  },
+  {
+    "id": "b07-maguazuo-splash-shikishi",
+    "source": "menu-5.webp",
+    "box": [
+      144,
+      640,
+      441,
+      845
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-shikishi.webp",
+    "sha256": "27a70bb1ef5723664923314f361823d3158392d4d7bb06d895b8c49295ab6478"
+  },
+  {
+    "id": "b07-maguazuo-splash-stand",
+    "source": "menu-5.webp",
+    "box": [
+      570,
+      606,
+      897,
+      853
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-stand.webp",
+    "sha256": "7fa580f5aff644f3b5bbc0f7130bdf75ee4bdfb43815f417ca134b599520878b"
+  },
+  {
+    "id": "b07-maguazuo-card0",
+    "source": "menu-6.webp",
+    "box": [
+      112,
+      326,
+      379,
+      610
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-card0.webp",
+    "sha256": "1512214f04838c2d688816c3b7672e8431a49acb03df60f7521417a1a964d429"
+  },
+  {
+    "id": "b07-maguazuo-card1",
+    "source": "menu-6.webp",
+    "box": [
+      396,
+      326,
+      661,
+      610
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-card1.webp",
+    "sha256": "dcd51c8852c79dcfcbda8c57dfe443c38e6ff81e9707bb66895ad7823f554b50"
+  },
+  {
+    "id": "b07-maguazuo-card2",
+    "source": "menu-6.webp",
+    "box": [
+      678,
+      326,
+      941,
+      610
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-card2.webp",
+    "sha256": "ec97a08dd0d053dd04c17c42ed783427766a49cf9ba7c834c67140f89e87de88"
+  },
+  {
+    "id": "b07-maguazuo-card3",
+    "source": "menu-6.webp",
+    "box": [
+      112,
+      624,
+      380,
+      912
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-card3.webp",
+    "sha256": "01a5f4f27fa8fc836120f0875562613470d0f5f18e77d66213b4ee3be8a9023f"
+  },
+  {
+    "id": "b07-maguazuo-card4",
+    "source": "menu-6.webp",
+    "box": [
+      396,
+      624,
+      662,
+      912
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-card4.webp",
+    "sha256": "17d5174e160e7417c18ad6ae9f87976235f67e1a9154da08dbf65cd8b482d0a0"
+  },
+  {
+    "id": "b07-maguazuo-card5",
+    "source": "menu-6.webp",
+    "box": [
+      678,
+      624,
+      942,
+      912
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-card5.webp",
+    "sha256": "3cb7cd70ea4569978266cc715813797b4184855533ee86d963a15a8199130948"
+  },
+  {
+    "id": "b07-maguazuo-belly-photo",
+    "source": "menu-7.webp",
+    "box": [
+      62,
+      265,
+      270,
+      520
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-belly-photo.webp",
+    "sha256": "1c6bf0aed4bbc59cdb4206d219cf8b19165589a1e74ba1379c77b87cd0ef27d3"
+  },
+  {
+    "id": "b07-maguazuo-belly-badge",
+    "source": "menu-7.webp",
+    "box": [
+      290,
+      298,
+      510,
+      520
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-belly-badge.webp",
+    "sha256": "8f6d5149fda1638563eeadae7d7a4edf2f53608dd817270efb783e82374e446a"
+  },
+  {
+    "id": "b07-maguazuo-belly-key",
+    "source": "menu-7.webp",
+    "box": [
+      535,
+      201,
+      728,
+      520
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-belly-key.webp",
+    "sha256": "a2f27fa7cb47b835c805d01d8de599464d6ae6a940b37cae2046bf8c62b93363"
+  },
+  {
+    "id": "b07-maguazuo-belly-stand",
+    "source": "menu-7.webp",
+    "box": [
+      763,
+      187,
+      981,
+      521
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-belly-stand.webp",
+    "sha256": "043a7e7d4fc4d87eb46d2e5a3ffb2f64f8380004fb8a853c690498a7e4a4d9da"
+  },
+  {
+    "id": "b07-maguazuo-hongdou-badge",
+    "source": "menu-7.webp",
+    "box": [
+      57,
+      720,
+      256,
+      918
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-hongdou-badge.webp",
+    "sha256": "3e1184626c5dba70f54055703943a98495ad7804bf15be61a128ea79115587f6"
+  },
+  {
+    "id": "b07-maguazuo-hongdou-photo",
+    "source": "menu-7.webp",
+    "box": [
+      258,
+      657,
+      506,
+      914
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-hongdou-photo.webp",
+    "sha256": "82969e35d0398cbee203e4d39502de165077a143a4f553c749291e7b5362077c"
+  },
+  {
+    "id": "b07-maguazuo-mingxing-badge",
+    "source": "menu-7.webp",
+    "box": [
+      567,
+      720,
+      760,
+      919
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-mingxing-badge.webp",
+    "sha256": "56aa18701204c1f6cc8f7750008327992d17449a0999514b3ec1abeb88112f74"
+  },
+  {
+    "id": "b07-maguazuo-mingxing-photo",
+    "source": "menu-7.webp",
+    "box": [
+      778,
+      653,
+      1030,
+      914
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-mingxing-photo.webp",
+    "sha256": "02636852e5cead891f89193598a6e37e95765aa45201df20d0c85bc809487e7e"
+  },
+  {
+    "id": "b07-maguazuo-badge58-0",
+    "source": "menu-8.webp",
+    "box": [
+      92,
+      283,
+      368,
+      559
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-badge58-0.webp",
+    "sha256": "77ea4fb4829c145a76585fa8efea325f2f0da4866ea83f8268a616414b3468e0"
+  },
+  {
+    "id": "b07-maguazuo-badge58-1",
+    "source": "menu-8.webp",
+    "box": [
+      390,
+      283,
+      669,
+      559
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-badge58-1.webp",
+    "sha256": "f56974a3a4268c8576ae123910d5bb84fedf099e8dd072ae8f68f78d59334e4a"
+  },
+  {
+    "id": "b07-maguazuo-badge58-2",
+    "source": "menu-8.webp",
+    "box": [
+      687,
+      280,
+      964,
+      559
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-badge58-2.webp",
+    "sha256": "33b4dacb900466f73a237d6a677bb2636c87d757edd413fa283d82c404f51d8c"
+  },
+  {
+    "id": "b07-maguazuo-watermelon-badge",
+    "source": "menu-8.webp",
+    "box": [
+      202,
+      733,
+      467,
+      999
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-watermelon-badge.webp",
+    "sha256": "758059b9f536b375f3add4e27ba9c89faf1a5dd83c39b6d7fec39d05d3cef633"
+  },
+  {
+    "id": "b07-maguazuo-watermelon-stand",
+    "source": "menu-8.webp",
+    "box": [
+      540,
+      605,
+      802,
+      991
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-watermelon-stand.webp",
+    "sha256": "41ece14f5de33fbafd051f4c4ed3246731e39a1df566be047e8a2275e34d39e3"
+  },
+  {
+    "id": "b07-maguazuo-movie-key0",
+    "source": "menu-9.webp",
+    "box": [
+      60,
+      246,
+      332,
+      619
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key0.webp",
+    "sha256": "c6c7e70d1c9995de702317d83953fa660aa34b0db1b4bc267ff34cfdeabc0e83"
+  },
+  {
+    "id": "b07-maguazuo-movie-key1",
+    "source": "menu-9.webp",
+    "box": [
+      294,
+      253,
+      566,
+      620
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key1.webp",
+    "sha256": "2ce828916055206c80e001ddc608fb194db97164d0aa5af7f7374f0cf334e2ab"
+  },
+  {
+    "id": "b07-maguazuo-movie-key2",
+    "source": "menu-9.webp",
+    "box": [
+      522,
+      253,
+      796,
+      620
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key2.webp",
+    "sha256": "48b8495332eb3d13fb753cba8e488cba46d199d5b278d2458bd542f86e52f363"
+  },
+  {
+    "id": "b07-maguazuo-movie-key3",
+    "source": "menu-9.webp",
+    "box": [
+      754,
+      253,
+      1026,
+      620
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key3.webp",
+    "sha256": "64b2d0451395d1c1257378334a90ff0db7d40f14b07758e7ae9b0ce59a481fcf"
+  },
+  {
+    "id": "b07-maguazuo-winter-yixuan-card",
+    "source": "menu-9.webp",
+    "box": [
+      155,
+      740,
+      467,
+      947
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-yixuan-card.webp",
+    "sha256": "197feaa89d0fffaa53f50312796e0dc927f263da02a6a9e5b95dbb7dd9b8381b"
+  },
+  {
+    "id": "b07-maguazuo-winter-yixuan-key",
+    "source": "menu-9.webp",
+    "box": [
+      568,
+      689,
+      882,
+      947
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-yixuan-key.webp",
+    "sha256": "d9cc9bd90ac605e194688f12b4203a034df2b54e0e8c1db82fab90cf335aaeef"
+  },
+  {
+    "id": "b07-maguazuo-winter-miyabi-card",
+    "source": "menu-10.webp",
+    "box": [
+      77,
+      298,
+      342,
+      681
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-miyabi-card.webp",
+    "sha256": "64230671665919e3df9dd036c976b8eed8cf639c1ce018dfe399ca0721d8d237"
+  },
+  {
+    "id": "b07-maguazuo-winter-miyabi-badge",
+    "source": "menu-10.webp",
+    "box": [
+      392,
+      310,
+      649,
+      679
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-miyabi-badge.webp",
+    "sha256": "ef92bd715dba787310719a913259b5e1129cd10587d636f9cc3512c12f73bb37"
+  },
+  {
+    "id": "b07-maguazuo-winter-miyabi-photo",
+    "source": "menu-10.webp",
+    "box": [
+      718,
+      297,
+      976,
+      678
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-miyabi-photo.webp",
+    "sha256": "c511ac011ec37dbe5445ac09f07af230b7a87e7c8ff277c9812831aa6af29032"
+  },
+  {
+    "id": "b07-maguazuo-winter-miyabi-allin",
+    "source": "menu-10.webp",
+    "box": [
+      76,
+      297,
+      976,
+      681
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-miyabi-allin.webp",
+    "sha256": "ac43416fbdc76a29a8d07e5ebe76c373029a4d027515c182011780dca84d9de3"
+  },
+  {
+    "id": "b07-maguazuo-rabbit-mini",
+    "source": "menu-10.webp",
+    "box": [
+      378,
+      799,
+      722,
+      1099
+    ],
+    "file": "assets/b07-lvtu-part2/products/b07-maguazuo-rabbit-mini.webp",
+    "sha256": "ac58bb6e97fe6a45bfb85651a03a160d76a12fc62b3fa8aaf508b30ac8d668dd"
+  }
+]

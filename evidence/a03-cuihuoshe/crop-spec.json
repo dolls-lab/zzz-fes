@@ -1,0 +1,874 @@
+{
+  "boothFacts": {
+    "number": "A03",
+    "name": "四色绮想&淬火红茶馆"
+  },
+  "products": [
+    {
+      "id": "a03-ch-band-large",
+      "name": "妄想结使大立牌",
+      "sourceImage": 1,
+      "box": [
+        586,
+        244,
+        1041,
+        677
+      ],
+      "price": 59,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-dreamcatcher",
+      "name": "蕾米埃尔捕梦网",
+      "sourceImage": 1,
+      "box": [
+        25,
+        520,
+        420,
+        1411
+      ],
+      "price": 45,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-wanzhou-small",
+      "name": "大中小挽昼小立牌·小体型",
+      "sourceImage": 1,
+      "box": [
+        498,
+        780,
+        601,
+        1008
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-wanzhou-large",
+      "name": "大中小挽昼小立牌·大体型",
+      "sourceImage": 1,
+      "box": [
+        555,
+        681,
+        676,
+        1008
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-wanzhou-mid",
+      "name": "大中小挽昼小立牌·中体型",
+      "sourceImage": 1,
+      "box": [
+        665,
+        718,
+        779,
+        1008
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-band-0",
+      "name": "妄想结使小立牌·红黑裙款",
+      "sourceImage": 1,
+      "box": [
+        791,
+        907,
+        902,
+        1183
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-band-1",
+      "name": "妄想结使小立牌·黑衣款",
+      "sourceImage": 1,
+      "box": [
+        857,
+        842,
+        976,
+        1183
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-band-2",
+      "name": "妄想结使小立牌·棕裙款",
+      "sourceImage": 1,
+      "box": [
+        954,
+        942,
+        1049,
+        1183
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-remielle-0",
+      "name": "蕾米埃尔小立牌·黑翼款",
+      "sourceImage": 1,
+      "box": [
+        424,
+        1164,
+        609,
+        1418
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-remielle-1",
+      "name": "蕾米埃尔小立牌·白翼短发款",
+      "sourceImage": 1,
+      "box": [
+        591,
+        1171,
+        708,
+        1424
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-remielle-2",
+      "name": "蕾米埃尔小立牌·白翼长发款",
+      "sourceImage": 1,
+      "box": [
+        684,
+        1160,
+        864,
+        1420
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-flip-stage",
+      "name": "薇薇安翻转舞台",
+      "sourceImage": 3,
+      "box": [
+        77,
+        290,
+        427,
+        677
+      ],
+      "price": 49,
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "菜单展示同一物品不同状态时合并为一项。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-flint-tv",
+      "name": "弗林特TV·原来大小姐是这样的",
+      "sourceImage": 3,
+      "box": [
+        506,
+        280,
+        1052,
+        680
+      ],
+      "price": 59,
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "克拉蕾·弗林特"
+      ],
+      "note": "菜单展示同一物品不同状态时合并为一项。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-videostore",
+      "name": "录像店笔筒",
+      "sourceImage": 3,
+      "box": [
+        129,
+        762,
+        429,
+        1023
+      ],
+      "price": 45,
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "菜单展示同一物品不同状态时合并为一项。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-pancake",
+      "name": "吼吼饼铺收纳盒",
+      "sourceImage": 3,
+      "box": [
+        750,
+        688,
+        1079,
+        925
+      ],
+      "price": 49,
+      "category": "收纳",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "菜单展示同一物品不同状态时合并为一项。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-bath",
+      "name": "澡汤谷收纳盒",
+      "sourceImage": 3,
+      "box": [
+        750,
+        910,
+        1079,
+        1115
+      ],
+      "price": 49,
+      "category": "收纳",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "菜单展示同一物品不同状态时合并为一项。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-temple-pen",
+      "name": "随便观笔筒",
+      "sourceImage": 3,
+      "box": [
+        17,
+        1091,
+        368,
+        1425
+      ],
+      "price": 45,
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "菜单展示同一物品不同状态时合并为一项。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-temple-calendar",
+      "name": "随便观万年历",
+      "sourceImage": 3,
+      "box": [
+        508,
+        1127,
+        951,
+        1482
+      ],
+      "price": 59,
+      "category": "日历",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "菜单展示同一物品不同状态时合并为一项。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-phone",
+      "name": "404 livehouse 手机支架",
+      "sourceImage": 4,
+      "box": [
+        34,
+        247,
+        519,
+        564
+      ],
+      "price": 59,
+      "category": "手机支架",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-stand-mini1",
+      "name": "妄想天使立牌·小体型左款",
+      "sourceImage": 4,
+      "box": [
+        828,
+        325,
+        895,
+        418
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-stand-mini2",
+      "name": "妄想天使立牌·小体型中款",
+      "sourceImage": 4,
+      "box": [
+        890,
+        325,
+        954,
+        422
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-stand-mini3",
+      "name": "妄想天使立牌·小体型右款",
+      "sourceImage": 4,
+      "box": [
+        951,
+        334,
+        1027,
+        442
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-stand-nangong",
+      "name": "妄想天使立牌·南宫羽",
+      "sourceImage": 4,
+      "box": [
+        783,
+        398,
+        870,
+        567
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-stand-sunna",
+      "name": "妄想天使立牌·千夏",
+      "sourceImage": 4,
+      "box": [
+        855,
+        403,
+        931,
+        568
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-stand-aria",
+      "name": "妄想天使立牌·爱芮",
+      "sourceImage": 4,
+      "box": [
+        928,
+        403,
+        1017,
+        572
+      ],
+      "price": 17.9,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-key-mini1",
+      "name": "妄想天使钥匙扣·小体型左款",
+      "sourceImage": 4,
+      "box": [
+        828,
+        325,
+        895,
+        418
+      ],
+      "price": 15.9,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-key-mini2",
+      "name": "妄想天使钥匙扣·小体型中款",
+      "sourceImage": 4,
+      "box": [
+        890,
+        325,
+        954,
+        422
+      ],
+      "price": 15.9,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-key-mini3",
+      "name": "妄想天使钥匙扣·小体型右款",
+      "sourceImage": 4,
+      "box": [
+        951,
+        334,
+        1027,
+        442
+      ],
+      "price": 15.9,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-key-nangong",
+      "name": "妄想天使钥匙扣·南宫羽",
+      "sourceImage": 4,
+      "box": [
+        783,
+        398,
+        870,
+        567
+      ],
+      "price": 15.9,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-key-sunna",
+      "name": "妄想天使钥匙扣·千夏",
+      "sourceImage": 4,
+      "box": [
+        855,
+        403,
+        931,
+        568
+      ],
+      "price": 15.9,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-key-aria",
+      "name": "妄想天使钥匙扣·爱芮",
+      "sourceImage": 4,
+      "box": [
+        928,
+        403,
+        1017,
+        572
+      ],
+      "price": 15.9,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-badge-mini1",
+      "name": "妄想天使吧唧·小体型左款",
+      "sourceImage": 4,
+      "box": [
+        828,
+        325,
+        895,
+        418
+      ],
+      "price": 12.9,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-badge-mini2",
+      "name": "妄想天使吧唧·小体型中款",
+      "sourceImage": 4,
+      "box": [
+        890,
+        325,
+        954,
+        422
+      ],
+      "price": 12.9,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-badge-mini3",
+      "name": "妄想天使吧唧·小体型右款",
+      "sourceImage": 4,
+      "box": [
+        951,
+        334,
+        1027,
+        442
+      ],
+      "price": 12.9,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-badge-nangong",
+      "name": "妄想天使吧唧·南宫羽",
+      "sourceImage": 4,
+      "box": [
+        783,
+        398,
+        870,
+        567
+      ],
+      "price": 12.9,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-badge-sunna",
+      "name": "妄想天使吧唧·千夏",
+      "sourceImage": 4,
+      "box": [
+        855,
+        403,
+        931,
+        568
+      ],
+      "price": 12.9,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-angels-badge-aria",
+      "name": "妄想天使吧唧·爱芮",
+      "sourceImage": 4,
+      "box": [
+        928,
+        403,
+        1017,
+        572
+      ],
+      "price": 12.9,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "此图为菜单共用设计示意，未分别展示各材质实物；小体型与大体型是否均可单独选款待现场核对。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-hairclip",
+      "name": "三小只发夹",
+      "sourceImage": 4,
+      "box": [
+        28,
+        600,
+        283,
+        835
+      ],
+      "price": 19.9,
+      "category": "发夹",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "菜单未注明19.9元对应单个还是整组，图中展示三款；计价单位待核。",
+      "unit": "待核"
+    },
+    {
+      "id": "a03-ch-folder-aria",
+      "name": "三小只文件夹·爱芮",
+      "sourceImage": 4,
+      "box": [
+        278,
+        890,
+        425,
+        1002
+      ],
+      "price": 6.9,
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原文称FES特有。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-folder-nangong",
+      "name": "三小只文件夹·南宫羽",
+      "sourceImage": 4,
+      "box": [
+        204,
+        967,
+        342,
+        1065
+      ],
+      "price": 6.9,
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原文称FES特有。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-folder-sunna",
+      "name": "三小只文件夹·千夏",
+      "sourceImage": 4,
+      "box": [
+        282,
+        1002,
+        414,
+        1094
+      ],
+      "price": 6.9,
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原文称FES特有。原摊宣各款摆放有重叠，裁图保留当前款可见部分；完整设计请对照原图及现场。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-folder-set",
+      "name": "三小只文件夹·三款套组",
+      "sourceImage": 4,
+      "box": [
+        200,
+        886,
+        428,
+        1099
+      ],
+      "price": 19.9,
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "原文称FES特有。",
+      "unit": "套"
+    },
+    {
+      "id": "a03-ch-impression-clip",
+      "name": "三小只印象发夹",
+      "sourceImage": 4,
+      "box": [
+        42,
+        1112,
+        287,
+        1320
+      ],
+      "price": 19.9,
+      "category": "发夹",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "菜单未注明19.9元对应单个还是整组，图中展示三款；计价单位待核。",
+      "unit": "待核"
+    },
+    {
+      "id": "a03-ch-aria-disc-dark",
+      "name": "爱芮双形态唱片·深色形态",
+      "sourceImage": 4,
+      "box": [
+        465,
+        594,
+        838,
+        956
+      ],
+      "price": 69,
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原图标69元/个、展示两种形态；是否为两个版本或同个正反面未说明，暂作为想要的图案记录，勿重复计购。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-aria-disc-light",
+      "name": "爱芮双形态唱片·浅色形态",
+      "sourceImage": 4,
+      "box": [
+        631,
+        878,
+        1005,
+        1237
+      ],
+      "price": 69,
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原图标69元/个、展示两种形态；是否为两个版本或同个正反面未说明，暂作为想要的图案记录，勿重复计购。",
+      "unit": "个"
+    },
+    {
+      "id": "a03-ch-gift-89",
+      "name": "满89元赠吧唧·1个",
+      "category": "满赠",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "份",
+      "sourceImage": 2,
+      "note": "满89元赠吧唧1个；数量有限，送完即止。菜单未指认赠品图案，暂不配商品图。"
+    },
+    {
+      "id": "a03-ch-gift-138",
+      "name": "满138元赠吧唧/钥匙扣·2个",
+      "category": "满赠",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "份",
+      "sourceImage": 2,
+      "note": "满138元赠吧唧或钥匙扣任选2个；数量有限，送完即止。菜单未指认赠品图案，暂不配商品图。"
+    },
+    {
+      "id": "a03-ch-gift-189",
+      "name": "满189元赠吧唧/钥匙扣·3个",
+      "category": "满赠",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "份",
+      "sourceImage": 2,
+      "note": "满189元赠吧唧或钥匙扣任选3个；数量有限，送完即止。菜单未指认赠品图案，暂不配商品图。"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "gift_rules",
+      "reason": "满89赠吧唧1个；满138吧唧/钥匙扣任选2个；满189任选3个。赠品具体图案未指认，数量有限送完即止。"
+    },
+    {
+      "field": "variant_confirmation",
+      "reason": "小体型/大体型共用设计、唱片正反或分款、发夹计价单位原帖未明确，均在单品备注保留疑问。"
+    }
+  ]
+}

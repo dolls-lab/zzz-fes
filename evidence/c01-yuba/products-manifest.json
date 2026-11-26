@@ -1,0 +1,222 @@
+[
+  {
+    "productId": "c01-yuba-badge",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 192,
+      "y": 74,
+      "width": 253,
+      "height": 171
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-badge.webp",
+    "dimensions": {
+      "width": 253,
+      "height": 171
+    }
+  },
+  {
+    "productId": "c01-yuba-postcard",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 193,
+      "y": 269,
+      "width": 256,
+      "height": 217
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-postcard.webp",
+    "dimensions": {
+      "width": 256,
+      "height": 217
+    }
+  },
+  {
+    "productId": "c01-yuba-mica-charm",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 227,
+      "y": 509,
+      "width": 225,
+      "height": 224
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-mica-charm.webp",
+    "dimensions": {
+      "width": 225,
+      "height": 224
+    }
+  },
+  {
+    "productId": "c01-yuba-shell-board",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 257,
+      "y": 760,
+      "width": 149,
+      "height": 243
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-shell-board.webp",
+    "dimensions": {
+      "width": 149,
+      "height": 243
+    }
+  },
+  {
+    "productId": "c01-yuba-stand",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 644,
+      "y": 54,
+      "width": 249,
+      "height": 197
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-stand.webp",
+    "dimensions": {
+      "width": 249,
+      "height": 197
+    }
+  },
+  {
+    "productId": "c01-yuba-shell-clear-card",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 690,
+      "y": 280,
+      "width": 150,
+      "height": 198
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-shell-clear-card.webp",
+    "dimensions": {
+      "width": 150,
+      "height": 198
+    }
+  },
+  {
+    "productId": "c01-yuba-hanging-art",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 697,
+      "y": 512,
+      "width": 135,
+      "height": 224
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-hanging-art.webp",
+    "dimensions": {
+      "width": 135,
+      "height": 224
+    }
+  },
+  {
+    "productId": "c01-yuba-gift-card",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 673,
+      "y": 752,
+      "width": 170,
+      "height": 107
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-gift-card.webp",
+    "dimensions": {
+      "width": 170,
+      "height": 107
+    }
+  },
+  {
+    "productId": "c01-yuba-gift-bag",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 655,
+      "y": 857,
+      "width": 208,
+      "height": 149
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-gift-bag.webp",
+    "dimensions": {
+      "width": 208,
+      "height": 149
+    }
+  },
+  {
+    "productId": "c01-yuba-set-a",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 1064,
+      "y": 243,
+      "width": 349,
+      "height": 289
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-set-a.webp",
+    "dimensions": {
+      "width": 349,
+      "height": 289
+    }
+  },
+  {
+    "productId": "c01-yuba-set-b",
+    "source": "evidence/c01-yuba/menu-1.webp",
+    "sourcePoster": "assets/c01-yuba/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1439,
+      "height": 1080
+    },
+    "crop": {
+      "x": 1059,
+      "y": 725,
+      "width": 356,
+      "height": 310
+    },
+    "output": "dist/assets/c01-yuba/products/c01-yuba-set-b.webp",
+    "dimensions": {
+      "width": 356,
+      "height": 310
+    }
+  }
+]

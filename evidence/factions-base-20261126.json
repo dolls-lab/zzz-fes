@@ -1,0 +1,236 @@
+{
+  "factions": [
+    {
+      "name": "狡兔屋",
+      "aliases": [
+        "Cunning Hares"
+      ],
+      "members": [
+        "妮可",
+        "安比",
+        "比利",
+        "星徽·比利",
+        "猫又"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方主页把比利与星徽·比利均列在狡兔屋；此处保留原名供合并映射。"
+        }
+      ]
+    },
+    {
+      "name": "白祇重工",
+      "aliases": [
+        "Belobog Heavy Industries"
+      ],
+      "members": [
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本"
+      ],
+      "evidence": [
+        {
+          "url": "https://zzz.mihoyo.com/main",
+          "detail": "2026-11-26 核对官方主页搜索索引的角色/阵营标签；成员使用目录中的简名。"
+        }
+      ]
+    },
+    {
+      "name": "维多利亚家政",
+      "aliases": [
+        "Victoria Housekeeping"
+      ],
+      "members": [
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "2026-11-26 核对官方主页搜索索引的角色/阵营标签；成员使用目录中的简名。"
+        }
+      ]
+    },
+    {
+      "name": "对空六课",
+      "aliases": [
+        "对空洞特别行动部第六课",
+        "Section 6",
+        "Hollow Special Operations Section 6"
+      ],
+      "members": [
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "2026-11-26 核对官方主页搜索索引的角色/阵营标签；成员使用目录中的简名。"
+        }
+      ]
+    },
+    {
+      "name": "治安局·刑侦特勤组",
+      "aliases": [
+        "刑侦特勤组",
+        "新艾利都治安局刑侦特勤组",
+        "Criminal Investigation Special Response Team"
+      ],
+      "members": [
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "2026-11-26 核对官方主页搜索索引的角色/阵营标签；成员使用目录中的简名。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/news/163253",
+          "detail": "2.7 更新公告明确将简、朱鸢、青衣、赛斯的阵营名由刑侦特勤组改为治安局·刑侦特勤组。"
+        }
+      ]
+    },
+    {
+      "name": "卡吕冬之子",
+      "aliases": [
+        "Sons of Calydon"
+      ],
+      "members": [
+        "凯撒",
+        "露西",
+        "派派",
+        "柏妮思",
+        "莱特",
+        "波可娜"
+      ],
+      "evidence": [
+        {
+          "url": "https://zzz.mihoyo.com/main",
+          "detail": "2026-11-26 核对官方主页搜索索引的角色/阵营标签；成员使用目录中的简名。"
+        }
+      ]
+    },
+    {
+      "name": "奥波勒斯小队",
+      "aliases": [
+        "奥波勒斯",
+        "aobolesi",
+        "aobolesi小队",
+        "Obol Squad"
+      ],
+      "members": [
+        "11号",
+        "扳机",
+        "席德",
+        "奥菲丝",
+        "鬼火"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "2026-11-26 核对官方主页搜索索引的角色/阵营标签；成员使用目录中的简名。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/m/zh-cn/news/167088",
+          "detail": "奥菲丝与鬼火生日官方文章（2026-11-03）提及奥波勒斯小队；按两个可识别角色拆开。拼音仅为用户搜索别名。"
+        }
+      ]
+    },
+    {
+      "name": "天琴座",
+      "aliases": [
+        "Stars of Lyra"
+      ],
+      "members": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "evidence": [
+        {
+          "url": "https://zzz.mihoyo.com/main",
+          "detail": "2026-11-26 核对官方主页搜索索引的角色/阵营标签；成员使用目录中的简名。"
+        }
+      ]
+    },
+    {
+      "name": "反舌鸟",
+      "aliases": [
+        "Mockingbird"
+      ],
+      "members": [
+        "雨果",
+        "薇薇安"
+      ],
+      "evidence": [
+        {
+          "url": "https://zzz.mihoyo.com/main",
+          "detail": "2026-11-26 核对官方主页搜索索引的角色/阵营标签；成员使用目录中的简名。"
+        }
+      ]
+    },
+    {
+      "name": "云岿山",
+      "aliases": [
+        "云岿峰",
+        "Yunkui Summit"
+      ],
+      "members": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶瞬光"
+      ],
+      "evidence": [
+        {
+          "url": "https://zzz.mihoyo.com/main",
+          "detail": "官方主页使用云岿山；云岿峰仅作检索纠错别名。叶瞬光另见国际服官网。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "叶瞬光对应阵营为云岿山。"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "character": "叶释渊",
+      "candidateFaction": "云岿山",
+      "reason": "官方角色页确认叶瞬光兄妹及与师门角色的关系，但本轮未取得官方直接阵营登记；游戏剧情涉及暂离门派，不把历史身份直接当现任阵营。可交由主任务决定图鉴是否按历史关系归类。",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "叶瞬光介绍由叶释渊以兄长身份评价；潘引壶介绍也有叶释渊评价。"
+        },
+        {
+          "url": "https://ghost.mwb.moe/zh-CN/zenless/chapter/23",
+          "detail": "第三方游戏原文归档显示云岿山长老会议处理叶释渊事件；仅作线索，不冒充官方网页。"
+        }
+      ]
+    },
+    {
+      "character": "零号·安比",
+      "reason": "官方阵营为防卫军·白银小队；与安比可按人物身份合并，但不能把11号合并成安比，也不归入奥波勒斯。白银小队由另一个研究子任务输出。",
+      "evidence": [
+        {
+          "url": "https://zzz.mihoyo.com/main",
+          "detail": "官网角色阵营标签。"
+        }
+      ]
+    },
+    {
+      "character": "邦布",
+      "reason": "本批没有把邦布统归任何基础阵营；具体型号与阵营关系必须逐个证明，已有邦布统一分类应继续保留。",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-26",
+  "issue": "Booth detail close button scrolled out of view in long menus",
+  "change": "Sticky white detail header with 44px close button",
+  "surface": "Chrome through cua_repl; IAB preview refreshed",
+  "passed": [
+    {
+      "viewport": "desktop",
+      "booth": "B05",
+      "scrollTop": 10025,
+      "scrollHeight": 10810,
+      "closeButtonTop": 55,
+      "closeButtonHitTest": true,
+      "closeSucceeded": true
+    },
+    {
+      "viewport": "390×844",
+      "booth": "B05",
+      "scrollTop": 13244,
+      "scrollHeight": 14060,
+      "closeButtonTop": 38,
+      "closeButtonHitTest": true,
+      "closeSucceeded": true
+    }
+  ],
+  "viewportRestored": true,
+  "userDataChanged": false,
+  "syntaxCheck": "passed",
+  "offlineBuild": "passed"
+}

@@ -1,0 +1,512 @@
+{
+  "boothFacts": {
+    "number": "B01",
+    "name": "空巡局"
+  },
+  "products": [
+    {
+      "id": "b01-qs-tv-eous",
+      "name": "光栅小电视·伊埃斯",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        294,
+        286,
+        437,
+        422
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-harumaboo",
+      "name": "光栅小电视·悠真布",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        434,
+        280,
+        575,
+        422
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-butler",
+      "name": "光栅小电视·巴特勒",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        571,
+        275,
+        756,
+        424
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-miyabi",
+      "name": "光栅小电视·星见雅",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        292,
+        454,
+        437,
+        598
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-anby",
+      "name": "光栅小电视·安比",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        433,
+        462,
+        573,
+        599
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-perois",
+      "name": "光栅小电视·柏妮思",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        572,
+        463,
+        756,
+        600
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-vivian",
+      "name": "光栅小电视·薇薇安",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        295,
+        639,
+        440,
+        769
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-harumasa",
+      "name": "光栅小电视·浅羽悠真",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        437,
+        633,
+        577,
+        769
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-gold",
+      "name": "光栅小电视·金色传说",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        574,
+        632,
+        757,
+        769
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-potion",
+      "name": "光栅小电视·新艾利都药剂八完了",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        64,
+        381,
+        240,
+        515
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-tv-vivian-fes",
+      "name": "光栅小电视·薇薇安·2026FES纪念版",
+      "category": "摆件",
+      "price": 18,
+      "box": [
+        60,
+        601,
+        241,
+        747
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "note": "光栅原理，摆动本体呈现2–4帧动画。"
+    },
+    {
+      "id": "b01-qs-magnet-yeshunguang",
+      "name": "磁吸贴贴摆件·叶瞬光",
+      "category": "摆件",
+      "price": 45,
+      "box": [
+        791,
+        145,
+        971,
+        305
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。"
+    },
+    {
+      "id": "b01-qs-magnet-wanzhou",
+      "name": "磁吸贴贴摆件·挽昼",
+      "category": "摆件",
+      "price": 45,
+      "box": [
+        1041,
+        83,
+        1203,
+        279
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。"
+    },
+    {
+      "id": "b01-qs-magnet-hugo",
+      "name": "磁吸贴贴摆件·雨果",
+      "category": "摆件",
+      "price": 45,
+      "box": [
+        1247,
+        75,
+        1439,
+        285
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "雨果"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。"
+    },
+    {
+      "id": "b01-qs-magnet-aria",
+      "name": "磁吸贴贴摆件·爱芮",
+      "category": "摆件",
+      "price": 45,
+      "box": [
+        815,
+        326,
+        1001,
+        486
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。"
+    },
+    {
+      "id": "b01-qs-magnet-sunna",
+      "name": "磁吸贴贴摆件·千夏",
+      "category": "摆件",
+      "price": 45,
+      "box": [
+        1044,
+        280,
+        1212,
+        453
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "千夏"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。"
+    },
+    {
+      "id": "b01-qs-magnet-yixuan",
+      "name": "磁吸贴贴摆件·菲欧妮",
+      "category": "摆件",
+      "price": 45,
+      "box": [
+        1258,
+        280,
+        1435,
+        461
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "3D打印组装，具有摆件/冰箱贴功能，正文说明可换面部表情。"
+    },
+    {
+      "id": "b01-qs-toy-aria",
+      "name": "可动小玩偶·爱芮",
+      "category": "摆件",
+      "price": 49,
+      "box": [
+        795,
+        508,
+        1084,
+        782
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "3D打印组装、关节可动。菜单写每款限量25个，正文写30个，两处不一致，以现场为准。"
+    },
+    {
+      "id": "b01-qs-toy-sunna",
+      "name": "可动小玩偶·千夏",
+      "category": "摆件",
+      "price": 49,
+      "box": [
+        1143,
+        575,
+        1327,
+        855
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "千夏"
+      ],
+      "note": "3D打印组装、关节可动。菜单写每款限量25个，正文写30个，两处不一致，以现场为准。"
+    },
+    {
+      "id": "b01-qs-toy-yeshunguang",
+      "name": "可动小玩偶·叶瞬光",
+      "category": "摆件",
+      "price": 49,
+      "box": [
+        918,
+        792,
+        1133,
+        1049
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "3D打印组装、关节可动。菜单写每款限量25个，正文写30个，两处不一致，以现场为准。"
+    },
+    {
+      "id": "b01-qs-toy-miyabi",
+      "name": "可动小玩偶·星见雅",
+      "category": "摆件",
+      "price": 49,
+      "box": [
+        1295,
+        738,
+        1471,
+        1049
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "3D打印组装、关节可动。菜单写每款限量25个，正文写30个，两处不一致，以现场为准。"
+    },
+    {
+      "id": "b01-qs-apron",
+      "name": "妄想天使一次性围裙",
+      "category": "生活用品",
+      "price": null,
+      "box": [
+        40,
+        814,
+        241,
+        1045
+      ],
+      "acquisition": "free",
+      "unit": "件",
+      "note": "拍摄摊位发布社交平台 OR 消费满25元即可领；正文称三天准备800份。"
+    },
+    {
+      "id": "b01-qs-blind-stand",
+      "name": "盲盒小立牌·打卡礼",
+      "category": "立牌",
+      "price": null,
+      "box": [
+        499,
+        893,
+        729,
+        1046
+      ],
+      "acquisition": "free",
+      "unit": "个",
+      "note": "打卡就送，按随机盲盒一项记录，不把图示各款记成自选。"
+    },
+    {
+      "id": "b01-qs-flip-tiger",
+      "name": "翻页动画机·云岿山虎款",
+      "category": "摆件",
+      "price": 29,
+      "box": [
+        101,
+        221,
+        342,
+        424
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "sourceImage": 2,
+      "note": "转动旋钮后松手自动翻页，10帧连续动画。示意图中同款操作展示不重复计件。"
+    },
+    {
+      "id": "b01-qs-flip-miyabi",
+      "name": "翻页动画机·顶瓜雅款",
+      "category": "摆件",
+      "price": 29,
+      "box": [
+        319,
+        108,
+        557,
+        323
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "sourceImage": 2,
+      "note": "转动旋钮后松手自动翻页，10帧连续动画。示意图中同款操作展示不重复计件。"
+    },
+    {
+      "id": "b01-qs-flip-dance",
+      "name": "翻页动画机·Dance款",
+      "category": "摆件",
+      "price": 29,
+      "box": [
+        370,
+        300,
+        623,
+        508
+      ],
+      "acquisition": "sale",
+      "unit": "台",
+      "sourceImage": 2,
+      "note": "转动旋钮后松手自动翻页，10帧连续动画。示意图中同款操作展示不重复计件。"
+    },
+    {
+      "id": "b01-qs-squishy-eous",
+      "name": "捏捏邦布·不要捏伊埃斯",
+      "category": "其他制品",
+      "price": 15,
+      "box": [
+        811,
+        154,
+        1102,
+        432
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "sourceImage": 2,
+      "characters": [
+        "伊埃斯"
+      ]
+    },
+    {
+      "id": "b01-qs-squishy-wanzhou",
+      "name": "捏捏邦布·不要捏挽昼",
+      "category": "其他制品",
+      "price": 15,
+      "box": [
+        1163,
+        154,
+        1454,
+        433
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "sourceImage": 2,
+      "characters": [
+        "挽昼"
+      ]
+    },
+    {
+      "id": "b01-qs-chain-harumasa",
+      "name": "立牌/钥匙扣·不想上班浅羽悠真",
+      "category": "挂件",
+      "price": 18,
+      "box": [
+        834,
+        609,
+        1072,
+        940
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "sourceImage": 2,
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原栏目写立牌/钥匙扣，按一个菜单选项记录。"
+    },
+    {
+      "id": "b01-qs-chain-master",
+      "name": "立牌/钥匙扣·摆尾巴大师姐",
+      "category": "挂件",
+      "price": 15,
+      "box": [
+        1209,
+        620,
+        1423,
+        935
+      ],
+      "acquisition": "sale",
+      "unit": "只",
+      "sourceImage": 2,
+      "note": "角色按原菜单称呼保留；原栏目写立牌/钥匙扣。"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "toy_stock",
+      "reason": "菜单限25，正文限30，不推断实际库存。"
+    },
+    {
+      "field": "display_or_sale",
+      "reason": "正文说更多技术展示，但菜单有明确售价，按图示报价记录，现场情况另核。"
+    }
+  ]
+}

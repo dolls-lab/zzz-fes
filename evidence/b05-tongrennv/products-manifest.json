@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "b05-tn-secret-1",
+    "source": "menu-1.webp",
+    "box": [
+      110,
+      279,
+      180,
+      344
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-1.webp",
+    "sha256": "1df39fb88424e4a5131bddf025ce277fb61800b43ab1608e2384b6c59f36d75c"
+  },
+  {
+    "id": "b05-tn-secret-2",
+    "source": "menu-1.webp",
+    "box": [
+      183,
+      279,
+      253,
+      344
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-2.webp",
+    "sha256": "afaec470980388ef0679cca5e8c5eb2db4eda7508cab7576d42e5e5084645676"
+  },
+  {
+    "id": "b05-tn-secret-3",
+    "source": "menu-1.webp",
+    "box": [
+      256,
+      279,
+      326,
+      344
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-3.webp",
+    "sha256": "2c0f08357e88ec6e5f269d5972d41f24013bf5583141a95cbbcc2e6be4b56cb7"
+  },
+  {
+    "id": "b05-tn-secret-4",
+    "source": "menu-1.webp",
+    "box": [
+      110,
+      349,
+      180,
+      414
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-4.webp",
+    "sha256": "c477198be8af2e2d5e7cabd67d33e799b538b0de3ff1fc8202cb9e1de9acab35"
+  },
+  {
+    "id": "b05-tn-secret-5",
+    "source": "menu-1.webp",
+    "box": [
+      183,
+      349,
+      253,
+      414
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-5.webp",
+    "sha256": "9822aede4599a0f9b4372de9f716c4b6a43f904b0d1191dc7c542aaf97149481"
+  },
+  {
+    "id": "b05-tn-secret-6",
+    "source": "menu-1.webp",
+    "box": [
+      256,
+      349,
+      326,
+      414
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-6.webp",
+    "sha256": "e751aa7a6f71748daf64b92d9c65da363d8cde76236e4ffd1bb410e87df7be3b"
+  },
+  {
+    "id": "b05-tn-secret-7",
+    "source": "menu-1.webp",
+    "box": [
+      110,
+      419,
+      180,
+      484
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-7.webp",
+    "sha256": "cfd487dd8b76f2dad339a9fca75c2dc53cf2189ba1238e361dd78ad3f40a796a"
+  },
+  {
+    "id": "b05-tn-secret-8",
+    "source": "menu-1.webp",
+    "box": [
+      183,
+      419,
+      253,
+      484
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-8.webp",
+    "sha256": "9d43803d879b10d75dc3ddb4ef3ac432f611a1998e803c61050b22c3fd803db5"
+  },
+  {
+    "id": "b05-tn-secret-9",
+    "source": "menu-1.webp",
+    "box": [
+      256,
+      419,
+      326,
+      484
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-9.webp",
+    "sha256": "dc69bdb16970548cf16b0f4a7601be0ac17d9f69d6984493a2a9bcfa626d4de8"
+  },
+  {
+    "id": "b05-tn-secret-10",
+    "source": "menu-1.webp",
+    "box": [
+      110,
+      489,
+      180,
+      554
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-10.webp",
+    "sha256": "8930a753d9a97a74fac538fadebc7a8950aefd22b7ba7a727baf22388bacdd24"
+  },
+  {
+    "id": "b05-tn-secret-11",
+    "source": "menu-1.webp",
+    "box": [
+      183,
+      489,
+      253,
+      554
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-11.webp",
+    "sha256": "b91e838e320491db3ec587cfec2174b76986101bdc902bc05edca7a46ba3c7b3"
+  },
+  {
+    "id": "b05-tn-secret-12",
+    "source": "menu-1.webp",
+    "box": [
+      256,
+      489,
+      326,
+      554
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-12.webp",
+    "sha256": "d3746456b906350c63e96c8aa67bbd785ae71cd0c79941d96a3160c0527a7083"
+  },
+  {
+    "id": "b05-tn-secret-13",
+    "source": "menu-1.webp",
+    "box": [
+      110,
+      559,
+      180,
+      624
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-13.webp",
+    "sha256": "fe2427292db2f92065fa7856b6a1e332fb205c490ff1695a4731b518a68bdb3e"
+  },
+  {
+    "id": "b05-tn-secret-14",
+    "source": "menu-1.webp",
+    "box": [
+      183,
+      559,
+      253,
+      624
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-14.webp",
+    "sha256": "9973c76aae58009f9c45fd374cd2e52d59764df6a80d64aaddafa53b214275c4"
+  },
+  {
+    "id": "b05-tn-secret-15",
+    "source": "menu-1.webp",
+    "box": [
+      256,
+      559,
+      326,
+      624
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-15.webp",
+    "sha256": "1d76f86eaf8d668059eb4d5e50b3d8c6d885969bbd27a03b32603034c89f169c"
+  },
+  {
+    "id": "b05-tn-secret-16",
+    "source": "menu-1.webp",
+    "box": [
+      110,
+      629,
+      180,
+      694
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-16.webp",
+    "sha256": "ff52531fbc199f98ee82ff244daf05b93732bba0f4a9b8c469ba01d785d8cc1d"
+  },
+  {
+    "id": "b05-tn-secret-17",
+    "source": "menu-1.webp",
+    "box": [
+      183,
+      629,
+      253,
+      694
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-17.webp",
+    "sha256": "8d6805bc7fbe55cd120a7e68a1a2921dfc792c4d23e10ca2b11447dad33fc3f2"
+  },
+  {
+    "id": "b05-tn-secret-18",
+    "source": "menu-1.webp",
+    "box": [
+      256,
+      629,
+      326,
+      694
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-18.webp",
+    "sha256": "92efdc38c6bae2b47bf38b2b6af4826fb73bc41340a2a24af9dcd290fcc53a11"
+  },
+  {
+    "id": "b05-tn-secret-19",
+    "source": "menu-1.webp",
+    "box": [
+      110,
+      699,
+      180,
+      764
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-19.webp",
+    "sha256": "a6fcf63b16bc23c494ebdc7f099b6fc4effbbc15eb485910f4908b572c313faf"
+  },
+  {
+    "id": "b05-tn-secret-20",
+    "source": "menu-1.webp",
+    "box": [
+      183,
+      699,
+      253,
+      764
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-20.webp",
+    "sha256": "e82d7a8daee0c5ad097054c1f2c9d75e985f97f6bbf2dcfc38882dc19be2847d"
+  },
+  {
+    "id": "b05-tn-secret-21",
+    "source": "menu-1.webp",
+    "box": [
+      256,
+      699,
+      326,
+      764
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-21.webp",
+    "sha256": "51c2c0bfcae61f75e78e1272e6d7965a0303f02e3d0def25511fa70e584d2e56"
+  },
+  {
+    "id": "b05-tn-secret-set",
+    "source": "menu-1.webp",
+    "box": [
+      108,
+      279,
+      324,
+      763
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-secret-set.webp",
+    "sha256": "26b602336a81ef393f25a619bbbb10271f59a532d67d23a965cc9bf194bfcff1"
+  },
+  {
+    "id": "b05-tn-shoota-photo0",
+    "source": "menu-1.webp",
+    "box": [
+      442,
+      272,
+      516,
+      364
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-shoota-photo0.webp",
+    "sha256": "2d2a7252eca4f9ddb518a6e97a4ea254926b11e8c27bcb9f0626201f669119f4"
+  },
+  {
+    "id": "b05-tn-shoota-stand0",
+    "source": "menu-1.webp",
+    "box": [
+      442,
+      456,
+      521,
+      556
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-shoota-stand0.webp",
+    "sha256": "6144f76d156f667ab05ca15a5188d0d4708b128fbf4e6dbc7bc62aba38f43e18"
+  },
+  {
+    "id": "b05-tn-shoota-photo1",
+    "source": "menu-1.webp",
+    "box": [
+      535,
+      272,
+      609,
+      364
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-shoota-photo1.webp",
+    "sha256": "b07aeaaf85da6e5776ba22d43be48ad7432a5b4b33fef5fe3b9068cd9e089099"
+  },
+  {
+    "id": "b05-tn-shoota-stand1",
+    "source": "menu-1.webp",
+    "box": [
+      535,
+      456,
+      614,
+      556
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-shoota-stand1.webp",
+    "sha256": "3d93a5c8ddc8acc812150f2bd21d97998cb402bb69ca285f4e2e2b8e2e7d55a5"
+  },
+  {
+    "id": "b05-tn-shoota-photo2",
+    "source": "menu-1.webp",
+    "box": [
+      628,
+      272,
+      702,
+      364
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-shoota-photo2.webp",
+    "sha256": "c184a88aabc13536e43f0eec1392d92b32ee9570ed13b8a9ccbceac0a448ab23"
+  },
+  {
+    "id": "b05-tn-shoota-stand2",
+    "source": "menu-1.webp",
+    "box": [
+      628,
+      456,
+      707,
+      556
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-shoota-stand2.webp",
+    "sha256": "36a6bae0439502a72e5ed7ede1b5c3be263852c14c941954c4a30548f99cd97c"
+  },
+  {
+    "id": "b05-tn-shoota-pc-set",
+    "source": "menu-1.webp",
+    "box": [
+      440,
+      641,
+      693,
+      747
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-shoota-pc-set.webp",
+    "sha256": "a754f4b943c59ba7fea2de7ee175d4a5f550b405982166b59d7b02de1aec9c02"
+  },
+  {
+    "id": "b05-tn-half-badge",
+    "source": "menu-1.webp",
+    "box": [
+      441,
+      856,
+      536,
+      953
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-half-badge.webp",
+    "sha256": "3bdd08272fc6b642b21962eeaa82b551f964ccf85e04c2b02b8a0df49aa7d633"
+  },
+  {
+    "id": "b05-tn-half-card",
+    "source": "menu-1.webp",
+    "box": [
+      576,
+      856,
+      698,
+      954
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-half-card.webp",
+    "sha256": "e7e2c0e0fb2e83f0ee9b77fd43b13f1fd361f86f86802299da55b007c74e069e"
+  },
+  {
+    "id": "b05-tn-half-photo",
+    "source": "menu-1.webp",
+    "box": [
+      817,
+      214,
+      913,
+      312
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-half-photo.webp",
+    "sha256": "ad755cbac59fa63b8bfb5498df58e0152d49aed452b3626e2536ab7693a0c75a"
+  },
+  {
+    "id": "b05-tn-half-mahjong",
+    "source": "menu-1.webp",
+    "box": [
+      943,
+      214,
+      1076,
+      313
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-half-mahjong.webp",
+    "sha256": "daadfd65892bfc2514aa8bafe7376141b85e8e4473a3f2e2722c8e1aa8d56141"
+  },
+  {
+    "id": "b05-tn-cat-badge",
+    "source": "menu-1.webp",
+    "box": [
+      815,
+      397,
+      913,
+      494
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-cat-badge.webp",
+    "sha256": "30909f1d4af13fc8b84c349650e28d5d1e78e38d35e311499df88425ae730ce0"
+  },
+  {
+    "id": "b05-tn-cat-card",
+    "source": "menu-1.webp",
+    "box": [
+      943,
+      397,
+      1076,
+      494
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-cat-card.webp",
+    "sha256": "94f4f15da61738a725fe474dedd6aaec7c1d3773716ca18cf16caaf3b7e3a30b"
+  },
+  {
+    "id": "b05-tn-cat-photo",
+    "source": "menu-1.webp",
+    "box": [
+      815,
+      530,
+      914,
+      629
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-cat-photo.webp",
+    "sha256": "58d1132121856e2bef79da4a5ca22a0e606332b77f213b5af7e9e10ba743e5fb"
+  },
+  {
+    "id": "b05-tn-cat-heart",
+    "source": "menu-1.webp",
+    "box": [
+      943,
+      530,
+      1077,
+      629
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-cat-heart.webp",
+    "sha256": "40911ebd70828fbd3ca31cfcf88da2d9f74896d7a1f21dbfbc6b359035d88900"
+  },
+  {
+    "id": "b05-tn-melody-badge",
+    "source": "menu-1.webp",
+    "box": [
+      816,
+      722,
+      913,
+      821
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-melody-badge.webp",
+    "sha256": "a9a8a7764415afae315d0b81e334eded7ab7dcebd0c0c6c304bd1b181e9dd636"
+  },
+  {
+    "id": "b05-tn-melody-card",
+    "source": "menu-1.webp",
+    "box": [
+      944,
+      722,
+      1076,
+      821
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-melody-card.webp",
+    "sha256": "5f7ba20a1e26a50867267bbe4eb1ad7cf53cff7d0b9f0f82c42f8efa6858d532"
+  },
+  {
+    "id": "b05-tn-melody-stick",
+    "source": "menu-1.webp",
+    "box": [
+      816,
+      856,
+      914,
+      953
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-melody-stick.webp",
+    "sha256": "155b3cbb386a397318521b48e4d1675b32741f70cac5ba239c2ec8c8ededab4a"
+  },
+  {
+    "id": "b05-tn-melody-phone",
+    "source": "menu-1.webp",
+    "box": [
+      943,
+      856,
+      1078,
+      954
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-melody-phone.webp",
+    "sha256": "7d5b296a4e1de3a62aca495433ba9b09e6c85660da55d6b01abb8b99297c4760"
+  },
+  {
+    "id": "b05-tn-bed-badge0",
+    "source": "menu-1.webp",
+    "box": [
+      1197,
+      233,
+      1296,
+      330
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-bed-badge0.webp",
+    "sha256": "5d9d40d88db6e48fbbb6e646cacd057737428673ef3221758f1cbcef11c797b3"
+  },
+  {
+    "id": "b05-tn-bed-badge1",
+    "source": "menu-1.webp",
+    "box": [
+      1304,
+      233,
+      1407,
+      330
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-bed-badge1.webp",
+    "sha256": "c0099248b8d5b048afd087c7e3d0618bbb23a630be3c5c8798811cc117c23b89"
+  },
+  {
+    "id": "b05-tn-bed-card0",
+    "source": "menu-1.webp",
+    "box": [
+      1174,
+      392,
+      1294,
+      482
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-bed-card0.webp",
+    "sha256": "214dff81f5fa3f339234bee64a37251e32e9cb229ea3a18224639732501d4962"
+  },
+  {
+    "id": "b05-tn-bed-card1",
+    "source": "menu-1.webp",
+    "box": [
+      1298,
+      392,
+      1431,
+      482
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-bed-card1.webp",
+    "sha256": "cacd46a637bfb89462aefcc70e51ca3e7ef9b4aefb2ca602ca91aaf3efa10a8c"
+  },
+  {
+    "id": "b05-tn-bed-mahjong0",
+    "source": "menu-1.webp",
+    "box": [
+      1172,
+      555,
+      1300,
+      638
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-bed-mahjong0.webp",
+    "sha256": "c7aaae3eefff58bcdd43ec27ca0a4aca9efb6dd7e87459ecb429c1c571563234"
+  },
+  {
+    "id": "b05-tn-bed-mahjong1",
+    "source": "menu-1.webp",
+    "box": [
+      1298,
+      555,
+      1430,
+      638
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-bed-mahjong1.webp",
+    "sha256": "77497a72f6b8a3ef75242fd1cf4d683e0ed315ccd320340d2b43fa032cb72da4"
+  },
+  {
+    "id": "b05-tn-summer-card",
+    "source": "menu-2.webp",
+    "box": [
+      92,
+      259,
+      188,
+      354
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-summer-card.webp",
+    "sha256": "a86fe2092711844adf298514b2b863e2687b69566ddaf715c692127082e13cac"
+  },
+  {
+    "id": "b05-tn-summer-pc",
+    "source": "menu-2.webp",
+    "box": [
+      224,
+      259,
+      348,
+      354
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-summer-pc.webp",
+    "sha256": "cb171092df37e84f68ca8b12e5e23938d81a4c4af0a51e0da7853ed51936f18e"
+  },
+  {
+    "id": "b05-tn-summer-brick",
+    "source": "menu-2.webp",
+    "box": [
+      92,
+      393,
+      188,
+      491
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-summer-brick.webp",
+    "sha256": "ce605e0f696d5797e2864cd7cc6bed4f424dc2a7116322073f948689c7374364"
+  },
+  {
+    "id": "b05-tn-summer-stand",
+    "source": "menu-2.webp",
+    "box": [
+      224,
+      393,
+      348,
+      491
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-summer-stand.webp",
+    "sha256": "598c8ef3e6bddc97d3475fa91cd20cbf7978768d89693acda04286f9a65ceacf"
+  },
+  {
+    "id": "b05-tn-manager-badge",
+    "source": "menu-2.webp",
+    "box": [
+      92,
+      576,
+      188,
+      673
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-manager-badge.webp",
+    "sha256": "c0531207b59ff84e2128cf8c92525b4fcd1db0518ffcfc8159c21c91cf3911d4"
+  },
+  {
+    "id": "b05-tn-manager-plaque",
+    "source": "menu-2.webp",
+    "box": [
+      224,
+      576,
+      348,
+      673
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-manager-plaque.webp",
+    "sha256": "2b0938d1a09aeb6e3db304a71a8fd6ea67ba4b1c3e5f418393630427355f68b3"
+  },
+  {
+    "id": "b05-tn-animal-aria0",
+    "source": "menu-2.webp",
+    "box": [
+      138,
+      774,
+      163,
+      799
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-aria0.webp",
+    "sha256": "c4600366e7a28d831e6b460a5b33d141c02ba7db8042e77dfa986ca0a5e93976"
+  },
+  {
+    "id": "b05-tn-animal-aria1",
+    "source": "menu-2.webp",
+    "box": [
+      162,
+      774,
+      187,
+      799
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-aria1.webp",
+    "sha256": "a5f984f1a25d65691f96a2f7d877cebfb0dd3b14c114e1a50cb7a5d3079d2b35"
+  },
+  {
+    "id": "b05-tn-animal-aria2",
+    "source": "menu-2.webp",
+    "box": [
+      186,
+      774,
+      211,
+      799
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-aria2.webp",
+    "sha256": "12709ba234ff61214d150812f8802c19262cb5f43234ccf00f179f8abd7124e7"
+  },
+  {
+    "id": "b05-tn-animal-aria3",
+    "source": "menu-2.webp",
+    "box": [
+      138,
+      798,
+      163,
+      823
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-aria3.webp",
+    "sha256": "cef2feee17fbe434043f38b185d046519b3e9298c02940c7251ce63bc3ced388"
+  },
+  {
+    "id": "b05-tn-animal-aria4",
+    "source": "menu-2.webp",
+    "box": [
+      162,
+      798,
+      187,
+      823
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-aria4.webp",
+    "sha256": "6c9f3c1bb443d02b98bb8280ebaaa1ec4d5ffdab537d67efe1225ee5da0bc14d"
+  },
+  {
+    "id": "b05-tn-animal-aria5",
+    "source": "menu-2.webp",
+    "box": [
+      186,
+      798,
+      211,
+      823
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-aria5.webp",
+    "sha256": "4bacd410c68044f0444c18aea0edcc70a194baf1c47b09543b21f3b46337d7c4"
+  },
+  {
+    "id": "b05-tn-animal-aria6",
+    "source": "menu-2.webp",
+    "box": [
+      138,
+      822,
+      163,
+      847
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-aria6.webp",
+    "sha256": "5490e1139b2f96197982a107ad7c85fa194cde4e9601aa70571414fdbf89a757"
+  },
+  {
+    "id": "b05-tn-animal-aria7",
+    "source": "menu-2.webp",
+    "box": [
+      162,
+      822,
+      187,
+      847
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-aria7.webp",
+    "sha256": "c082bcef3fed69d1d86956119ac624efdab6dd92e3881465a0535472e11d8f46"
+  },
+  {
+    "id": "b05-tn-animal-nangong0",
+    "source": "menu-2.webp",
+    "box": [
+      234,
+      777,
+      259,
+      802
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-nangong0.webp",
+    "sha256": "c83ae6d246c38ae4582abd68e15870ee3e288412412c8c58d47870e32cf3874f"
+  },
+  {
+    "id": "b05-tn-animal-nangong1",
+    "source": "menu-2.webp",
+    "box": [
+      258,
+      777,
+      283,
+      802
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-nangong1.webp",
+    "sha256": "dd615d094b97f37cf533d122af9fa29b01db85e00c6fac3730bee442de44f7e4"
+  },
+  {
+    "id": "b05-tn-animal-nangong2",
+    "source": "menu-2.webp",
+    "box": [
+      282,
+      777,
+      307,
+      802
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-nangong2.webp",
+    "sha256": "3b878480d776f1bcb4dd71f6332ec4f25aa454bca688221bc336ea7e8afd3a7e"
+  },
+  {
+    "id": "b05-tn-animal-nangong3",
+    "source": "menu-2.webp",
+    "box": [
+      234,
+      801,
+      259,
+      826
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-nangong3.webp",
+    "sha256": "da792232fb95f9a878edfd54563793d0c283a4585c19f188390408488bec9ce9"
+  },
+  {
+    "id": "b05-tn-animal-nangong4",
+    "source": "menu-2.webp",
+    "box": [
+      258,
+      801,
+      283,
+      826
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-nangong4.webp",
+    "sha256": "853d81a2e76650074c3551efe151aee2690514b3e8c207518ab944f6faf70b20"
+  },
+  {
+    "id": "b05-tn-animal-nangong5",
+    "source": "menu-2.webp",
+    "box": [
+      282,
+      801,
+      307,
+      826
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-nangong5.webp",
+    "sha256": "a6d855be077d6705ae2627ea7a559439a3e750de003e67e15212e0f633f64636"
+  },
+  {
+    "id": "b05-tn-animal-nangong6",
+    "source": "menu-2.webp",
+    "box": [
+      234,
+      825,
+      259,
+      850
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-nangong6.webp",
+    "sha256": "75b26f348c7b09cde13f191eeebb5bacc4b6b96b89e1e6a724be063e20dc2a7a"
+  },
+  {
+    "id": "b05-tn-animal-sunna0",
+    "source": "menu-2.webp",
+    "box": [
+      138,
+      881,
+      163,
+      906
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-sunna0.webp",
+    "sha256": "221504a0b88745dda2b5067ad5c4427fdfe8642769c90707ca6fd6b4e512e306"
+  },
+  {
+    "id": "b05-tn-animal-sunna1",
+    "source": "menu-2.webp",
+    "box": [
+      162,
+      881,
+      187,
+      906
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-sunna1.webp",
+    "sha256": "f04ad1166c77a05e6fe3173ccea73eeabc62fe6b43a69c68226774f50d800fb0"
+  },
+  {
+    "id": "b05-tn-animal-sunna2",
+    "source": "menu-2.webp",
+    "box": [
+      186,
+      881,
+      211,
+      906
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-sunna2.webp",
+    "sha256": "e5ec06a6b3803f6027eafc6a7984ca57746b9734932bea05759c06b4377f866e"
+  },
+  {
+    "id": "b05-tn-animal-sunna3",
+    "source": "menu-2.webp",
+    "box": [
+      138,
+      905,
+      163,
+      930
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-sunna3.webp",
+    "sha256": "bd6271cff94db0feddaa7529707327b37999f6046761f0e7870ab24736789406"
+  },
+  {
+    "id": "b05-tn-animal-sunna4",
+    "source": "menu-2.webp",
+    "box": [
+      162,
+      905,
+      187,
+      930
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-sunna4.webp",
+    "sha256": "3e1fa4b6e6d089eb851a217fc59fe49255c56a2aca1ac1576786a309c46616e1"
+  },
+  {
+    "id": "b05-tn-animal-sunna5",
+    "source": "menu-2.webp",
+    "box": [
+      186,
+      905,
+      211,
+      930
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-sunna5.webp",
+    "sha256": "608bdaff89fa39c4113baa990ae3adc937a41d1e0d79beb9ce45d6cb7c975b9c"
+  },
+  {
+    "id": "b05-tn-animal-haru0",
+    "source": "menu-2.webp",
+    "box": [
+      234,
+      881,
+      259,
+      906
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-haru0.webp",
+    "sha256": "08ea3ffe7a8584cbfb867122c9a4622870b1d4716d59bfaf32c9347e3cdf1ae7"
+  },
+  {
+    "id": "b05-tn-animal-haru1",
+    "source": "menu-2.webp",
+    "box": [
+      258,
+      881,
+      283,
+      906
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-haru1.webp",
+    "sha256": "6d7a61530c407d88c6c00707ed0626570d338d85ffffb1277084e9abee4c2f07"
+  },
+  {
+    "id": "b05-tn-animal-haru2",
+    "source": "menu-2.webp",
+    "box": [
+      282,
+      881,
+      307,
+      906
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-haru2.webp",
+    "sha256": "32b6b1c9843ae97084061165aca16310eeba6a9f005f5eb3c0f8a4da38f01b28"
+  },
+  {
+    "id": "b05-tn-animal-haru3",
+    "source": "menu-2.webp",
+    "box": [
+      234,
+      905,
+      259,
+      930
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-haru3.webp",
+    "sha256": "cfa9733675acb5ce36031366e9665f9f695642692e165d43aabf31e7abf61f26"
+  },
+  {
+    "id": "b05-tn-animal-haru4",
+    "source": "menu-2.webp",
+    "box": [
+      258,
+      905,
+      283,
+      930
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-haru4.webp",
+    "sha256": "0d28013e61fd21d24e90d4fd06acd3db8968105c5cf759394aa4aa3a887795b5"
+  },
+  {
+    "id": "b05-tn-animal-haru5",
+    "source": "menu-2.webp",
+    "box": [
+      282,
+      905,
+      307,
+      930
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-animal-haru5.webp",
+    "sha256": "3d3e3ee4dee4a25313b0c4a68fc45fca3804efeb0204f1fb7c5ed2468c74dbc8"
+  },
+  {
+    "id": "b05-tn-stickers",
+    "source": "menu-2.webp",
+    "box": [
+      440,
+      230,
+      703,
+      324
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-stickers.webp",
+    "sha256": "5fbfbf00f9a5722f67e1aa25a5fb72c95e5db5fa2738ced5094280ced2037386"
+  },
+  {
+    "id": "b05-tn-pvc-heart",
+    "source": "menu-2.webp",
+    "box": [
+      444,
+      386,
+      565,
+      481
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-pvc-heart.webp",
+    "sha256": "c32505eca95425a412c4aabbb27915bc52c93a1070b3749a8514d4aedba339ee"
+  },
+  {
+    "id": "b05-tn-pvc-threeinch",
+    "source": "menu-2.webp",
+    "box": [
+      570,
+      386,
+      691,
+      481
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-pvc-threeinch.webp",
+    "sha256": "fe0f34aac4b54ff88c555c0b980d2328756f4c1be158295474a8927bb0afd694"
+  },
+  {
+    "id": "b05-tn-gift-any",
+    "source": "menu-2.webp",
+    "box": [
+      489,
+      630,
+      653,
+      724
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-gift-any.webp",
+    "sha256": "d2872c8257a5091fbd3797a44669c9c98f08f6b87f6e12f34d0783a6cc888923"
+  },
+  {
+    "id": "b05-tn-gift35-0",
+    "source": "menu-2.webp",
+    "box": [
+      477,
+      803,
+      570,
+      896
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-gift35-0.webp",
+    "sha256": "634b25efd61f746619f24954d5d0fe02824a2c7869b12beabea1a862161b642c"
+  },
+  {
+    "id": "b05-tn-gift35-1",
+    "source": "menu-2.webp",
+    "box": [
+      572,
+      803,
+      663,
+      896
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-gift35-1.webp",
+    "sha256": "af5beb2103be8f5f7718c46d5ac3bd13f626b7f15814656b30f02f9aa7a819e6"
+  },
+  {
+    "id": "b05-tn-gift88-0",
+    "source": "menu-2.webp",
+    "box": [
+      850,
+      228,
+      939,
+      345
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-gift88-0.webp",
+    "sha256": "10a3b6dcd8bd5789db84d7fa2a2405d54796c913d96924a51f71a9fe0d2d2c9e"
+  },
+  {
+    "id": "b05-tn-gift88-1",
+    "source": "menu-2.webp",
+    "box": [
+      951,
+      228,
+      1043,
+      345
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-gift88-1.webp",
+    "sha256": "c75823a982520acee04faddbb991a34c70faea3cb30f62cb64fa94dda89a7be9"
+  },
+  {
+    "id": "b05-tn-gift150",
+    "source": "menu-2.webp",
+    "box": [
+      850,
+      459,
+      1045,
+      550
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-gift150.webp",
+    "sha256": "9bfeb904b00ea2bd5e23d8f26b3abb184e2521d9c40a95809c87c83df0c53a7e"
+  },
+  {
+    "id": "b05-tn-free-card-0",
+    "source": "menu-2.webp",
+    "box": [
+      848,
+      832,
+      937,
+      937
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-free-card-0.webp",
+    "sha256": "e85b59c8b8cb636bd1c1b1466dae61bb7097aee704d2d55da75b018d4449d0a6"
+  },
+  {
+    "id": "b05-tn-free-card-1",
+    "source": "menu-2.webp",
+    "box": [
+      950,
+      832,
+      1043,
+      937
+    ],
+    "file": "assets/b05-tongrennv/products/b05-tn-free-card-1.webp",
+    "sha256": "7c5df4dac5875fa19d55032ccf4cf8fc765a5343ef042f30e2901a8f68cb66e0"
+  }
+]

@@ -1,0 +1,988 @@
+{
+  "boothFacts": {
+    "number": "A09",
+    "name": "是悠咪的漫长假期"
+  },
+  "unreadable": [
+    {
+      "field": "unpictured_gifts",
+      "reason": "部分签绘和花滑明信片尚无成品图，纸袋共三款但只展示两款；未生成替代图片。"
+    }
+  ],
+  "products": [
+    {
+      "id": "a09-xm-gold-card",
+      "name": "15×15烫金方卡",
+      "sourceImage": 3,
+      "price": null,
+      "category": "方卡",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "无领取条件，每日70份；图中另外两张为烫金区域示意。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-gold-card.webp",
+        "alt": "15×15烫金方卡 · 原摊宣独立裁图",
+        "sourceWidth": 270,
+        "sourceHeight": 279,
+        "sourcePoster": "assets/a09-xinmai/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-xm-candy",
+      "name": "悠悠糖果小包装",
+      "sourceImage": 3,
+      "price": null,
+      "category": "无料",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "无领取条件，每日30份。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-candy.webp",
+        "alt": "悠悠糖果小包装 · 原摊宣独立裁图",
+        "sourceWidth": 406,
+        "sourceHeight": 244,
+        "sourcePoster": "assets/a09-xinmai/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-xm-skate-card",
+      "name": "花滑明信片（待完成）",
+      "sourceImage": 3,
+      "price": null,
+      "category": "明信片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "关注礼；原图仅问号占位，花滑线图尚未完成，不配虚构商品图。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why"
+    },
+    {
+      "id": "a09-xm-sketch-exchange",
+      "name": "手绘签绘互换·小签",
+      "sourceImage": 3,
+      "price": null,
+      "category": "签绘",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "签绘互换；图中仅问号占位，未公开成品。此图标共5份，正文所有签绘合计15份，以作者现场安排为准。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why"
+    },
+    {
+      "id": "a09-xm-book1",
+      "name": "《悠悠长梦集》上半图集",
+      "sourceImage": 4,
+      "price": 24,
+      "category": "图集",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "下半未完成；画册自带袋。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-book1.webp",
+        "alt": "《悠悠长梦集》上半图集 · 原摊宣独立裁图",
+        "sourceWidth": 363,
+        "sourceHeight": 348,
+        "sourcePoster": "assets/a09-xinmai/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-xm-book2",
+      "name": "《悠生梦死》图集",
+      "sourceImage": 4,
+      "price": 52,
+      "category": "图集",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "画册自带袋。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-book2.webp",
+        "alt": "《悠生梦死》图集 · 原摊宣独立裁图",
+        "sourceWidth": 364,
+        "sourceHeight": 374,
+        "sourcePoster": "assets/a09-xinmai/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-xm-windchime",
+      "name": "悠悠风车叙事·木质风铃钥匙扣",
+      "sourceImage": 5,
+      "price": 12,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "袋装有孔；图中多处为同一商品不同示意。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-windchime.webp",
+        "alt": "悠悠风车叙事·木质风铃钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 145,
+        "sourceHeight": 456,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-cat-mousepad",
+      "name": "好想请假喵鼠标垫",
+      "sourceImage": 5,
+      "price": 10,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-cat-mousepad.webp",
+        "alt": "好想请假喵鼠标垫 · 原摊宣独立裁图",
+        "sourceWidth": 360,
+        "sourceHeight": 298,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-large-mousepad",
+      "name": "久病成医超大鼠标垫",
+      "sourceImage": 5,
+      "price": 28,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "40×80，图中左侧横图对应超大款，右侧猫咪图对应小鼠标垫。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-large-mousepad.webp",
+        "alt": "久病成医超大鼠标垫 · 原摊宣独立裁图",
+        "sourceWidth": 529,
+        "sourceHeight": 273,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-brick-0",
+      "name": "厚亚克力·A款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-brick-0.webp",
+        "alt": "厚亚克力·A款 · 原摊宣独立裁图",
+        "sourceWidth": 370,
+        "sourceHeight": 208,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-brick-1",
+      "name": "厚亚克力·B款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-brick-1.webp",
+        "alt": "厚亚克力·B款 · 原摊宣独立裁图",
+        "sourceWidth": 238,
+        "sourceHeight": 295,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-brick-2",
+      "name": "厚亚克力·C款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-brick-2.webp",
+        "alt": "厚亚克力·C款 · 原摊宣独立裁图",
+        "sourceWidth": 201,
+        "sourceHeight": 358,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-brick-3",
+      "name": "厚亚克力·D款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-brick-3.webp",
+        "alt": "厚亚克力·D款 · 原摊宣独立裁图",
+        "sourceWidth": 182,
+        "sourceHeight": 319,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-brick-4",
+      "name": "厚亚克力·E款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-brick-4.webp",
+        "alt": "厚亚克力·E款 · 原摊宣独立裁图",
+        "sourceWidth": 378,
+        "sourceHeight": 221,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-brick-set",
+      "name": "厚亚克力ABCDE五款套组",
+      "sourceImage": 5,
+      "price": 71.9,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-brick-set.webp",
+        "alt": "厚亚克力ABCDE五款套组 · 原摊宣独立裁图",
+        "sourceWidth": 553,
+        "sourceHeight": 1017,
+        "sourcePoster": "assets/a09-xinmai/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-xm-fold-0",
+      "name": "镂空折页·海、花、浪",
+      "sourceImage": 6,
+      "price": 15,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-fold-0.webp",
+        "alt": "镂空折页·海、花、浪 · 原摊宣独立裁图",
+        "sourceWidth": 165,
+        "sourceHeight": 285,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-fold-1",
+      "name": "镂空折页·镜与镜",
+      "sourceImage": 6,
+      "price": 15,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-fold-1.webp",
+        "alt": "镂空折页·镜与镜 · 原摊宣独立裁图",
+        "sourceWidth": 166,
+        "sourceHeight": 285,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-fold-2",
+      "name": "镂空折页·致被太阳烤得酥脆的向日葵们啊",
+      "sourceImage": 6,
+      "price": 15,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-fold-2.webp",
+        "alt": "镂空折页·致被太阳烤得酥脆的向日葵们啊 · 原摊宣独立裁图",
+        "sourceWidth": 167,
+        "sourceHeight": 287,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-fold-3",
+      "name": "镂空折页·久病成医",
+      "sourceImage": 6,
+      "price": 15,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-fold-3.webp",
+        "alt": "镂空折页·久病成医 · 原摊宣独立裁图",
+        "sourceWidth": 315,
+        "sourceHeight": 187,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-fold-set",
+      "name": "镂空折页ABCD四款套组",
+      "sourceImage": 6,
+      "price": 47,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-fold-set.webp",
+        "alt": "镂空折页ABCD四款套组 · 原摊宣独立裁图",
+        "sourceWidth": 318,
+        "sourceHeight": 1060,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-shikishi-0",
+      "name": "色纸·A款",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "示意图互有遮挡；单拆8元，四张全套28元并赠E。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-shikishi-0.webp",
+        "alt": "色纸·A款 · 原摊宣独立裁图",
+        "sourceWidth": 211,
+        "sourceHeight": 316,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-shikishi-1",
+      "name": "色纸·B款",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "示意图互有遮挡；单拆8元，四张全套28元并赠E。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-shikishi-1.webp",
+        "alt": "色纸·B款 · 原摊宣独立裁图",
+        "sourceWidth": 189,
+        "sourceHeight": 343,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-shikishi-2",
+      "name": "色纸·C款",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "示意图互有遮挡；单拆8元，四张全套28元并赠E。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-shikishi-2.webp",
+        "alt": "色纸·C款 · 原摊宣独立裁图",
+        "sourceWidth": 179,
+        "sourceHeight": 345,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-shikishi-3",
+      "name": "色纸·D款",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "示意图互有遮挡；单拆8元，四张全套28元并赠E。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-shikishi-3.webp",
+        "alt": "色纸·D款 · 原摊宣独立裁图",
+        "sourceWidth": 174,
+        "sourceHeight": 335,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-shikishi-set",
+      "name": "色纸ABCD四款套组（赠E）",
+      "sourceImage": 6,
+      "price": 28,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "菜单标全打包28元，均价7元并赠1张E。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-shikishi-set.webp",
+        "alt": "色纸ABCD四款套组（赠E） · 原摊宣独立裁图",
+        "sourceWidth": 617,
+        "sourceHeight": 355,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-shikishi-e",
+      "name": "色纸E·套组赠品",
+      "sourceImage": 6,
+      "price": null,
+      "category": "色纸",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "购买ABCD四款色纸套组附赠E，非单卖。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-shikishi-e.webp",
+        "alt": "色纸E·套组赠品 · 原摊宣独立裁图",
+        "sourceWidth": 231,
+        "sourceHeight": 234,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-resin-0",
+      "name": "纸夹胶片·A款",
+      "sourceImage": 6,
+      "price": 12,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-resin-0.webp",
+        "alt": "纸夹胶片·A款 · 原摊宣独立裁图",
+        "sourceWidth": 241,
+        "sourceHeight": 317,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-resin-1",
+      "name": "纸夹胶片·B款",
+      "sourceImage": 6,
+      "price": 12,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-resin-1.webp",
+        "alt": "纸夹胶片·B款 · 原摊宣独立裁图",
+        "sourceWidth": 265,
+        "sourceHeight": 338,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-resin-set",
+      "name": "纸夹胶片两款套组",
+      "sourceImage": 6,
+      "price": 20,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-resin-set.webp",
+        "alt": "纸夹胶片两款套组 · 原摊宣独立裁图",
+        "sourceWidth": 454,
+        "sourceHeight": 353,
+        "sourcePoster": "assets/a09-xinmai/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bag-0",
+      "name": "满52赠纸袋·久病成医",
+      "sourceImage": 7,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "歆麦why个人消费满52元；共三款，此图展示两款。未满也有店铺名小袋子。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bag-0.webp",
+        "alt": "满52赠纸袋·久病成医 · 原摊宣独立裁图",
+        "sourceWidth": 374,
+        "sourceHeight": 387,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bag-1",
+      "name": "满52赠纸袋·悠生梦死",
+      "sourceImage": 7,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "歆麦why个人消费满52元；共三款，此图展示两款。未满也有店铺名小袋子。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bag-1.webp",
+        "alt": "满52赠纸袋·悠生梦死 · 原摊宣独立裁图",
+        "sourceWidth": 378,
+        "sourceHeight": 390,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-1",
+      "name": "书签·1号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-1.webp",
+        "alt": "书签·1号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-2",
+      "name": "书签·2号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-2.webp",
+        "alt": "书签·2号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-3",
+      "name": "书签·3号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-3.webp",
+        "alt": "书签·3号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-4",
+      "name": "书签·4号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-4.webp",
+        "alt": "书签·4号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-5",
+      "name": "书签·5号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-5.webp",
+        "alt": "书签·5号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-6",
+      "name": "书签·6号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-6.webp",
+        "alt": "书签·6号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-7",
+      "name": "书签·7号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-7.webp",
+        "alt": "书签·7号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-8",
+      "name": "书签·8号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-8.webp",
+        "alt": "书签·8号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-9",
+      "name": "书签·9号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-9.webp",
+        "alt": "书签·9号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-10",
+      "name": "书签·10号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-10.webp",
+        "alt": "书签·10号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-11",
+      "name": "书签·11号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-11.webp",
+        "alt": "书签·11号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 486,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-12",
+      "name": "书签·12号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-12.webp",
+        "alt": "书签·12号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 486,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-bookmark-13",
+      "name": "书签·13号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why",
+      "image": {
+        "src": "assets/a09-xinmai/products/a09-xm-bookmark-13.webp",
+        "alt": "书签·13号 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 486,
+        "sourcePoster": "assets/a09-xinmai/menu-7.webp"
+      }
+    },
+    {
+      "id": "a09-xm-sketch-allin",
+      "name": "全收集赠大签绘",
+      "sourceImage": 7,
+      "price": null,
+      "category": "签绘",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "个人制品all in可得一份大签绘；满赠与互换款共15张，数量有限。原图未公开具体图案。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66f51f65000000001d021460/6b002602000000002b006db0?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYet64uWKKeKspuF5LZBncrs=&xsec_source=pc_user",
+      "creatorName": "歆麦why"
+    }
+  ],
+  "counts": {
+    "products": 45,
+    "independentProductImages": 42
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

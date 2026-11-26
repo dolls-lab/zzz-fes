@@ -1,0 +1,311 @@
+{
+  "factions": [
+    {
+      "name": "妄想天使",
+      "aliases": [
+        "Angels of Delusion"
+      ],
+      "members": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方角色总表分别标注三人的阵营为妄想天使。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/news/162519",
+          "detail": "官方「天使邀请函」活动说明明确列出妄想天使成员为千夏、爱芮、南宫羽。"
+        }
+      ]
+    },
+    {
+      "name": "怪啖屋",
+      "aliases": [
+        "Spook Shack"
+      ],
+      "members": [
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "狛野真斗",
+        "伊德海莉"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "简繁中文与英文官方角色总表对应列出五名成员；爱丽丝在官网使用全名爱丽丝·泰姆菲尔德。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/zh-tw/main?catchSpider=1&page=news",
+          "detail": "繁中总表提供怪啖屋与浮波柚叶的完整对应，简中搜索片段偶有漏字。"
+        }
+      ]
+    },
+    {
+      "name": "坎卜斯黑枝",
+      "aliases": [
+        "Krampus Compliance Authority",
+        "KRAMPUS",
+        "黑枝"
+      ],
+      "members": [
+        "琉音",
+        "般岳",
+        "照",
+        "普罗米娅",
+        "菲欧妮"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方角色总表分别列出五人；菲欧妮官网全名为菲欧妮·蕾法爱菈。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/news/161693",
+          "detail": "官方照档案英文自我介绍明确来自TOPS的Krampus Compliance Authority；KRAMPUS在此作为阵营简称，不作为独立角色。"
+        }
+      ]
+    },
+    {
+      "name": "防卫军·白银小队",
+      "aliases": [
+        "白银小队",
+        "Defense Force - Silver Squad"
+      ],
+      "members": [
+        "零号·安比"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方简中总表将零号·安比列在防卫军·白银小队。身份归一层可将其映射至安比，同时保留安比的多阵营关联。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        }
+      ]
+    },
+    {
+      "name": "法厄同",
+      "aliases": [
+        "Phaethon"
+      ],
+      "members": [
+        "哲",
+        "铃",
+        "佩洛伊斯",
+        "Fairy",
+        "伊埃斯"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方总表明确佩洛伊斯为法厄同阵营；哲、铃、Fairy、伊埃斯的团队关联由下列有游戏剧情引用的百科条目补证。伊埃斯是邦布成员，不应将全部邦布继承此阵营。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        },
+        {
+          "url": "https://zzz.mihoyo.com/news/164823",
+          "detail": "官方3.0更新公告明确称佩洛伊斯为法厄同阵营代理人。"
+        },
+        {
+          "url": "https://zenless-zone-zero.fandom.com/wiki/Phaethon",
+          "detail": "可核验二手资料：词条列出Members为Belle、Fairy、Pyrois、Wise，Bangboo为Eous；说明Phaethon由Wise和Belle组成。条目列有序章Emergency、Fairy、Proxy Business、Reconnected等游戏内剧情来源。该项不是声称官网角色总表列出了这四位非代理人成员。"
+        }
+      ]
+    },
+    {
+      "name": "治安局·都市秩序部",
+      "aliases": [
+        "都市秩序部",
+        "Metropolitan Order Division"
+      ],
+      "members": [
+        "希希芙",
+        "赛维里安"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方中文角色总表将两人标为都市秩序部；全称前缀依据日文官方角色档案，与刑侦特勤组作为独立筛选阵营。不得说此全名由2.7更新公告明确更名。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/m/ja-jp/news/166054",
+          "detail": "官方赛维里安代理人档案自我介绍写明治安局都市秩序部；中文官网角色档案写治安局秩序督察。显示名加中点仅统一格式。"
+        }
+      ]
+    },
+    {
+      "name": "外务筹策局",
+      "aliases": [
+        "External Strategy Department"
+      ],
+      "members": [
+        "维琳娜",
+        "诺姆"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方角色总表分别将维琳娜·艾嘉德与诺姆·霍洛维尔归于外务筹策局。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        }
+      ]
+    },
+    {
+      "name": "达识结社",
+      "aliases": [
+        "Covenant of Dayat"
+      ],
+      "members": [
+        "蕾米埃尔"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方角色总表将蕾米埃尔·丹归于达识结社。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        }
+      ]
+    },
+    {
+      "name": "空域巡戍局",
+      "aliases": [
+        "Airspace Patrol Department"
+      ],
+      "members": [
+        "希格莉德"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方角色总表将希格莉德·德拉叙尔归于空域巡戍局。未依据城市或其他职务外推其他NPC归属。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        }
+      ]
+    },
+    {
+      "name": "弗林特工坊",
+      "aliases": [
+        "Flint Workshop"
+      ],
+      "members": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方角色总表将克拉蕾·弗林特、洛克茜·伊芙莉塔·普莱斯归于弗林特工坊。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        },
+        {
+          "url": "https://zzz.mihoyo.com/news/165853",
+          "detail": "官方3.2前瞻预告再次直接称工坊主克拉蕾与助手洛克茜。"
+        }
+      ]
+    },
+    {
+      "name": "罗斯凯利法",
+      "aliases": [
+        "Roscaelifer"
+      ],
+      "members": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方角色总表确实给挽昼使用罗斯凯利法阵营标签，而非因同世界而推断；三名独立人物共享挽昼名号，不是同一人的SP或皮肤。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        },
+        {
+          "url": "https://zzz.mihoyo.com/character?id=166978",
+          "detail": "官方挽昼档案明确这个名字是三人并肩的承诺；角色评价指出三人与初代挽昼不同。"
+        },
+        {
+          "url": "https://www.taptap.cn/moment/874705964228414334",
+          "detail": "父任务已核验的绝区零官号角色展示，列出艾尔妲·挽昼、林德薇恩·挽昼、德蕾琪娜·挽昼。此子任务直接打开该链接失败，姓名由父任务已读取证据继承。"
+        },
+        {
+          "url": "https://zzz.mihoyo.com/news/166026",
+          "detail": "官方3.2更新公告直接提及NPC林德薇恩·挽昼、艾尔妲·挽昼。"
+        }
+      ]
+    },
+    {
+      "name": "未明界域",
+      "aliases": [
+        "Unknown Realm"
+      ],
+      "members": [
+        "卡芙卡",
+        "知更鸟"
+      ],
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+          "detail": "官方角色总表将两位联动角色列为未明界域；不能据此把其他崩坏：星穹铁道角色都归入此阵营。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
+          "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "name": "星期日",
+      "reason": "现有绝区零官方角色总表未列入；不能因为来自同一联动作品就归为未明界域。"
+    },
+    {
+      "name": "KRAMPUS",
+      "reason": "官方英语阵营为Krampus Compliance Authority；本项目将KRAMPUS放在角色字段时，应由主任务核对商品原图是否仅指阵营徽章/标志，不能当独立人物。"
+    },
+    {
+      "name": "其他未明确的NPC",
+      "reason": "君明星、阑洛伊斯、达米安、莱西莉亚、Rosemary、可可、红豆等不在本次已核实的新阵营成员清单；不依所在城市、同框或名字相似强行归类。"
+    }
+  ]
+}

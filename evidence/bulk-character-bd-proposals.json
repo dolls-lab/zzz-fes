@@ -1,0 +1,3238 @@
+{
+  "reviewedIds": [
+    "b01-gk-rosca-orange",
+    "b01-qs-tv-gold",
+    "b01-qs-tv-potion",
+    "b01-qs-blind-stand",
+    "b01-qs-flip-tiger",
+    "b01-qs-flip-miyabi",
+    "b01-qs-flip-dance",
+    "b01-qs-chain-master",
+    "b02-anyu-gift-sketch",
+    "b03-ls-net-badge-1",
+    "b03-ls-net-badge-2",
+    "b03-ls-net-photo-1",
+    "b03-ls-net-photo-2",
+    "b03-ls-net-postcard-1",
+    "b03-ls-net-postcard-2",
+    "b03-ls-net-stand-1",
+    "b03-ls-net-stand-2",
+    "b03-ls-white-tin",
+    "b03-ls-white-acrylic",
+    "b03-ls-white-postcard",
+    "b03-ls-white-badge",
+    "b03-ls-rosca-photo",
+    "b03-ls-energy-photo",
+    "b03-ls-wing-photo",
+    "b03-ls-fashion-badge-1",
+    "b03-ls-fashion-badge-2",
+    "b03-ls-fashion-badge-3",
+    "b03-ls-fashion-badge-4",
+    "b03-ls-fashion-badge-5",
+    "b03-ls-fashion-postcard-1",
+    "b03-ls-fashion-postcard-2",
+    "b03-ls-fashion-postcard-3",
+    "b03-ls-fashion-postcard-4",
+    "b03-ls-fashion-postcard-5",
+    "b03-ls-fashion-photo-1",
+    "b03-ls-fashion-photo-2",
+    "b03-ls-fashion-photo-3",
+    "b03-ls-fashion-photo-4",
+    "b03-ls-fashion-photo-5",
+    "b03-ls-street-badge-1",
+    "b03-ls-street-badge-2",
+    "b03-ls-street-badge-3",
+    "b03-ls-street-badge-4",
+    "b03-ls-street-badge-5",
+    "b03-ls-street-photo-1",
+    "b03-ls-street-photo-2",
+    "b03-ls-street-photo-3",
+    "b03-ls-street-photo-4",
+    "b03-ls-street-photo-5",
+    "b03-ls-tv-magnet-1",
+    "b03-ls-tv-magnet-2",
+    "b03-ls-tv-magnet-3",
+    "b03-ls-tv-magnet-4",
+    "b03-ls-tv-magnet-5",
+    "b03-ls-rhapsody-photo",
+    "b03-ls-rhapsody-mahjong",
+    "b03-ls-quiet-ticket",
+    "b03-ls-quiet-thermo",
+    "b03-ls-quiet-photo",
+    "b03-ls-camellia-scroll",
+    "b03-ls-camellia-photo",
+    "b03-ls-dog-badge",
+    "b03-ls-dog-photo",
+    "b03-ls-beast-ticket",
+    "b03-ls-gift-stamp",
+    "b03-ls-gift-card",
+    "b04-cat-birthday-blind",
+    "b04-cat-birthday-cable-01",
+    "b04-cat-birthday-cable-02",
+    "b04-cat-birthday-cable-03",
+    "b04-cat-birthday-cable-04",
+    "b04-cat-birthday-cable-05",
+    "b04-cat-birthday-cable-06",
+    "b04-cat-birthday-cable-07",
+    "b04-cat-birthday-cable-08",
+    "b04-cat-birthday-charm-01",
+    "b04-cat-birthday-charm-02",
+    "b04-cat-birthday-charm-03",
+    "b04-cat-birthday-charm-04",
+    "b04-cat-birthday-charm-05",
+    "b04-cat-birthday-charm-06",
+    "b04-cat-birthday-charm-07",
+    "b04-cat-birthday-charm-08",
+    "b04-cat-angels-beat-memo",
+    "b04-cat-gift-bag",
+    "b04-cat-gift-blind",
+    "b04-cat-gift-cable",
+    "b05-tn-secret-1",
+    "b05-tn-secret-2",
+    "b05-tn-secret-3",
+    "b05-tn-secret-4",
+    "b05-tn-secret-5",
+    "b05-tn-secret-6",
+    "b05-tn-secret-7",
+    "b05-tn-secret-8",
+    "b05-tn-secret-9",
+    "b05-tn-secret-10",
+    "b05-tn-secret-11",
+    "b05-tn-secret-12",
+    "b05-tn-secret-13",
+    "b05-tn-secret-14",
+    "b05-tn-secret-15",
+    "b05-tn-secret-16",
+    "b05-tn-secret-17",
+    "b05-tn-secret-18",
+    "b05-tn-secret-19",
+    "b05-tn-secret-20",
+    "b05-tn-secret-21",
+    "b05-tn-secret-set",
+    "b05-tn-pvc-heart",
+    "b05-tn-pvc-threeinch",
+    "b05-tn-gift-any",
+    "b05-55-wing-badge",
+    "b05-55-wing-card",
+    "b05-55-wing-pc",
+    "b05-55-wing-bag",
+    "b05-55-cotton-0-0",
+    "b05-55-cotton-0-1",
+    "b05-55-cotton-0-2",
+    "b05-55-cotton-1-0",
+    "b05-55-cotton-1-1",
+    "b05-55-cotton-1-2",
+    "b05-55-gift99-0",
+    "b05-55-gift99-1",
+    "b05-55-gift99-2",
+    "b05-55-gift99-3",
+    "b05-55-free-polaroid-0",
+    "b05-55-free-polaroid-1",
+    "b05-55-activity-card-0",
+    "b05-55-activity-card-1",
+    "b07-coria-free-bag",
+    "b07-maguazuo-card1",
+    "b07-maguazuo-card2",
+    "b07-maguazuo-card3",
+    "b07-maguazuo-card4",
+    "b07-maguazuo-card5",
+    "b07-maguazuo-badge58-2",
+    "b07-maguazuo-movie-key2",
+    "b07-maguazuo-movie-key3",
+    "b07-maguazuo-winter-yixuan-card",
+    "b07-maguazuo-winter-yixuan-key",
+    "b07-lxae-q-key11",
+    "b07-noah-lidu-postcard-set",
+    "b08-yuyi-gift-postcard",
+    "b08-yuyi-gift-poster",
+    "b08-yan-bigdog-badge",
+    "b08-yan-bigdog-charm",
+    "b08-yan-judgement-badge",
+    "b08-yan-judgement-paper",
+    "b08-yan-judgement-acrylic",
+    "b09-xmm-stand8",
+    "b09-xmm-stand12",
+    "b09-xmm-stand19",
+    "b09-xmm-key8",
+    "b09-xmm-key15",
+    "b09-xmm-badge584",
+    "b09-xmm-badge588",
+    "b09-xmm-badge5813",
+    "b09-xmm-paper107",
+    "b09-xmm-paper108",
+    "b09-xmm-paper1012",
+    "b09-xmm-badge75-2",
+    "b09-xmm-soft7",
+    "b09-xmm-soft8",
+    "b09-xmm-soft9",
+    "b09-xmm-soft10",
+    "b09-xmm-soft13",
+    "b09-xmm-paper21-4",
+    "b09-xmm-paper21-8",
+    "b09-xmm-clear7",
+    "b09-xmm-clear8",
+    "b09-xmm-clear9",
+    "b09-xmm-clear12",
+    "b09-xmm-clear16",
+    "b09-xmm-clear20",
+    "b09-xmm-free-badge4",
+    "d02-seseren-random-play-wallet",
+    "d02-apple-soft-charm-1",
+    "d02-apple-soft-charm-2",
+    "d02-apple-soft-charm-3",
+    "d02-apple-magnetic-pair-1",
+    "d02-apple-magnetic-pair-2",
+    "d02-apple-plush-10cm",
+    "d02-apple-plush-15cm",
+    "d02-apple-memo-addon",
+    "d02-apple-bag-addon",
+    "d02-apple-gift-100",
+    "d05-noah-bonsai-micro",
+    "d05-noah-archive-memory-badge",
+    "d05-noah-archive-memory-folder",
+    "d05-noah-archive-memory-postcard",
+    "d05-noah-archive-memory-poster",
+    "d05-noah-archive-memory-acrylic",
+    "d05-noah-archive-memory-fold-gift",
+    "d05-noah-archive-tea-badge",
+    "d05-noah-archive-tea-folder",
+    "d05-noah-archive-tea-postcard",
+    "d05-noah-archive-tea-poster",
+    "d05-noah-archive-tea-acrylic",
+    "d05-noah-archive-tea-fold-gift",
+    "d05-noah-archive-puzzle-badge",
+    "d05-noah-archive-puzzle-folder",
+    "d05-noah-archive-puzzle-postcard",
+    "d05-noah-archive-puzzle-poster",
+    "d05-noah-archive-puzzle-acrylic",
+    "d05-noah-archive-puzzle-fold-gift",
+    "d05-noah-archive-action-shark",
+    "d05-noah-archive-action-fall",
+    "d05-noah-archive-action-thrust",
+    "d05-noah-socks-tiger",
+    "d07-xigua-p2-silver-badge-glasses",
+    "d07-xigua-p2-scent",
+    "d07-xigua-p2-silver-board",
+    "d07-xigua-p2-postcard-1",
+    "d07-xigua-p2-postcard-2",
+    "d07-xigua-p2-postcard-3",
+    "d07-xigua-p2-postcard-4",
+    "d07-xigua-p2-postcard-5",
+    "d07-xigua-p2-postcard-five",
+    "freeze-frame-postcards",
+    "remember-light-postcards",
+    "2027-calendar",
+    "d09-menu3-birthday-badge-set",
+    "2026-kv-poster",
+    "countdown-card",
+    "character-stamp",
+    "movie-card",
+    "kkomda-care-sticker-pack",
+    "kkomda-blanket-care",
+    "kkomda-frank-laser-card-set",
+    "kkomda-event-stamping"
+  ],
+  "proposals": [
+    {
+      "id": "b01-gk-rosca-orange",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b01-goukong/products/b01-gk-rosca-orange.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b01-qs-tv-gold",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/b01-qiyueshu/products/b01-qs-tv-gold.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "画面为图形、问号占位或资料夹封套装饰，没有可供角色识别的人物。"
+    },
+    {
+      "id": "b01-qs-tv-potion",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b01-qiyueshu/products/b01-qs-tv-potion.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b01-qs-blind-stand",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b01-qiyueshu/products/b01-qs-blind-stand.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "b01-qs-flip-tiger",
+      "oldCharacters": [],
+      "newCharacters": [
+        "橘福福"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b01-qiyueshu/products/b01-qs-flip-tiger.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "图中为金橙发虎耳、虎纹和对应衣装的橘福福；以实际人物图确认。"
+    },
+    {
+      "id": "b01-qs-flip-miyabi",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b01-qiyueshu/products/b01-qs-flip-miyabi.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "黑色长发、尖狐耳和额前刘海组合与星见雅一致，部分原图亦印 Miyabi。"
+    },
+    {
+      "id": "b01-qs-flip-dance",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b01-qiyueshu/products/b01-qs-flip-dance.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b01-qs-chain-master",
+      "oldCharacters": [],
+      "newCharacters": [
+        "橘福福"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b01-qiyueshu/products/b01-qs-chain-master.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "图中为金橙发虎耳、虎纹和对应衣装的橘福福；以实际人物图确认。"
+    },
+    {
+      "id": "b02-anyu-gift-sketch",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/b02-anyu/products/b02-anyu-gift-sketch.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "画面为图形、问号占位或资料夹封套装饰，没有可供角色识别的人物。"
+    },
+    {
+      "id": "b03-ls-net-badge-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-net-badge-1.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b03-ls-net-badge-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-net-badge-2.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "b03-ls-net-photo-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-net-photo-1.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "b03-ls-net-photo-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-net-photo-2.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b03-ls-net-postcard-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-net-postcard-1.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "b03-ls-net-postcard-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-net-postcard-2.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b03-ls-net-stand-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-net-stand-1.webp",
+        "evidence/bulk-character-bd-review/sheet-01.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "b03-ls-net-stand-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-net-stand-2.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b03-ls-white-tin",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-white-tin.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-white-acrylic",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-white-acrylic.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-white-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-white-postcard.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-white-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-white-badge.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-rosca-photo",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-rosca-photo.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "画面前排为银白兽耳金瞳男子与黑蓝发黄瞳男子，分别对应赛维里安和浅羽悠真；背景小头像重复两人。"
+    },
+    {
+      "id": "b03-ls-energy-photo",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-energy-photo.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "黑短发红挑染、红瞳及鲨鱼/女仆衣装对应艾莲；同图不同制品共同复核。"
+    },
+    {
+      "id": "b03-ls-wing-photo",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-wing-photo.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b03-ls-fashion-badge-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-badge-1.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "浅绿双侧发束与黑色发夹、制服对应千夏；卡面印 Sunna。"
+    },
+    {
+      "id": "b03-ls-fashion-badge-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-badge-2.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "黑发双侧束、猫耳装饰与红黑舞台造型对应南宫羽。"
+    },
+    {
+      "id": "b03-ls-fashion-badge-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-badge-3.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b03-ls-fashion-badge-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-badge-4.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "金色侧分发、异色瞳与礼服造型对应雨果；新风尚卡面底部印 VLAD，街角款印 HUGO。"
+    },
+    {
+      "id": "b03-ls-fashion-badge-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-badge-5.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "b03-ls-fashion-postcard-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-postcard-1.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "黑发双侧束、猫耳装饰与红黑舞台造型对应南宫羽。"
+    },
+    {
+      "id": "b03-ls-fashion-postcard-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-postcard-2.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b03-ls-fashion-postcard-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-postcard-3.webp",
+        "evidence/bulk-character-bd-review/sheet-02.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "b03-ls-fashion-postcard-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-postcard-4.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "金色侧分发、异色瞳与礼服造型对应雨果；新风尚卡面底部印 VLAD，街角款印 HUGO。"
+    },
+    {
+      "id": "b03-ls-fashion-postcard-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-postcard-5.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "浅绿双侧发束与黑色发夹、制服对应千夏；卡面印 Sunna。"
+    },
+    {
+      "id": "b03-ls-fashion-photo-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-photo-1.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "黑发双侧束、猫耳装饰与红黑舞台造型对应南宫羽。"
+    },
+    {
+      "id": "b03-ls-fashion-photo-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-photo-2.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b03-ls-fashion-photo-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-photo-3.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "b03-ls-fashion-photo-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-photo-4.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "金色侧分发、异色瞳与礼服造型对应雨果；新风尚卡面底部印 VLAD，街角款印 HUGO。"
+    },
+    {
+      "id": "b03-ls-fashion-photo-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-fashion-photo-5.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "浅绿双侧发束与黑色发夹、制服对应千夏；卡面印 Sunna。"
+    },
+    {
+      "id": "b03-ls-street-badge-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-badge-1.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "黑短发红挑染、红瞳及鲨鱼/女仆衣装对应艾莲；同图不同制品共同复核。"
+    },
+    {
+      "id": "b03-ls-street-badge-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-badge-2.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "黑色长发、尖狐耳和额前刘海组合与星见雅一致，部分原图亦印 Miyabi。"
+    },
+    {
+      "id": "b03-ls-street-badge-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-badge-3.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-street-badge-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-badge-4.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "金色侧分发、异色瞳与礼服造型对应雨果；新风尚卡面底部印 VLAD，街角款印 HUGO。"
+    },
+    {
+      "id": "b03-ls-street-badge-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-badge-5.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "红棕短发、墨镜与机车服对应莱特；徽章印 Lighter。"
+    },
+    {
+      "id": "b03-ls-street-photo-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-photo-1.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "黑短发红挑染、红瞳及鲨鱼/女仆衣装对应艾莲；同图不同制品共同复核。"
+    },
+    {
+      "id": "b03-ls-street-photo-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-photo-2.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "黑色长发、尖狐耳和额前刘海组合与星见雅一致，部分原图亦印 Miyabi。"
+    },
+    {
+      "id": "b03-ls-street-photo-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-photo-3.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-street-photo-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-photo-4.webp",
+        "evidence/bulk-character-bd-review/sheet-03.jpg"
+      ],
+      "reason": "金色侧分发、异色瞳与礼服造型对应雨果；新风尚卡面底部印 VLAD，街角款印 HUGO。"
+    },
+    {
+      "id": "b03-ls-street-photo-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-street-photo-5.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "红棕短发、墨镜与机车服对应莱特；徽章印 Lighter。"
+    },
+    {
+      "id": "b03-ls-tv-magnet-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-tv-magnet-1.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "b03-ls-tv-magnet-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-tv-magnet-2.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "黑短发红挑染、红瞳及鲨鱼/女仆衣装对应艾莲；同图不同制品共同复核。"
+    },
+    {
+      "id": "b03-ls-tv-magnet-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-tv-magnet-3.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b03-ls-tv-magnet-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-tv-magnet-4.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "黑色长发、尖狐耳和额前刘海组合与星见雅一致，部分原图亦印 Miyabi。"
+    },
+    {
+      "id": "b03-ls-tv-magnet-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-tv-magnet-5.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "黑蓝短发、金黄眼睛与耳侧挑染对应浅羽悠真；同图印 Asaba Harumasa。"
+    },
+    {
+      "id": "b03-ls-rhapsody-photo",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-rhapsody-photo.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "b03-ls-rhapsody-mahjong",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-rhapsody-mahjong.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "b03-ls-quiet-ticket",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-quiet-ticket.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-quiet-thermo",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-quiet-thermo.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-quiet-photo",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-quiet-photo.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-camellia-scroll",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-camellia-scroll.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b03-ls-camellia-photo",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-camellia-photo.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b03-ls-dog-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-dog-badge.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-dog-photo",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-dog-photo.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b03-ls-beast-ticket",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-beast-ticket.webp",
+        "evidence/bulk-character-bd-review/sheet-04.jpg"
+      ],
+      "reason": "金色侧分发、异色瞳与礼服造型对应雨果；新风尚卡面底部印 VLAD，街角款印 HUGO。"
+    },
+    {
+      "id": "b03-ls-gift-stamp",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-gift-stamp.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "b03-ls-gift-card",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔",
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b03-lingshan/products/b03-ls-gift-card.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "两款透明卡各自出现蕾米埃尔和星见雅，角色发色、头饰及卡面名称均可对应。"
+    },
+    {
+      "id": "b04-cat-birthday-blind",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔",
+        "薇薇安",
+        "星见雅",
+        "叶瞬光",
+        "菲欧妮",
+        "艾莲",
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-blind.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "套组实际展示八个角色；同系列数据线扣印 Remielle、Vivian、Miyabi、YeShun、Phoenix、Ellen、Severian、Harumasa，可逐格对应。"
+    },
+    {
+      "id": "b04-cat-birthday-cable-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-cable-01.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b04-cat-birthday-cable-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-cable-02.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b04-cat-birthday-cable-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-cable-03.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "黑色长发、尖狐耳和额前刘海组合与星见雅一致，部分原图亦印 Miyabi。"
+    },
+    {
+      "id": "b04-cat-birthday-cable-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-cable-04.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "b04-cat-birthday-cable-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-cable-05.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b04-cat-birthday-cable-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-cable-06.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "黑短发红挑染、红瞳及鲨鱼/女仆衣装对应艾莲；同图不同制品共同复核。"
+    },
+    {
+      "id": "b04-cat-birthday-cable-07",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-cable-07.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "b04-cat-birthday-cable-08",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-cable-08.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "黑蓝短发、金黄眼睛与耳侧挑染对应浅羽悠真；同图印 Asaba Harumasa。"
+    },
+    {
+      "id": "b04-cat-birthday-charm-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-charm-01.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "紫发、蝴蝶/蓝黑头饰与薇薇安一致；净系列原图印 Vivian Banshee。"
+    },
+    {
+      "id": "b04-cat-birthday-charm-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-charm-02.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b04-cat-birthday-charm-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-charm-03.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "b04-cat-birthday-charm-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-charm-04.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "黑色长发、尖狐耳和额前刘海组合与星见雅一致，部分原图亦印 Miyabi。"
+    },
+    {
+      "id": "b04-cat-birthday-charm-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-charm-05.webp",
+        "evidence/bulk-character-bd-review/sheet-05.jpg"
+      ],
+      "reason": "黑短发红挑染、红瞳及鲨鱼/女仆衣装对应艾莲；同图不同制品共同复核。"
+    },
+    {
+      "id": "b04-cat-birthday-charm-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-charm-06.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b04-cat-birthday-charm-07",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-charm-07.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "黑蓝短发、金黄眼睛与耳侧挑染对应浅羽悠真；同图印 Asaba Harumasa。"
+    },
+    {
+      "id": "b04-cat-birthday-charm-08",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-birthday-charm-08.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "b04-cat-angels-beat-memo",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-angels-beat-memo.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b04-cat-gift-bag",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-gift-bag.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "b04-cat-gift-blind",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔",
+        "薇薇安",
+        "星见雅",
+        "叶瞬光",
+        "菲欧妮",
+        "艾莲",
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-gift-blind.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "套组实际展示八个角色；同系列数据线扣印 Remielle、Vivian、Miyabi、YeShun、Phoenix、Ellen、Severian、Harumasa，可逐格对应。"
+    },
+    {
+      "id": "b04-cat-gift-cable",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔",
+        "薇薇安",
+        "星见雅",
+        "叶瞬光",
+        "菲欧妮",
+        "艾莲",
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b04-catcenter/products/b04-cat-gift-cable.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "套组实际展示八个角色；同系列数据线扣印 Remielle、Vivian、Miyabi、YeShun、Phoenix、Ellen、Severian、Harumasa，可逐格对应。"
+    },
+    {
+      "id": "b05-tn-secret-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-1.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-2.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-3.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-4",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-4.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-5",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-5.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-6",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-6.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-7",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-7.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-8",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-8.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-9",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-9.webp",
+        "evidence/bulk-character-bd-review/sheet-06.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-10.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b05-tn-secret-11",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-11.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "黑色长发、尖狐耳和额前刘海组合与星见雅一致，部分原图亦印 Miyabi。"
+    },
+    {
+      "id": "b05-tn-secret-12",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-12.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "黑蓝短发、金黄眼睛与耳侧挑染对应浅羽悠真；同图印 Asaba Harumasa。"
+    },
+    {
+      "id": "b05-tn-secret-13",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-13.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-14",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-14.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-15",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-15.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-16",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-16.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-17",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-17.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-18",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-18.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b05-tn-secret-19",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-19.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "画中为白毛狼希人，长狼吻、耳形与眼罩/执事服对应莱卡恩；多款印 Lycaon。"
+    },
+    {
+      "id": "b05-tn-secret-20",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-20.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "黑蓝短发、侧面发夹、深浅拼接外套对应主角铃。"
+    },
+    {
+      "id": "b05-tn-secret-21",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-21.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "灰色短发、男主角夹克对应哲。"
+    },
+    {
+      "id": "b05-tn-secret-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅",
+        "浅羽悠真",
+        "莱卡恩",
+        "铃",
+        "哲"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-secret-set.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "21款杯垫总图中可确认星见雅、浅羽悠真、莱卡恩、铃、哲；其余黑白小幅人物暂未可靠定名。"
+    },
+    {
+      "id": "b05-tn-pvc-heart",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-pvc-heart.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "图中实际展示黑发、粉发与绿发三位妄想天使角色，对应南宫羽、爱芮、千夏。"
+    },
+    {
+      "id": "b05-tn-pvc-threeinch",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-pvc-threeinch.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "b05-tn-gift-any",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅",
+        "仪玄",
+        "叶瞬光"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/b05-tongrennv/products/b05-tn-gift-any.webp",
+        "evidence/bulk-character-bd-review/sheet-07.jpg"
+      ],
+      "reason": "五人黑白合照中可确认星见雅的狐耳、仪玄的白发额饰、叶瞬光的红白头饰；其余两人暂未可靠定名。"
+    },
+    {
+      "id": "b05-55-wing-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-wing-badge.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b05-55-wing-card",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-wing-card.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b05-55-wing-pc",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-wing-pc.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b05-55-wing-bag",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-wing-bag.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b05-55-cotton-0-0",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-cotton-0-0.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b05-55-cotton-0-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-cotton-0-1.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b05-55-cotton-0-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-cotton-0-2.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b05-55-cotton-1-0",
+      "oldCharacters": [],
+      "newCharacters": [
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-cotton-1-0.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "evidence/bulk-character-bd-review/roxy-official.jpg"
+      ],
+      "reason": "官方立绘交叉确认：薄荷绿短发、红瞳、眼镜、黑色头带/金属夹，属于洛克茜，不是可琳。"
+    },
+    {
+      "id": "b05-55-cotton-1-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-cotton-1-1.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "evidence/bulk-character-bd-review/roxy-official.jpg"
+      ],
+      "reason": "官方立绘交叉确认：薄荷绿短发、红瞳、眼镜、黑色头带/金属夹，属于洛克茜，不是可琳。"
+    },
+    {
+      "id": "b05-55-cotton-1-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-cotton-1-2.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "evidence/bulk-character-bd-review/roxy-official.jpg"
+      ],
+      "reason": "官方立绘交叉确认：薄荷绿短发、红瞳、眼镜、黑色头带/金属夹，属于洛克茜，不是可琳。"
+    },
+    {
+      "id": "b05-55-gift99-0",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-gift99-0.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg"
+      ],
+      "reason": "图中实际展示黑发、粉发与绿发三位妄想天使角色，对应南宫羽、爱芮、千夏。"
+    },
+    {
+      "id": "b05-55-gift99-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-gift99-1.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b05-55-gift99-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-gift99-2.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "b05-55-gift99-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-gift99-3.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg"
+      ],
+      "reason": "黑蓝短发、金黄眼睛与耳侧挑染对应浅羽悠真；同图印 Asaba Harumasa。"
+    },
+    {
+      "id": "b05-55-free-polaroid-0",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-free-polaroid-0.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg"
+      ],
+      "reason": "黑蓝短发、金黄眼睛与耳侧挑染对应浅羽悠真；同图印 Asaba Harumasa。"
+    },
+    {
+      "id": "b05-55-free-polaroid-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-free-polaroid-1.webp",
+        "evidence/bulk-character-bd-review/sheet-08.jpg",
+        "evidence/bulk-character-bd-review/roxy-official.jpg"
+      ],
+      "reason": "官方立绘交叉确认：薄荷绿短发、红瞳、眼镜、黑色头带/金属夹，属于洛克茜，不是可琳。"
+    },
+    {
+      "id": "b05-55-activity-card-0",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-activity-card-0.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/163799",
+        "evidence/bulk-character-bd-review/remielle-official.jpg"
+      ],
+      "reason": "粉色斜分发、银蓝星形发饰及翼/羽毛对应官方蕾米埃尔；部分原图印 Remielle。"
+    },
+    {
+      "id": "b05-55-activity-card-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b05-wuwanwu/products/b05-55-activity-card-1.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-coria-free-bag",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b07-lvtu-part1/products/b07-coria-free-bag.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "纸袋两面分别为粉发星饰翼人蕾米埃尔与妄想天使三人合照。"
+    },
+    {
+      "id": "b07-maguazuo-card1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-card1.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-maguazuo-card2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-card2.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-maguazuo-card3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-card3.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-maguazuo-card4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-card4.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "b07-maguazuo-card5",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-card5.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-maguazuo-badge58-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-badge58-2.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-maguazuo-movie-key2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key2.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-maguazuo-movie-key3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key3.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-maguazuo-winter-yixuan-card",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-winter-yixuan-card.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-maguazuo-winter-yixuan-key",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b07-lvtu-part2/products/b07-maguazuo-winter-yixuan-key.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b07-lxae-q-key11",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b07-lvtu-part3/products/b07-lxae-q-key11.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "b07-noah-lidu-postcard-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安",
+        "雨果",
+        "莱特",
+        "浅羽悠真",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "11号",
+        "扳机",
+        "零号·安比",
+        "席德"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/b07-lvtu-part4/products/b07-noah-lidu-postcard-set.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "923×793原图逐格复核：左上薇薇安/雨果、上中莱特、右上对空六课四人、中央妄想天使三人、右下奥波勒斯四位可辨人物；其余数名小人物暂未定名。"
+    },
+    {
+      "id": "b08-yuyi-gift-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/b08-lvtu-part1/products/b08-yuyi-gift-postcard.webp",
+        "evidence/bulk-character-bd-review/sheet-09.jpg"
+      ],
+      "reason": "粉发星饰人物可确认蕾米埃尔，另一位紫发角色细节不足，暂不定名。"
+    },
+    {
+      "id": "b08-yuyi-gift-poster",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/b08-lvtu-part1/products/b08-yuyi-gift-poster.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg"
+      ],
+      "reason": "粉发星饰人物可确认蕾米埃尔，另一位紫发角色细节不足，暂不定名。"
+    },
+    {
+      "id": "b08-yan-bigdog-badge",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b08-lvtu-part2/products/b08-yan-bigdog-badge.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b08-yan-bigdog-charm",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b08-lvtu-part2/products/b08-yan-bigdog-charm.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b08-yan-judgement-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b08-lvtu-part2/products/b08-yan-judgement-badge.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b08-yan-judgement-paper",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b08-lvtu-part2/products/b08-yan-judgement-paper.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b08-yan-judgement-acrylic",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b08-lvtu-part2/products/b08-yan-judgement-acrylic.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b09-xmm-stand8",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-stand8.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b09-xmm-stand12",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-stand12.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-stand19",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-stand19.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "evidence/bulk-character-a01-review/page-6.jpg"
+      ],
+      "reason": "金色长侧刘海、紫瞳、耳环及黑颈饰对应伊芙琳；与A01原菜单明确印EVELYN的角色图交叉核对。"
+    },
+    {
+      "id": "b09-xmm-key8",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-key8.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "evidence/bulk-character-a01-review/page-6.jpg"
+      ],
+      "reason": "金色长侧刘海、紫瞳、耳环及黑颈饰对应伊芙琳；与A01原菜单明确印EVELYN的角色图交叉核对。"
+    },
+    {
+      "id": "b09-xmm-key15",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-key15.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-badge584",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-badge584.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-badge588",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-badge588.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b09-xmm-badge5813",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-badge5813.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "evidence/bulk-character-a01-review/page-6.jpg"
+      ],
+      "reason": "金色长侧刘海、紫瞳、耳环及黑颈饰对应伊芙琳；与A01原菜单明确印EVELYN的角色图交叉核对。"
+    },
+    {
+      "id": "b09-xmm-paper107",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-paper107.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "evidence/bulk-character-a01-review/page-6.jpg"
+      ],
+      "reason": "金色长侧刘海、紫瞳、耳环及黑颈饰对应伊芙琳；与A01原菜单明确印EVELYN的角色图交叉核对。"
+    },
+    {
+      "id": "b09-xmm-paper108",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-paper108.webp",
+        "evidence/bulk-character-bd-review/sheet-10.jpg",
+        "https://zenless.hoyoverse.com/zh-cn/news/166053",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "浅金发、两侧圆形金饰、红色结饰/白色衣装与官方菲欧妮立绘一致；同图不同制品共同复核。"
+    },
+    {
+      "id": "b09-xmm-paper1012",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-paper1012.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-badge75-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-badge75-2.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-soft7",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-soft7.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-soft8",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-soft8.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-soft9",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-soft9.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-soft10",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-soft10.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-soft13",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-soft13.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-paper21-4",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-paper21-4.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-paper21-8",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-paper21-8.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-clear7",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-clear7.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-clear8",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-clear8.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-clear9",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-clear9.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-clear12",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-clear12.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-clear16",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-clear16.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-clear20",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-clear20.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "b09-xmm-free-badge4",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/b09-xumengmeng/products/b09-xmm-free-badge4.webp",
+        "evidence/bulk-character-bd-review/sheet-11.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "d02-seseren-random-play-wallet",
+      "oldCharacters": [],
+      "newCharacters": [
+        "邦布"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d02-seseren/products/d02-seseren-random-play-wallet.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "钱包图可见多只邦布；小幅人脸/其他图标暂未可靠定名。"
+    },
+    {
+      "id": "d02-apple-soft-charm-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-soft-charm-1.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "d02-apple-soft-charm-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-soft-charm-2.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "d02-apple-soft-charm-3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-soft-charm-3.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "d02-apple-magnetic-pair-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-magnetic-pair-1.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "双挂中的灰发男主角可确认哲；另一名浅紫发女仆造型暂未可靠定名。"
+    },
+    {
+      "id": "d02-apple-magnetic-pair-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-magnetic-pair-2.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "d02-apple-plush-10cm",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-plush-10cm.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "d02-apple-plush-15cm",
+      "oldCharacters": [],
+      "newCharacters": [
+        "橘福福"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-plush-15cm.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "图中为金橙发虎耳、虎纹和对应衣装的橘福福；以实际人物图确认。"
+    },
+    {
+      "id": "d02-apple-memo-addon",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-memo-addon.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "d02-apple-bag-addon",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-bag-addon.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "d02-apple-gift-100",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d02-superapple-menu/products/d02-apple-gift-100.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "d05-noah-bonsai-micro",
+      "oldCharacters": [],
+      "newCharacters": [
+        "橘福福"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-bonsai-micro.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "主角为金发虎耳橘福福；盆景内还有多个人物小头像，细节不足以逐一可靠定名。"
+    },
+    {
+      "id": "d05-noah-archive-memory-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-memory-badge.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "d05-noah-archive-memory-folder",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-memory-folder.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "d05-noah-archive-memory-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-memory-postcard.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "d05-noah-archive-memory-poster",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-memory-poster.webp",
+        "evidence/bulk-character-bd-review/sheet-12.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "d05-noah-archive-memory-acrylic",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-memory-acrylic.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "白/棕双发色、红白头饰、红白衣装等与叶瞬光两形态对应；同角色变体仅计一人。"
+    },
+    {
+      "id": "d05-noah-archive-memory-fold-gift",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-memory-fold-gift.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "画面为图形、问号占位或资料夹封套装饰，没有可供角色识别的人物。"
+    },
+    {
+      "id": "d05-noah-archive-tea-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-tea-badge.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "绿发双侧束、绿色眼睛与治安官衣装对应青衣。"
+    },
+    {
+      "id": "d05-noah-archive-tea-folder",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-tea-folder.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "午茶场景前排绿发人物可确认青衣；背景角色及遮挡人物暂未可靠逐一确认。"
+    },
+    {
+      "id": "d05-noah-archive-tea-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-tea-postcard.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "午茶场景前排绿发人物可确认青衣；背景角色及遮挡人物暂未可靠逐一确认。"
+    },
+    {
+      "id": "d05-noah-archive-tea-poster",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-tea-poster.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "午茶场景前排绿发人物可确认青衣；背景角色及遮挡人物暂未可靠逐一确认。"
+    },
+    {
+      "id": "d05-noah-archive-tea-acrylic",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-tea-acrylic.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "午茶场景前排绿发人物可确认青衣；背景角色及遮挡人物暂未可靠逐一确认。"
+    },
+    {
+      "id": "d05-noah-archive-tea-fold-gift",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-tea-fold-gift.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "画面为图形、问号占位或资料夹封套装饰，没有可供角色识别的人物。"
+    },
+    {
+      "id": "d05-noah-archive-puzzle-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-puzzle-badge.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "橙色发与双丸子头、护目镜及工装对应珂蕾妲。"
+    },
+    {
+      "id": "d05-noah-archive-puzzle-folder",
+      "oldCharacters": [],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-puzzle-folder.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "主画面可确认珂蕾妲；旁侧成人背影身份不明，不按阵营扩充。"
+    },
+    {
+      "id": "d05-noah-archive-puzzle-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-puzzle-postcard.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "主画面可确认珂蕾妲；旁侧成人背影身份不明，不按阵营扩充。"
+    },
+    {
+      "id": "d05-noah-archive-puzzle-poster",
+      "oldCharacters": [],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-puzzle-poster.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "主画面可确认珂蕾妲；旁侧成人背影身份不明，不按阵营扩充。"
+    },
+    {
+      "id": "d05-noah-archive-puzzle-acrylic",
+      "oldCharacters": [],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-puzzle-acrylic.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "主画面可确认珂蕾妲；旁侧成人背影身份不明，不按阵营扩充。"
+    },
+    {
+      "id": "d05-noah-archive-puzzle-fold-gift",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-puzzle-fold-gift.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "画面为图形、问号占位或资料夹封套装饰，没有可供角色识别的人物。"
+    },
+    {
+      "id": "d05-noah-archive-action-shark",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-action-shark.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "黑短发红挑染、红瞳及鲨鱼/女仆衣装对应艾莲；同图不同制品共同复核。"
+    },
+    {
+      "id": "d05-noah-archive-action-fall",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-action-fall.webp",
+        "evidence/bulk-character-bd-review/sheet-13.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "d05-noah-archive-action-thrust",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-archive-action-thrust.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "d05-noah-socks-tiger",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d05-noah/products/d05-noah-socks-tiger.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "已逐图审阅；现有裁图中的身份特征或姓名不足以可靠定名，保留待确认。"
+    },
+    {
+      "id": "d07-xigua-p2-silver-badge-glasses",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-silver-badge-glasses.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "d07-xigua-p2-scent",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-scent.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "d07-xigua-p2-silver-board",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-silver-board.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "d07-xigua-p2-postcard-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-postcard-1.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "d07-xigua-p2-postcard-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-postcard-2.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "d07-xigua-p2-postcard-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-postcard-3.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "d07-xigua-p2-postcard-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-postcard-4.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "d07-xigua-p2-postcard-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-postcard-5.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "银白兽耳、金瞳、深色高领及金色饰件对应赛维里安；同图色纸可读 Severian Lowell。"
+    },
+    {
+      "id": "d07-xigua-p2-postcard-five",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d07-xigua/products/d07-xigua-p2-postcard-five.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "选购示例中白发兽耳眼镜人物为赛维里安；剩余小图不足以完整确认。"
+    },
+    {
+      "id": "freeze-frame-postcards",
+      "oldCharacters": [],
+      "newCharacters": [
+        "橘福福"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d09/products/freeze-frame-postcards.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "六张明信片中的金发虎耳人物可确认橘福福；其余低分辨率人物暂不强行定名。"
+    },
+    {
+      "id": "remember-light-postcards",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d09/products/remember-light-postcards.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "六张情景卡中间左侧人物可确认叶瞬光；其余群像细节不足以可靠逐一定名。"
+    },
+    {
+      "id": "2027-calendar",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d09/products/2027-calendar.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "d09-menu3-birthday-badge-set",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d09/products/d09-menu3-birthday-badge-set.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "2026-kv-poster",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "蕾米埃尔",
+        "千夏",
+        "邦布"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d09/products/2026-kv-poster.webp",
+        "evidence/bulk-character-bd-review/sheet-14.jpg"
+      ],
+      "reason": "生日会主图可确认前景铃、哲、邦布与右侧粉发有翼蕾米埃尔、浅绿发千夏；背景小人物暂未可靠逐一定名。"
+    },
+    {
+      "id": "countdown-card",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔",
+        "铃",
+        "哲",
+        "邦布"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d09/products/countdown-card.webp",
+        "evidence/bulk-character-bd-review/sheet-15.jpg"
+      ],
+      "reason": "倒数卡前景粉发星饰翼人蕾米埃尔、蓝发铃、灰发哲、录像机邦布可辨；其他小人物待确认。"
+    },
+    {
+      "id": "character-stamp",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮",
+        "邦布",
+        "铃",
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d09/products/character-stamp.webp",
+        "evidence/bulk-character-bd-review/sheet-15.jpg"
+      ],
+      "reason": "四枚印章逐一为粉色短发黑侧蝴蝶结的爱芮、黄色邦布、蓝发铃、灰发哲。"
+    },
+    {
+      "id": "movie-card",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d09/products/movie-card.webp",
+        "evidence/bulk-character-bd-review/sheet-15.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    },
+    {
+      "id": "kkomda-care-sticker-pack",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真",
+        "赛维里安",
+        "橘福福",
+        "艾莲",
+        "星见雅",
+        "月城柳"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d09-kkomda/products/kkomda-care-sticker-pack.webp",
+        "evidence/bulk-character-bd-review/sheet-15.jpg"
+      ],
+      "reason": "贴纸包中可以辨认黑蓝发悠真、银白兽耳赛维里安、金发虎耳橘福福、黑红短发艾莲、黑长狐耳星见雅及粉长发眼镜月城柳；其余小图暂未全部辨明。"
+    },
+    {
+      "id": "kkomda-blanket-care",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真",
+        "月城柳",
+        "艾莲",
+        "星见雅",
+        "橘福福"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/d09-kkomda/products/kkomda-blanket-care.webp",
+        "evidence/bulk-character-bd-review/sheet-15.jpg"
+      ],
+      "reason": "毛毯图可辨黑蓝发悠真、粉长发眼镜柳、黑红短发艾莲、黑长狐耳雅及前景虎耳橘福福；后方小人物未可靠定名。"
+    },
+    {
+      "id": "kkomda-frank-laser-card-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮",
+        "南宫羽",
+        "千夏",
+        "橘福福",
+        "薇薇安",
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/d09-kkomda/products/kkomda-frank-laser-card-set.webp",
+        "evidence/bulk-character-bd-review/sheet-15.jpg"
+      ],
+      "reason": "六张卡逐格对应：上排粉发爱芮、黑发南宫羽、绿发千夏；下排虎耳橘福福、紫发薇薇安、黑红短发艾莲。"
+    },
+    {
+      "id": "kkomda-event-stamping",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/d09-kkomda/products/kkomda-event-stamping.webp",
+        "evidence/bulk-character-bd-review/sheet-15.jpg"
+      ],
+      "reason": "已查看多人/多款图，人物细节或署名不足以逐一可靠确认；不根据标题或阵营名单猜补角色。"
+    }
+  ],
+  "summary": {
+    "totalReviewed": 231,
+    "byStatus": {
+      "confirmed": 131,
+      "not-character": 5,
+      "uncertain": 72,
+      "partial": 23
+    },
+    "proposedNonempty": 154,
+    "multiCharacterProposals": 17,
+    "byBooth": {
+      "B01": 8,
+      "B02": 1,
+      "B03": 57,
+      "B04": 21,
+      "B05": 43,
+      "B07": 13,
+      "B08": 7,
+      "B09": 26,
+      "D02": 11,
+      "D05": 23,
+      "D07": 9,
+      "D09": 12
+    },
+    "coverage": "全量覆盖B区与D区 characters=[] 且有图片的231条；15张联系表均已人工视觉审阅。",
+    "scope": "仅候选证据，不修改catalogue或dist；partial不可解释为已识别画面所有人物。"
+  }
+}

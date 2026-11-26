@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-26",
+  "requestedField": "代理人属性页的所属阵营",
+  "scope": "阵营名称、形态归属及筛选；不变更商品目录或个人记录",
+  "factionDefinitions": 22,
+  "visibleFactions": 21,
+  "visibleFactionNames": [
+    "天琴座",
+    "云岿山",
+    "怪啖屋",
+    "对空洞特别行动部第六课",
+    "治安局·刑侦特勤组",
+    "反舌鸟",
+    "狡兔屋",
+    "白祇重工",
+    "维多利亚家政",
+    "卡吕冬之子",
+    "防卫军·奥波勒斯小队",
+    "法厄同",
+    "妄想天使",
+    "坎卜斯黑枝",
+    "罗斯凯利法·外务筹策局",
+    "罗斯凯利法·空域巡戍局",
+    "达识结社",
+    "罗斯凯利法·弗林特工坊",
+    "罗斯凯利法",
+    "治安局·都市秩序部",
+    "未明界域"
+  ],
+  "booths": 36,
+  "products": 4217,
+  "decisions": [
+    "宣传页简称与代理人属性全称分开处理；名称使用属性全称",
+    "本体与SP/皮肤人物身份合并，但阵营查询按具体形态",
+    "白银小队按先前要求仅隐藏选项；零号·安比不改归狡兔屋",
+    "Fairy、伊埃斯不按剧情团队成员推入代理人阵营",
+    "哲/铃依据官方佩洛伊斯代理人详情的形象展示关联保留法厄同"
+  ],
+  "evidenceLimits": [
+    "六课全称及三个罗斯凯利法下属部门属性名称由二手游戏属性资料与官网交叉核对，本轮未取得官方游戏内截图",
+    "防卫军·奥波勒斯小队有官方英文属性字段，未直接读到中文属性字段",
+    "都市秩序部全称有希希芙二手属性表；赛维里安同部归属已由官网确认，其属性字段全称未直接读取"
+  ],
+  "tests": {
+    "syntax": "passed",
+    "build": "passed",
+    "automated": {
+      "passed": 74,
+      "failed": 0
+    },
+    "combinedFilters": "passed; same depicted participant must satisfy both selectors",
+    "readOnlyPeerReview": "passed",
+    "previewHTTP": "served factions.js byte-identical to local dist/factions.js; sandbox loopback unavailable, check performed with permitted access",
+    "browserUI": "not rerun: CUA connection timed out",
+    "zipCRC": "passed"
+  },
+  "anbyMatches": {
+    "all": 59,
+    "cunningHares": 50
+  },
+  "personalStorageTouched": false,
+  "sourceProductDataRewritten": false,
+  "evidenceFiles": [
+    "factions-official-base-review-20261126.json",
+    "factions-official-new-review-20261126.json",
+    "offline-package-check.json"
+  ]
+}

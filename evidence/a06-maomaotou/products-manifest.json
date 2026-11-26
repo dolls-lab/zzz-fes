@@ -1,0 +1,4790 @@
+[
+  {
+    "id": "a06-maomaotou-p2-game-set-1",
+    "source": "frame-02.webp",
+    "box": [
+      48,
+      23,
+      235,
+      193
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-set-1.webp",
+    "sha256": "ee97facca353d71b662a3f901ba868fbf26de78c7a96460e37b4134d6f84724f"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-instant-1",
+    "source": "frame-02.webp",
+    "box": [
+      48,
+      23,
+      235,
+      193
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-instant-1.webp",
+    "sha256": "ee97facca353d71b662a3f901ba868fbf26de78c7a96460e37b4134d6f84724f"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-stamp-1",
+    "source": "frame-02.webp",
+    "box": [
+      919,
+      351,
+      1008,
+      450
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-stamp-1.webp",
+    "sha256": "aaed1d73a4f77676a853fde72bea85c32dcbdbc98675c473d865586eb097731d"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-badges-1",
+    "source": "frame-02.webp",
+    "box": [
+      241,
+      373,
+      456,
+      517
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-badges-1.webp",
+    "sha256": "42a46ccbd428508ec8ad689483afdf322b1304fa6bb7a12c76d99c9cc33f7a75"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-stand-1",
+    "source": "frame-02.webp",
+    "box": [
+      49,
+      529,
+      378,
+      664
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-stand-1.webp",
+    "sha256": "fad5a1160f06ea2b98757d8807d05267c981fb868f48af24b78375e448a9194d"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-set-2",
+    "source": "frame-02.webp",
+    "box": [
+      48,
+      200,
+      235,
+      360
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-set-2.webp",
+    "sha256": "6e8d743329dfaa6ce499e68c96489507862861d32cd107229e70a58db1201399"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-instant-2",
+    "source": "frame-02.webp",
+    "box": [
+      48,
+      200,
+      235,
+      360
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-instant-2.webp",
+    "sha256": "6e8d743329dfaa6ce499e68c96489507862861d32cd107229e70a58db1201399"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-stamp-2",
+    "source": "frame-02.webp",
+    "box": [
+      881,
+      433,
+      975,
+      526
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-stamp-2.webp",
+    "sha256": "38356080b08649ac75832bf9fb3c067865303f1002e70e0dd43fd7b47bd69c46"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-badges-2",
+    "source": "frame-02.webp",
+    "box": [
+      460,
+      373,
+      674,
+      517
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-badges-2.webp",
+    "sha256": "cec4759c8f0a4b03b5099b1609ac96927b593fc444b540d98258bcd3b17ae1a0"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-stand-2",
+    "source": "frame-02.webp",
+    "box": [
+      380,
+      529,
+      701,
+      664
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-stand-2.webp",
+    "sha256": "0201063107483afbcba11247a9056ff68121645ac7f3d23beeed748c819d500b"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-set-3",
+    "source": "frame-02.webp",
+    "box": [
+      48,
+      362,
+      236,
+      521
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-set-3.webp",
+    "sha256": "47928096616198e1cba43ba5973fe59a0c686d3bb6fbcd86739eecf39830e85b"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-instant-3",
+    "source": "frame-02.webp",
+    "box": [
+      48,
+      362,
+      236,
+      521
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-instant-3.webp",
+    "sha256": "47928096616198e1cba43ba5973fe59a0c686d3bb6fbcd86739eecf39830e85b"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-stamp-3",
+    "source": "frame-02.webp",
+    "box": [
+      967,
+      431,
+      1043,
+      533
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-stamp-3.webp",
+    "sha256": "315fc7a7fefc9324d4432a9605fce45958df4435d628a62b404dcd25ed8299d3"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-badges-3",
+    "source": "frame-02.webp",
+    "box": [
+      674,
+      373,
+      883,
+      517
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-badges-3.webp",
+    "sha256": "9acdeb815c2484586a4a6467a8f5bcf02d8ec8048409dd39e220c0eaa0dd6d0f"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-stand-3",
+    "source": "frame-02.webp",
+    "box": [
+      704,
+      529,
+      1031,
+      664
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-stand-3.webp",
+    "sha256": "92a274df5c2c8adc3f0dabe88f39c1374475bec05155fbfe3aab84c09a0ec859"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-gift-ticket-1",
+    "source": "frame-02.webp",
+    "box": [
+      244,
+      21,
+      382,
+      362
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-gift-ticket-1.webp",
+    "sha256": "e50330a99517cf5bcaf968000ce855f954611706461d11714fa291c6eb690efd"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-gift-ticket-2",
+    "source": "frame-02.webp",
+    "box": [
+      382,
+      21,
+      522,
+      362
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-gift-ticket-2.webp",
+    "sha256": "92f664c49dc4db822e909f887ba86567baf5c15e546c6650cb28de3a9fc962a7"
+  },
+  {
+    "id": "a06-maomaotou-p2-game-gift-ticket-3",
+    "source": "frame-02.webp",
+    "box": [
+      523,
+      21,
+      665,
+      362
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-game-gift-ticket-3.webp",
+    "sha256": "bec6dad4891fca71d99de6cbcd39dab35519d39eb2e5541321ae70898e953952"
+  },
+  {
+    "id": "a06-maomaotou-p2-angels-rug",
+    "source": "frame-02.webp",
+    "box": [
+      466,
+      690,
+      622,
+      824
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-rug.webp",
+    "sha256": "9dbd4fc2a5309b2e7a06cd0a89bcedcbc283f0cc75b2e3931fe9b3b62acc3190"
+  },
+  {
+    "id": "a06-maomaotou-p2-angels-sponge",
+    "source": "frame-02.webp",
+    "box": [
+      660,
+      693,
+      797,
+      823
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-sponge.webp",
+    "sha256": "3c159890c09ca33e552b1fd8b65cee65124f258e740464b6fe1c5f88eec74aa6"
+  },
+  {
+    "id": "a06-maomaotou-p2-angels-stamp",
+    "source": "frame-02.webp",
+    "box": [
+      868,
+      695,
+      1035,
+      798
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-stamp.webp",
+    "sha256": "f92ec593d5a9d8cb468376fc6a644ea0407007c3774154f80005361ac1cd2b70"
+  },
+  {
+    "id": "a06-maomaotou-p2-angels-wheel-manual",
+    "source": "frame-02.webp",
+    "box": [
+      50,
+      764,
+      301,
+      1104
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-wheel-manual.webp",
+    "sha256": "18fb03b320cad05d0c4c0830e3d4691d23ba79b465b83c69ee96abe1e1ab5403"
+  },
+  {
+    "id": "a06-maomaotou-p2-angels-wheel-motor",
+    "source": "frame-02.webp",
+    "box": [
+      50,
+      764,
+      301,
+      1104
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-wheel-motor.webp",
+    "sha256": "18fb03b320cad05d0c4c0830e3d4691d23ba79b465b83c69ee96abe1e1ab5403"
+  },
+  {
+    "id": "a06-maomaotou-p2-angels-street",
+    "source": "frame-02.webp",
+    "box": [
+      308,
+      994,
+      627,
+      1108
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-street.webp",
+    "sha256": "f855a98dc64ef7c5f8a06ec146e030d7da6cea226ab11c44aa0dd32e30b54a1b"
+  },
+  {
+    "id": "a06-maomaotou-p2-angels-tin",
+    "source": "frame-02.webp",
+    "box": [
+      645,
+      843,
+      1035,
+      1111
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-tin.webp",
+    "sha256": "0b6e892d8b53c2ba6b03187c2e29f80576caa18300a9cc6445d79f57a01f6ecb"
+  },
+  {
+    "id": "a06-maomaotou-p2-angels-lenticular",
+    "source": "frame-02.webp",
+    "box": [
+      775,
+      844,
+      902,
+      1017
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-angels-lenticular.webp",
+    "sha256": "dcd842a51547af35019f789512c6d134c9f851fb4243af302bc80075a3f4b21d"
+  },
+  {
+    "id": "a06-maomaotou-p2-live-card",
+    "source": "frame-02.webp",
+    "box": [
+      111,
+      1141,
+      503,
+      1387
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-live-card.webp",
+    "sha256": "b3ed55f9469ddc57f172e220bffe59bc16deba0406aba9c42bbc470cc0a56d5b"
+  },
+  {
+    "id": "a06-maomaotou-p2-live-charm",
+    "source": "frame-02.webp",
+    "box": [
+      519,
+      1151,
+      767,
+      1385
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-live-charm.webp",
+    "sha256": "ed2a07bf6aa6081d501bf14dcf3a63b1fcee09a6b517efde60e524e18a327022"
+  },
+  {
+    "id": "a06-maomaotou-p2-live-badge",
+    "source": "frame-02.webp",
+    "box": [
+      773,
+      1150,
+      1038,
+      1385
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p2-live-badge.webp",
+    "sha256": "e34087c3f9df4714bc624ee4d4fc6c4d3851f25aabf2a4b07e966510e1c60395"
+  },
+  {
+    "id": "a06-maomaotou-p3-waltz-set",
+    "source": "frame-03.webp",
+    "box": [
+      347,
+      185,
+      738,
+      380
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-waltz-set.webp",
+    "sha256": "e906c14e1fc6a590c39e2390a0145045ecc0568645823d65d9e205cb3dc3315f"
+  },
+  {
+    "id": "a06-maomaotou-p3-waltz-gem",
+    "source": "frame-03.webp",
+    "box": [
+      489,
+      43,
+      737,
+      213
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-waltz-gem.webp",
+    "sha256": "12792fae76df7ce667a6956cbd4e2017673f39429b202443a432272360a31bcb"
+  },
+  {
+    "id": "a06-maomaotou-p3-waltz-stamp",
+    "source": "frame-03.webp",
+    "box": [
+      89,
+      154,
+      338,
+      350
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-waltz-stamp.webp",
+    "sha256": "498f72812fc35d98784092ce91a3801ffbc40a7c4ae5156673ba15bc89c1520c"
+  },
+  {
+    "id": "a06-maomaotou-p3-waltz-badge",
+    "source": "frame-03.webp",
+    "box": [
+      349,
+      186,
+      561,
+      370
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-waltz-badge.webp",
+    "sha256": "f87385358fd4901685d35e46f7ffcd83db005ef90bdbd75241d951c0a3272779"
+  },
+  {
+    "id": "a06-maomaotou-p3-waltz-postcard",
+    "source": "frame-03.webp",
+    "box": [
+      63,
+      364,
+      297,
+      596
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-waltz-postcard.webp",
+    "sha256": "d71acb37c9e8d71e1e72d82315a1d68b6d08ed923eca5c8ccdca981844413b4c"
+  },
+  {
+    "id": "a06-maomaotou-p3-waltz-stand",
+    "source": "frame-03.webp",
+    "box": [
+      338,
+      387,
+      731,
+      593
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-waltz-stand.webp",
+    "sha256": "9e1fe9e20938033e8cef74d91280d1af2edb9257f4c815599c11456fbaac8a34"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-set-1",
+    "source": "frame-03.webp",
+    "box": [
+      47,
+      615,
+      226,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-set-1.webp",
+    "sha256": "2f0f699161f74c4ad7ab43de83be5700c2f1d9e36134878247db1e1f84320ad9"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-scent-1",
+    "source": "frame-03.webp",
+    "box": [
+      144,
+      774,
+      224,
+      850
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-scent-1.webp",
+    "sha256": "663eb9b325e16ba869dfc939a055a5c6d42dbe65fae9df7b37fd7fe27de31ff5"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-badge-1",
+    "source": "frame-03.webp",
+    "box": [
+      53,
+      1024,
+      177,
+      1170
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-badge-1.webp",
+    "sha256": "1d36af5a1a9608b60e4c1fcf45ed5d4215920d803b42385ff0c52cacdaf435a9"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-instant-1",
+    "source": "frame-03.webp",
+    "box": [
+      604,
+      613,
+      801,
+      754
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-instant-1.webp",
+    "sha256": "18e6e51227ab9f354d500e7859475995da3329b044137f8fdffad94883dde140"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-id-1",
+    "source": "frame-03.webp",
+    "box": [
+      460,
+      1045,
+      642,
+      1168
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-id-1.webp",
+    "sha256": "72682062252a6e1040a6cd6c644aad6e1cc1ceca6f23f3ca31dedad8475a9de4"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-stand-1",
+    "source": "frame-03.webp",
+    "box": [
+      47,
+      615,
+      226,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-stand-1.webp",
+    "sha256": "2f0f699161f74c4ad7ab43de83be5700c2f1d9e36134878247db1e1f84320ad9"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-set-2",
+    "source": "frame-03.webp",
+    "box": [
+      229,
+      615,
+      412,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-set-2.webp",
+    "sha256": "44738ab6006a9283596a8a24c0555a97d301219a56adada22034934233c8e664"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-scent-2",
+    "source": "frame-03.webp",
+    "box": [
+      335,
+      776,
+      410,
+      850
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-scent-2.webp",
+    "sha256": "2c1e1726cb57d8550d06d8f5b2142ceb82dfc5464145fab08a5dfe2ea761b57f"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-badge-2",
+    "source": "frame-03.webp",
+    "box": [
+      182,
+      1024,
+      301,
+      1170
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-badge-2.webp",
+    "sha256": "3152267d08e107463e3bed86c76ebd768058ce3fcd79a4bbd2484be2252c2c33"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-instant-2",
+    "source": "frame-03.webp",
+    "box": [
+      604,
+      754,
+      801,
+      892
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-instant-2.webp",
+    "sha256": "54a370f593c1bf90e976a64fc18c0465fdc4a33fe07f4382a0262b9894c1b796"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-id-2",
+    "source": "frame-03.webp",
+    "box": [
+      643,
+      1045,
+      831,
+      1168
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-id-2.webp",
+    "sha256": "73ba33768aa47c28babf4af5237efe806d253523ef641116c60d500b9f5f0bc1"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-stand-2",
+    "source": "frame-03.webp",
+    "box": [
+      229,
+      615,
+      412,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-stand-2.webp",
+    "sha256": "44738ab6006a9283596a8a24c0555a97d301219a56adada22034934233c8e664"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-set-3",
+    "source": "frame-03.webp",
+    "box": [
+      415,
+      615,
+      599,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-set-3.webp",
+    "sha256": "030083710b7ece2f393113c47d2fc6915f4e2dcef6ce96f22dd9d76de55bcc1e"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-scent-3",
+    "source": "frame-03.webp",
+    "box": [
+      521,
+      770,
+      599,
+      851
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-scent-3.webp",
+    "sha256": "717ade892213caeb5524f36b8ed1cb965713a42232072bfc86821002e0607983"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-badge-3",
+    "source": "frame-03.webp",
+    "box": [
+      313,
+      1024,
+      452,
+      1170
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-badge-3.webp",
+    "sha256": "8ec3c90cab50c370584025a07ae1b8216bbcdc4a2944b512851cf0753692997a"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-instant-3",
+    "source": "frame-03.webp",
+    "box": [
+      604,
+      889,
+      801,
+      1021
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-instant-3.webp",
+    "sha256": "cdd1b7f8f0e90ebf74d934ed112ea2ad1b260962a530d52eff3cea641238f85d"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-id-3",
+    "source": "frame-03.webp",
+    "box": [
+      835,
+      1045,
+      1038,
+      1168
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-id-3.webp",
+    "sha256": "708b32409a853dcdb647d9299d2d79dfd9ea15ad9156b3f32724c3eea68f1d4d"
+  },
+  {
+    "id": "a06-maomaotou-p3-school-stand-3",
+    "source": "frame-03.webp",
+    "box": [
+      415,
+      615,
+      599,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-school-stand-3.webp",
+    "sha256": "030083710b7ece2f393113c47d2fc6915f4e2dcef6ce96f22dd9d76de55bcc1e"
+  },
+  {
+    "id": "a06-maomaotou-p3-flower-stamp-1",
+    "source": "frame-03.webp",
+    "box": [
+      65,
+      1274,
+      200,
+      1428
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-flower-stamp-1.webp",
+    "sha256": "8db65b2576845dd722df8e49f2ef83acf39a18524b1b7b13c2851436f8bc200b"
+  },
+  {
+    "id": "a06-maomaotou-p3-flower-badge-1",
+    "source": "frame-03.webp",
+    "box": [
+      382,
+      1261,
+      496,
+      1433
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-flower-badge-1.webp",
+    "sha256": "4595967b9a01e72d2247e9362cbd33194fa19122bf9519246f67323b5c9cf2df"
+  },
+  {
+    "id": "a06-maomaotou-p3-flower-photo-1",
+    "source": "frame-03.webp",
+    "box": [
+      762,
+      1257,
+      884,
+      1438
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-flower-photo-1.webp",
+    "sha256": "7775f428403737a99a3fba51d19213f950f712b4cd89534733aa638a10a9bb06"
+  },
+  {
+    "id": "a06-maomaotou-p3-flower-stamp-2",
+    "source": "frame-03.webp",
+    "box": [
+      217,
+      1281,
+      364,
+      1429
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-flower-stamp-2.webp",
+    "sha256": "617f1121ea6b395bb0a0efab2851f72fcfca237c462061e68511aad755a7992b"
+  },
+  {
+    "id": "a06-maomaotou-p3-flower-badge-2",
+    "source": "frame-03.webp",
+    "box": [
+      507,
+      1264,
+      617,
+      1433
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-flower-badge-2.webp",
+    "sha256": "baf41db56d8dc12ddcc1ee9f3d59fc2a9bf317557623c6bcf5759cfd691dd76e"
+  },
+  {
+    "id": "a06-maomaotou-p3-flower-photo-2",
+    "source": "frame-03.webp",
+    "box": [
+      896,
+      1257,
+      1025,
+      1438
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-flower-photo-2.webp",
+    "sha256": "1c903a7c8c4ff1b8de158d39a5618d7682ab6b569e806e811b6d415dfca5e8c0"
+  },
+  {
+    "id": "a06-maomaotou-p3-flower-charm",
+    "source": "frame-03.webp",
+    "box": [
+      616,
+      1242,
+      744,
+      1431
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p3-flower-charm.webp",
+    "sha256": "89ec0e6d522d65ef204aa0789edc37ed1832ebeb4b5a6672b4bd422cd55d8caa"
+  },
+  {
+    "id": "a06-maomaotou-p4-many-stand",
+    "source": "frame-04.webp",
+    "box": [
+      748,
+      28,
+      1034,
+      297
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-many-stand.webp",
+    "sha256": "a6d3a6e16e8003527c716e095474a10b32a21306e44cb37b87de9f2dd31cdfad"
+  },
+  {
+    "id": "a06-maomaotou-p4-many-ticket",
+    "source": "frame-04.webp",
+    "box": [
+      575,
+      27,
+      825,
+      150
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-many-ticket.webp",
+    "sha256": "855c453893f111217cca94702c14b6fdf38c98ec519e301b2663affbf14dbd46"
+  },
+  {
+    "id": "a06-maomaotou-p4-many-card",
+    "source": "frame-04.webp",
+    "box": [
+      599,
+      143,
+      756,
+      296
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-many-card.webp",
+    "sha256": "fa5b9ddeb28870f66602fb9f7fc6dcf086d94356b961c967750134499c6b35a2"
+  },
+  {
+    "id": "a06-maomaotou-p4-robin-charms",
+    "source": "frame-04.webp",
+    "box": [
+      345,
+      197,
+      583,
+      296
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-robin-charms.webp",
+    "sha256": "496d7d87a592b43eecb6c99fca6a4caef107867d461accc4a29957c384f6ce56"
+  },
+  {
+    "id": "a06-maomaotou-p4-work-card",
+    "source": "frame-04.webp",
+    "box": [
+      584,
+      318,
+      734,
+      511
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-work-card.webp",
+    "sha256": "d0c96d8c79815e1bac25340b07f2a958043ee42d12b7a84836619e852216ea93"
+  },
+  {
+    "id": "a06-maomaotou-p4-work-stand",
+    "source": "frame-04.webp",
+    "box": [
+      742,
+      320,
+      1028,
+      632
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-work-stand.webp",
+    "sha256": "3e4608942f9bf1483989f5dd9ff01efdbeb849af4a0e276e57acfc150bbeda50"
+  },
+  {
+    "id": "a06-maomaotou-p4-lowdps-stand",
+    "source": "frame-04.webp",
+    "box": [
+      707,
+      665,
+      1030,
+      880
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-lowdps-stand.webp",
+    "sha256": "ac7d50ab5dc3618ff9d655a16c998d7828a3d5348e33e4d2778abb318fa9b5ad"
+  },
+  {
+    "id": "a06-maomaotou-p4-lowdps-stamp",
+    "source": "frame-04.webp",
+    "box": [
+      580,
+      669,
+      705,
+      851
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-lowdps-stamp.webp",
+    "sha256": "1ce71838df61f277e80558f7a79fe7385ceb9a1216ec16dd0447cf4d4fdeacee"
+  },
+  {
+    "id": "a06-maomaotou-p4-parking-shaker",
+    "source": "frame-04.webp",
+    "box": [
+      427,
+      855,
+      536,
+      953
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-parking-shaker.webp",
+    "sha256": "042d580a4af9fd3e099d35defc817555e83baca3fe34115f6afe2a8f98aa2653"
+  },
+  {
+    "id": "a06-maomaotou-p4-parking-mat",
+    "source": "frame-04.webp",
+    "box": [
+      323,
+      852,
+      429,
+      983
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-parking-mat.webp",
+    "sha256": "d5ad0d479471ea349fe1ba385ca39a3248cf0e29e1ea20dee935330366fa7c25"
+  },
+  {
+    "id": "a06-maomaotou-p4-gamepad-stamp",
+    "source": "frame-04.webp",
+    "box": [
+      504,
+      938,
+      608,
+      1010
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-gamepad-stamp.webp",
+    "sha256": "159425dca2ae0cef27576a79de72dcce47254805e9564d7c7a4f121dfdb56db8"
+  },
+  {
+    "id": "a06-maomaotou-p4-towel",
+    "source": "frame-04.webp",
+    "box": [
+      609,
+      890,
+      1030,
+      1086
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-towel.webp",
+    "sha256": "47516588597229e7513e7022c5fa03d48956b79f37c2a17e0a8d3bcc6893a8b3"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-set-1",
+    "source": "frame-04.webp",
+    "box": [
+      299,
+      26,
+      577,
+      215
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-set-1.webp",
+    "sha256": "e5de52cfee361d61ef340de8e9992c3b1c03cb577b739a331d71ed2d064638c6"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-1-1",
+    "source": "frame-04.webp",
+    "box": [
+      299,
+      28,
+      392,
+      122
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-1-1.webp",
+    "sha256": "6b63dc8c189f1a08ae179c6761cc9aa8a6ee9cee72134d8f79ac0456176cfbdc"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-1-2",
+    "source": "frame-04.webp",
+    "box": [
+      394,
+      26,
+      485,
+      121
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-1-2.webp",
+    "sha256": "eeab37ad8039a4a67e4295e376220f4940d6f74d341a60cba9b705533bb7d450"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-1-3",
+    "source": "frame-04.webp",
+    "box": [
+      487,
+      26,
+      575,
+      124
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-1-3.webp",
+    "sha256": "edce874382fe56fa78dba5d6c0a8a7a410d1344bbb460f94fb4f42c220c768d5"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-1-4",
+    "source": "frame-04.webp",
+    "box": [
+      299,
+      124,
+      392,
+      215
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-1-4.webp",
+    "sha256": "3420c7cfb45c3d30bceb0833a1ba4f0cd6e7d529d86d9b93a01e5dfe03e56416"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-1-5",
+    "source": "frame-04.webp",
+    "box": [
+      394,
+      124,
+      485,
+      215
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-1-5.webp",
+    "sha256": "47d123e53a9b1be647eee03918ee052f80d16cc42b04cc1b0dc8698c0c03d002"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-1-6",
+    "source": "frame-04.webp",
+    "box": [
+      487,
+      124,
+      577,
+      215
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-1-6.webp",
+    "sha256": "c0fa615f38736001e6b7fee52d9c7bf5206b8e15850b75d6dcaf67ff1a38b10a"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-set-2",
+    "source": "frame-04.webp",
+    "box": [
+      297,
+      322,
+      582,
+      612
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-set-2.webp",
+    "sha256": "0fd736b55206791cb6b1e45ee4afb3864570fd61f25aaa493d0b076d6fbf7144"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-2-1",
+    "source": "frame-04.webp",
+    "box": [
+      298,
+      322,
+      393,
+      419
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-2-1.webp",
+    "sha256": "af4b6d8633da081d2c09b5a375e75f9e0b7dcc1408f0b0fbce2df8882f6b3b82"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-2-2",
+    "source": "frame-04.webp",
+    "box": [
+      392,
+      322,
+      488,
+      419
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-2-2.webp",
+    "sha256": "01e1f7b89efab3ccb743474cf9771b3823ce105f334e4808e248692476c44623"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-2-3",
+    "source": "frame-04.webp",
+    "box": [
+      488,
+      322,
+      582,
+      419
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-2-3.webp",
+    "sha256": "77c0f6b3692dd6a9b1fe47f71b52a59a93199b33d0a942a15d25c703e70921f3"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-2-4",
+    "source": "frame-04.webp",
+    "box": [
+      297,
+      422,
+      391,
+      516
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-2-4.webp",
+    "sha256": "47a80bb656c402e08e4ccc867efefa69660f004fdb90f1483c55f6b019bb8ad2"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-2-5",
+    "source": "frame-04.webp",
+    "box": [
+      393,
+      420,
+      488,
+      516
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-2-5.webp",
+    "sha256": "5ccdc7c97ee1c9ce664c8a2a5596fa6bd1c413a772657901421763f2a0633631"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-2-6",
+    "source": "frame-04.webp",
+    "box": [
+      489,
+      419,
+      580,
+      517
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-2-6.webp",
+    "sha256": "3f2868afcf0027c7deb0d7b158afce4478ad0f09fd21ed7ac788363724d80256"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-2-7",
+    "source": "frame-04.webp",
+    "box": [
+      299,
+      518,
+      393,
+      612
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-2-7.webp",
+    "sha256": "3804928588152998bd2be8f4f49e3d98a15ba0a6150f05b7e7e4b9dadaa5922f"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-set-3",
+    "source": "frame-04.webp",
+    "box": [
+      298,
+      667,
+      582,
+      847
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-set-3.webp",
+    "sha256": "ab33392fb30d0d856d8e84519b1be5c8972fe68d7c41e1278b0497cf536a5767"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-3-1",
+    "source": "frame-04.webp",
+    "box": [
+      298,
+      668,
+      394,
+      758
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-3-1.webp",
+    "sha256": "794635085dd5fc5ef4ff9853c2119c385168dbbd576aaafc83b7bc8e039b83f0"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-3-2",
+    "source": "frame-04.webp",
+    "box": [
+      396,
+      667,
+      488,
+      759
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-3-2.webp",
+    "sha256": "04cfbf71af2aeb4820baef40f576ab6024c49f6d86a74567e0128d19a4c1cc12"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-3-3",
+    "source": "frame-04.webp",
+    "box": [
+      489,
+      667,
+      582,
+      759
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-3-3.webp",
+    "sha256": "0c14a4cd29df4324c9d58f6ba4f92ee22a9ebf359f7e80d426fc0e6d24dc5edb"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-3-4",
+    "source": "frame-04.webp",
+    "box": [
+      299,
+      757,
+      394,
+      847
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-3-4.webp",
+    "sha256": "bcd7e4e0afd9e883dbb5875c28125e24e8af095c422bb38131e1a3aea21bf035"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-3-5",
+    "source": "frame-04.webp",
+    "box": [
+      396,
+      757,
+      488,
+      847
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-3-5.webp",
+    "sha256": "dfc0a5f4b12a9ddc1bc1bc7247e1ada5dde1c4c3cc31dff04bfc312ba6d6ec13"
+  },
+  {
+    "id": "a06-maomaotou-p4-boo-random-3-6",
+    "source": "frame-04.webp",
+    "box": [
+      489,
+      757,
+      582,
+      847
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-boo-random-3-6.webp",
+    "sha256": "5deb9dbe4e18d3513cd6fe5686038c68677e937a6e4e43c387f572e11206a746"
+  },
+  {
+    "id": "a06-maomaotou-p4-work-single-1",
+    "source": "frame-04.webp",
+    "box": [
+      384,
+      529,
+      476,
+      636
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-work-single-1.webp",
+    "sha256": "87362f24cfe11328cb4fafbd4a981039f57e16263035abd4b6c9fa5e01eedbfb"
+  },
+  {
+    "id": "a06-maomaotou-p4-work-single-2",
+    "source": "frame-04.webp",
+    "box": [
+      464,
+      528,
+      554,
+      635
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-work-single-2.webp",
+    "sha256": "b90ed5802688458612508583a13d8c689e5a76c670e581c5b2f1f51eaf657ba9"
+  },
+  {
+    "id": "a06-maomaotou-p4-work-single-3",
+    "source": "frame-04.webp",
+    "box": [
+      548,
+      527,
+      644,
+      635
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-work-single-3.webp",
+    "sha256": "9cf53a8fc6e7d9a7c1967c02aec325e7acc8283c1f1d720561c5a1a1a4c3e7a6"
+  },
+  {
+    "id": "a06-maomaotou-p4-work-single-4",
+    "source": "frame-04.webp",
+    "box": [
+      623,
+      532,
+      720,
+      637
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-work-single-4.webp",
+    "sha256": "9c9850d7c4a8a91299a0cb0fdddcfae82d8b070a20c4e8e629399c30329424b0"
+  },
+  {
+    "id": "a06-maomaotou-p4-work-single-5",
+    "source": "frame-04.webp",
+    "box": [
+      714,
+      527,
+      802,
+      637
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-work-single-5.webp",
+    "sha256": "e761b91095486b82a4a376b34f7310c95c38e62579c7be182cf1505dcb278aca"
+  },
+  {
+    "id": "a06-maomaotou-p4-lowdps-single-1",
+    "source": "frame-04.webp",
+    "box": [
+      319,
+      996,
+      410,
+      1128
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-lowdps-single-1.webp",
+    "sha256": "14281ed621832c67e6068e128811097c7f47e48f56c19cd82ee8fb0da460406f"
+  },
+  {
+    "id": "a06-maomaotou-p4-lowdps-single-2",
+    "source": "frame-04.webp",
+    "box": [
+      409,
+      997,
+      506,
+      1128
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-lowdps-single-2.webp",
+    "sha256": "16c778d4809e76dbfe75555668eeeafe980de425bfa2bb6235dd3b1657510223"
+  },
+  {
+    "id": "a06-maomaotou-p4-lowdps-single-3",
+    "source": "frame-04.webp",
+    "box": [
+      506,
+      995,
+      594,
+      1129
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-lowdps-single-3.webp",
+    "sha256": "01e2d12050852ca34e8f5ca27d2ff527b2665cd21c33b7d45e4822e1e0e5541c"
+  },
+  {
+    "id": "a06-maomaotou-p4-sweet-stamp-1",
+    "source": "frame-04.webp",
+    "box": [
+      55,
+      1263,
+      167,
+      1423
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamp-1.webp",
+    "sha256": "8f139ce1291b3665ee9016b1a2d21766e0afbfdc46f27aab2e7df7066b5c3bd6"
+  },
+  {
+    "id": "a06-maomaotou-p4-sweet-stamp-2",
+    "source": "frame-04.webp",
+    "box": [
+      166,
+      1263,
+      272,
+      1423
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamp-2.webp",
+    "sha256": "c8e72270407c2dc57ee014d89877b3509b58f652db73e1eabbe7aae67aed3d23"
+  },
+  {
+    "id": "a06-maomaotou-p4-sweet-stamp-3",
+    "source": "frame-04.webp",
+    "box": [
+      270,
+      1263,
+      383,
+      1423
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamp-3.webp",
+    "sha256": "b8cbaef7c54479de05ecaebfc4d54f5f4a72a899d27ca87332b8a1d5f81a922c"
+  },
+  {
+    "id": "a06-maomaotou-p4-sweet-stamp-4",
+    "source": "frame-04.webp",
+    "box": [
+      383,
+      1263,
+      497,
+      1423
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamp-4.webp",
+    "sha256": "5abf4e86993cb09ea27d9bf38a8eeeab0ccd4e0389fbb398b8ac871fdd7f3c99"
+  },
+  {
+    "id": "a06-maomaotou-p4-sweet-stamps-set",
+    "source": "frame-04.webp",
+    "box": [
+      55,
+      1263,
+      497,
+      1423
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-sweet-stamps-set.webp",
+    "sha256": "6028ab4a5d6e71208d6b7eece914eb20da579fffce043130cdfc6daaec8c9747"
+  },
+  {
+    "id": "a06-maomaotou-p4-uncle-phone",
+    "source": "frame-04.webp",
+    "box": [
+      554,
+      1180,
+      697,
+      1434
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-phone.webp",
+    "sha256": "0bac56c9d1d05945d884ce0d69df3268a12e9c95e2787ff50cf7487ce66281ec"
+  },
+  {
+    "id": "a06-maomaotou-p4-uncle-squeeze",
+    "source": "frame-04.webp",
+    "box": [
+      684,
+      1170,
+      876,
+      1305
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-squeeze.webp",
+    "sha256": "676627f440a05c8f77ffaa009a2a9962b442bc8cfb694d279c771c214fafbe5b"
+  },
+  {
+    "id": "a06-maomaotou-p4-uncle-omamori",
+    "source": "frame-04.webp",
+    "box": [
+      766,
+      1297,
+      880,
+      1429
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-omamori.webp",
+    "sha256": "589bf3a52feea2b653f35d25c74414173852669d9ffc341880e278a47712637e"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-badge-1",
+    "source": "frame-05.webp",
+    "box": [
+      54,
+      43,
+      191,
+      173
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-badge-1.webp",
+    "sha256": "3d0e5eb588f42d0dc9d569ecdb0c3550a1371565ee90552465fb60fea46573b1"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-stamp-1",
+    "source": "frame-05.webp",
+    "box": [
+      170,
+      43,
+      324,
+      179
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-stamp-1.webp",
+    "sha256": "03f18d57c4c4c520a39de20ca522b167b7ef40ec54eb9174e8fe3f182e1d2831"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-charm-1",
+    "source": "frame-05.webp",
+    "box": [
+      304,
+      32,
+      439,
+      200
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-charm-1.webp",
+    "sha256": "4fd8a7eda1ff2c496fb156863492eff1ed6d65b051cee0b911995d61ce8c9cfe"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-badge-2",
+    "source": "frame-05.webp",
+    "box": [
+      567,
+      36,
+      702,
+      175
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-badge-2.webp",
+    "sha256": "2b92ab9b634e74cd16b2ae3c3a0281e0ad07f88d8565da26051b842bd90699fa"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-stamp-2",
+    "source": "frame-05.webp",
+    "box": [
+      456,
+      46,
+      602,
+      186
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-stamp-2.webp",
+    "sha256": "babec303a04ec991b98513d588a40f2b10da48cfd5c6da1aa9f3354b9c790b71"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-charm-2",
+    "source": "frame-05.webp",
+    "box": [
+      681,
+      16,
+      830,
+      194
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-charm-2.webp",
+    "sha256": "3cd8718617e91d2dc9d3635aeb6931576131bd253fb343cb73544024b305e94b"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-badge-3",
+    "source": "frame-05.webp",
+    "box": [
+      166,
+      219,
+      306,
+      340
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-badge-3.webp",
+    "sha256": "67bb68b78c18e2ef7070479771620942947c0bf7ef5f6eb8f0412cf3a90e2f63"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-stamp-3",
+    "source": "frame-05.webp",
+    "box": [
+      289,
+      238,
+      418,
+      374
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-stamp-3.webp",
+    "sha256": "0bec2019ff9d0aa5eca129e60cdfef502a3b726ae1dd22bc704d9a366574af22"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-charm-3",
+    "source": "frame-05.webp",
+    "box": [
+      47,
+      194,
+      190,
+      339
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-charm-3.webp",
+    "sha256": "59e13d10ca949dbca1a3df42f900d2f2e7636feaf05844fda40e50c6ccb2ec98"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-badge-4",
+    "source": "frame-05.webp",
+    "box": [
+      666,
+      248,
+      805,
+      381
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-badge-4.webp",
+    "sha256": "37068a25a8bc54b6ebcc4e29afd5537c6af7086033c4fbacd051e0eeeee2bdcd"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-stamp-4",
+    "source": "frame-05.webp",
+    "box": [
+      558,
+      219,
+      694,
+      337
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-stamp-4.webp",
+    "sha256": "e8844cd7b664b55ad4ecf9c717ffb92ff0d7bc50f572f871ec324f8c7cc55335"
+  },
+  {
+    "id": "a06-maomaotou-p5-shell-charm-4",
+    "source": "frame-05.webp",
+    "box": [
+      423,
+      215,
+      578,
+      389
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-shell-charm-4.webp",
+    "sha256": "a15cf766aef7126a22cc4b65b98e3f7b84893d84759a1b23d06fb7c96a11fc84"
+  },
+  {
+    "id": "a06-maomaotou-p5-star-badge",
+    "source": "frame-05.webp",
+    "box": [
+      932,
+      176,
+      1040,
+      313
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-star-badge.webp",
+    "sha256": "a28fc1776f03f1e25a288e6a51e37dfe8d7ea1bb876d9c74fcd29621587bdde1"
+  },
+  {
+    "id": "a06-maomaotou-p5-star-stamp",
+    "source": "frame-05.webp",
+    "box": [
+      830,
+      219,
+      955,
+      388
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-star-stamp.webp",
+    "sha256": "7209e224306e5cc5c23d9cc96f29ea7176dd83f583775c533400da596ce413b9"
+  },
+  {
+    "id": "a06-maomaotou-p5-star-coaster",
+    "source": "frame-05.webp",
+    "box": [
+      925,
+      325,
+      1040,
+      443
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-star-coaster.webp",
+    "sha256": "b6a2af3c6dd48838a79bfb32aba810e6baf951d3108a0de5869002449a49ae5c"
+  },
+  {
+    "id": "a06-maomaotou-p5-snow-card",
+    "source": "frame-05.webp",
+    "box": [
+      50,
+      468,
+      309,
+      643
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-snow-card.webp",
+    "sha256": "39c75db87d1292dff77bd41fbe7d1d68b56ccdcd8d879d81d707afe55b5eb339"
+  },
+  {
+    "id": "a06-maomaotou-p5-snow-mat",
+    "source": "frame-05.webp",
+    "box": [
+      316,
+      483,
+      608,
+      647
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-snow-mat.webp",
+    "sha256": "aaafea20c6bae6528eecd41131e0193e389db6b5f57a7fae947f1fd707622fc7"
+  },
+  {
+    "id": "a06-maomaotou-p5-black-boo",
+    "source": "frame-05.webp",
+    "box": [
+      613,
+      508,
+      751,
+      646
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-black-boo.webp",
+    "sha256": "f6e505f9dae490efca56864c063daf5c7670ad6e5cd5700da25636ca8cc1d9b1"
+  },
+  {
+    "id": "a06-maomaotou-p5-cola-1",
+    "source": "frame-05.webp",
+    "box": [
+      768,
+      469,
+      901,
+      644
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-cola-1.webp",
+    "sha256": "4fee3b16b50678fdfcea9cd26e04ce805b66a7e9cf346e79eb2c68e45da9df68"
+  },
+  {
+    "id": "a06-maomaotou-p5-cola-2",
+    "source": "frame-05.webp",
+    "box": [
+      903,
+      479,
+      1034,
+      646
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-cola-2.webp",
+    "sha256": "9fb29363e252f7968284a68d1b7aa26f8f4fad5a8761215e2d1b8a994bfd6e27"
+  },
+  {
+    "id": "a06-maomaotou-p5-schoolwolf-badge",
+    "source": "frame-05.webp",
+    "box": [
+      97,
+      705,
+      397,
+      876
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-schoolwolf-badge.webp",
+    "sha256": "1eab1de95bd8cbd67a382ef41eadc74239ee4380820922c97c679978f1c0227d"
+  },
+  {
+    "id": "a06-maomaotou-p5-schoolwolf-photo",
+    "source": "frame-05.webp",
+    "box": [
+      415,
+      702,
+      616,
+      880
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-schoolwolf-photo.webp",
+    "sha256": "675194940eb38d7aff386cc7434b826f775fbd8607a634af87b6b475e72a0349"
+  },
+  {
+    "id": "a06-maomaotou-p5-schoolwolf-stamp",
+    "source": "frame-05.webp",
+    "box": [
+      640,
+      702,
+      808,
+      874
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-schoolwolf-stamp.webp",
+    "sha256": "4fd41ea1cd8eb88e75874ac78f534c02b399f1976cde21326c1b8728c8d85042"
+  },
+  {
+    "id": "a06-maomaotou-p5-schoolwolf-cards",
+    "source": "frame-05.webp",
+    "box": [
+      811,
+      700,
+      1040,
+      877
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-schoolwolf-cards.webp",
+    "sha256": "61bd55e8400ca21b182cbc0951875ad992d9eee7642b4a14bce4d5a2e83fb235"
+  },
+  {
+    "id": "a06-maomaotou-p5-xmas-charm",
+    "source": "frame-05.webp",
+    "box": [
+      85,
+      944,
+      268,
+      1149
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-xmas-charm.webp",
+    "sha256": "0b178cdda9ce266bba710db99e225fa0842b07350f485f3fb0376128e23fbbc2"
+  },
+  {
+    "id": "a06-maomaotou-p5-xmas-stand",
+    "source": "frame-05.webp",
+    "box": [
+      275,
+      933,
+      574,
+      1149
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-xmas-stand.webp",
+    "sha256": "3962b43f81efec90b6d4ea46a48ef39d14bae89c34fe8b1174a4f3afb99cfdb7"
+  },
+  {
+    "id": "a06-maomaotou-p5-xmas-badge",
+    "source": "frame-05.webp",
+    "box": [
+      575,
+      954,
+      889,
+      1138
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-xmas-badge.webp",
+    "sha256": "5c899f8c2f29d79f01709dee7d240d9c38f4e1c1376130f0b2b9cb69ea61679b"
+  },
+  {
+    "id": "a06-maomaotou-p5-xmas-stamp",
+    "source": "frame-05.webp",
+    "box": [
+      889,
+      936,
+      1038,
+      1148
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-xmas-stamp.webp",
+    "sha256": "f15af4f11098ee8ef1cf552b4682a9d0f3acaf4b6fe357a54920c9034e962d1c"
+  },
+  {
+    "id": "a06-maomaotou-p5-harumasa-stamp",
+    "source": "frame-05.webp",
+    "box": [
+      183,
+      1250,
+      283,
+      1380
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-harumasa-stamp.webp",
+    "sha256": "36b849ffbfdeb3b5ac34824079e41fae137a01d8c1e6fe6ca0958660fd66fbb2"
+  },
+  {
+    "id": "a06-maomaotou-p5-harumasa-badge",
+    "source": "frame-05.webp",
+    "box": [
+      305,
+      1215,
+      533,
+      1396
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-harumasa-badge.webp",
+    "sha256": "3b39cde6fde41fc4d6e03b82268c77b8330ec7a6ec82bf3bd0ceff534dd5734c"
+  },
+  {
+    "id": "a06-maomaotou-p5-harumasa-card",
+    "source": "frame-05.webp",
+    "box": [
+      567,
+      1215,
+      735,
+      1389
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-harumasa-card.webp",
+    "sha256": "f8f4aaa5e86ab714635cb3636be51d68956e35343c4882f5f7dfdb1e125a05cb"
+  },
+  {
+    "id": "a06-maomaotou-p5-harumasa-instant",
+    "source": "frame-05.webp",
+    "box": [
+      753,
+      1211,
+      1039,
+      1392
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p5-harumasa-instant.webp",
+    "sha256": "d7551f5379651ee41480401fade2b9f0578b878e06d6410af83ac23308965146"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-01-stand",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      226,
+      115,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-01-stand.webp",
+    "sha256": "a587746a28e2c85a0762f8d4dc4a0a09d247ce2fcf2303ad692937de54b02dd0"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-01-badge",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      307,
+      115,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-01-badge.webp",
+    "sha256": "b5180f56585cfb407c70dc1d3c7ca3fa99b69c02a80dd6be551700b66fada25d"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-01-card",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      376,
+      115,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-01-card.webp",
+    "sha256": "51d81d6718334e87731eae33a669d88c818768a7e8b4b3657bfff4b192c1b7d0"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-02-stand",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      226,
+      186,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-02-stand.webp",
+    "sha256": "3afafde1220e7f9947499fc8f5430999af9a0646b1a3a619ad5e48d83f7e6660"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-02-badge",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      307,
+      186,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-02-badge.webp",
+    "sha256": "be9396f56fb988f30012f32779585b3b293f53927473141849692aedefa4a499"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-02-card",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      376,
+      186,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-02-card.webp",
+    "sha256": "92d084f69eea24c9c00a787f34bd2314b3149e8c0a449ebc47a7d36b60eaf744"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-03-stand",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      226,
+      257,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-03-stand.webp",
+    "sha256": "56a4a29091a8f415eb7ad17fdbc0411fe065f8eb971443605e50e0c2a9f8a6b3"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-03-badge",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      307,
+      257,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-03-badge.webp",
+    "sha256": "75d1572682f387701f0162c67968f270e368fcf4af5f6cbcd5aa3fdeabda56e0"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-03-card",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      376,
+      257,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-03-card.webp",
+    "sha256": "88ce07c68d7cce5395c9ebafea96a1d0fec8925eec654d3aa370ee6ecfd214c3"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-04-stand",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      226,
+      328,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-04-stand.webp",
+    "sha256": "8711ab9fc936bf9d51522a4aeb7c1fe73cf80e0e1a647ae3293c50e3f1f8e8f5"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-04-badge",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      307,
+      328,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-04-badge.webp",
+    "sha256": "0a63c6f159a20af30ea8d1d178b55a5556f272ce14d2052ee44c56d71f0a1fe3"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-04-card",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      376,
+      328,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-04-card.webp",
+    "sha256": "6fc48375f20cd9e77f8512fabd239cf8817c90b286bc5da33aec473410540a29"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-05-stand",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      226,
+      400,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-05-stand.webp",
+    "sha256": "c08503627342903c2bdc768eaf72e2fef99ffd64594187b855945fef1a5c05f8"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-05-badge",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      307,
+      400,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-05-badge.webp",
+    "sha256": "644d7d4a2b622b70da73c42e8b9e72d2786cb441d958624f45ab870bd02a2d20"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-05-card",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      376,
+      400,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-05-card.webp",
+    "sha256": "31189db6dd78c50b5be7bc0d18aba4385784dbcbdabc3bf1ad71f6c888b16d2a"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-06-stand",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      226,
+      471,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-06-stand.webp",
+    "sha256": "77e980c90701b1ad76b287683a6208282187833a8d5a4d362da44f19a300f5f3"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-06-badge",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      307,
+      471,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-06-badge.webp",
+    "sha256": "5d1830420de5e582608c9ef59119a4e8a3b7020e6547abc02288e774f909579f"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-06-card",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      376,
+      471,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-06-card.webp",
+    "sha256": "f858f75d3a43c858ce57b7f83ca5b6d70e155bcb70193ca4f3e12c8773d2ee46"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-07-stand",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      226,
+      542,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-07-stand.webp",
+    "sha256": "cf63032d56cda512096aeab93f43b0d4a79adcf0d57b921f29fd0fe7d39bdeb1"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-07-badge",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      307,
+      542,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-07-badge.webp",
+    "sha256": "67c51e4167e0de84d93fa2de382a975dbfa10277d9d9107b53d18ec8713eade4"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-07-card",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      376,
+      542,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-07-card.webp",
+    "sha256": "7ec7b0bbfd98cb96067e427dfd3cf37ee95e30461d19e4d36c28ceec605bd9b1"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-08-stand",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      226,
+      613,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-08-stand.webp",
+    "sha256": "f74e721724e27351a01a230707d6d8eec548181494433dc6339c8f69cd37bf6f"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-08-badge",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      307,
+      613,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-08-badge.webp",
+    "sha256": "d85a4012f9585047ac82cd2a733a6d4dc8cb85b3f9d4f1a3cb03efab8fefdc90"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-08-card",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      376,
+      613,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-08-card.webp",
+    "sha256": "60a0338e41f7b7dc4bc398dce2f7d548ebd39b8e60ffa64a360be8212d9507dc"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-09-stand",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      226,
+      684,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-09-stand.webp",
+    "sha256": "6c3711d2b81edc03c02f5f060097c420032044b1de2ca2af03bf3de4728cfa9d"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-09-badge",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      307,
+      684,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-09-badge.webp",
+    "sha256": "b54ddc101b902a74864c46d977eb29aba15ccb39f534a4bd5075653b4b27363e"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-09-card",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      376,
+      684,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-09-card.webp",
+    "sha256": "3c6a7f63c03bdf111b262a4b852408d8b436d04294dc0c529611987d3186240f"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-10-stand",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      226,
+      755,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-10-stand.webp",
+    "sha256": "68011e5e279d533d97cf208ab69c8334ec08f07e484e494af8e38462ac9bf358"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-10-badge",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      307,
+      755,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-10-badge.webp",
+    "sha256": "6a1d721857499aa031d9f0d3c71995ea1acff934e48a8430306564d5da4c116f"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-10-card",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      376,
+      755,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-10-card.webp",
+    "sha256": "ca1c6512cd149ef844089ade516f09aaf88d56b9b57ee89bca2a0db394bafc28"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-11-stand",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      226,
+      826,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-11-stand.webp",
+    "sha256": "163e9bb4e362f54200ed187490a03714e01eed43c41c5a4cb0b604dcbecf3967"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-11-badge",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      307,
+      826,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-11-badge.webp",
+    "sha256": "94f7ccaf7519f082a3a2685ddceba508c1f457974431ad4620dc8160982dd28b"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-11-card",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      376,
+      826,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-11-card.webp",
+    "sha256": "edc768befebbd1cc485f6e8b6db50d71d670c3daa3306188dcb9afb922c1f80f"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-12-stand",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      226,
+      897,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-12-stand.webp",
+    "sha256": "1d5cb9b94ea3d148e11add34db8f7f5e008a7ea5041acaefc1f23966cb1c0987"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-12-badge",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      307,
+      897,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-12-badge.webp",
+    "sha256": "80a471e94d12a05ddf6addecf08f8acfefdc421da6546fc0e412485bf955146a"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-12-card",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      376,
+      897,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-12-card.webp",
+    "sha256": "a1571fba05ddad434566c386178ffc9d361bc0d8324488109c90bf6d29cc9ae5"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-13-stand",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      226,
+      968,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-13-stand.webp",
+    "sha256": "fab04c11c48b7fc45b6520007e2f9f7c2075a8f30dbf6b4597b96df99e3634cb"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-13-badge",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      307,
+      968,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-13-badge.webp",
+    "sha256": "120fc5ac8d7282f9855c007898e6106983d9bc96253b06ff60bd08b9e4f20ba7"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-13-card",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      376,
+      968,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-13-card.webp",
+    "sha256": "cd8c038a3c626501faec67ca685b143b119f2ebd20f38b7687b65627b742d418"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-14-stand",
+    "source": "frame-06.webp",
+    "box": [
+      968,
+      226,
+      1039,
+      307
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-14-stand.webp",
+    "sha256": "aa86df5bdf61ed547f3067210fbbaabd6d8afb7812ae25ef6dac26c77bb34029"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-14-badge",
+    "source": "frame-06.webp",
+    "box": [
+      968,
+      307,
+      1039,
+      373
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-14-badge.webp",
+    "sha256": "83d8a113a62551073e0e0f411bb0044d24fd08501187107cf2fba774e555768c"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-14-card",
+    "source": "frame-06.webp",
+    "box": [
+      968,
+      376,
+      1039,
+      484
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-14-card.webp",
+    "sha256": "e3cf3801f710ed04c082de55ece87c1bfb57068bfc40fe9b0a8acf55f65bbd2f"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-15-stand",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      528,
+      115,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-15-stand.webp",
+    "sha256": "a27c651b8754fb484d360eff6a78416d1ba23f91aa01be3ee83069c530d44f70"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-15-badge",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      613,
+      115,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-15-badge.webp",
+    "sha256": "27bbf70aba6b84ffe7755b52769fd473b0d2cc939711e3627a82571b97ec78ae"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-15-card",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      683,
+      115,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-15-card.webp",
+    "sha256": "67886c491832fdab89d3ce27a50c2c777a8978994957c8dbecd8ad6dbb80b9fb"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-16-stand",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      528,
+      186,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-16-stand.webp",
+    "sha256": "9e084766f61480290d25791a28038b5a3e30cfb6c73c9345b8eb60ddaccc86f4"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-16-badge",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      613,
+      186,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-16-badge.webp",
+    "sha256": "8a030a8a324ba1231c108ada586f04a8af0b20aae6751c207a0e0a0d7d5f025f"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-16-card",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      683,
+      186,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-16-card.webp",
+    "sha256": "ab710ee09ff8646f7603260a0679b1845b5abb4433b6a5e855afe787d8354178"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-17-stand",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      528,
+      257,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-17-stand.webp",
+    "sha256": "113041e7c559421bfab1b8006940e5121c71cb31bd547c34eecad8c74832d23c"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-17-badge",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      613,
+      257,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-17-badge.webp",
+    "sha256": "845e972059849d1b976a0325f0e8aefcbcfe0430528c3d2677f70de485c5c8b2"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-17-card",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      683,
+      257,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-17-card.webp",
+    "sha256": "7405c139ab38d033ef18d22dd5a26736016873ecc0a041696c759a485f8f071d"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-18-stand",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      528,
+      328,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-18-stand.webp",
+    "sha256": "e6bb8ca142889bb69515461736e2f54b720bb1bc041402b6e9bbb5750cdfa543"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-18-badge",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      613,
+      328,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-18-badge.webp",
+    "sha256": "6e4af7fc1e0cc6cc5f1f7324692e02f4b74b053762f1ff46f1e676e105c6d8f1"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-18-card",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      683,
+      328,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-18-card.webp",
+    "sha256": "70939485deeaf42f107c9ca061235d633aa3192dbf21dcd43a920b1410064b40"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-19-stand",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      528,
+      400,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-19-stand.webp",
+    "sha256": "b40298a7419dd68deda7584306dcb834d41db17551c4f294876359d38727b6c6"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-19-badge",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      613,
+      400,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-19-badge.webp",
+    "sha256": "8c333e524b592d4ae20ee6c1aedb55f6bc4f361bff684932e07485c949bc1faf"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-19-card",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      683,
+      400,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-19-card.webp",
+    "sha256": "1ba72011ae791cff59ab92b041067b7cbc1b1e415029fdaa3e96907c3de0f8e8"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-20-stand",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      528,
+      471,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-20-stand.webp",
+    "sha256": "405578b74865940e7a414b82f9f6b92d61d5c09d003ab4ba29c25d0f7cec762b"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-20-badge",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      613,
+      471,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-20-badge.webp",
+    "sha256": "df3f2fe5b182444d16c63fec6541f6bf5ed4f0b910d3e275b2ba09b62945c665"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-20-card",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      683,
+      471,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-20-card.webp",
+    "sha256": "44dcecae4e99966254a1c267e5fd0da1439bbd996ece432b1ed45a7edb8351c6"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-21-stand",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      528,
+      542,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-21-stand.webp",
+    "sha256": "d58ae71b4bda78852deac4ead1efd94754458d614fda6ef8050223b5ed0963f9"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-21-badge",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      613,
+      542,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-21-badge.webp",
+    "sha256": "656a32a71b8e2dce24551469d1c18b9b086e73a127d27a1b6aba4e4f50482644"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-21-card",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      683,
+      542,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-21-card.webp",
+    "sha256": "e198ef1f50d2f6ec499b76dc1a67bf6cf1f3a844a5349f01fa5bc4c463d0f779"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-22-stand",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      528,
+      613,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-22-stand.webp",
+    "sha256": "ee6b630de666cf83f044924c5eb8aabfad4d34e782d3d225faa348cc8534b7cc"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-22-badge",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      613,
+      613,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-22-badge.webp",
+    "sha256": "cf0980d43868f4cc505a9f8adc1b99aff98b3270eec05f9613f904de6f5c59d8"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-22-card",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      683,
+      613,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-22-card.webp",
+    "sha256": "253287888c318fbe143ed1f6b24b70170de12db317da584dbabe301e278a7f38"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-23-stand",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      528,
+      684,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-23-stand.webp",
+    "sha256": "d626c89b83f083e3485929e6071422fb8f63d57378db9a100f7cc9e7d23ed0ae"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-23-badge",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      613,
+      684,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-23-badge.webp",
+    "sha256": "78ef4443e44ba761e79a0dcd8c3e5bb93fb2ae15c8a26e10c48e65bb2b791330"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-23-card",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      683,
+      684,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-23-card.webp",
+    "sha256": "8b27f7300d54199511ca6f64fd781fc0fca45a3be11a0996f6ce0b36b37fa671"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-24-stand",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      528,
+      755,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-24-stand.webp",
+    "sha256": "7ca88feddea91d2747d04f1195682f1a34be4a623db68263a674b9ec087438ff"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-24-badge",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      613,
+      755,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-24-badge.webp",
+    "sha256": "f600bc57cf5301e0a0355dded36c9d3e8f019db29d7715c410c9438431cd05f7"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-24-card",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      683,
+      755,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-24-card.webp",
+    "sha256": "89c392e0f633f0221dd9b7c512e70625b23fe7021ddfdee1dfe614e3aa89e6e6"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-25-stand",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      528,
+      826,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-25-stand.webp",
+    "sha256": "da5b0feed69f9f01555322359087cf49e68239eba7cd0588c1d986830bcf6d32"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-25-badge",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      613,
+      826,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-25-badge.webp",
+    "sha256": "880135dc756d9f9565afb50c41bd0980bb0db52b35d4c9ceec5f16c7ff5f3eb6"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-25-card",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      683,
+      826,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-25-card.webp",
+    "sha256": "b84293b584d3b09b0e524be722c5efceaa6b5a76016abca8ed80e706fee4e15c"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-26-stand",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      528,
+      897,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-26-stand.webp",
+    "sha256": "f9be8906b0aba3c08f58589a499f84871c8f8e38eca47556cb75e4e20bd78add"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-26-badge",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      613,
+      897,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-26-badge.webp",
+    "sha256": "fdfa6ac1afb079380c2c157bea5e34a70f220ccfa7b337f2235770af7ae2d950"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-26-card",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      683,
+      897,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-26-card.webp",
+    "sha256": "ceb1167870faa787787b444d225dc2c561a69bb436920270cd52db42a59bd3cf"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-27-stand",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      528,
+      968,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-27-stand.webp",
+    "sha256": "d737bf344784bb3b0d7279afeb8f3f33775c5ca335acd75b2c182edebb87ce9e"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-27-badge",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      613,
+      968,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-27-badge.webp",
+    "sha256": "e1e6abd1e2c8e7c0560ee0c4a21e9195222668435f9abc6629013f2402f7b17d"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-27-card",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      683,
+      968,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-27-card.webp",
+    "sha256": "2116928e86bcde82c7833befd10396c7c2289039f5e482bc4de574761ac7ba55"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-28-stand",
+    "source": "frame-06.webp",
+    "box": [
+      968,
+      528,
+      1039,
+      610
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-28-stand.webp",
+    "sha256": "c09b2682ce1886abc90795f8ac628f971901c90978b0f47a00cbc9e5fed6b9f8"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-28-badge",
+    "source": "frame-06.webp",
+    "box": [
+      968,
+      613,
+      1039,
+      679
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-28-badge.webp",
+    "sha256": "5823351caa65979d6b430ebd9a104670f2698dcd6d336ecc032dd2bb5ac86957"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-28-card",
+    "source": "frame-06.webp",
+    "box": [
+      968,
+      683,
+      1039,
+      790
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-28-card.webp",
+    "sha256": "c00d39aa062a3086b740c6515b47db84b92cbbf6184562e18d299287a7cf35dd"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-29-stand",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      834,
+      115,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-29-stand.webp",
+    "sha256": "99b6625824605d2d3d670d2a080ec3b3261d57cd0c5ac7cdede366d53a630cda"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-29-badge",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      920,
+      115,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-29-badge.webp",
+    "sha256": "cccfb58f2e45929f212bad67e140cc1b1c98478241420bdb88e019963215ce7d"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-29-card",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      987,
+      115,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-29-card.webp",
+    "sha256": "59759c3104cdbb9d4e0200b5e13a227ef11011eb97c7e93b55f94d04483a73f9"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-30-stand",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      834,
+      186,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-30-stand.webp",
+    "sha256": "38dfb076c86341e65b50c350fed299634cd124fa794694ce65e06335d4c589a3"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-30-badge",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      920,
+      186,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-30-badge.webp",
+    "sha256": "ee90ee5d767baa7a3b60a9594d18ff21591abc80a695b3f6e5be9a5bb25563f1"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-30-card",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      987,
+      186,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-30-card.webp",
+    "sha256": "e9a98e7ffdee5559d041cf5103efcc813ccfc886cfc905b122c527263253d0c2"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-31-stand",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      834,
+      257,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-31-stand.webp",
+    "sha256": "e93328389e4f9ff53615055b0b849da9a6074029aa07888a9b094478c647f253"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-31-badge",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      920,
+      257,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-31-badge.webp",
+    "sha256": "e73a82c6515458788664ef65378998969ef14ab460a16acad837367e53f88d08"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-31-card",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      987,
+      257,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-31-card.webp",
+    "sha256": "3559384ff211249eae4122ba8e47cd0df8d651d1037db061efaf3c71f78a4214"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-32-stand",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      834,
+      328,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-32-stand.webp",
+    "sha256": "9eafd44139ec5d2b2fc6f9d57aedd60f62e3cd1cd8adacde532e5f132685dba0"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-32-badge",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      920,
+      328,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-32-badge.webp",
+    "sha256": "3ec1fd7809e42d9bccbd6cfee5a04e7d26b2b7b7f8a3e9414b465e383d201989"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-32-card",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      987,
+      328,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-32-card.webp",
+    "sha256": "90228d3c246e8ea0455c3dbebe2489c4910fd47f6ef76f9a17666f247f0a12a6"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-33-stand",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      834,
+      400,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-33-stand.webp",
+    "sha256": "976c2ce21eba0f28b90dbd778b040f26a5a713ae1254375c6e3856b558d81307"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-33-badge",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      920,
+      400,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-33-badge.webp",
+    "sha256": "51e8d6e48d8f512e645ebb7d02f24a0fa19a226aebc3f5362488cb83f8656367"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-33-card",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      987,
+      400,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-33-card.webp",
+    "sha256": "545251f70d8ba82bc463940dfa97fd7cd7497c4a75ca20b4638121a2be38a367"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-34-stand",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      834,
+      471,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-34-stand.webp",
+    "sha256": "1c7711238d6b6140583f4b36f6ccdbb884a408ba9915ffa7c868918a7f4a520b"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-34-badge",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      920,
+      471,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-34-badge.webp",
+    "sha256": "5c637b91a2fdbcf5f2cc291618f77c072b1b09c8e2bc6359eb456761e185fd39"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-34-card",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      987,
+      471,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-34-card.webp",
+    "sha256": "2bdf8c9c3d38439e3150455ceed71d4233a94f48a3fcfdcaf142e470aeefca1c"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-35-stand",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      834,
+      542,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-35-stand.webp",
+    "sha256": "fe6f911089b71bae376d5b5a85bdbbbc5b098a9b0b2a02fd7357e9b0d317a912"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-35-badge",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      920,
+      542,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-35-badge.webp",
+    "sha256": "46ebddb393ef064d74624d227c07ebd7956efe765c516ca741100c0fdcc78144"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-35-card",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      987,
+      542,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-35-card.webp",
+    "sha256": "e9d7affd15b3cab1f11d7071990deb7dcaedcd1cd3afa266a88fd32a540d54ef"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-36-stand",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      834,
+      613,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-36-stand.webp",
+    "sha256": "0745d24002948d4cd3e399d378c7411764c97f93208cb168293af07085b58c45"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-36-badge",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      920,
+      613,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-36-badge.webp",
+    "sha256": "ea3fbcd007e2f83d772a0535b9e9e185f531909f918bc8769530a86402241b1c"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-36-card",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      987,
+      613,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-36-card.webp",
+    "sha256": "af0a8eb5fbaa9111e7a1f3901b77ae85d15dde50d42a0d48d5a271024b41073d"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-37-stand",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      834,
+      684,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-37-stand.webp",
+    "sha256": "03c556d0b979898a454ab5c859fce441ff72a7ac54860acde4603ffa2edf565e"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-37-badge",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      920,
+      684,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-37-badge.webp",
+    "sha256": "568c24d2ad4c3c88bd96e44b328d37ff524a02ad3302fc858c31279df245153c"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-37-card",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      987,
+      684,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-37-card.webp",
+    "sha256": "0105b2e6109f4d2e5cc6a69aacaf0070ce0fe43a84cd09321a0811425bb322f5"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-38-stand",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      834,
+      755,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-38-stand.webp",
+    "sha256": "8f380b1cb65d9579ff5f0e3f57c18e77f575580f7856e0e4d40a862c362ab9f4"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-38-badge",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      920,
+      755,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-38-badge.webp",
+    "sha256": "9c9233f2ad744e9a3f6249b7306b07ee44b8ed32c25862a410ec418d9748fc9f"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-38-card",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      987,
+      755,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-38-card.webp",
+    "sha256": "fc21c58099760993b2446eb94375818846248493bff36f7bae4b74102beaacaf"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-39-stand",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      834,
+      826,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-39-stand.webp",
+    "sha256": "9b1f02ec7a195650d6e319144176565dd9f9d7d53c9f077c10a392ac3bac5e65"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-39-badge",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      920,
+      826,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-39-badge.webp",
+    "sha256": "12e063e6b7fd12ac837a22e57fad90fc49b7740a50ae18b5112154dc03509ffc"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-39-card",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      987,
+      826,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-39-card.webp",
+    "sha256": "da30b1a4954159d1f4b1310da0f9e5e439e0ea8b76edf1aaf8ce9ca877262436"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-40-stand",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      834,
+      897,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-40-stand.webp",
+    "sha256": "8f6a17d4fbee5b9225dec93d4ef570f2fb96a2d62f1595da779c30d3770d7287"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-40-badge",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      920,
+      897,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-40-badge.webp",
+    "sha256": "525a95256e5b55799e07c2165b847c25eb17a5fc71db34908824f36bb5f946c9"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-40-card",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      987,
+      897,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-40-card.webp",
+    "sha256": "0bc4c6bdb83f0d2f3fbd6e8e1bf66ebbb85d5689a952b220739f3f76bebdfe92"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-41-stand",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      834,
+      968,
+      917
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-41-stand.webp",
+    "sha256": "9255ceb966b7dce0688363ab44bff40e5814f3a70885348556d6c707f4f25f50"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-41-badge",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      920,
+      968,
+      981
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-41-badge.webp",
+    "sha256": "165680b63fa8c47ce3a2055f7bfff3de345563df4cc3339f584835c416ed9fc5"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-41-card",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      987,
+      968,
+      1096
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-41-card.webp",
+    "sha256": "d404cef4a624bfd4ac43e1c3763cb2fd59e88d082995ade331319517fdd4f439"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-42-stand",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      1145,
+      115,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-42-stand.webp",
+    "sha256": "1f9487273745b47e1b08b82727bacf2a61cf14b171004ee753c2bded268624ca"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-42-badge",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      1227,
+      115,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-42-badge.webp",
+    "sha256": "31078ef80b46f2cc0546163ee4ce4c8bc5be7a086f91cc5688a4c74b6a9153a8"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-42-card",
+    "source": "frame-06.webp",
+    "box": [
+      44,
+      1296,
+      115,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-42-card.webp",
+    "sha256": "21aa73806d7a8e7775f0392e67d54b0455e8d5c94eedfc50afe07f384ce5ac98"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-43-stand",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      1145,
+      186,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-43-stand.webp",
+    "sha256": "fedae0bc344248a3b5c741f2647401a54a05f99120665a04f88b92b49d087c76"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-43-badge",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      1227,
+      186,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-43-badge.webp",
+    "sha256": "4f62ef57daa86151344add22fe932e3abe4c26d9f5559bf2cc4e142a3b2cf8b5"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-43-card",
+    "source": "frame-06.webp",
+    "box": [
+      115,
+      1296,
+      186,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-43-card.webp",
+    "sha256": "f7e35e6eee48929ef0c65475296260a16a4953aa44b8d76604d3f27810b360e8"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-44-stand",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      1145,
+      257,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-44-stand.webp",
+    "sha256": "1bf2dfa9a69bc19fa9d86e5774676954aa8db7be670514e4b90a57ef29d6f817"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-44-badge",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      1227,
+      257,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-44-badge.webp",
+    "sha256": "a428c925b573ace2ee40a0c569c0119f40afc896378225c4be61c81a58d48eed"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-44-card",
+    "source": "frame-06.webp",
+    "box": [
+      186,
+      1296,
+      257,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-44-card.webp",
+    "sha256": "4bdc5548d3d765f305ed96c9282b9dfd0a575e4e73dfb94fcaf6fad4d65d35fe"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-45-stand",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      1145,
+      328,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-45-stand.webp",
+    "sha256": "53c143315eab3f03f6eea67968f3aec1ab674e292363f2c9a49cb17ec0342a5a"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-45-badge",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      1227,
+      328,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-45-badge.webp",
+    "sha256": "c9f12b27fb5c5be6e82d8cfa2c59479ea8ca66da49a198686d8eb059cb30cc17"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-45-card",
+    "source": "frame-06.webp",
+    "box": [
+      257,
+      1296,
+      328,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-45-card.webp",
+    "sha256": "725ceac7cd65b81e6e82b6e010b6790a663e3bd95a7d75a84e4dc8b76f369187"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-46-stand",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      1145,
+      400,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-46-stand.webp",
+    "sha256": "7547ef0a6b21a2fe51391bc2fea00b4c10a76180851ea201a11047e942247b2e"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-46-badge",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      1227,
+      400,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-46-badge.webp",
+    "sha256": "553261848136bbce1e056c8411323835c33acbc898836c0ac909986275e63ce9"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-46-card",
+    "source": "frame-06.webp",
+    "box": [
+      328,
+      1296,
+      400,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-46-card.webp",
+    "sha256": "e4b7816f444b3602ce22a1c2b80b66c1d40f297c4953fa41bb4a289728dfa89d"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-47-stand",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      1145,
+      471,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-47-stand.webp",
+    "sha256": "ace9f872baaa9dbf40e7a46cf41dada0fc87117bf80e288eaf1d3ad4acf68928"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-47-badge",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      1227,
+      471,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-47-badge.webp",
+    "sha256": "d9308b138af584d87e43fe6cd4ceb3aac529abc6fb717f6b0975d2bceebc66be"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-47-card",
+    "source": "frame-06.webp",
+    "box": [
+      400,
+      1296,
+      471,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-47-card.webp",
+    "sha256": "0ad33071ab452569c1442f9c7db3e0d8787f18a2272e79f12db8d8d0bbd0f2ff"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-48-stand",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      1145,
+      542,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-48-stand.webp",
+    "sha256": "1c388826ab6eb1741964eab6e4e68555f3780ffde4daf5e3bbb569feff1b31fb"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-48-badge",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      1227,
+      542,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-48-badge.webp",
+    "sha256": "08e19205aa2bb16b528f8d10ccbc285966a6284b13e52c3ccd2215c73ac19776"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-48-card",
+    "source": "frame-06.webp",
+    "box": [
+      471,
+      1296,
+      542,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-48-card.webp",
+    "sha256": "c4585cb9637e4308d94f83a0745e779a56f6a23b503c924542450f4bbb6d5945"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-49-stand",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      1145,
+      613,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-49-stand.webp",
+    "sha256": "fa5b1ca36ea8da3e9b2f73a81fb50984838f493f892a81d0252f108a15589f20"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-49-badge",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      1227,
+      613,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-49-badge.webp",
+    "sha256": "c9dc250db3757ff34b55a3a7a8c052618bd63e51bf037a44cfa6c6f59ba2b457"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-49-card",
+    "source": "frame-06.webp",
+    "box": [
+      542,
+      1296,
+      613,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-49-card.webp",
+    "sha256": "dbf76501a6f5252e3107bcf5281a64719a0b098dc46003880d50d40cb92f7ea4"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-50-stand",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      1145,
+      684,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-50-stand.webp",
+    "sha256": "9ec340faa135df73ff7cabf794d338710af4a085121db2c2d4267ff8ad827ba2"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-50-badge",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      1227,
+      684,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-50-badge.webp",
+    "sha256": "24a09b5744f7bb3624c4ee7a717f7d9a9363f07bccba6cadacd95b2f35c0ed63"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-50-card",
+    "source": "frame-06.webp",
+    "box": [
+      613,
+      1296,
+      684,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-50-card.webp",
+    "sha256": "bd9e01c1b962384184ecf14cee38b6191de63148c1d88d6e1b24b9f4051b180c"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-51-stand",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      1145,
+      755,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-51-stand.webp",
+    "sha256": "5d5d153ce3d1efd13abac2faa08a74b0be0e298766e14b15b85cc6cd37b753d5"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-51-badge",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      1227,
+      755,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-51-badge.webp",
+    "sha256": "417fa3967527393f4b4909d4a0244c32884027c6d5e04c4e901a986e11728492"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-51-card",
+    "source": "frame-06.webp",
+    "box": [
+      684,
+      1296,
+      755,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-51-card.webp",
+    "sha256": "9dd4c7117924d3ee826c4dba033d6855371143f0ad1c7baf9330c427a11449db"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-52-stand",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      1145,
+      826,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-52-stand.webp",
+    "sha256": "72bb8fc8e90f25e585615128b94a5d95a8a88a2ce0b0c9623ef3a7fe408f88a0"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-52-badge",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      1227,
+      826,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-52-badge.webp",
+    "sha256": "9303b28b247c3541699443c66ab42f29b90604893e84f1af4d0828b05cabc559"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-52-card",
+    "source": "frame-06.webp",
+    "box": [
+      755,
+      1296,
+      826,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-52-card.webp",
+    "sha256": "8bb49b42cdc39c45cd5fc29206a0f050896d673cc1d1ecd147b58b95bedddfff"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-53-stand",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      1145,
+      897,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-53-stand.webp",
+    "sha256": "9a97c292bd220618eb94837992a30a8feda96b3bf1eedc1f79e42b82e4f97bbf"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-53-badge",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      1227,
+      897,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-53-badge.webp",
+    "sha256": "d4bdc126a2788d0b879aa4c16eec257997d8a836234a6b8207953eb2eb489182"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-53-card",
+    "source": "frame-06.webp",
+    "box": [
+      826,
+      1296,
+      897,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-53-card.webp",
+    "sha256": "8cfddfaa1421f1a1f75a9b180556c54c7212e7eb44068442c9bc7237047003f2"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-54-stand",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      1145,
+      968,
+      1225
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-54-stand.webp",
+    "sha256": "09f681d29e7d312686438b43a30dc6dc70649e27d6c3e7ede4bb09fc6228e7bd"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-54-badge",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      1227,
+      968,
+      1291
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-54-badge.webp",
+    "sha256": "3fffeaa2b0d667b6dae7114d9b69891af50ae8bbe673d6513dc12872ddeae1a6"
+  },
+  {
+    "id": "a06-maomaotou-p6-all-54-card",
+    "source": "frame-06.webp",
+    "box": [
+      897,
+      1296,
+      968,
+      1400
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-54-card.webp",
+    "sha256": "fc918285a51bc073c7d4cc7e31d0ba0c8f7a8cef6758f6866a6da0417db1489e"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-55-stand",
+    "source": "frame-07.webp",
+    "box": [
+      44,
+      39,
+      115,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-55-stand.webp",
+    "sha256": "ba516bbad4fa684b7a2f82488b747010c64ac949c007fc967ac568478f3e1a66"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-55-badge",
+    "source": "frame-07.webp",
+    "box": [
+      44,
+      120,
+      115,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-55-badge.webp",
+    "sha256": "9bb59513cf4e2a57a781c82223b954b14161400c418db966aec73d0073b39367"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-55-card",
+    "source": "frame-07.webp",
+    "box": [
+      44,
+      190,
+      115,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-55-card.webp",
+    "sha256": "ab3b85841f5dd9bb3e20fdd6176cb4eccaae39692d35cf7b66c0b66c44c9f293"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-56-stand",
+    "source": "frame-07.webp",
+    "box": [
+      115,
+      39,
+      186,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-56-stand.webp",
+    "sha256": "9be6183d93515331bbb553d1a9ed200c906aa82c8c12e8fd43923943659c250b"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-56-badge",
+    "source": "frame-07.webp",
+    "box": [
+      115,
+      120,
+      186,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-56-badge.webp",
+    "sha256": "72c7fb5f4c8f2c29c35110a30b57cb539e8f2e7ae2737f2c31499285b6dcd46e"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-56-card",
+    "source": "frame-07.webp",
+    "box": [
+      115,
+      190,
+      186,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-56-card.webp",
+    "sha256": "ecd623af86d69e5adfff6c892dde9f88902c473f5831097f8c8ee74d738c5872"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-57-stand",
+    "source": "frame-07.webp",
+    "box": [
+      186,
+      39,
+      257,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-57-stand.webp",
+    "sha256": "0d239459a3fdf0dc4ce426a8ca18278d3cc67dad3c671b79e8f8ca01f773d9ba"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-57-badge",
+    "source": "frame-07.webp",
+    "box": [
+      186,
+      120,
+      257,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-57-badge.webp",
+    "sha256": "66d8d5402d835a0856544cafb9936bca7089f23084225d6fae2bbe6e1c2dfe98"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-57-card",
+    "source": "frame-07.webp",
+    "box": [
+      186,
+      190,
+      257,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-57-card.webp",
+    "sha256": "6c7d97454b3bbc4f3ece0eabb74111c264b7f833aba388fb35198d6592dca089"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-58-stand",
+    "source": "frame-07.webp",
+    "box": [
+      257,
+      39,
+      328,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-58-stand.webp",
+    "sha256": "b800068d4056aabaca13c34f329716df1902a51b6ef2362c51ea39ae385211e5"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-58-badge",
+    "source": "frame-07.webp",
+    "box": [
+      257,
+      120,
+      328,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-58-badge.webp",
+    "sha256": "54b11802921b8f5b6adea5b37de2bc9756b565f251455e494666b0f7560c98fe"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-58-card",
+    "source": "frame-07.webp",
+    "box": [
+      257,
+      190,
+      328,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-58-card.webp",
+    "sha256": "91df5421f6b4bca990f3047fef0b13d08bce8eb008543633e1f6cfbec229683a"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-59-stand",
+    "source": "frame-07.webp",
+    "box": [
+      328,
+      39,
+      400,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-59-stand.webp",
+    "sha256": "9a0409b4c74e944b863893ec247805351f0026ca79f5af28202c28ec7299b5e8"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-59-badge",
+    "source": "frame-07.webp",
+    "box": [
+      328,
+      120,
+      400,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-59-badge.webp",
+    "sha256": "76e6150fd30b577c01a81f8e388872025b35b765bc646dfbb073ae3b95a274c1"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-59-card",
+    "source": "frame-07.webp",
+    "box": [
+      328,
+      190,
+      400,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-59-card.webp",
+    "sha256": "42d313fe53b585f0b8d178d8df259a6354db351fbabe2b67c18c3c40835e9d33"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-60-stand",
+    "source": "frame-07.webp",
+    "box": [
+      400,
+      39,
+      471,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-60-stand.webp",
+    "sha256": "0943267d69f9ed9de2cde7498ad818d34d9ad104861a60b69bc40c4780510be4"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-60-badge",
+    "source": "frame-07.webp",
+    "box": [
+      400,
+      120,
+      471,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-60-badge.webp",
+    "sha256": "cba2c129b59c74937695f1b7931c330717ca825feb47f944cb09b69bad39c7e8"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-60-card",
+    "source": "frame-07.webp",
+    "box": [
+      400,
+      190,
+      471,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-60-card.webp",
+    "sha256": "24eab5852f4233e430ce6668b9109a175b1e7051a61f14254389807b17d59757"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-61-stand",
+    "source": "frame-07.webp",
+    "box": [
+      471,
+      39,
+      542,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-61-stand.webp",
+    "sha256": "6378634413bbabb90e9964f098ad59c83e540d9195faad0b39dfa57dd39c784e"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-61-badge",
+    "source": "frame-07.webp",
+    "box": [
+      471,
+      120,
+      542,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-61-badge.webp",
+    "sha256": "6d7472d872f0dc2f8a62bdd4826b51af331e26349455c20b42dcafe81cc23b64"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-61-card",
+    "source": "frame-07.webp",
+    "box": [
+      471,
+      190,
+      542,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-61-card.webp",
+    "sha256": "1821377ead4b80ad0440b85e52f8a0843095bcdfe352cd30f99c75982b0b76a9"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-62-stand",
+    "source": "frame-07.webp",
+    "box": [
+      542,
+      39,
+      613,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-62-stand.webp",
+    "sha256": "b0471fa867292791a8680237ae5a42d2697a2ff00d109b4311d182816c411c8a"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-62-badge",
+    "source": "frame-07.webp",
+    "box": [
+      542,
+      120,
+      613,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-62-badge.webp",
+    "sha256": "331af71dadad3d077fd8558bb3c1149ca0b193510911e80690f77a46d2b00452"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-62-card",
+    "source": "frame-07.webp",
+    "box": [
+      542,
+      190,
+      613,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-62-card.webp",
+    "sha256": "d0de8aeafa7c3fe84d760b3212ff854b55bef17d2744f6d7de8a25b2fcf78317"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-63-stand",
+    "source": "frame-07.webp",
+    "box": [
+      613,
+      39,
+      684,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-63-stand.webp",
+    "sha256": "3bbb8542106d7847609eedffcb50e22073a5fe7ea89ed5b3ddc7100a653953df"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-63-badge",
+    "source": "frame-07.webp",
+    "box": [
+      613,
+      120,
+      684,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-63-badge.webp",
+    "sha256": "f1118e551ed3a53c2e25dfe74ebfb585616939ce4dabc01dc5bc3b5c75f88538"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-63-card",
+    "source": "frame-07.webp",
+    "box": [
+      613,
+      190,
+      684,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-63-card.webp",
+    "sha256": "bea879a16efdc73d80a02f38ba071ef19c21ca0fe03fa838690ed7c5510e7371"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-64-stand",
+    "source": "frame-07.webp",
+    "box": [
+      684,
+      39,
+      755,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-64-stand.webp",
+    "sha256": "cfa17906a73b84a12f66fc55e6d6f5f5d56d74b68690a565da00fad0e8929568"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-64-badge",
+    "source": "frame-07.webp",
+    "box": [
+      684,
+      120,
+      755,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-64-badge.webp",
+    "sha256": "ac9c10c277080ce2d313613d20de055a445155fcf087912aa82ba6666e5b3c41"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-64-card",
+    "source": "frame-07.webp",
+    "box": [
+      684,
+      190,
+      755,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-64-card.webp",
+    "sha256": "c178d6a5b002ffd68ca3972721cc68cb518a5f4b4ccc3a643a53eb80d7a3277f"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-65-stand",
+    "source": "frame-07.webp",
+    "box": [
+      755,
+      39,
+      826,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-65-stand.webp",
+    "sha256": "1f8d664e4da8fe5237adcb598813466c7b685e31a56a813e0055790ffdd2072a"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-65-badge",
+    "source": "frame-07.webp",
+    "box": [
+      755,
+      120,
+      826,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-65-badge.webp",
+    "sha256": "e2c1bc4864f7f47fb4daa875054fa0fcadf90647bfb2933c14980e5402f51aa4"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-65-card",
+    "source": "frame-07.webp",
+    "box": [
+      755,
+      190,
+      826,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-65-card.webp",
+    "sha256": "8a69c05a1c717d2b6abdf9a9c6b59b31173fc7e76f4b4037a200ef2c6c448174"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-66-stand",
+    "source": "frame-07.webp",
+    "box": [
+      826,
+      39,
+      897,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-66-stand.webp",
+    "sha256": "48b08a01f06599bb54ca5015b839caeb35d5f0432c0228b8ec968599581fe9ed"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-66-badge",
+    "source": "frame-07.webp",
+    "box": [
+      826,
+      120,
+      897,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-66-badge.webp",
+    "sha256": "b6669c51bd2270f1bb663abcb2abb69887326cf064ed822ff36faafb1db104dc"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-66-card",
+    "source": "frame-07.webp",
+    "box": [
+      826,
+      190,
+      897,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-66-card.webp",
+    "sha256": "c79e62bbe64d06f4afb9b044c5dcd7260694b5399312f7aae6b8ac36912287f6"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-67-stand",
+    "source": "frame-07.webp",
+    "box": [
+      897,
+      39,
+      968,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-67-stand.webp",
+    "sha256": "97752b65bf0ac1ecf2ce2412eb633f3e9e2abf5b0024b33629ed3de663c44457"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-67-badge",
+    "source": "frame-07.webp",
+    "box": [
+      897,
+      120,
+      968,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-67-badge.webp",
+    "sha256": "2f29a84cb60ac798fb9ffee2b526a89819364f6e6d008e5402d182c78e1cdd61"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-67-card",
+    "source": "frame-07.webp",
+    "box": [
+      897,
+      190,
+      968,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-67-card.webp",
+    "sha256": "d02e1662488170481c3e2953d34140881d48c8fa07db6a28ac437d9d3140c23c"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-68-stand",
+    "source": "frame-07.webp",
+    "box": [
+      968,
+      39,
+      1039,
+      118
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-68-stand.webp",
+    "sha256": "dd02f7c3b3dec124094b8d0fd83acd383e5feee91f2805d4860f88f00a5be8c7"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-68-badge",
+    "source": "frame-07.webp",
+    "box": [
+      968,
+      120,
+      1039,
+      187
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-68-badge.webp",
+    "sha256": "65edb682883a21d57b4615c5b436378190b9fc85bfc832039abd55530dde782c"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-68-card",
+    "source": "frame-07.webp",
+    "box": [
+      968,
+      190,
+      1039,
+      300
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-68-card.webp",
+    "sha256": "3229f72a270d1834782306b6d61d640d5f19ecebe39a3a20942f9db194bce615"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-69-stand",
+    "source": "frame-07.webp",
+    "box": [
+      44,
+      328,
+      115,
+      406
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-69-stand.webp",
+    "sha256": "58d17ffb9c760d90936adcd0d33c97922858a8091dff6eb3199ff216d336df32"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-69-badge",
+    "source": "frame-07.webp",
+    "box": [
+      44,
+      408,
+      115,
+      477
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-69-badge.webp",
+    "sha256": "1e8d660d933edd5da101d427100ca34e686e5524ff414f5f4b853eb4c01570d4"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-69-card",
+    "source": "frame-07.webp",
+    "box": [
+      44,
+      482,
+      115,
+      592
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-69-card.webp",
+    "sha256": "64c806a805a39fd6fe89142c95910131b3f41e3a9086f5978935dd205388dcc9"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-70-stand",
+    "source": "frame-07.webp",
+    "box": [
+      115,
+      328,
+      186,
+      406
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-70-stand.webp",
+    "sha256": "87bf147757f5ff55f37fa9bc1e54ab3cb2cbf07a41bdefc0adc2eb9bd3378bd7"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-70-badge",
+    "source": "frame-07.webp",
+    "box": [
+      115,
+      408,
+      186,
+      477
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-70-badge.webp",
+    "sha256": "6a9f05d07dd1f9dbc5e16e08e9479a5d61a6cb1fd42bf6aa385a9b2acfa15a70"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-70-card",
+    "source": "frame-07.webp",
+    "box": [
+      115,
+      482,
+      186,
+      592
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-70-card.webp",
+    "sha256": "c8fed63a02a28cf1ec86d6c3ee802d89ffc9c63e656152fafbaf5a540c04f6e3"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-71-stand",
+    "source": "frame-07.webp",
+    "box": [
+      186,
+      328,
+      257,
+      406
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-71-stand.webp",
+    "sha256": "bdc941fb3694f2c63103e7b3178789668e71528c83db6e72adef1ca9120f7650"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-71-badge",
+    "source": "frame-07.webp",
+    "box": [
+      186,
+      408,
+      257,
+      477
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-71-badge.webp",
+    "sha256": "eb0b5bb4178882ac68b1ef16fedce62f34dbd686ac106cf8ac66f9193e220a69"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-71-card",
+    "source": "frame-07.webp",
+    "box": [
+      186,
+      482,
+      257,
+      592
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-71-card.webp",
+    "sha256": "6685b208910b54de3889e7b302883665fe44ccafab2b2256da8567a437309b76"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-72-stand",
+    "source": "frame-07.webp",
+    "box": [
+      257,
+      328,
+      328,
+      406
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-72-stand.webp",
+    "sha256": "3e04e5136b417964cc6974ea4b5a3c9af3e37dad60632584a7daf98230ae62bd"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-72-badge",
+    "source": "frame-07.webp",
+    "box": [
+      257,
+      408,
+      328,
+      477
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-72-badge.webp",
+    "sha256": "33714d3729b07240c5ddb34d1aadac435904240402c3fc82fcb291aca6f40445"
+  },
+  {
+    "id": "a06-maomaotou-p7-all-72-card",
+    "source": "frame-07.webp",
+    "box": [
+      257,
+      482,
+      328,
+      592
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-72-card.webp",
+    "sha256": "0d50657815023dda43d61d4bb55e8d60b1589c85a968330913bcbb0498b984b6"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-flat-1",
+    "source": "frame-07.webp",
+    "box": [
+      189,
+      604,
+      285,
+      701
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-flat-1.webp",
+    "sha256": "7e13dfd0b9b0bd8de4d3b64db1e011ce01d541d1267ba0caaf08349e69c20c0d"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-stand-1",
+    "source": "frame-07.webp",
+    "box": [
+      42,
+      690,
+      218,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-stand-1.webp",
+    "sha256": "6810c009dad1f0a67d61f0b58c63c14e70f91b05a72242e89e2fe04828c3c1ab"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-coaster-1",
+    "source": "frame-07.webp",
+    "box": [
+      96,
+      854,
+      229,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-coaster-1.webp",
+    "sha256": "8e5da2b1046cd1fc7a80831c292e9aac80eabdca64c68cd21653f42a207bf8fd"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-charm-1",
+    "source": "frame-07.webp",
+    "box": [
+      96,
+      854,
+      229,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-charm-1.webp",
+    "sha256": "8e5da2b1046cd1fc7a80831c292e9aac80eabdca64c68cd21653f42a207bf8fd"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-badge-1",
+    "source": "frame-07.webp",
+    "box": [
+      96,
+      854,
+      229,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-badge-1.webp",
+    "sha256": "8e5da2b1046cd1fc7a80831c292e9aac80eabdca64c68cd21653f42a207bf8fd"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-card-1",
+    "source": "frame-07.webp",
+    "box": [
+      96,
+      994,
+      229,
+      1108
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-card-1.webp",
+    "sha256": "91daa14fe075f4e71e20301560f17e6213166c55a6ef076d9cad55b1e209f0c5"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-flat-2",
+    "source": "frame-07.webp",
+    "box": [
+      285,
+      604,
+      381,
+      701
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-flat-2.webp",
+    "sha256": "28d78c91c59e71c9253936f43778de4e01e070347da23c1ecfc997e65c3b935e"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-stand-2",
+    "source": "frame-07.webp",
+    "box": [
+      217,
+      692,
+      368,
+      859
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-stand-2.webp",
+    "sha256": "de0b9997c627ddd1c6ba363fc42348e4979b1da3f922a7713732ff907043d11c"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-coaster-2",
+    "source": "frame-07.webp",
+    "box": [
+      229,
+      854,
+      366,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-coaster-2.webp",
+    "sha256": "61473fdcb57d366aa01f0e1fcc6e7b8feb600b44cb5af9d1ccca0f761246d374"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-charm-2",
+    "source": "frame-07.webp",
+    "box": [
+      229,
+      854,
+      366,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-charm-2.webp",
+    "sha256": "61473fdcb57d366aa01f0e1fcc6e7b8feb600b44cb5af9d1ccca0f761246d374"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-badge-2",
+    "source": "frame-07.webp",
+    "box": [
+      229,
+      854,
+      366,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-badge-2.webp",
+    "sha256": "61473fdcb57d366aa01f0e1fcc6e7b8feb600b44cb5af9d1ccca0f761246d374"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-card-2",
+    "source": "frame-07.webp",
+    "box": [
+      229,
+      994,
+      366,
+      1108
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-card-2.webp",
+    "sha256": "a9fef7b64c5bd8083e71ed2415b6cbb4182ab9d01309211b70c00775e8dbfc5e"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-flat-3",
+    "source": "frame-07.webp",
+    "box": [
+      381,
+      604,
+      477,
+      701
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-flat-3.webp",
+    "sha256": "accbfbeac898350ac923651efe7382ca6cf97bd371f70bbd020cfd309d506ef4"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-stand-3",
+    "source": "frame-07.webp",
+    "box": [
+      367,
+      691,
+      508,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-stand-3.webp",
+    "sha256": "1cf6cb12ae345ff0a4356af2173373d25c3d77520cf774e225fe3a1573f1afe2"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-coaster-3",
+    "source": "frame-07.webp",
+    "box": [
+      366,
+      854,
+      502,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-coaster-3.webp",
+    "sha256": "c34a568503329ac6b8948df50d5e6850f8de101bd2ef27101b60259f4c28ef67"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-charm-3",
+    "source": "frame-07.webp",
+    "box": [
+      366,
+      854,
+      502,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-charm-3.webp",
+    "sha256": "c34a568503329ac6b8948df50d5e6850f8de101bd2ef27101b60259f4c28ef67"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-badge-3",
+    "source": "frame-07.webp",
+    "box": [
+      366,
+      854,
+      502,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-badge-3.webp",
+    "sha256": "c34a568503329ac6b8948df50d5e6850f8de101bd2ef27101b60259f4c28ef67"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-card-3",
+    "source": "frame-07.webp",
+    "box": [
+      366,
+      994,
+      502,
+      1108
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-card-3.webp",
+    "sha256": "484eefc0023e2d1d4e4e1a57e6fb002948da61001741d44e00eadffe0dac3cd4"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-flat-4",
+    "source": "frame-07.webp",
+    "box": [
+      477,
+      604,
+      573,
+      701
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-flat-4.webp",
+    "sha256": "b821798d13c80696d1abdb86d3c0acee47811c88bbac3c3b7d3f089443130307"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-stand-4",
+    "source": "frame-07.webp",
+    "box": [
+      507,
+      692,
+      644,
+      858
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-stand-4.webp",
+    "sha256": "8e75c6a4d63162a75de3833dc62c0bd801f8e6f33ef4ee51d2151d0ffae83f3d"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-coaster-4",
+    "source": "frame-07.webp",
+    "box": [
+      502,
+      854,
+      629,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-coaster-4.webp",
+    "sha256": "ea73009b0a5a7fe5c1a7c2d93d5048054eca274cd4ce489c1ac5bdef781eb457"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-charm-4",
+    "source": "frame-07.webp",
+    "box": [
+      502,
+      854,
+      629,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-charm-4.webp",
+    "sha256": "ea73009b0a5a7fe5c1a7c2d93d5048054eca274cd4ce489c1ac5bdef781eb457"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-badge-4",
+    "source": "frame-07.webp",
+    "box": [
+      502,
+      854,
+      629,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-badge-4.webp",
+    "sha256": "ea73009b0a5a7fe5c1a7c2d93d5048054eca274cd4ce489c1ac5bdef781eb457"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-card-4",
+    "source": "frame-07.webp",
+    "box": [
+      502,
+      994,
+      629,
+      1108
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-card-4.webp",
+    "sha256": "8ae1fd774191bf775ec4491e54e7a4fd07769d57fa457765e4f597d3f80ee287"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-flat-5",
+    "source": "frame-07.webp",
+    "box": [
+      573,
+      604,
+      669,
+      701
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-flat-5.webp",
+    "sha256": "95a6d97a0ca683800fff794dd008763eb66aff50dc738c7ea38b92a84c30786c"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-stand-5",
+    "source": "frame-07.webp",
+    "box": [
+      642,
+      690,
+      784,
+      860
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-stand-5.webp",
+    "sha256": "f6c41763ab872a8c3f19355c8e14da2ea3142c76cf4acfcb65b59195a319360b"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-coaster-5",
+    "source": "frame-07.webp",
+    "box": [
+      629,
+      854,
+      767,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-coaster-5.webp",
+    "sha256": "d37ef499e727569412caf5c0730fb1b0181774aa4ed4df67785ec89f000ab66e"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-charm-5",
+    "source": "frame-07.webp",
+    "box": [
+      629,
+      854,
+      767,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-charm-5.webp",
+    "sha256": "d37ef499e727569412caf5c0730fb1b0181774aa4ed4df67785ec89f000ab66e"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-badge-5",
+    "source": "frame-07.webp",
+    "box": [
+      629,
+      854,
+      767,
+      999
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-badge-5.webp",
+    "sha256": "d37ef499e727569412caf5c0730fb1b0181774aa4ed4df67785ec89f000ab66e"
+  },
+  {
+    "id": "a06-maomaotou-p7-tea-card-5",
+    "source": "frame-07.webp",
+    "box": [
+      629,
+      994,
+      767,
+      1108
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-tea-card-5.webp",
+    "sha256": "ee1fc7090f0933ce4fb5f76e6d5f5130040b8639bbe9f74f5ace43db2f5e435c"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-1",
+    "source": "frame-07.webp",
+    "box": [
+      256,
+      1183,
+      412,
+      1308
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-1.webp",
+    "sha256": "468390b838d080dda628dad3fa6c940b707f5a30d72723fb32afa225ef41b01c"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-2",
+    "source": "frame-07.webp",
+    "box": [
+      412,
+      1183,
+      568,
+      1308
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-2.webp",
+    "sha256": "3e6eae771dc9983f8cdeba0b918d0df3b935be98f1799fe73cf2ee2123970a54"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-3",
+    "source": "frame-07.webp",
+    "box": [
+      568,
+      1183,
+      725,
+      1308
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-3.webp",
+    "sha256": "c4c182083d91c96c872d34633f241a29eb8f6d9ae94350a64233a1eb37e545d0"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-4",
+    "source": "frame-07.webp",
+    "box": [
+      725,
+      1183,
+      881,
+      1308
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-4.webp",
+    "sha256": "4b6effa0c689f528a09a1f07b8e9a727fc36a6a65d11d19e447965f4d6c3f528"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-5",
+    "source": "frame-07.webp",
+    "box": [
+      881,
+      1183,
+      1039,
+      1308
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-5.webp",
+    "sha256": "cbb3e82ad457a61a1d652bb84cc0a2278f5163b9063e7548c994f193b013f648"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-6",
+    "source": "frame-07.webp",
+    "box": [
+      256,
+      1314,
+      412,
+      1436
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-6.webp",
+    "sha256": "83eb0bb3139331356b7bb25e22bbc3ecc6797a5d89ad7766291746140f862d4d"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-7",
+    "source": "frame-07.webp",
+    "box": [
+      412,
+      1314,
+      568,
+      1436
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-7.webp",
+    "sha256": "8e741292bf10b66e30696b5f3f797ef9e01822b307d9aec50537d9096fd1baf5"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-8",
+    "source": "frame-07.webp",
+    "box": [
+      568,
+      1314,
+      725,
+      1436
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-8.webp",
+    "sha256": "78f4093726e7c46b3834affaebd4e3a5291c6650c73bbf29a334e46fb571fa8b"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-9",
+    "source": "frame-07.webp",
+    "box": [
+      725,
+      1314,
+      881,
+      1436
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-9.webp",
+    "sha256": "96814e4e6d5e1a697c6e023bac3f789e816424f9dcbbd6ad2408905a71aaa2d7"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-card-10",
+    "source": "frame-07.webp",
+    "box": [
+      881,
+      1314,
+      1039,
+      1436
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-10.webp",
+    "sha256": "bca4ff512c73f8d967472a656f74f84a5475665cf860cbf9f867676fdb321fc3"
+  },
+  {
+    "id": "a06-maomaotou-p7-city-stamp-set",
+    "source": "frame-07.webp",
+    "box": [
+      44,
+      1177,
+      248,
+      1437
+    ],
+    "file": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-stamp-set.webp",
+    "sha256": "84c10f6c5e88dded9b46490523d94c0d8c5be4740784e25490931d372cdd24fe"
+  }
+]

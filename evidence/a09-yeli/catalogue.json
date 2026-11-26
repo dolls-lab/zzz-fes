@@ -1,0 +1,897 @@
+{
+  "boothFacts": {
+    "number": "A09",
+    "name": "是悠咪的漫长假期"
+  },
+  "unreadable": [
+    {
+      "field": "page_order",
+      "reason": "正文p页码与网页展示顺序不完全一致；尾巴蛋与牛奶盒按具体商品名称匹配。线稿拍立得框领取条件保留待核。"
+    }
+  ],
+  "products": [
+    {
+      "id": "a09-yl-coaster",
+      "name": "甜品时光硅藻土杯垫",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-coaster.webp",
+        "alt": "甜品时光硅藻土杯垫 · 原摊宣独立裁图",
+        "sourceWidth": 349,
+        "sourceHeight": 318,
+        "sourcePoster": "assets/a09-yeli/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-yl-sponge",
+      "name": "甜品时光洗碗海绵",
+      "sourceImage": 1,
+      "price": 8,
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-sponge.webp",
+        "alt": "甜品时光洗碗海绵 · 原摊宣独立裁图",
+        "sourceWidth": 272,
+        "sourceHeight": 272,
+        "sourcePoster": "assets/a09-yeli/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-yl-sticky",
+      "name": "悠悠便利贴",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-sticky.webp",
+        "alt": "悠悠便利贴 · 原摊宣独立裁图",
+        "sourceWidth": 232,
+        "sourceHeight": 233,
+        "sourcePoster": "assets/a09-yeli/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-yl-brick-smile",
+      "name": "厚亚克力·笑眼款",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-brick-smile.webp",
+        "alt": "厚亚克力·笑眼款 · 原摊宣独立裁图",
+        "sourceWidth": 229,
+        "sourceHeight": 230,
+        "sourcePoster": "assets/a09-yeli/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-yl-brick-flat",
+      "name": "厚亚克力·平眼款",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-brick-flat.webp",
+        "alt": "厚亚克力·平眼款 · 原摊宣独立裁图",
+        "sourceWidth": 217,
+        "sourceHeight": 237,
+        "sourcePoster": "assets/a09-yeli/menu-1.webp"
+      }
+    },
+    {
+      "id": "a09-yl-key",
+      "name": "悠坐坐镭射板钥匙扣",
+      "sourceImage": 3,
+      "price": 12,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-key.webp",
+        "alt": "悠坐坐镭射板钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 258,
+        "sourceHeight": 370,
+        "sourcePoster": "assets/a09-yeli/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-yl-poster-gift-0",
+      "name": "满20赠海报·猫猫款",
+      "sourceImage": 3,
+      "price": null,
+      "category": "海报",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "仅限夜离制品消费满20元，随机一张，不保证选款。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-poster-gift-0.webp",
+        "alt": "满20赠海报·猫猫款 · 原摊宣独立裁图",
+        "sourceWidth": 229,
+        "sourceHeight": 292,
+        "sourcePoster": "assets/a09-yeli/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-yl-poster-gift-1",
+      "name": "满20赠海报·悠真款",
+      "sourceImage": 3,
+      "price": null,
+      "category": "海报",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "仅限夜离制品消费满20元，随机一张，不保证选款。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-poster-gift-1.webp",
+        "alt": "满20赠海报·悠真款 · 原摊宣独立裁图",
+        "sourceWidth": 223,
+        "sourceHeight": 291,
+        "sourcePoster": "assets/a09-yeli/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-yl-checkin",
+      "name": "正在加班打卡棒",
+      "sourceImage": 3,
+      "price": null,
+      "category": "打卡棒",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "本账号关注礼，每天限量，开摊后发放。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-checkin.webp",
+        "alt": "正在加班打卡棒 · 原摊宣独立裁图",
+        "sourceWidth": 398,
+        "sourceHeight": 395,
+        "sourcePoster": "assets/a09-yeli/menu-3.webp"
+      }
+    },
+    {
+      "id": "a09-yl-polaroid-frame",
+      "name": "浅羽悠真线稿拍立得框",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "unknown",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "作者正文另称本账号关注礼共40份；原网页图片顺序与正文页码不完全一致，此实拍与该条件的对应待现场核对。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-polaroid-frame.webp",
+        "alt": "浅羽悠真线稿拍立得框 · 原摊宣独立裁图",
+        "sourceWidth": 531,
+        "sourceHeight": 602,
+        "sourcePoster": "assets/a09-yeli/menu-2.webp"
+      }
+    },
+    {
+      "id": "a09-yl-exchange-key-0",
+      "name": "互换亚克力钥匙扣·1款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "5cm；仅限互换，饼图随机。本人不在场时请交歆麦why。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-exchange-key-0.webp",
+        "alt": "互换亚克力钥匙扣·1款 · 原摊宣独立裁图",
+        "sourceWidth": 121,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-exchange-key-1",
+      "name": "互换亚克力钥匙扣·2款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "5cm；仅限互换，饼图随机。本人不在场时请交歆麦why。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-exchange-key-1.webp",
+        "alt": "互换亚克力钥匙扣·2款 · 原摊宣独立裁图",
+        "sourceWidth": 103,
+        "sourceHeight": 214,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-exchange-key-2",
+      "name": "互换亚克力钥匙扣·3款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "5cm；仅限互换，饼图随机。本人不在场时请交歆麦why。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-exchange-key-2.webp",
+        "alt": "互换亚克力钥匙扣·3款 · 原摊宣独立裁图",
+        "sourceWidth": 106,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-exchange-key-3",
+      "name": "互换亚克力钥匙扣·4款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "钥匙扣",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "5cm；仅限互换，饼图随机。本人不在场时请交歆麦why。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-exchange-key-3.webp",
+        "alt": "互换亚克力钥匙扣·4款 · 原摊宣独立裁图",
+        "sourceWidth": 112,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-exchange-badge-set",
+      "name": "互换吧唧双枚set",
+      "sourceImage": 4,
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "仅限互换；58mm，触感膜＋浮雕烫金，折页背卡160×76。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-exchange-badge-set.webp",
+        "alt": "互换吧唧双枚set · 原摊宣独立裁图",
+        "sourceWidth": 353,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-stickers",
+      "name": "树纹纸贴纸一份",
+      "sourceImage": 4,
+      "price": null,
+      "category": "贴纸",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "到摊伸手即可；纸片类每人限2，饼图随机，送完即止。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-stickers.webp",
+        "alt": "树纹纸贴纸一份 · 原摊宣独立裁图",
+        "sourceWidth": 308,
+        "sourceHeight": 202,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-card-0",
+      "name": "无料纸片·1款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "到摊伸手即可；纸片类每人限2，饼图随机。原图纸张工艺多种，逐款未指认。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-card-0.webp",
+        "alt": "无料纸片·1款 · 原摊宣独立裁图",
+        "sourceWidth": 126,
+        "sourceHeight": 154,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-card-1",
+      "name": "无料纸片·2款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "到摊伸手即可；纸片类每人限2，饼图随机。原图纸张工艺多种，逐款未指认。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-card-1.webp",
+        "alt": "无料纸片·2款 · 原摊宣独立裁图",
+        "sourceWidth": 101,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-card-2",
+      "name": "无料纸片·3款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "到摊伸手即可；纸片类每人限2，饼图随机。原图纸张工艺多种，逐款未指认。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-card-2.webp",
+        "alt": "无料纸片·3款 · 原摊宣独立裁图",
+        "sourceWidth": 117,
+        "sourceHeight": 154,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-card-3",
+      "name": "无料纸片·4款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "到摊伸手即可；纸片类每人限2，饼图随机。原图纸张工艺多种，逐款未指认。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-card-3.webp",
+        "alt": "无料纸片·4款 · 原摊宣独立裁图",
+        "sourceWidth": 137,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-0",
+      "name": "3cm亚克力小摆件·悠悠1款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-0.webp",
+        "alt": "3cm亚克力小摆件·悠悠1款 · 原摊宣独立裁图",
+        "sourceWidth": 39,
+        "sourceHeight": 54,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-1",
+      "name": "3cm亚克力小摆件·悠悠2款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-1.webp",
+        "alt": "3cm亚克力小摆件·悠悠2款 · 原摊宣独立裁图",
+        "sourceWidth": 57,
+        "sourceHeight": 51,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-2",
+      "name": "3cm亚克力小摆件·悠悠3款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-2.webp",
+        "alt": "3cm亚克力小摆件·悠悠3款 · 原摊宣独立裁图",
+        "sourceWidth": 56,
+        "sourceHeight": 54,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-3",
+      "name": "3cm亚克力小摆件·悠悠4款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-3.webp",
+        "alt": "3cm亚克力小摆件·悠悠4款 · 原摊宣独立裁图",
+        "sourceWidth": 50,
+        "sourceHeight": 49,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-4",
+      "name": "3cm亚克力小摆件·悠悠5款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-4.webp",
+        "alt": "3cm亚克力小摆件·悠悠5款 · 原摊宣独立裁图",
+        "sourceWidth": 49,
+        "sourceHeight": 46,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-5",
+      "name": "3cm亚克力小摆件·悠悠6款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-5.webp",
+        "alt": "3cm亚克力小摆件·悠悠6款 · 原摊宣独立裁图",
+        "sourceWidth": 55,
+        "sourceHeight": 47,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-6",
+      "name": "3cm亚克力小摆件·悠悠7款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-6.webp",
+        "alt": "3cm亚克力小摆件·悠悠7款 · 原摊宣独立裁图",
+        "sourceWidth": 56,
+        "sourceHeight": 50,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-7",
+      "name": "3cm亚克力小摆件·悠悠8款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-7.webp",
+        "alt": "3cm亚克力小摆件·悠悠8款 · 原摊宣独立裁图",
+        "sourceWidth": 45,
+        "sourceHeight": 53,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-8",
+      "name": "3cm亚克力小摆件·悠悠9款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-8.webp",
+        "alt": "3cm亚克力小摆件·悠悠9款 · 原摊宣独立裁图",
+        "sourceWidth": 43,
+        "sourceHeight": 50,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-9",
+      "name": "3cm亚克力小摆件·悠悠10款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-9.webp",
+        "alt": "3cm亚克力小摆件·悠悠10款 · 原摊宣独立裁图",
+        "sourceWidth": 49,
+        "sourceHeight": 46,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-10",
+      "name": "3cm亚克力小摆件·悠悠11款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-10.webp",
+        "alt": "3cm亚克力小摆件·悠悠11款 · 原摊宣独立裁图",
+        "sourceWidth": 43,
+        "sourceHeight": 49,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-0",
+      "name": "3cm亚克力小摆件·甜品1款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-dessert-0.webp",
+        "alt": "3cm亚克力小摆件·甜品1款 · 原摊宣独立裁图",
+        "sourceWidth": 77,
+        "sourceHeight": 63,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      },
+      "sourceKey": "a09-yeli",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a09-yl-free-mini-dessert-0"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-1",
+      "name": "3cm亚克力小摆件·甜品2款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-dessert-1.webp",
+        "alt": "3cm亚克力小摆件·甜品2款 · 原摊宣独立裁图",
+        "sourceWidth": 52,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      },
+      "sourceKey": "a09-yeli",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a09-yl-free-mini-dessert-1"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-2",
+      "name": "3cm亚克力小摆件·甜品3款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-dessert-2.webp",
+        "alt": "3cm亚克力小摆件·甜品3款 · 原摊宣独立裁图",
+        "sourceWidth": 62,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      },
+      "sourceKey": "a09-yeli",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a09-yl-free-mini-dessert-2"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-3",
+      "name": "3cm亚克力小摆件·甜品4款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-dessert-3.webp",
+        "alt": "3cm亚克力小摆件·甜品4款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 75,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      },
+      "sourceKey": "a09-yeli",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a09-yl-free-mini-dessert-3"
+      }
+    },
+    {
+      "id": "a09-yl-free-mini-dessert-4",
+      "name": "3cm亚克力小摆件·甜品5款",
+      "sourceImage": 4,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "free",
+      "characters": [],
+      "note": "8mm厚；到摊伸手即可，每人限2，饼图随机；原图尺寸较小。",
+      "unit": "份",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "creatorName": "夜离",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-free-mini-dessert-4.webp",
+        "alt": "3cm亚克力小摆件·甜品5款 · 原摊宣独立裁图",
+        "sourceWidth": 63,
+        "sourceHeight": 62,
+        "sourcePoster": "assets/a09-yeli/menu-4.webp"
+      },
+      "sourceKey": "a09-yeli",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a09-yl-free-mini-dessert-4"
+      }
+    },
+    {
+      "id": "a09-yl-tail-plush-0",
+      "name": "尾巴蛋毛绒挂件·猫脸款",
+      "sourceImage": 5,
+      "price": null,
+      "category": "毛绒",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "需悠真2金及以上（不算赠送），或悠真产出作品2篇以上，并关注画师零零柬B站。每日限量5份，具体分配以现场为准。该款总量15。图片为效果图。",
+      "unit": "份",
+      "creatorName": "零零柬（夜离代发）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-tail-plush-0.webp",
+        "alt": "尾巴蛋毛绒挂件·猫脸款 · 原摊宣独立裁图",
+        "sourceWidth": 443,
+        "sourceHeight": 916,
+        "sourcePoster": "assets/a09-yeli/menu-5.webp"
+      }
+    },
+    {
+      "id": "a09-yl-tail-plush-1",
+      "name": "尾巴蛋毛绒挂件·悠真脸款",
+      "sourceImage": 6,
+      "price": null,
+      "category": "毛绒",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "需悠真2金及以上（不算赠送），或悠真产出作品2篇以上，并关注画师零零柬B站。每日限量5份，具体分配以现场为准。该款总量15。图片为效果图。",
+      "unit": "份",
+      "creatorName": "零零柬（夜离代发）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-tail-plush-1.webp",
+        "alt": "尾巴蛋毛绒挂件·悠真脸款 · 原摊宣独立裁图",
+        "sourceWidth": 443,
+        "sourceHeight": 916,
+        "sourcePoster": "assets/a09-yeli/menu-6.webp"
+      }
+    },
+    {
+      "id": "a09-yl-milk-badge",
+      "name": "牛奶盒吧唧",
+      "sourceImage": 7,
+      "price": null,
+      "category": "吧唧",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "需悠真2金及以上（不算赠送），或悠真产出作品2篇以上，并关注画师零零柬B站。每日限量5份，具体分配以现场为准。总量10；图中展示牛奶盒造型，品类按正文“牛奶盒吧唧”记录，实物以现场为准。",
+      "unit": "份",
+      "creatorName": "零零柬（夜离代发）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62a202790000000021026613/6b0135a2000000002501187b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TOoQcUEFylRL4TEpc71sp2s=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a09-yeli/products/a09-yl-milk-badge.webp",
+        "alt": "牛奶盒吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 590,
+        "sourceHeight": 787,
+        "sourcePoster": "assets/a09-yeli/menu-7.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 39,
+    "independentProductImages": 39
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

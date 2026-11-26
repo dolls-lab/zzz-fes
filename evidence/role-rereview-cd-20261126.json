@@ -1,0 +1,1946 @@
+{
+  "reviewDate": "2026-11-26",
+  "scope": "C/D 区当前空角色或 partial 的 89 条；仅角色建议，不修改标题、商品数量、销售单位。",
+  "reviewedCount": 89,
+  "summary": {
+    "confirmed-selectable": 1,
+    "confirmed": 22,
+    "unresolved": 25,
+    "not-shown": 5,
+    "partial": 23,
+    "no-character-image": 8,
+    "unresolved-selectable": 5
+  },
+  "changedCharactersCount": 33,
+  "reviewedIds": [
+    "c02-kawaii-f05-face-character-set",
+    "c02-kawaii-act-pixel-draw",
+    "c02-thoya-p00-kraft-bag",
+    "c02-thoya-p00-random-paper",
+    "c02-thoya-p11-badge-set-1",
+    "c02-thoya-p11-badge-set-2",
+    "c02-thoya-p11-gift-book",
+    "c02-thoya-p20-gift-badge",
+    "c03-caisena-p11-gift-postcard-1",
+    "c03-caisena-p11-gift-postcard-set",
+    "c05-wwc-stationery-set",
+    "c05-wwc-mini-human-04",
+    "c05-wwc-mini-human-07",
+    "c05-wwc-display-box",
+    "c05-wwc-badge-frame-01",
+    "c05-wwc-badge-frame-02",
+    "c05-wwc-large-clearcard-01",
+    "c05-wwc-large-clearcard-02",
+    "c05-wwc-stamp-04",
+    "c05-wwc-badge38-fullset",
+    "c05-wwc-gift-bag-01",
+    "c05-wwc-gift-paper-01",
+    "c06-p2-shikishi-1",
+    "c06-p2-shikishi-2",
+    "c06-p2-shikishi-3",
+    "c06-p3-gacha-single",
+    "c06-p3-gacha-box",
+    "c06-p4-tissue-box",
+    "c06-p7-investigation-board",
+    "c06-electronic-p1-bagel-gacha-1",
+    "c06-electronic-p1-bagel-gacha-5",
+    "c06-electronic-p1-bagel-gacha-6",
+    "c06-electronic-p1-tissue-box",
+    "c06-electronic-p1-zero-board",
+    "c06-electronic-p6-gift-sketch",
+    "c07-via-free-instax-3",
+    "c08-hj-clear-photo-gift",
+    "c08-hj-random-free-card",
+    "c08-hj-signature",
+    "c09-bw-coaster-0",
+    "c09-bw-coaster-1",
+    "c09-bw-coaster-3",
+    "c09-bw-coaster-4",
+    "c09-bw-coaster-5",
+    "c09-bw-coaster-6",
+    "c09-qq-stamps",
+    "c09-qq-pet",
+    "c09-qq-chain-0",
+    "c09-qq-chain-1",
+    "c09-qq-chain-2",
+    "c09-qq-chain-3",
+    "c09-film-5-10",
+    "c09-film-complete-set",
+    "d02-seseren-random-play-wallet",
+    "d02-apple-soft-charm-1",
+    "d02-apple-soft-charm-2",
+    "d02-apple-soft-charm-3",
+    "d02-apple-magnetic-pair-1",
+    "d02-apple-magnetic-pair-2",
+    "d02-apple-plush-10cm",
+    "d02-apple-memo-addon",
+    "d02-apple-bag-addon",
+    "d02-apple-gift-100",
+    "d05-noah-bonsai-micro",
+    "d05-noah-archive-memory-fold-gift",
+    "d05-noah-archive-tea-folder",
+    "d05-noah-archive-tea-postcard",
+    "d05-noah-archive-tea-poster",
+    "d05-noah-archive-tea-acrylic",
+    "d05-noah-archive-tea-fold-gift",
+    "d05-noah-archive-puzzle-folder",
+    "d05-noah-archive-puzzle-postcard",
+    "d05-noah-archive-puzzle-poster",
+    "d05-noah-archive-puzzle-acrylic",
+    "d05-noah-archive-puzzle-fold-gift",
+    "d05-noah-archive-action-fall",
+    "d05-noah-archive-action-thrust",
+    "d05-noah-socks-tiger",
+    "d07-xigua-p2-postcard-five",
+    "freeze-frame-postcards",
+    "remember-light-postcards",
+    "2027-calendar",
+    "d09-menu3-birthday-badge-set",
+    "2026-kv-poster",
+    "countdown-card",
+    "movie-card",
+    "kkomda-care-sticker-pack",
+    "kkomda-blanket-care",
+    "kkomda-event-stamping"
+  ],
+  "reviews": [
+    {
+      "reviewedId": "c02-kawaii-f05-face-character-set",
+      "boothNumber": "C02",
+      "reviewIndex": 0,
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "status": "confirmed-selectable",
+      "reason": "原菜单搓脸脸区可见三位对应设计。该条为单角色 SET 任选，角色标签代表可选人物，并非把三人套组拆卖。",
+      "roleScope": "offered-choices",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-character-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c02-kawaii-act-pixel-draw",
+      "boothNumber": "C02",
+      "reviewIndex": 1,
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光",
+        "浮波柚叶",
+        "伊芙琳",
+        "薇薇安",
+        "铃",
+        "哲",
+        "简·杜",
+        "赛斯",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "莱特",
+        "可琳",
+        "艾莲",
+        "莱卡恩",
+        "安比",
+        "妮可",
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "reason": "独立图为 18 张像素卡阵列，每张同时有头像及可读中英文名；逐张对应确认。",
+      "roleScope": "random-pool",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/products/c02-kawaii-act-pixel-draw.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c02-thoya-p00-kraft-bag",
+      "boothNumber": "C02",
+      "reviewIndex": 2,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "纸袋上的人物印花在本地原菜单中也过小，不能完整辨认。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p00-kraft-bag.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c02-thoya-p00-random-paper",
+      "boothNumber": "C02",
+      "reviewIndex": 3,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-shown",
+      "reason": "仅文字说明随机纸片随单赠送，未展示纸片图案。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p00-random-paper.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c02-thoya-p11-badge-set-1",
+      "boothNumber": "C02",
+      "reviewIndex": 4,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "包装预览里的 8 个头像过小，不能可靠逐一列出；不把旁边 15 款立牌人物全数归到本套。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-badge-set-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c02-thoya-p11-badge-set-2",
+      "boothNumber": "C02",
+      "reviewIndex": 5,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "包装预览里的 8 个头像过小，不能可靠逐一列出；不把旁边 15 款立牌人物全数归到本套。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-badge-set-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c02-thoya-p11-gift-book",
+      "boothNumber": "C02",
+      "reviewIndex": 6,
+      "oldCharacters": [
+        "青衣",
+        "安比",
+        "莱卡恩"
+      ],
+      "newCharacters": [
+        "青衣",
+        "安比",
+        "莱卡恩"
+      ],
+      "status": "partial",
+      "reason": "折页内多个人物小到不能逐一确认，原已核角色保留。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-gift-book.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c02-thoya-p20-gift-badge",
+      "boothNumber": "C02",
+      "reviewIndex": 7,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "no-character-image",
+      "reason": "金色印章/标记图案，没有可确认人物；不由云岿山系列名自动补入全体师徒。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p20-gift-badge.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c03-caisena-p11-gift-postcard-1",
+      "boothNumber": "C03",
+      "reviewIndex": 8,
+      "oldCharacters": [],
+      "newCharacters": [
+        "卡芙卡"
+      ],
+      "status": "confirmed",
+      "reason": "图示紫红长发、头顶墨镜、白衬衫黑束腰与黑色长靴，人物为卡芙卡。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/menu-11.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c03-caisena-p11-gift-postcard-set",
+      "boothNumber": "C03",
+      "reviewIndex": 9,
+      "oldCharacters": [
+        "星期日",
+        "蕾米埃尔"
+      ],
+      "newCharacters": [
+        "卡芙卡",
+        "星期日",
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "reason": "三张套组左图与单款左图相同，补入卡芙卡；另外两张保留已核的星期日、蕾米埃尔。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/menu-11.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-stationery-set",
+      "boothNumber": "C05",
+      "reviewIndex": 10,
+      "oldCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "星见雅",
+        "安比",
+        "耀嘉音",
+        "艾莲",
+        "浅羽悠真",
+        "雨果",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆",
+        "维琳娜",
+        "莱卡恩"
+      ],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "星见雅",
+        "安比",
+        "耀嘉音",
+        "艾莲",
+        "浅羽悠真",
+        "雨果",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆",
+        "维琳娜",
+        "莱卡恩",
+        "邦布"
+      ],
+      "status": "partial",
+      "reason": "套组中可直接看到多枚乐队邦布贴纸，补邦布；其他细小人物仍不能完整认定，不根据同摊名单扩展。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stationery-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/stationery.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-mini-human-04",
+      "boothNumber": "C05",
+      "reviewIndex": 11,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "粉发、墨镜和服装特征仍不足以在当前本地图中唯一确认，不能按旁边商品猜。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-04.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/c05-small.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-mini-human-07",
+      "boothNumber": "C05",
+      "reviewIndex": 12,
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "reason": "短黑发侧边三条发夹、红瞳、女仆服与鲨鱼尾轮廓对应艾莲。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-07.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/c05-small.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-display-box",
+      "boothNumber": "C05",
+      "reviewIndex": 13,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "no-character-image",
+      "reason": "房间场景展示盒本体，没有可确认的角色肖像。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-display-box.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-badge-frame-01",
+      "boothNumber": "C05",
+      "reviewIndex": 14,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "no-character-image",
+      "reason": "吼吼先生造型谷美；内嵌徽章是装配示例，不能把示例徽章中的角色当作谷美自带角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-badge-frame-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-badge-frame-02",
+      "boothNumber": "C05",
+      "reviewIndex": 15,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "no-character-image",
+      "reason": "吼吼先生造型谷美；内嵌徽章是装配示例，不能把示例徽章中的角色当作谷美自带角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-1.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-badge-frame-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-large-clearcard-01",
+      "boothNumber": "C05",
+      "reviewIndex": 16,
+      "oldCharacters": [
+        "艾莲",
+        "莱卡恩",
+        "雨果"
+      ],
+      "newCharacters": [
+        "艾莲",
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "partial",
+      "reason": "本次看图仍不足以复证全部小人物；保留前次已核标签并标需复核，不因当前低清直接推翻。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-large-clearcard-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-large-clearcard-02",
+      "boothNumber": "C05",
+      "reviewIndex": 17,
+      "oldCharacters": [
+        "艾莲",
+        "莱卡恩",
+        "雨果"
+      ],
+      "newCharacters": [
+        "艾莲",
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "partial",
+      "reason": "本次看图仍不足以复证全部小人物；保留前次已核标签并标需复核，不因当前低清直接推翻。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-large-clearcard-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-stamp-04",
+      "boothNumber": "C05",
+      "reviewIndex": 18,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "邮票内二人像较小，人物组合不能可靠确认。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-04.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-badge38-fullset",
+      "boothNumber": "C05",
+      "reviewIndex": 19,
+      "oldCharacters": [
+        "薇薇安",
+        "雨果",
+        "克拉蕾",
+        "维琳娜",
+        "诺姆",
+        "莱卡恩",
+        "蕾米埃尔",
+        "哲",
+        "浅羽悠真",
+        "星见雅",
+        "耀嘉音",
+        "安比",
+        "艾莲",
+        "爱丽丝",
+        "浮波柚叶",
+        "铃",
+        "伊芙琳",
+        "赛维里安",
+        "狛野真斗",
+        "莱特",
+        "简·杜",
+        "般岳",
+        "艾尔妲"
+      ],
+      "newCharacters": [
+        "薇薇安",
+        "雨果",
+        "克拉蕾",
+        "维琳娜",
+        "诺姆",
+        "莱卡恩",
+        "蕾米埃尔",
+        "哲",
+        "浅羽悠真",
+        "星见雅",
+        "耀嘉音",
+        "安比",
+        "艾莲",
+        "爱丽丝",
+        "浮波柚叶",
+        "铃",
+        "伊芙琳",
+        "赛维里安",
+        "狛野真斗",
+        "莱特",
+        "简·杜",
+        "般岳",
+        "挽昼",
+        "莱西莉亚"
+      ],
+      "status": "confirmed",
+      "reason": "逐对菜单 38 款编号与图下角色名：第 38 款绿色侧编发、眼镜人物明确标莱西莉亚；其余重复造型按同人归并。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-badge38-fullset.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-gift-bag-01",
+      "boothNumber": "C05",
+      "reviewIndex": 20,
+      "oldCharacters": [
+        "蕾米埃尔",
+        "仪玄",
+        "叶瞬光",
+        "般岳",
+        "星见雅"
+      ],
+      "newCharacters": [
+        "蕾米埃尔",
+        "仪玄",
+        "叶瞬光",
+        "般岳",
+        "星见雅"
+      ],
+      "status": "partial",
+      "reason": "纸袋图案中的其他人物过小/遮挡，保留此前已核人物。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-bag-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c05-wwc-gift-paper-01",
+      "boothNumber": "C05",
+      "reviewIndex": 21,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "金橙发人物未能由现有本地参考唯一对应。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-paper-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-p2-shikishi-1",
+      "boothNumber": "C06",
+      "reviewIndex": 22,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "手绘色纸风格差异大，缺少可可靠对应的角色特征。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p2-shikishi-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-p2-shikishi-2",
+      "boothNumber": "C06",
+      "reviewIndex": 23,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "手绘色纸风格差异大，缺少可可靠对应的角色特征。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p2-shikishi-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-p2-shikishi-3",
+      "boothNumber": "C06",
+      "reviewIndex": 24,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "手绘色纸风格差异大，缺少可可靠对应的角色特征。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p2-shikishi-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-p3-gacha-single",
+      "boothNumber": "C06",
+      "reviewIndex": 25,
+      "oldCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "挽昼"
+      ],
+      "status": "partial",
+      "reason": "六个 Q 版面包图案中还有三款人物无法确认；已确认的哲铃、妄想天使及挽昼形态保留。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p3-gacha-single.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-p3-gacha-box",
+      "boothNumber": "C06",
+      "reviewIndex": 26,
+      "oldCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "挽昼"
+      ],
+      "status": "partial",
+      "reason": "整盒与单抽是同一图案池；仍有三款人物无法确认。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p3-gacha-box.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-p4-tissue-box",
+      "boothNumber": "C06",
+      "reviewIndex": 27,
+      "oldCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "挽昼"
+      ],
+      "status": "partial",
+      "reason": "纸巾盒与面包盲抽展示同组图案，未确认者不猜。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p4-tissue-box.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-4.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-p7-investigation-board",
+      "boothNumber": "C06",
+      "reviewIndex": 28,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "海报为多人侦探服装改绘，当前局部人物脸过小，不能以阵营或标题替代图像识别。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p7-investigation-board.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-7.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-electronic-p1-bagel-gacha-1",
+      "boothNumber": "C06",
+      "reviewIndex": 29,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "白发金眼镜持电话图案未能唯一识别。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-electronic-p1-bagel-gacha-5",
+      "boothNumber": "C06",
+      "reviewIndex": 30,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "白发、红眼、黑色头饰图案未能唯一识别。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-electronic-p1-bagel-gacha-6",
+      "boothNumber": "C06",
+      "reviewIndex": 31,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "红白/黑色双侧发造型图案未能唯一识别。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-2.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-electronic-p1-tissue-box",
+      "boothNumber": "C06",
+      "reviewIndex": 32,
+      "oldCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "挽昼"
+      ],
+      "status": "partial",
+      "reason": "与 C06 面包系列同图，保留已核角色；三款剩余图案未确认。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-tissue-box.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-electronic-p1-zero-board",
+      "boothNumber": "C06",
+      "reviewIndex": 33,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "与 C06 调查板同一多人图，未能由现有清晰度唯一匹配。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-zero-board.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c06-electronic-p6-gift-sketch",
+      "boothNumber": "C06",
+      "reviewIndex": 34,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-shown",
+      "reason": "仅签绘文字占位，未提供确定角色的签绘图。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p6-gift-sketch.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-6.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c07-via-free-instax-3",
+      "boothNumber": "C07",
+      "reviewIndex": 35,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "白额发、黑后发的兽耳男性需更多特征才能区分；此次不按兽耳泛归赛斯或狛野真斗。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/products/c07-via-free-instax-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c08-hj-clear-photo-gift",
+      "boothNumber": "C08",
+      "reviewIndex": 36,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-shown",
+      "reason": "当前目录没有商品图片；不能通过活动名称指定角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c08-hj-random-free-card",
+      "boothNumber": "C08",
+      "reviewIndex": 37,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-shown",
+      "reason": "当前目录没有随机无料实图。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c08-hj-signature",
+      "boothNumber": "C08",
+      "reviewIndex": 38,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-shown",
+      "reason": "签名活动条目，没有固定角色商品图。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-bw-coaster-0",
+      "boothNumber": "C09",
+      "reviewIndex": 39,
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "reason": "将该款杯垫线稿与同一菜单相邻有色徽章/色纸逐脸比对，以发型、耳部和服饰轮廓确认；不是按杯垫颜色猜角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-0.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/c09-coaster.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-bw-coaster-1",
+      "boothNumber": "C09",
+      "reviewIndex": 40,
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "reason": "将该款杯垫线稿与同一菜单相邻有色徽章/色纸逐脸比对，以发型、耳部和服饰轮廓确认；不是按杯垫颜色猜角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/c09-coaster.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-bw-coaster-3",
+      "boothNumber": "C09",
+      "reviewIndex": 41,
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "reason": "将该款杯垫线稿与同一菜单相邻有色徽章/色纸逐脸比对，以发型、耳部和服饰轮廓确认；不是按杯垫颜色猜角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/c09-coaster.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-bw-coaster-4",
+      "boothNumber": "C09",
+      "reviewIndex": 42,
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "reason": "将该款杯垫线稿与同一菜单相邻有色徽章/色纸逐脸比对，以发型、耳部和服饰轮廓确认；不是按杯垫颜色猜角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/c09-coaster.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-bw-coaster-5",
+      "boothNumber": "C09",
+      "reviewIndex": 43,
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "reason": "将该款杯垫线稿与同一菜单相邻有色徽章/色纸逐脸比对，以发型、耳部和服饰轮廓确认；不是按杯垫颜色猜角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/c09-coaster.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-bw-coaster-6",
+      "boothNumber": "C09",
+      "reviewIndex": 44,
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "reason": "将该款杯垫线稿与同一菜单相邻有色徽章/色纸逐脸比对，以发型、耳部和服饰轮廓确认；不是按杯垫颜色猜角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/c09-coaster.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-qq-stamps",
+      "boothNumber": "C09",
+      "reviewIndex": 45,
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "伊芙琳",
+        "耀嘉音",
+        "莱特",
+        "希格莉德",
+        "星见雅",
+        "叶瞬光",
+        "希希芙",
+        "浅羽悠真",
+        "席德",
+        "蕾米埃尔",
+        "艾莲",
+        "薇薇安",
+        "诺姆",
+        "赛维里安",
+        "维琳娜",
+        "雨果",
+        "莱卡恩",
+        "比利",
+        "普罗米娅",
+        "仪玄",
+        "卢西娅"
+      ],
+      "status": "confirmed",
+      "reason": "原菜单 QQ 系列标题列出人物/小队，24 人图阵逐一与头像比对；邮票与 PET 为同一完整人物池。整张/整套仍是一个商品。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-stamps.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/qq-c09.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-qq-pet",
+      "boothNumber": "C09",
+      "reviewIndex": 46,
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "伊芙琳",
+        "耀嘉音",
+        "莱特",
+        "希格莉德",
+        "星见雅",
+        "叶瞬光",
+        "希希芙",
+        "浅羽悠真",
+        "席德",
+        "蕾米埃尔",
+        "艾莲",
+        "薇薇安",
+        "诺姆",
+        "赛维里安",
+        "维琳娜",
+        "雨果",
+        "莱卡恩",
+        "比利",
+        "普罗米娅",
+        "仪玄",
+        "卢西娅"
+      ],
+      "status": "confirmed",
+      "reason": "原菜单 QQ 系列标题列出人物/小队，24 人图阵逐一与头像比对；邮票与 PET 为同一完整人物池。整张/整套仍是一个商品。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-pet.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/qq-c09.png"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-qq-chain-0",
+      "boothNumber": "C09",
+      "reviewIndex": 47,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved-selectable",
+      "reason": "电话链只展示颜色与串珠。菜单列出多个可选角色但未给颜色与人物对应关系，因此不将全部可选角色赋给某一颜色款。",
+      "roleScope": "offered-choices",
+      "offeredCharacters": [
+        "千夏",
+        "爱芮",
+        "南宫羽",
+        "浅羽悠真",
+        "星见雅",
+        "蕾米埃尔",
+        "仪玄",
+        "艾莲",
+        "薇薇安",
+        "雨果"
+      ],
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-3.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-chain-0.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-qq-chain-1",
+      "boothNumber": "C09",
+      "reviewIndex": 48,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved-selectable",
+      "reason": "电话链只展示颜色与串珠。菜单列出多个可选角色但未给颜色与人物对应关系，因此不将全部可选角色赋给某一颜色款。",
+      "roleScope": "offered-choices",
+      "offeredCharacters": [
+        "千夏",
+        "爱芮",
+        "南宫羽",
+        "浅羽悠真",
+        "星见雅",
+        "蕾米埃尔",
+        "仪玄",
+        "艾莲",
+        "薇薇安",
+        "雨果"
+      ],
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-chain-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-qq-chain-2",
+      "boothNumber": "C09",
+      "reviewIndex": 49,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved-selectable",
+      "reason": "电话链只展示颜色与串珠。菜单列出多个可选角色但未给颜色与人物对应关系，因此不将全部可选角色赋给某一颜色款。",
+      "roleScope": "offered-choices",
+      "offeredCharacters": [
+        "千夏",
+        "爱芮",
+        "南宫羽",
+        "浅羽悠真",
+        "星见雅",
+        "蕾米埃尔",
+        "仪玄",
+        "艾莲",
+        "薇薇安",
+        "雨果"
+      ],
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-chain-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-qq-chain-3",
+      "boothNumber": "C09",
+      "reviewIndex": 50,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved-selectable",
+      "reason": "电话链只展示颜色与串珠。菜单列出多个可选角色但未给颜色与人物对应关系，因此不将全部可选角色赋给某一颜色款。",
+      "roleScope": "offered-choices",
+      "offeredCharacters": [
+        "千夏",
+        "爱芮",
+        "南宫羽",
+        "浅羽悠真",
+        "星见雅",
+        "蕾米埃尔",
+        "仪玄",
+        "艾莲",
+        "薇薇安",
+        "雨果"
+      ],
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-chain-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-film-5-10",
+      "boothNumber": "C09",
+      "reviewIndex": 51,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "黑短发小头像缺少足够特征，不能仅以发色判断。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "c09-film-complete-set",
+      "boothNumber": "C09",
+      "reviewIndex": 52,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved-selectable",
+      "reason": "图片为电视外壳；5 粒角色由买家从其他条目任选，商品本身没有固定五人组合，不自动标成全角色套组。",
+      "roleScope": "offered-choices",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-complete-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-seseren-random-play-wallet",
+      "boothNumber": "D02",
+      "reviewIndex": 53,
+      "oldCharacters": [
+        "邦布"
+      ],
+      "newCharacters": [
+        "邦布",
+        "哲",
+        "铃"
+      ],
+      "status": "confirmed",
+      "reason": "钱包正面有多枚伊埃斯/邦布，右上是蓝黑短发铃，左下是灰发哲头像。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-seseren/products/d02-seseren-random-play-wallet.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-seseren/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-soft-charm-1",
+      "boothNumber": "D02",
+      "reviewIndex": 54,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "软挂 Q 版人物的服装改绘/头饰遮挡较多，未能唯一对应。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-soft-charm-2",
+      "boothNumber": "D02",
+      "reviewIndex": 55,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "软挂 Q 版人物的服装改绘/头饰遮挡较多，未能唯一对应。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-soft-charm-3",
+      "boothNumber": "D02",
+      "reviewIndex": 56,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "软挂 Q 版人物的服装改绘/头饰遮挡较多，未能唯一对应。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-magnetic-pair-1",
+      "boothNumber": "D02",
+      "reviewIndex": 57,
+      "oldCharacters": [
+        "哲"
+      ],
+      "newCharacters": [
+        "哲",
+        "丽娜"
+      ],
+      "status": "confirmed",
+      "reason": "左为哲；右侧长浅紫发、黑色荷叶女仆头饰、紫色颈结、白袖对应丽娜。两枚磁吸对挂作为一组不拆。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-magnetic-pair-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/selected-references.jpg"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-magnetic-pair-2",
+      "boothNumber": "D02",
+      "reviewIndex": 58,
+      "oldCharacters": [],
+      "newCharacters": [
+        "波可娜",
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "reason": "左为额头虎纹、虎耳的波可娜，右为浅金短卷发、黑红衣服及金色腰带的柏妮思；与独立人物图相符。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-magnetic-pair-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/selected-references.jpg"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-plush-10cm",
+      "boothNumber": "D02",
+      "reviewIndex": 59,
+      "oldCharacters": [],
+      "newCharacters": [
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "reason": "金色短卷发、黑色上衣红色胸前拼块及金色方扣腰带，与同源磁吸对挂右侧及已有柏妮思图一致。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-plush-10cm.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/selected-references.jpg"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-memo-addon",
+      "boothNumber": "D02",
+      "reviewIndex": 60,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "便签中极小卡通图案不能可靠确认人物。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-memo-addon.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-bag-addon",
+      "boothNumber": "D02",
+      "reviewIndex": 61,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "加购袋上的卡通图案不能可靠确认人物。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-bag-addon.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d02-apple-gift-100",
+      "boothNumber": "D02",
+      "reviewIndex": 62,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "赠礼由上面便签和袋组成，两个图案均未确认，不能据满赠门槛补角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/products/d02-apple-gift-100.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d02-superapple-menu/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-bonsai-micro",
+      "boothNumber": "D05",
+      "reviewIndex": 63,
+      "oldCharacters": [
+        "橘福福"
+      ],
+      "newCharacters": [
+        "橘福福",
+        "潘引壶"
+      ],
+      "status": "partial",
+      "reason": "大人物橘福福之外，盆栽树根处可见黑白熊猫脸、圆耳和服装的潘引壶小像；右下其他小物不足以确认角色。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-4.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-bonsai-micro.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part3/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-memory-fold-gift",
+      "boothNumber": "D05",
+      "reviewIndex": 64,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "no-character-image",
+      "reason": "展示为文字/装饰性折页封面，没有可辨的人物画面。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-memory-fold-gift.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-tea-folder",
+      "boothNumber": "D05",
+      "reviewIndex": 65,
+      "oldCharacters": [
+        "青衣"
+      ],
+      "newCharacters": [
+        "青衣",
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "reason": "四件共用午茶画面：前景绿发双马尾青衣，后方灰白发兽耳、警服的赛斯；未将同阵营未出镜角色补入。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-tea-folder.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-tea-postcard",
+      "boothNumber": "D05",
+      "reviewIndex": 66,
+      "oldCharacters": [
+        "青衣"
+      ],
+      "newCharacters": [
+        "青衣",
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "reason": "四件共用午茶画面：前景绿发双马尾青衣，后方灰白发兽耳、警服的赛斯；未将同阵营未出镜角色补入。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-tea-postcard.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-tea-poster",
+      "boothNumber": "D05",
+      "reviewIndex": 67,
+      "oldCharacters": [
+        "青衣"
+      ],
+      "newCharacters": [
+        "青衣",
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "reason": "四件共用午茶画面：前景绿发双马尾青衣，后方灰白发兽耳、警服的赛斯；未将同阵营未出镜角色补入。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-tea-poster.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-tea-acrylic",
+      "boothNumber": "D05",
+      "reviewIndex": 68,
+      "oldCharacters": [
+        "青衣"
+      ],
+      "newCharacters": [
+        "青衣",
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "reason": "四件共用午茶画面：前景绿发双马尾青衣，后方灰白发兽耳、警服的赛斯；未将同阵营未出镜角色补入。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-tea-acrylic.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-tea-fold-gift",
+      "boothNumber": "D05",
+      "reviewIndex": 69,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "no-character-image",
+      "reason": "展示为文字/装饰性折页封面，没有可辨的人物画面。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-tea-fold-gift.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-puzzle-folder",
+      "boothNumber": "D05",
+      "reviewIndex": 70,
+      "oldCharacters": [
+        "珂蕾妲"
+      ],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "partial",
+      "reason": "回忆拼图中的珂蕾妲可保留；另一位人物脸部受遮挡，未擅自标安东/父亲。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-puzzle-folder.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-puzzle-postcard",
+      "boothNumber": "D05",
+      "reviewIndex": 71,
+      "oldCharacters": [
+        "珂蕾妲"
+      ],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "partial",
+      "reason": "同回忆拼图原画；另一人物未能可靠认定。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-puzzle-postcard.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-puzzle-poster",
+      "boothNumber": "D05",
+      "reviewIndex": 72,
+      "oldCharacters": [
+        "珂蕾妲"
+      ],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "partial",
+      "reason": "同回忆拼图原画；另一人物未能可靠认定。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-puzzle-poster.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-puzzle-acrylic",
+      "boothNumber": "D05",
+      "reviewIndex": 73,
+      "oldCharacters": [
+        "珂蕾妲"
+      ],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "partial",
+      "reason": "同回忆拼图原画；另一人物未能可靠认定。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-puzzle-acrylic.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-puzzle-fold-gift",
+      "boothNumber": "D05",
+      "reviewIndex": 74,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "no-character-image",
+      "reason": "展示为文字/装饰性折页封面，没有可辨的人物画面。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-puzzle-fold-gift.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-action-fall",
+      "boothNumber": "D05",
+      "reviewIndex": 75,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "动作镜头人物较小且有遮挡/特效，无法可靠识别。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-action-fall.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-archive-action-thrust",
+      "boothNumber": "D05",
+      "reviewIndex": 76,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "动作镜头人物较小且有遮挡/特效，无法可靠识别。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-archive-action-thrust.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d05-noah-socks-tiger",
+      "boothNumber": "D05",
+      "reviewIndex": 77,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "no-character-image",
+      "reason": "袜子展示为虎形纹样/印象设计，无法据纹样确认是否应作为角色本人的画像。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah/products/d05-noah-socks-tiger.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d05-noah-part5/menu-1.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d07-xigua-p2-postcard-five",
+      "boothNumber": "D07",
+      "reviewIndex": 78,
+      "oldCharacters": [
+        "赛维里安"
+      ],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "partial",
+      "reason": "任选五张展示多张小图，赛维里安之外有更多人，但小像不足以完整确认；仍为可选套餐。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d07-xigua/products/d07-xigua-p2-postcard-five.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d07-xigua/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "freeze-frame-postcards",
+      "boothNumber": "D09",
+      "reviewIndex": 79,
+      "oldCharacters": [
+        "橘福福"
+      ],
+      "newCharacters": [
+        "橘福福"
+      ],
+      "status": "partial",
+      "reason": "六张插画中橘福福明确，其他人物不可由当前小图全部确认。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-5.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/products/freeze-frame-postcards.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "remember-light-postcards",
+      "boothNumber": "D09",
+      "reviewIndex": 80,
+      "oldCharacters": [
+        "叶瞬光"
+      ],
+      "newCharacters": [
+        "叶瞬光",
+        "潘引壶",
+        "仪玄",
+        "橘福福",
+        "铃",
+        "哲"
+      ],
+      "status": "partial",
+      "reason": "六图套组可见叶瞬光；右上及右下可辨潘引壶、仪玄、橘福福，下排中间可辨铃与哲。左上亲属与中排小像仍无法全部确认。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/products/remember-light-postcards.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "2027-calendar",
+      "boothNumber": "D09",
+      "reviewIndex": 81,
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃",
+        "星见雅",
+        "青衣",
+        "安比",
+        "哲",
+        "妮可",
+        "莱卡恩",
+        "珂蕾妲",
+        "潘引壶"
+      ],
+      "status": "partial",
+      "reason": "12 月历图可辨其中的蓝发铃、狐耳星见雅、青衣双马尾、安比灰短发、哲、粉发妮可、白狼莱卡恩、橙发珂蕾妲与熊猫潘引壶；其余缩略头像不足以完整核对。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/products/2027-calendar.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "d09-menu3-birthday-badge-set",
+      "boothNumber": "D09",
+      "reviewIndex": 82,
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "蕾米埃尔",
+        "千夏",
+        "邦布"
+      ],
+      "status": "partial",
+      "reason": "鱼眼吧唧使用与生日会 KV 相同的主画面，可辨前景铃/哲、粉发蕾米埃尔、绿发千夏及邦布；后排小人物未强补。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/products/d09-menu3-birthday-badge-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "2026-kv-poster",
+      "boothNumber": "D09",
+      "reviewIndex": 83,
+      "oldCharacters": [
+        "铃",
+        "哲",
+        "蕾米埃尔",
+        "千夏",
+        "邦布"
+      ],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "蕾米埃尔",
+        "千夏",
+        "邦布"
+      ],
+      "status": "partial",
+      "reason": "保留已核的前景人物；后排小像未能完整确认。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/products/2026-kv-poster.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/menu-4.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "countdown-card",
+      "boothNumber": "D09",
+      "reviewIndex": 84,
+      "oldCharacters": [
+        "蕾米埃尔",
+        "铃",
+        "哲",
+        "邦布"
+      ],
+      "newCharacters": [
+        "蕾米埃尔",
+        "铃",
+        "哲",
+        "邦布"
+      ],
+      "status": "partial",
+      "reason": "保留已核人物，局部被前景道具遮挡，不能扩展未见人物。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/products/countdown-card.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/menu-4.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "movie-card",
+      "boothNumber": "D09",
+      "reviewIndex": 85,
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "诺姆",
+        "邦布"
+      ],
+      "status": "partial",
+      "reason": "已展示的花絮卡中，中上三头像可辨哲、戴帽诺姆、铃；右下另有邦布。其他线稿人物不能仅按电影系列名推断。",
+      "roleScope": "random-pool",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/products/movie-card.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09/menu-4.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "kkomda-care-sticker-pack",
+      "boothNumber": "D09",
+      "reviewIndex": 86,
+      "oldCharacters": [
+        "浅羽悠真",
+        "赛维里安",
+        "橘福福",
+        "艾莲",
+        "星见雅",
+        "月城柳"
+      ],
+      "newCharacters": [
+        "浅羽悠真",
+        "赛维里安",
+        "橘福福",
+        "艾莲",
+        "星见雅",
+        "月城柳",
+        "仪玄"
+      ],
+      "status": "partial",
+      "reason": "贴纸包多处白发长辫、黑金服饰人物与仪玄参考图相符；其余小贴纸保留已核人物，未宣称完整识别。",
+      "roleScope": "fixed-set",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09-kkomda/products/kkomda-care-sticker-pack.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09-kkomda/menu-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/selected-references.jpg"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "kkomda-blanket-care",
+      "boothNumber": "D09",
+      "reviewIndex": 87,
+      "oldCharacters": [
+        "浅羽悠真",
+        "月城柳",
+        "艾莲",
+        "星见雅",
+        "橘福福"
+      ],
+      "newCharacters": [
+        "浅羽悠真",
+        "月城柳",
+        "艾莲",
+        "星见雅",
+        "橘福福"
+      ],
+      "status": "confirmed",
+      "reason": "毛毯可见完整五人：浅羽悠真、月城柳、艾莲、星见雅、橘福福；此次逐人看图后确认，未见需要增加的第六人。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09-kkomda/products/kkomda-blanket-care.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09-kkomda/menu-3.webp"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "reviewedId": "kkomda-event-stamping",
+      "boothNumber": "D09",
+      "reviewIndex": 88,
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unresolved",
+      "reason": "四个线稿印章的改绘/服装变化较大，不能凭颜色或小队数量指定人名。",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/evidence/role-rereview-cd/sheet-6.jpg",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09-kkomda/products/kkomda-event-stamping.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/d09-kkomda/menu-2.webp"
+      ],
+      "productNameUnchanged": true
+    }
+  ],
+  "additionalProposals": [],
+  "limits": [
+    "所有状态是本轮图像审阅结果，不是最终全目录完成声明。",
+    "low-resolution 与未展示图案不填猜测角色；角色不完整者继续 partial/unresolved。",
+    "源图中的挽昼三个形态在 newCharacters 合并为挽昼，商品原名不变。",
+    "此文件为内部审阅证据，不应把 reason 文案再加入用户商品界面。"
+  ]
+}

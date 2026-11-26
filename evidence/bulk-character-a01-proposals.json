@@ -1,0 +1,2696 @@
+{
+  "reviewedIds": [
+    "a01-p2-matte-card",
+    "a01-p2-instax-red",
+    "a01-p2-instax-gold-a",
+    "a01-p2-instax-gold-b",
+    "a01-p2-bag-winter",
+    "a01-p2-bag-negative",
+    "a01-p2-mini-squishy",
+    "a01-p3-puppet-dark-blue-yellow",
+    "a01-p3-magnet-dark-blue-yellow",
+    "a01-p3-puppet-blue-green",
+    "a01-p3-magnet-blue-green",
+    "a01-p3-puppet-white-wolf",
+    "a01-p3-magnet-white-wolf",
+    "a01-p3-puppet-green-gold",
+    "a01-p3-magnet-green-gold",
+    "a01-p3-puppet-red-robot",
+    "a01-p3-magnet-red-robot",
+    "a01-p3-puppet-blond-heterochromia",
+    "a01-p3-magnet-blond-heterochromia",
+    "a01-p3-felt-board-dark-blue-yellow",
+    "a01-p3-felt-board-blue-green",
+    "a01-p4-badge-01",
+    "a01-p4-badge-02",
+    "a01-p4-badge-03",
+    "a01-p4-badge-04",
+    "a01-p4-badge-05",
+    "a01-p4-badge-06",
+    "a01-p4-badge-07",
+    "a01-p4-badge-08",
+    "a01-p4-badge-09",
+    "a01-p4-badge-10",
+    "a01-p4-badge-11",
+    "a01-p4-badge-12",
+    "a01-p4-badge-13",
+    "a01-p4-badge-14",
+    "a01-p4-badge-15",
+    "a01-p4-badge-16",
+    "a01-p4-badge-17",
+    "a01-p4-badge-18",
+    "a01-p4-badge-19",
+    "a01-p4-badge-20",
+    "a01-p4-badge-21",
+    "a01-p4-badge-22",
+    "a01-p4-badge-23",
+    "a01-p4-badge-24",
+    "a01-p4-badge-25",
+    "a01-p4-badge-26",
+    "a01-p4-badge-27",
+    "a01-p4-badge-28",
+    "a01-p4-badge-29",
+    "a01-p4-badge-30",
+    "a01-p4-badge-31",
+    "a01-p4-badge-32",
+    "a01-p4-badge-33",
+    "a01-p4-badge-34",
+    "a01-p4-badge-35",
+    "a01-p4-badge-36",
+    "a01-p4-badge-37",
+    "a01-p4-badge-38",
+    "a01-p4-badge-39",
+    "a01-p4-badge-40",
+    "a01-p4-badge-41",
+    "a01-p4-badge-42",
+    "a01-p4-badge-43",
+    "a01-p4-badge-44",
+    "a01-p4-badge-45",
+    "a01-p4-badge-46",
+    "a01-p4-badge-47",
+    "a01-p4-badge-48",
+    "a01-p4-badge-49",
+    "a01-p4-badge-50",
+    "a01-p4-badge-51",
+    "a01-p4-badge-52",
+    "a01-p4-badge-53",
+    "a01-p4-badge-54",
+    "a01-p4-badge-55",
+    "a01-p4-badge-56",
+    "a01-p4-badge-57",
+    "a01-p4-badge-58",
+    "a01-p4-badge-59",
+    "a01-p4-badge-60",
+    "a01-p4-badge-61",
+    "a01-p4-badge-62",
+    "a01-p4-badge-63",
+    "a01-p4-badge-64",
+    "a01-p4-badge-65",
+    "a01-p4-badge-66",
+    "a01-p4-badge-67",
+    "a01-p4-badge-68",
+    "a01-p4-badge-random-pack",
+    "a01-p4-badge-full-set",
+    "a01-p4-chip-01",
+    "a01-p4-chip-02",
+    "a01-p4-chip-03",
+    "a01-p4-chip-04",
+    "a01-p4-chip-05",
+    "a01-p4-chip-06",
+    "a01-p4-chip-07",
+    "a01-p4-chip-08",
+    "a01-p4-chip-09",
+    "a01-p4-chip-10",
+    "a01-p4-chip-11",
+    "a01-p4-chip-12",
+    "a01-p4-chip-13",
+    "a01-p4-chip-14",
+    "a01-p4-chip-15",
+    "a01-p4-chip-16",
+    "a01-p4-chip-17",
+    "a01-p4-chip-18",
+    "a01-p4-chip-19",
+    "a01-p4-chip-20",
+    "a01-p4-chip-21",
+    "a01-p4-chip-22",
+    "a01-p4-chip-23",
+    "a01-p4-chip-24",
+    "a01-p4-chip-25",
+    "a01-p4-chip-26",
+    "a01-p4-chip-27",
+    "a01-p4-chip-28",
+    "a01-p4-chip-29",
+    "a01-p4-chip-30",
+    "a01-p4-chip-full-set",
+    "a01-p4-transfer-single",
+    "a01-p4-transfer-set-a",
+    "a01-p4-transfer-set-b",
+    "a01-p4-mousepad-blue-orange",
+    "a01-p4-mousepad-mint-pink",
+    "a01-p5-eye-badge-01",
+    "a01-p5-eye-badge-02",
+    "a01-p5-eye-badge-03",
+    "a01-p5-eye-badge-04",
+    "a01-p5-eye-badge-05",
+    "a01-p5-eye-badge-06",
+    "a01-p5-lenticular-17-01",
+    "a01-p5-lenticular-17-02",
+    "a01-p5-lenticular-17-03",
+    "a01-p5-lenticular-17-04",
+    "a01-p5-lenticular-17-05",
+    "a01-p5-lenticular-17-06",
+    "a01-p5-tear-card-set-01",
+    "a01-p5-tear-card-set-02",
+    "a01-p5-tear-card-set-03",
+    "a01-p5-tear-card-set-04",
+    "a01-p5-tear-card-set-05",
+    "a01-p5-tear-card-set-06",
+    "a01-p5-lenticular-175-01",
+    "a01-p5-lenticular-175-02",
+    "a01-p5-lenticular-175-03",
+    "a01-p5-lenticular-175-04",
+    "a01-p5-lenticular-175-05",
+    "a01-p5-lenticular-175-06",
+    "a01-p5-lenticular-175-07",
+    "a01-p5-lenticular-175-08",
+    "a01-p5-lenticular-175-09",
+    "a01-p5-lenticular-175-10"
+  ],
+  "proposals": [
+    {
+      "id": "a01-p2-matte-card",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "11号",
+        "妮可",
+        "安比",
+        "猫又",
+        "比利",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "莱特",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p2-matte-card.webp",
+        "assets/a01/menu-2.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 1
+    },
+    {
+      "id": "a01-p2-instax-red",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p2-instax-red.webp",
+        "assets/a01/menu-2.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 2
+    },
+    {
+      "id": "a01-p2-instax-gold-a",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果",
+        "薇薇安",
+        "月城柳",
+        "星见雅",
+        "浅羽悠真",
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p2-instax-gold-a.webp",
+        "assets/a01/menu-2.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 3
+    },
+    {
+      "id": "a01-p2-instax-gold-b",
+      "oldCharacters": [],
+      "newCharacters": [
+        "耀嘉音",
+        "叶瞬光",
+        "浮波柚叶",
+        "仪玄",
+        "爱丽丝",
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p2-instax-gold-b.webp",
+        "assets/a01/menu-2.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 4
+    },
+    {
+      "id": "a01-p2-bag-winter",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p2-bag-winter.webp",
+        "assets/a01/menu-2.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 5
+    },
+    {
+      "id": "a01-p2-bag-negative",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果",
+        "薇薇安",
+        "月城柳",
+        "星见雅",
+        "浅羽悠真",
+        "简·杜",
+        "耀嘉音",
+        "叶瞬光",
+        "浮波柚叶",
+        "仪玄",
+        "爱丽丝",
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p2-bag-negative.webp",
+        "assets/a01/menu-2.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 6
+    },
+    {
+      "id": "a01-p2-mini-squishy",
+      "oldCharacters": [],
+      "newCharacters": [
+        "露西",
+        "浅羽悠真",
+        "比利",
+        "青衣",
+        "琉音"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/a01/products/a01-p2-mini-squishy.webp",
+        "assets/a01/menu-2.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 7
+    },
+    {
+      "id": "a01-p3-puppet-dark-blue-yellow",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-puppet-dark-blue-yellow.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 8
+    },
+    {
+      "id": "a01-p3-magnet-dark-blue-yellow",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-magnet-dark-blue-yellow.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 9
+    },
+    {
+      "id": "a01-p3-puppet-blue-green",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-puppet-blue-green.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 10
+    },
+    {
+      "id": "a01-p3-magnet-blue-green",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-magnet-blue-green.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 11
+    },
+    {
+      "id": "a01-p3-puppet-white-wolf",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-puppet-white-wolf.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 12
+    },
+    {
+      "id": "a01-p3-magnet-white-wolf",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-magnet-white-wolf.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 13
+    },
+    {
+      "id": "a01-p3-puppet-green-gold",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-puppet-green-gold.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 14
+    },
+    {
+      "id": "a01-p3-magnet-green-gold",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-magnet-green-gold.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 15
+    },
+    {
+      "id": "a01-p3-puppet-red-robot",
+      "oldCharacters": [],
+      "newCharacters": [
+        "比利"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-puppet-red-robot.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 16
+    },
+    {
+      "id": "a01-p3-magnet-red-robot",
+      "oldCharacters": [],
+      "newCharacters": [
+        "比利"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-magnet-red-robot.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 17
+    },
+    {
+      "id": "a01-p3-puppet-blond-heterochromia",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-puppet-blond-heterochromia.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 18
+    },
+    {
+      "id": "a01-p3-magnet-blond-heterochromia",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-magnet-blond-heterochromia.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 19
+    },
+    {
+      "id": "a01-p3-felt-board-dark-blue-yellow",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-felt-board-dark-blue-yellow.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 20
+    },
+    {
+      "id": "a01-p3-felt-board-blue-green",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p3-felt-board-blue-green.webp",
+        "assets/a01/menu-3.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 21
+    },
+    {
+      "id": "a01-p4-badge-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "妮可"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-01.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 22
+    },
+    {
+      "id": "a01-p4-badge-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "零号·安比"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-02.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 23
+    },
+    {
+      "id": "a01-p4-badge-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "安比"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-03.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 24
+    },
+    {
+      "id": "a01-p4-badge-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星徽·比利"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-04.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 25
+    },
+    {
+      "id": "a01-p4-badge-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "比利"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-05.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 26
+    },
+    {
+      "id": "a01-p4-badge-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "猫又"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-06.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 27
+    },
+    {
+      "id": "a01-p4-badge-07",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-07.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 28
+    },
+    {
+      "id": "a01-p4-badge-08",
+      "oldCharacters": [],
+      "newCharacters": [
+        "丽娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-08.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 29
+    },
+    {
+      "id": "a01-p4-badge-09",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-09.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 30
+    },
+    {
+      "id": "a01-p4-badge-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "可琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-10.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 31
+    },
+    {
+      "id": "a01-p4-badge-11",
+      "oldCharacters": [],
+      "newCharacters": [
+        "珂蕾妲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-11.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 32
+    },
+    {
+      "id": "a01-p4-badge-12",
+      "oldCharacters": [],
+      "newCharacters": [
+        "格莉丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-12.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 33
+    },
+    {
+      "id": "a01-p4-badge-13",
+      "oldCharacters": [],
+      "newCharacters": [
+        "安东"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-13.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 34
+    },
+    {
+      "id": "a01-p4-badge-14",
+      "oldCharacters": [],
+      "newCharacters": [
+        "本"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-14.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 35
+    },
+    {
+      "id": "a01-p4-badge-15",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-15.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 36
+    },
+    {
+      "id": "a01-p4-badge-16",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-16.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 37
+    },
+    {
+      "id": "a01-p4-badge-17",
+      "oldCharacters": [],
+      "newCharacters": [
+        "月城柳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-17.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 38
+    },
+    {
+      "id": "a01-p4-badge-18",
+      "oldCharacters": [],
+      "newCharacters": [
+        "苍角"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-18.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 39
+    },
+    {
+      "id": "a01-p4-badge-19",
+      "oldCharacters": [],
+      "newCharacters": [
+        "朱鸢"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-19.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 40
+    },
+    {
+      "id": "a01-p4-badge-20",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-20.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 41
+    },
+    {
+      "id": "a01-p4-badge-21",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-21.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 42
+    },
+    {
+      "id": "a01-p4-badge-22",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-22.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 43
+    },
+    {
+      "id": "a01-p4-badge-23",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-23.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 44
+    },
+    {
+      "id": "a01-p4-badge-24",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-24.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "已查看；需进一步确认头饰及角色外貌，不凭颜色猜测。",
+      "reviewIndex": 45
+    },
+    {
+      "id": "a01-p4-badge-25",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-25.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 46
+    },
+    {
+      "id": "a01-p4-badge-26",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-26.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 47
+    },
+    {
+      "id": "a01-p4-badge-27",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-27.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 48
+    },
+    {
+      "id": "a01-p4-badge-28",
+      "oldCharacters": [],
+      "newCharacters": [
+        "凯撒"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-28.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 49
+    },
+    {
+      "id": "a01-p4-badge-29",
+      "oldCharacters": [],
+      "newCharacters": [
+        "派派"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-29.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 50
+    },
+    {
+      "id": "a01-p4-badge-30",
+      "oldCharacters": [],
+      "newCharacters": [
+        "露西"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-30.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 51
+    },
+    {
+      "id": "a01-p4-badge-31",
+      "oldCharacters": [],
+      "newCharacters": [
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-31.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 52
+    },
+    {
+      "id": "a01-p4-badge-32",
+      "oldCharacters": [],
+      "newCharacters": [
+        "波可娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-32.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 53
+    },
+    {
+      "id": "a01-p4-badge-33",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-33.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 54
+    },
+    {
+      "id": "a01-p4-badge-34",
+      "oldCharacters": [],
+      "newCharacters": [
+        "耀嘉音"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-34.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 55
+    },
+    {
+      "id": "a01-p4-badge-35",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-35.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 56
+    },
+    {
+      "id": "a01-p4-badge-36",
+      "oldCharacters": [],
+      "newCharacters": [
+        "11号"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-36.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 57
+    },
+    {
+      "id": "a01-p4-badge-37",
+      "oldCharacters": [],
+      "newCharacters": [
+        "奥菲丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-37.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 58
+    },
+    {
+      "id": "a01-p4-badge-38",
+      "oldCharacters": [],
+      "newCharacters": [
+        "席德"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-38.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 59
+    },
+    {
+      "id": "a01-p4-badge-39",
+      "oldCharacters": [],
+      "newCharacters": [
+        "扳机"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-39.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 60
+    },
+    {
+      "id": "a01-p4-badge-40",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-40.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 61
+    },
+    {
+      "id": "a01-p4-badge-41",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-41.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 62
+    },
+    {
+      "id": "a01-p4-badge-42",
+      "oldCharacters": [],
+      "newCharacters": [
+        "橘福福"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-42.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 63
+    },
+    {
+      "id": "a01-p4-badge-43",
+      "oldCharacters": [],
+      "newCharacters": [
+        "潘引壶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-43.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 64
+    },
+    {
+      "id": "a01-p4-badge-44",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-44.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 65
+    },
+    {
+      "id": "a01-p4-badge-45",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-45.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 66
+    },
+    {
+      "id": "a01-p4-badge-46",
+      "oldCharacters": [],
+      "newCharacters": [
+        "卢西娅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-46.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 67
+    },
+    {
+      "id": "a01-p4-badge-47",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊德海莉"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-47.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 68
+    },
+    {
+      "id": "a01-p4-badge-48",
+      "oldCharacters": [],
+      "newCharacters": [
+        "狛野真斗"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-48.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 69
+    },
+    {
+      "id": "a01-p4-badge-49",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-49.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 70
+    },
+    {
+      "id": "a01-p4-badge-50",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-50.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 71
+    },
+    {
+      "id": "a01-p4-badge-51",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-51.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 72
+    },
+    {
+      "id": "a01-p4-badge-52",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-52.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 73
+    },
+    {
+      "id": "a01-p4-badge-53",
+      "oldCharacters": [],
+      "newCharacters": [
+        "照"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-53.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 74
+    },
+    {
+      "id": "a01-p4-badge-54",
+      "oldCharacters": [],
+      "newCharacters": [
+        "琉音"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-54.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 75
+    },
+    {
+      "id": "a01-p4-badge-55",
+      "oldCharacters": [],
+      "newCharacters": [
+        "般岳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-55.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 76
+    },
+    {
+      "id": "a01-p4-badge-56",
+      "oldCharacters": [],
+      "newCharacters": [
+        "普罗米娅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-56.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 77
+    },
+    {
+      "id": "a01-p4-badge-57",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-57.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。 菲欧妮以官方圆环头饰、浅金两侧发束及金瞳交叉复核，已排除艾尔妲。",
+      "reviewIndex": 78
+    },
+    {
+      "id": "a01-p4-badge-58",
+      "oldCharacters": [],
+      "newCharacters": [
+        "维琳娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-58.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 79
+    },
+    {
+      "id": "a01-p4-badge-59",
+      "oldCharacters": [],
+      "newCharacters": [
+        "诺姆"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-59.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 80
+    },
+    {
+      "id": "a01-p4-badge-60",
+      "oldCharacters": [],
+      "newCharacters": [
+        "希格莉德"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-60.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 81
+    },
+    {
+      "id": "a01-p4-badge-61",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-61.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "对照同系列头像、清晰造型及已核实的官方角色形象。",
+      "reviewIndex": 82
+    },
+    {
+      "id": "a01-p4-badge-62",
+      "oldCharacters": [],
+      "newCharacters": [
+        "克拉蕾"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-62.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 83
+    },
+    {
+      "id": "a01-p4-badge-63",
+      "oldCharacters": [],
+      "newCharacters": [
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-63.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 84
+    },
+    {
+      "id": "a01-p4-badge-64",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-64.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 85
+    },
+    {
+      "id": "a01-p4-badge-65",
+      "oldCharacters": [],
+      "newCharacters": [
+        "林德薇恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-65.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 86
+    },
+    {
+      "id": "a01-p4-badge-66",
+      "oldCharacters": [],
+      "newCharacters": [
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-66.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 87
+    },
+    {
+      "id": "a01-p4-badge-67",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-67.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 88
+    },
+    {
+      "id": "a01-p4-badge-68",
+      "oldCharacters": [],
+      "newCharacters": [
+        "希希芙"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-68.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 89
+    },
+    {
+      "id": "a01-p4-badge-random-pack",
+      "oldCharacters": [],
+      "newCharacters": [
+        "妮可",
+        "零号·安比",
+        "安比",
+        "星徽·比利",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "浅羽悠真",
+        "星见雅",
+        "月城柳",
+        "苍角",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "哲",
+        "铃",
+        "雨果",
+        "薇薇安",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "波可娜",
+        "莱特",
+        "耀嘉音",
+        "伊芙琳",
+        "11号",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "维琳娜",
+        "诺姆",
+        "希格莉德",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-random-pack.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。 菲欧妮以官方圆环头饰、浅金两侧发束及金瞳交叉复核，已排除艾尔妲。",
+      "reviewIndex": 90
+    },
+    {
+      "id": "a01-p4-badge-full-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "妮可",
+        "零号·安比",
+        "安比",
+        "星徽·比利",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "浅羽悠真",
+        "星见雅",
+        "月城柳",
+        "苍角",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "哲",
+        "铃",
+        "雨果",
+        "薇薇安",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "波可娜",
+        "莱特",
+        "耀嘉音",
+        "伊芙琳",
+        "11号",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "维琳娜",
+        "诺姆",
+        "希格莉德",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/a01/products/a01-p4-badge-full-set.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。 菲欧妮以官方圆环头饰、浅金两侧发束及金瞳交叉复核，已排除艾尔妲。",
+      "reviewIndex": 91
+    },
+    {
+      "id": "a01-p4-chip-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-01.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 92
+    },
+    {
+      "id": "a01-p4-chip-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-02.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 93
+    },
+    {
+      "id": "a01-p4-chip-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "月城柳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-03.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 94
+    },
+    {
+      "id": "a01-p4-chip-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-04.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 95
+    },
+    {
+      "id": "a01-p4-chip-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-05.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 96
+    },
+    {
+      "id": "a01-p4-chip-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-06.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 97
+    },
+    {
+      "id": "a01-p4-chip-07",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-07.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 98
+    },
+    {
+      "id": "a01-p4-chip-08",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-08.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 99
+    },
+    {
+      "id": "a01-p4-chip-09",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-09.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 100
+    },
+    {
+      "id": "a01-p4-chip-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-10.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 101
+    },
+    {
+      "id": "a01-p4-chip-11",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-11.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 102
+    },
+    {
+      "id": "a01-p4-chip-12",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-12.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 103
+    },
+    {
+      "id": "a01-p4-chip-13",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-13.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 104
+    },
+    {
+      "id": "a01-p4-chip-14",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-14.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 105
+    },
+    {
+      "id": "a01-p4-chip-15",
+      "oldCharacters": [],
+      "newCharacters": [
+        "照"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-15.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 106
+    },
+    {
+      "id": "a01-p4-chip-16",
+      "oldCharacters": [],
+      "newCharacters": [
+        "耀嘉音"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-16.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 107
+    },
+    {
+      "id": "a01-p4-chip-17",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-17.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 108
+    },
+    {
+      "id": "a01-p4-chip-18",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-18.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 109
+    },
+    {
+      "id": "a01-p4-chip-19",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-19.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 110
+    },
+    {
+      "id": "a01-p4-chip-20",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-20.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 111
+    },
+    {
+      "id": "a01-p4-chip-21",
+      "oldCharacters": [],
+      "newCharacters": [
+        "维琳娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-21.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 112
+    },
+    {
+      "id": "a01-p4-chip-22",
+      "oldCharacters": [],
+      "newCharacters": [
+        "诺姆"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-22.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 113
+    },
+    {
+      "id": "a01-p4-chip-23",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-23.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "对照同系列头像、清晰造型及已核实的官方角色形象。",
+      "reviewIndex": 114
+    },
+    {
+      "id": "a01-p4-chip-24",
+      "oldCharacters": [],
+      "newCharacters": [
+        "克拉蕾"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-24.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 115
+    },
+    {
+      "id": "a01-p4-chip-25",
+      "oldCharacters": [],
+      "newCharacters": [
+        "洛克茜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-25.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 116
+    },
+    {
+      "id": "a01-p4-chip-26",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-26.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。 菲欧妮以官方圆环头饰、浅金两侧发束及金瞳交叉复核，已排除艾尔妲。",
+      "reviewIndex": 117
+    },
+    {
+      "id": "a01-p4-chip-27",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-27.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-a01-review/identity-comparison.jpg"
+      ],
+      "reason": "对照同系列头像、清晰造型及已核实的官方角色形象。",
+      "reviewIndex": 118
+    },
+    {
+      "id": "a01-p4-chip-28",
+      "oldCharacters": [],
+      "newCharacters": [
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-28.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-a01-review/identity-comparison.jpg"
+      ],
+      "reason": "对照同系列头像、清晰造型及已核实的官方角色形象。",
+      "reviewIndex": 119
+    },
+    {
+      "id": "a01-p4-chip-29",
+      "oldCharacters": [],
+      "newCharacters": [
+        "林德薇恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-29.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 120
+    },
+    {
+      "id": "a01-p4-chip-30",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-30.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 121
+    },
+    {
+      "id": "a01-p4-chip-full-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "简·杜",
+        "莱卡恩",
+        "艾莲",
+        "雨果",
+        "薇薇安",
+        "莱特",
+        "仪玄",
+        "叶瞬光",
+        "浮波柚叶",
+        "爱丽丝",
+        "照",
+        "耀嘉音",
+        "伊芙琳",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "维琳娜",
+        "诺姆",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "菲欧妮",
+        "赛维里安",
+        "德蕾琪娜",
+        "林德薇恩",
+        "挽昼"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-chip-full-set.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。 菲欧妮以官方圆环头饰、浅金两侧发束及金瞳交叉复核，已排除艾尔妲。",
+      "reviewIndex": 122
+    },
+    {
+      "id": "a01-p4-transfer-single",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-transfer-single.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 123
+    },
+    {
+      "id": "a01-p4-transfer-set-a",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "零号·安比",
+        "妮可",
+        "安比",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "11号",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角",
+        "凯撒",
+        "派派",
+        "柏妮思",
+        "露西",
+        "莱特",
+        "波可娜",
+        "雨果",
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p4-transfer-set-a.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 124
+    },
+    {
+      "id": "a01-p4-transfer-set-b",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "星徽·比利",
+        "耀嘉音",
+        "伊芙琳",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "希格莉德",
+        "维琳娜",
+        "诺姆",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "蕾米埃尔"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/a01/products/a01-p4-transfer-set-b.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。 菲欧妮以官方圆环头饰、浅金两侧发束及金瞳交叉复核，已排除艾尔妲。",
+      "reviewIndex": 125
+    },
+    {
+      "id": "a01-p4-mousepad-blue-orange",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "零号·安比",
+        "妮可",
+        "安比",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "11号",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角",
+        "凯撒",
+        "派派",
+        "柏妮思",
+        "露西",
+        "莱特",
+        "波可娜",
+        "雨果",
+        "薇薇安"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/a01/products/a01-p4-mousepad-blue-orange.webp",
+        "assets/a01/menu-4.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 126
+    },
+    {
+      "id": "a01-p4-mousepad-mint-pink",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "耀嘉音",
+        "伊芙琳",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "希格莉德",
+        "维琳娜",
+        "诺姆",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "蕾米埃尔"
+      ],
+      "status": "partial",
+      "evidence": [
+        "assets/a01/products/a01-p4-mousepad-mint-pink.webp",
+        "assets/a01/menu-4.webp",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。 菲欧妮以官方圆环头饰、浅金两侧发束及金瞳交叉复核，已排除艾尔妲。",
+      "reviewIndex": 127
+    },
+    {
+      "id": "a01-p5-eye-badge-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-eye-badge-01.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 128
+    },
+    {
+      "id": "a01-p5-eye-badge-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-eye-badge-02.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 129
+    },
+    {
+      "id": "a01-p5-eye-badge-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-eye-badge-03.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 130
+    },
+    {
+      "id": "a01-p5-eye-badge-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-eye-badge-04.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 131
+    },
+    {
+      "id": "a01-p5-eye-badge-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-eye-badge-05.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 132
+    },
+    {
+      "id": "a01-p5-eye-badge-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-eye-badge-06.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 133
+    },
+    {
+      "id": "a01-p5-lenticular-17-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-17-01.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 134
+    },
+    {
+      "id": "a01-p5-lenticular-17-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-17-02.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 135
+    },
+    {
+      "id": "a01-p5-lenticular-17-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-17-03.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 136
+    },
+    {
+      "id": "a01-p5-lenticular-17-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-17-04.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 137
+    },
+    {
+      "id": "a01-p5-lenticular-17-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-17-05.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 138
+    },
+    {
+      "id": "a01-p5-lenticular-17-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-17-06.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 139
+    },
+    {
+      "id": "a01-p5-tear-card-set-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-tear-card-set-01.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 140
+    },
+    {
+      "id": "a01-p5-tear-card-set-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-tear-card-set-02.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 141
+    },
+    {
+      "id": "a01-p5-tear-card-set-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-tear-card-set-03.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 142
+    },
+    {
+      "id": "a01-p5-tear-card-set-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-tear-card-set-04.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 143
+    },
+    {
+      "id": "a01-p5-tear-card-set-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-tear-card-set-05.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 144
+    },
+    {
+      "id": "a01-p5-tear-card-set-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-tear-card-set-06.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 145
+    },
+    {
+      "id": "a01-p5-lenticular-175-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-01.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 146
+    },
+    {
+      "id": "a01-p5-lenticular-175-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-02.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 147
+    },
+    {
+      "id": "a01-p5-lenticular-175-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "妮可"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-03.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 148
+    },
+    {
+      "id": "a01-p5-lenticular-175-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "猫又"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-04.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 149
+    },
+    {
+      "id": "a01-p5-lenticular-175-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-05.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 150
+    },
+    {
+      "id": "a01-p5-lenticular-175-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "丽娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-06.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 151
+    },
+    {
+      "id": "a01-p5-lenticular-175-07",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-07.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 152
+    },
+    {
+      "id": "a01-p5-lenticular-175-08",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-08.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 153
+    },
+    {
+      "id": "a01-p5-lenticular-175-09",
+      "oldCharacters": [],
+      "newCharacters": [
+        "可琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-09.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 154
+    },
+    {
+      "id": "a01-p5-lenticular-175-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "assets/a01/products/a01-p5-lenticular-175-10.webp",
+        "assets/a01/menu-5.webp"
+      ],
+      "reason": "逐图对照同系列已识别头像、原菜单及角色特征。",
+      "reviewIndex": 155
+    }
+  ],
+  "summary": {
+    "reviewed": 155,
+    "note": "原图款号保持不变，追加具体角色标签；个别套组只标确认成员。",
+    "confirmed": 148,
+    "partial": 6,
+    "uncertain": 1
+  },
+  "referenceSources": [
+    "https://zenless.hoyoverse.com/id-id/news/155825",
+    "https://zenless.hoyoverse.com/zh-cn/news/163799",
+    "https://zzz.mihoyo.com/character?id=166978"
+  ]
+}

@@ -1,0 +1,460 @@
+TAP version 13
+# (node:2428) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: old v1 backups migrate without converting wishlist flags into purchases
+ok 1 - old v1 backups migrate without converting wishlist flags into purchases
+  ---
+  duration_ms: 0.711583
+  type: 'test'
+  ...
+# Subtest: backup roundtrip and merge preserve quantities; same ID uses imported value, not addition
+ok 2 - backup roundtrip and merge preserve quantities; same ID uses imported value, not addition
+  ---
+  duration_ms: 0.257875
+  type: 'test'
+  ...
+# Subtest: reject malformed quantities and keys without prototype mutation
+ok 3 - reject malformed quantities and keys without prototype mutation
+  ---
+  duration_ms: 0.148875
+  type: 'test'
+  ...
+# Subtest: decimal prices and quantities use cents exactly
+ok 4 - decimal prices and quantities use cents exactly
+  ---
+  duration_ms: 0.296417
+  type: 'test'
+  ...
+# Subtest: unknown prices and gift wishes stay unpriced rather than zero-price merchandise
+ok 5 - unknown prices and gift wishes stay unpriced rather than zero-price merchandise
+  ---
+  duration_ms: 0.312541
+  type: 'test'
+  ...
+# Subtest: random target quantity and explicitly chosen draw count are separate
+ok 6 - random target quantity and explicitly chosen draw count are separate
+  ---
+  duration_ms: 0.264834
+  type: 'test'
+  ...
+# Subtest: legacy missing product survives as unpriced record
+ok 7 - legacy missing product survives as unpriced record
+  ---
+  duration_ms: 0.104375
+  type: 'test'
+  ...
+# Subtest: different creators never pool money even inside one booth
+ok 8 - different creators never pool money even inside one booth
+  ---
+  duration_ms: 5.585375
+  type: 'test'
+  ...
+# Subtest: same creator money from different booths stays separate
+ok 9 - same creator money from different booths stays separate
+  ---
+  duration_ms: 0.640417
+  type: 'test'
+  ...
+# Subtest: highest nonstacked tier never sums lower rewards
+ok 10 - highest nonstacked tier never sums lower rewards
+  ---
+  duration_ms: 0.356083
+  type: 'test'
+  ...
+# Subtest: choose-one offers two eligible choices but one entitlement
+ok 11 - choose-one offers two eligible choices but one entitlement
+  ---
+  duration_ms: 0.135667
+  type: 'test'
+  ...
+# Subtest: repeat thresholds floor at exact cents and honor limits
+ok 12 - repeat thresholds floor at exact cents and honor limits
+  ---
+  duration_ms: 0.118
+  type: 'test'
+  ...
+# Subtest: unknown stacking lists thresholds without summing gifts
+ok 13 - unknown stacking lists thresholds without summing gifts
+  ---
+  duration_ms: 0.059459
+  type: 'test'
+  ...
+# Subtest: fixed set gifts trigger only for specified set, not loose equivalents
+ok 14 - fixed set gifts trigger only for specified set, not loose equivalents
+  ---
+  duration_ms: 0.075459
+  type: 'test'
+  ...
+# Subtest: product count conditions use bought quantity, not draws
+ok 15 - product count conditions use bought quantity, not draws
+  ---
+  duration_ms: 0.061125
+  type: 'test'
+  ...
+# Subtest: every character in a multi-character image matches exact character filter
+ok 16 - every character in a multi-character image matches exact character filter
+  ---
+  duration_ms: 0.142084
+  type: 'test'
+  ...
+# Subtest: bundle discount remains optional evidence and blocks definitive gift estimate
+ok 17 - bundle discount remains optional evidence and blocks definitive gift estimate
+  ---
+  duration_ms: 0.085916
+  type: 'test'
+  ...
+# Subtest: A03 author-specific three tiers explicitly stack
+ok 18 - A03 author-specific three tiers explicitly stack
+  ---
+  duration_ms: 4.6075
+  type: 'test'
+  ...
+# Subtest: A04 PVC purchases are excluded from gift amounts
+ok 19 - A04 PVC purchases are excluded from gift amounts
+  ---
+  duration_ms: 3.073084
+  type: 'test'
+  ...
+# Subtest: D01 99 yuan alternating cycle is 2 bags and 1 poster at 297
+ok 20 - D01 99 yuan alternating cycle is 2 bags and 1 poster at 297
+  ---
+  duration_ms: 0.096291
+  type: 'test'
+  ...
+# Subtest: C02 every 10 gives draw counts and every 100 gives one selected bag, not every pictured bag
+ok 21 - C02 every 10 gives draw counts and every 100 gives one selected bag, not every pictured bag
+  ---
+  duration_ms: 1.592
+  type: 'test'
+  ...
+# Subtest: C08 145 loose purchases do not auto-trigger conditional set gift
+ok 22 - C08 145 loose purchases do not auto-trigger conditional set gift
+  ---
+  duration_ms: 1.933667
+  type: 'test'
+  ...
+# Subtest: D04 both explicit projects may combine at 50
+ok 23 - D04 both explicit projects may combine at 50
+  ---
+  duration_ms: 1.747375
+  type: 'test'
+  ...
+# Subtest: structured rules are grounded in existing catalogue IDs and sources
+ok 24 - structured rules are grounded in existing catalogue IDs and sources
+  ---
+  duration_ms: 1.519458
+  type: 'test'
+  ...
+# Subtest: offline bundle contains all modules and parses as a classic script
+ok 25 - offline bundle contains all modules and parses as a classic script
+  ---
+  duration_ms: 33.756916
+  type: 'test'
+  ...
+# Subtest: personal price notes cannot masquerade as creator-confirmed gift spending
+ok 26 - personal price notes cannot masquerade as creator-confirmed gift spending
+  ---
+  duration_ms: 0.153042
+  type: 'test'
+  ...
+# Subtest: A06 specified SKU remains priced; optional 3-draw bundle stays a separate whole bundle
+ok 27 - A06 specified SKU remains priced; optional 3-draw bundle stays a separate whole bundle
+  ---
+  duration_ms: 1.985917
+  type: 'test'
+  ...
+# Subtest: A06 10-yuan 4-draw card offer does not invent 2.5-yuan standalone draw sale
+ok 28 - A06 10-yuan 4-draw card offer does not invent 2.5-yuan standalone draw sale
+  ---
+  duration_ms: 1.537208
+  type: 'test'
+  ...
+# Subtest: A06 single-character SET grants only that character ticket; loose items do not
+ok 29 - A06 single-character SET grants only that character ticket; loose items do not
+  ---
+  duration_ms: 1.563917
+  type: 'test'
+  ...
+# Subtest: A07 authors stay separate and mat variants are one random entitlement per 88
+ok 30 - A07 authors stay separate and mat variants are one random entitlement per 88
+  ---
+  duration_ms: 2.787625
+  type: 'test'
+  ...
+# Subtest: A07 15-yuan mat is conditional on same-author normal order, not another author
+ok 31 - A07 15-yuan mat is conditional on same-author normal order, not another author
+  ---
+  duration_ms: 5.884875
+  type: 'test'
+  ...
+# Subtest: C09 110 tier gives two towels total, not 1+2 or two of each pictured design
+ok 32 - C09 110 tier gives two towels total, not 1+2 or two of each pictured design
+  ---
+  duration_ms: 1.78825
+  type: 'test'
+  ...
+# Subtest: C09 combination choices stay unpriced and cannot meet gifts as 35 yuan per bead
+ok 33 - C09 combination choices stay unpriced and cannot meet gifts as 35 yuan per bead
+  ---
+  duration_ms: 1.463125
+  type: 'test'
+  ...
+# Subtest: C09 four-part stamp gift is tied to two listed badges only
+ok 34 - C09 four-part stamp gift is tied to two listed badges only
+  ---
+  duration_ms: 3.057542
+  type: 'test'
+  ...
+# Subtest: B09 sticker count is 1 + floor(spend/10) below 100, then exactly 12 at/above 100
+ok 35 - B09 sticker count is 1 + floor(spend/10) below 100, then exactly 12 at/above 100
+  ---
+  duration_ms: 0.222125
+  type: 'test'
+  ...
+# Subtest: B09 at 100 includes lower tiers, each double-sided pouch counted once
+ok 36 - B09 at 100 includes lower tiers, each double-sided pouch counted once
+  ---
+  duration_ms: 1.580833
+  type: 'test'
+  ...
+# Subtest: B09 possible mixed-pair discount leaves gift quantities pending
+ok 37 - B09 possible mixed-pair discount leaves gift quantities pending
+  ---
+  duration_ms: 2.22925
+  type: 'test'
+  ...
+# Subtest: A07 hamburger gifts exclude consignment sharing same source key
+ok 38 - A07 hamburger gifts exclude consignment sharing same source key
+  ---
+  duration_ms: 1.368
+  type: 'test'
+  ...
+# Subtest: A07 hamburger 50-tier choice is one card set per 50, not three pictured sets
+ok 39 - A07 hamburger 50-tier choice is one card set per 50, not three pictured sets
+  ---
+  duration_ms: 1.403333
+  type: 'test'
+  ...
+# Subtest: C09 complete shaker set is 35 each while five selected beads add no duplicate cost
+ok 40 - C09 complete shaker set is 35 each while five selected beads add no duplicate cost
+  ---
+  duration_ms: 1.748667
+  type: 'test'
+  ...
+# Subtest: C05 explicit full-booth gifts may combine listed authors while budget groups stay separate
+ok 41 - C05 explicit full-booth gifts may combine listed authors while budget groups stay separate
+  ---
+  duration_ms: 1.693541
+  type: 'test'
+  ...
+# (node:2429) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: explicit Jane aliases resolve to one canonical Chinese label
+ok 42 - explicit Jane aliases resolve to one canonical Chinese label
+  ---
+  duration_ms: 0.590917
+  type: 'test'
+  ...
+# Subtest: known aliases expose full and compact search spellings without changing titles
+ok 43 - known aliases expose full and compact search spellings without changing titles
+  ---
+  duration_ms: 0.20975
+  type: 'test'
+  ...
+# Subtest: multi-character goods match every normalized participant
+ok 44 - multi-character goods match every normalized participant
+  ---
+  duration_ms: 0.22375
+  type: 'test'
+  ...
+# Subtest: unknown names survive; a dangerous similar English name is not prefix-mapped
+ok 45 - unknown names survive; a dangerous similar English name is not prefix-mapped
+  ---
+  duration_ms: 0.065958
+  type: 'test'
+  ...
+# Subtest: unknown English labels deduplicate and match case without guessing Chinese identity
+ok 46 - unknown English labels deduplicate and match case without guessing Chinese identity
+  ---
+  duration_ms: 0.111542
+  type: 'test'
+  ...
+# Subtest: all declared mappings are idempotent, evidence-backed, and have no ambiguous normalized key
+ok 47 - all declared mappings are idempotent, evidence-backed, and have no ambiguous normalized key
+  ---
+  duration_ms: 0.888666
+  type: 'test'
+  ...
+# Subtest: real app local product validation canonicalizes aliases and preserves product name
+ok 48 - real app local product validation canonicalizes aliases and preserves product name
+  ---
+  duration_ms: 0.792583
+  type: 'test'
+  ...
+# Subtest: real app search accepts canonical, short, compact, and English case variants
+ok 49 - real app search accepts canonical, short, compact, and English case variants
+  ---
+  duration_ms: 1.026459
+  type: 'test'
+  ...
+# Subtest: real app character filter choices deduplicate across different products
+ok 50 - real app character filter choices deduplicate across different products
+  ---
+  duration_ms: 0.432542
+  type: 'test'
+  ...
+# Subtest: evidence-backed English names, Chinese shorthand, and costume labels share canonical filters
+ok 51 - evidence-backed English names, Chinese shorthand, and costume labels share canonical filters
+  ---
+  duration_ms: 0.219792
+  type: 'test'
+  ...
+# Subtest: all audited alias variants are searchable through real app character fields
+ok 52 - all audited alias variants are searchable through real app character fields
+  ---
+  duration_ms: 10.093625
+  type: 'test'
+  ...
+# Subtest: current catalogue returns the same booths for Jane full-name and compact aliases
+ok 53 - current catalogue returns the same booths for Jane full-name and compact aliases
+  ---
+  duration_ms: 715.921917
+  type: 'test'
+  ...
+# Subtest: canonical filter list contains 11号 once and no Jane alias duplicates
+ok 54 - canonical filter list contains 11号 once and no Jane alias duplicates
+  ---
+  duration_ms: 13.183416
+  type: 'test'
+  ...
+# Subtest: official full names and English aliases share the audited canonical label
+ok 55 - official full names and English aliases share the audited canonical label
+  ---
+  duration_ms: 0.087709
+  type: 'test'
+  ...
+# Subtest: ambiguous English labels and different similar characters do not merge
+ok 56 - ambiguous English labels and different similar characters do not merge
+  ---
+  duration_ms: 0.067875
+  type: 'test'
+  ...
+# Subtest: source normalization preserves Billy form labels for merchandise rules
+ok 57 - source normalization preserves Billy form labels for merchandise rules
+  ---
+  duration_ms: 0.039292
+  type: 'test'
+  ...
+# Subtest: verified forms share browsing identities and actual app options while keeping 11号 separate
+ok 58 - verified forms share browsing identities and actual app options while keeping 11号 separate
+  ---
+  duration_ms: 102.294
+  type: 'test'
+  ...
+# Subtest: costumes share identity but distinct people and named Bangboo do not
+ok 59 - costumes share identity but distinct people and named Bangboo do not
+  ---
+  duration_ms: 0.0965
+  type: 'test'
+  ...
+# Subtest: base and form search names find all forms without changing specific merchandise matching
+ok 60 - base and form search names find all forms without changing specific merchandise matching
+  ---
+  duration_ms: 1.355375
+  type: 'test'
+  ...
+# Subtest: old form-specific backups retain source names and personal data while browsing by person
+ok 61 - old form-specific backups retain source names and personal data while browsing by person
+  ---
+  duration_ms: 0.354291
+  type: 'test'
+  ...
+# Subtest: old local backups normalize custom character fields without losing marks or cart quantities
+ok 62 - old local backups normalize custom character fields without losing marks or cart quantities
+  ---
+  duration_ms: 0.1
+  type: 'test'
+  ...
+# Subtest: catalogue browsing merges named Bangboo and keeps human characters separate
+ok 63 - catalogue browsing merges named Bangboo and keeps human characters separate
+  ---
+  duration_ms: 98.084458
+  type: 'test'
+  ...
+# Subtest: Bangboo category search finds named goods without broadening specific-name searches
+ok 64 - Bangboo category search finds named goods without broadening specific-name searches
+  ---
+  duration_ms: 0.247541
+  type: 'test'
+  ...
+# Subtest: old Bangboo backups keep names, quantities and marks while displaying the merged group
+ok 65 - old Bangboo backups keep names, quantities and marks while displaying the merged group
+  ---
+  duration_ms: 0.125084
+  type: 'test'
+  ...
+# (node:2430) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: factions have sources and unambiguous Chinese and English aliases
+ok 66 - factions have sources and unambiguous Chinese and English aliases
+  ---
+  duration_ms: 0.700917
+  type: 'test'
+  ...
+# Subtest: Obol members are separate people and group labels never invent pictured members
+ok 67 - Obol members are separate people and group labels never invent pictured members
+  ---
+  duration_ms: 0.7095
+  type: 'test'
+  ...
+# Subtest: faction choices and base/SP filters share person identity without losing affiliations
+ok 68 - faction choices and base/SP filters share person identity without losing affiliations
+  ---
+  duration_ms: 0.575625
+  type: 'test'
+  ...
+# Subtest: combined filters must match the same depicted participant
+ok 69 - combined filters must match the same depicted participant
+  ---
+  duration_ms: 0.360708
+  type: 'test'
+  ...
+# Subtest: named Bangboo and unknown characters do not inherit broad or guessed factions
+ok 70 - named Bangboo and unknown characters do not inherit broad or guessed factions
+  ---
+  duration_ms: 0.351166
+  type: 'test'
+  ...
+# Subtest: character grouping only opens participants selected by the active filters
+ok 71 - character grouping only opens participants selected by the active filters
+  ---
+  duration_ms: 1.043291
+  type: 'test'
+  ...
+# Subtest: actual catalogue filters find matching products and deduplicate base/SP labels
+ok 72 - actual catalogue filters find matching products and deduplicate base/SP labels
+  ---
+  duration_ms: 263.169416
+  type: 'test'
+  ...
+# Subtest: actual catalogue search recognizes faction names and aliases without character names in titles
+ok 73 - actual catalogue search recognizes faction names and aliases without character names in titles
+  ---
+  duration_ms: 1.050333
+  type: 'test'
+  ...
+# Subtest: offline version contains the same faction and person identity behavior
+ok 74 - offline version contains the same faction and person identity behavior
+  ---
+  duration_ms: 26.615667
+  type: 'test'
+  ...
+1..74
+# tests 74
+# suites 0
+# pass 74
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1029.569542

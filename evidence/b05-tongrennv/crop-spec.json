@@ -1,0 +1,1731 @@
+{
+  "boothFacts": {
+    "number": "B05",
+    "name": "大狗嚼嚼嚼"
+  },
+  "products": [
+    {
+      "id": "b05-tn-secret-1",
+      "name": "TOP SECRET FILE随机杯垫·1号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        110,
+        279,
+        180,
+        344
+      ]
+    },
+    {
+      "id": "b05-tn-secret-2",
+      "name": "TOP SECRET FILE随机杯垫·2号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        183,
+        279,
+        253,
+        344
+      ]
+    },
+    {
+      "id": "b05-tn-secret-3",
+      "name": "TOP SECRET FILE随机杯垫·3号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        256,
+        279,
+        326,
+        344
+      ]
+    },
+    {
+      "id": "b05-tn-secret-4",
+      "name": "TOP SECRET FILE随机杯垫·4号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        110,
+        349,
+        180,
+        414
+      ]
+    },
+    {
+      "id": "b05-tn-secret-5",
+      "name": "TOP SECRET FILE随机杯垫·5号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        183,
+        349,
+        253,
+        414
+      ]
+    },
+    {
+      "id": "b05-tn-secret-6",
+      "name": "TOP SECRET FILE随机杯垫·6号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        256,
+        349,
+        326,
+        414
+      ]
+    },
+    {
+      "id": "b05-tn-secret-7",
+      "name": "TOP SECRET FILE随机杯垫·7号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        110,
+        419,
+        180,
+        484
+      ]
+    },
+    {
+      "id": "b05-tn-secret-8",
+      "name": "TOP SECRET FILE随机杯垫·8号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        183,
+        419,
+        253,
+        484
+      ]
+    },
+    {
+      "id": "b05-tn-secret-9",
+      "name": "TOP SECRET FILE随机杯垫·9号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        256,
+        419,
+        326,
+        484
+      ]
+    },
+    {
+      "id": "b05-tn-secret-10",
+      "name": "TOP SECRET FILE随机杯垫·10号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        110,
+        489,
+        180,
+        554
+      ]
+    },
+    {
+      "id": "b05-tn-secret-11",
+      "name": "TOP SECRET FILE随机杯垫·11号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        183,
+        489,
+        253,
+        554
+      ]
+    },
+    {
+      "id": "b05-tn-secret-12",
+      "name": "TOP SECRET FILE随机杯垫·12号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        256,
+        489,
+        326,
+        554
+      ]
+    },
+    {
+      "id": "b05-tn-secret-13",
+      "name": "TOP SECRET FILE随机杯垫·13号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        110,
+        559,
+        180,
+        624
+      ]
+    },
+    {
+      "id": "b05-tn-secret-14",
+      "name": "TOP SECRET FILE随机杯垫·14号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        183,
+        559,
+        253,
+        624
+      ]
+    },
+    {
+      "id": "b05-tn-secret-15",
+      "name": "TOP SECRET FILE随机杯垫·15号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        256,
+        559,
+        326,
+        624
+      ]
+    },
+    {
+      "id": "b05-tn-secret-16",
+      "name": "TOP SECRET FILE随机杯垫·16号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        110,
+        629,
+        180,
+        694
+      ]
+    },
+    {
+      "id": "b05-tn-secret-17",
+      "name": "TOP SECRET FILE随机杯垫·17号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        183,
+        629,
+        253,
+        694
+      ]
+    },
+    {
+      "id": "b05-tn-secret-18",
+      "name": "TOP SECRET FILE随机杯垫·18号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        256,
+        629,
+        326,
+        694
+      ]
+    },
+    {
+      "id": "b05-tn-secret-19",
+      "name": "TOP SECRET FILE随机杯垫·19号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        110,
+        699,
+        180,
+        764
+      ]
+    },
+    {
+      "id": "b05-tn-secret-20",
+      "name": "TOP SECRET FILE随机杯垫·20号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        183,
+        699,
+        253,
+        764
+      ]
+    },
+    {
+      "id": "b05-tn-secret-21",
+      "name": "TOP SECRET FILE随机杯垫·21号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "box": [
+        256,
+        699,
+        326,
+        764
+      ]
+    },
+    {
+      "id": "b05-tn-secret-set",
+      "name": "TOP SECRET FILE杯垫21款全套",
+      "sourceImage": 1,
+      "price": 70,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "21款全套70元，赠海报一张。",
+      "unit": "个",
+      "box": [
+        108,
+        279,
+        324,
+        763
+      ]
+    },
+    {
+      "id": "b05-tn-secret-poster-gift",
+      "name": "杯垫全套附赠海报",
+      "sourceImage": 1,
+      "price": null,
+      "category": "海报",
+      "acquisition": "gift",
+      "characters": [],
+      "note": "购入全套SET赠海报一张；菜单未单独展示海报图案。",
+      "unit": "个"
+    },
+    {
+      "id": "b05-tn-shoota-photo0",
+      "name": "SHOOTA LOVE四宫格相纸·南宫羽",
+      "sourceImage": 1,
+      "price": 6,
+      "category": "相纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "四宫格为一张相纸。",
+      "unit": "个",
+      "box": [
+        442,
+        272,
+        516,
+        364
+      ]
+    },
+    {
+      "id": "b05-tn-shoota-stand0",
+      "name": "SHOOTA LOVE满版亚克力立牌·南宫羽",
+      "sourceImage": 1,
+      "price": 45,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        442,
+        456,
+        521,
+        556
+      ]
+    },
+    {
+      "id": "b05-tn-shoota-photo1",
+      "name": "SHOOTA LOVE四宫格相纸·爱芮",
+      "sourceImage": 1,
+      "price": 6,
+      "category": "相纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "四宫格为一张相纸。",
+      "unit": "个",
+      "box": [
+        535,
+        272,
+        609,
+        364
+      ]
+    },
+    {
+      "id": "b05-tn-shoota-stand1",
+      "name": "SHOOTA LOVE满版亚克力立牌·爱芮",
+      "sourceImage": 1,
+      "price": 45,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        535,
+        456,
+        614,
+        556
+      ]
+    },
+    {
+      "id": "b05-tn-shoota-photo2",
+      "name": "SHOOTA LOVE四宫格相纸·千夏",
+      "sourceImage": 1,
+      "price": 6,
+      "category": "相纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "四宫格为一张相纸。",
+      "unit": "个",
+      "box": [
+        628,
+        272,
+        702,
+        364
+      ]
+    },
+    {
+      "id": "b05-tn-shoota-stand2",
+      "name": "SHOOTA LOVE满版亚克力立牌·千夏",
+      "sourceImage": 1,
+      "price": 45,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        628,
+        456,
+        707,
+        556
+      ]
+    },
+    {
+      "id": "b05-tn-shoota-pc-set",
+      "name": "SHOOTA LOVE明信片三张套组",
+      "sourceImage": 1,
+      "price": 10,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        440,
+        641,
+        693,
+        747
+      ]
+    },
+    {
+      "id": "b05-tn-half-badge",
+      "name": "半醒悠时·双闪吧唧",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        441,
+        856,
+        536,
+        953
+      ]
+    },
+    {
+      "id": "b05-tn-half-card",
+      "name": "半醒悠时·双面小卡",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        576,
+        856,
+        698,
+        954
+      ]
+    },
+    {
+      "id": "b05-tn-half-photo",
+      "name": "半醒悠时·烫色拍立得",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        817,
+        214,
+        913,
+        312
+      ]
+    },
+    {
+      "id": "b05-tn-half-mahjong",
+      "name": "半醒悠时·亚克力麻将",
+      "sourceImage": 1,
+      "price": 35,
+      "category": "麻将",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        943,
+        214,
+        1076,
+        313
+      ]
+    },
+    {
+      "id": "b05-tn-cat-badge",
+      "name": "HIS CAT·双闪吧唧",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        815,
+        397,
+        913,
+        494
+      ]
+    },
+    {
+      "id": "b05-tn-cat-card",
+      "name": "HIS CAT·双面小卡",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        943,
+        397,
+        1076,
+        494
+      ]
+    },
+    {
+      "id": "b05-tn-cat-photo",
+      "name": "HIS CAT·烫色拍立得",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        815,
+        530,
+        914,
+        629
+      ]
+    },
+    {
+      "id": "b05-tn-cat-heart",
+      "name": "HIS CAT·亚克力心砖",
+      "sourceImage": 1,
+      "price": 45,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        943,
+        530,
+        1077,
+        629
+      ]
+    },
+    {
+      "id": "b05-tn-melody-badge",
+      "name": "MELODY STAGE·双闪吧唧",
+      "sourceImage": 1,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        816,
+        722,
+        913,
+        821
+      ]
+    },
+    {
+      "id": "b05-tn-melody-card",
+      "name": "MELODY STAGE·双面小卡",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        944,
+        722,
+        1076,
+        821
+      ]
+    },
+    {
+      "id": "b05-tn-melody-stick",
+      "name": "MELODY STAGE·爱心打卡棒",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "打卡棒",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        816,
+        856,
+        914,
+        953
+      ]
+    },
+    {
+      "id": "b05-tn-melody-phone",
+      "name": "MELODY STAGE·亚克力仿手机挂件",
+      "sourceImage": 1,
+      "price": 35,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        943,
+        856,
+        1078,
+        954
+      ]
+    },
+    {
+      "id": "b05-tn-bed-badge0",
+      "name": "睡前故事·吧唧·A款",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        1197,
+        233,
+        1296,
+        330
+      ]
+    },
+    {
+      "id": "b05-tn-bed-badge1",
+      "name": "睡前故事·吧唧·B款",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        1304,
+        233,
+        1407,
+        330
+      ]
+    },
+    {
+      "id": "b05-tn-bed-card0",
+      "name": "睡前故事·卡片·A款",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        1174,
+        392,
+        1294,
+        482
+      ]
+    },
+    {
+      "id": "b05-tn-bed-card1",
+      "name": "睡前故事·卡片·B款",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        1298,
+        392,
+        1431,
+        482
+      ]
+    },
+    {
+      "id": "b05-tn-bed-mahjong0",
+      "name": "睡前故事·麻将·A款",
+      "sourceImage": 1,
+      "price": 35,
+      "category": "麻将",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        1172,
+        555,
+        1300,
+        638
+      ]
+    },
+    {
+      "id": "b05-tn-bed-mahjong1",
+      "name": "睡前故事·麻将·B款",
+      "sourceImage": 1,
+      "price": 35,
+      "category": "麻将",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        1298,
+        555,
+        1430,
+        638
+      ]
+    },
+    {
+      "id": "b05-tn-summer-card",
+      "name": "夏日特调·双面小卡",
+      "sourceImage": 2,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "box": [
+        92,
+        259,
+        188,
+        354
+      ]
+    },
+    {
+      "id": "b05-tn-summer-pc",
+      "name": "夏日特调·加购明信片",
+      "sourceImage": 2,
+      "price": 3,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "box": [
+        224,
+        259,
+        348,
+        354
+      ]
+    },
+    {
+      "id": "b05-tn-summer-brick",
+      "name": "夏日特调·亚克力砖",
+      "sourceImage": 2,
+      "price": 50,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "box": [
+        92,
+        393,
+        188,
+        491
+      ]
+    },
+    {
+      "id": "b05-tn-summer-stand",
+      "name": "夏日特调·亚克力立牌",
+      "sourceImage": 2,
+      "price": 35,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "box": [
+        224,
+        393,
+        348,
+        491
+      ]
+    },
+    {
+      "id": "b05-tn-manager-badge",
+      "name": "一日店长·双闪吧唧",
+      "sourceImage": 2,
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "box": [
+        92,
+        576,
+        188,
+        673
+      ]
+    },
+    {
+      "id": "b05-tn-manager-plaque",
+      "name": "一日店长·亚克力挂牌",
+      "sourceImage": 2,
+      "price": 35,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "box": [
+        224,
+        576,
+        348,
+        673
+      ]
+    },
+    {
+      "id": "b05-tn-animal-aria0",
+      "name": "小动物厚切亚克力立牌·爱芮·1款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        138,
+        774,
+        163,
+        799
+      ]
+    },
+    {
+      "id": "b05-tn-animal-aria1",
+      "name": "小动物厚切亚克力立牌·爱芮·2款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        162,
+        774,
+        187,
+        799
+      ]
+    },
+    {
+      "id": "b05-tn-animal-aria2",
+      "name": "小动物厚切亚克力立牌·爱芮·3款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        186,
+        774,
+        211,
+        799
+      ]
+    },
+    {
+      "id": "b05-tn-animal-aria3",
+      "name": "小动物厚切亚克力立牌·爱芮·4款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        138,
+        798,
+        163,
+        823
+      ]
+    },
+    {
+      "id": "b05-tn-animal-aria4",
+      "name": "小动物厚切亚克力立牌·爱芮·5款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        162,
+        798,
+        187,
+        823
+      ]
+    },
+    {
+      "id": "b05-tn-animal-aria5",
+      "name": "小动物厚切亚克力立牌·爱芮·6款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        186,
+        798,
+        211,
+        823
+      ]
+    },
+    {
+      "id": "b05-tn-animal-aria6",
+      "name": "小动物厚切亚克力立牌·爱芮·7款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        138,
+        822,
+        163,
+        847
+      ]
+    },
+    {
+      "id": "b05-tn-animal-aria7",
+      "name": "小动物厚切亚克力立牌·爱芮·8款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        162,
+        822,
+        187,
+        847
+      ]
+    },
+    {
+      "id": "b05-tn-animal-nangong0",
+      "name": "小动物厚切亚克力立牌·南宫羽·1款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        234,
+        777,
+        259,
+        802
+      ]
+    },
+    {
+      "id": "b05-tn-animal-nangong1",
+      "name": "小动物厚切亚克力立牌·南宫羽·2款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        258,
+        777,
+        283,
+        802
+      ]
+    },
+    {
+      "id": "b05-tn-animal-nangong2",
+      "name": "小动物厚切亚克力立牌·南宫羽·3款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        282,
+        777,
+        307,
+        802
+      ]
+    },
+    {
+      "id": "b05-tn-animal-nangong3",
+      "name": "小动物厚切亚克力立牌·南宫羽·4款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        234,
+        801,
+        259,
+        826
+      ]
+    },
+    {
+      "id": "b05-tn-animal-nangong4",
+      "name": "小动物厚切亚克力立牌·南宫羽·5款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        258,
+        801,
+        283,
+        826
+      ]
+    },
+    {
+      "id": "b05-tn-animal-nangong5",
+      "name": "小动物厚切亚克力立牌·南宫羽·6款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        282,
+        801,
+        307,
+        826
+      ]
+    },
+    {
+      "id": "b05-tn-animal-nangong6",
+      "name": "小动物厚切亚克力立牌·南宫羽·7款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        234,
+        825,
+        259,
+        850
+      ]
+    },
+    {
+      "id": "b05-tn-animal-sunna0",
+      "name": "小动物厚切亚克力立牌·千夏·1款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        138,
+        881,
+        163,
+        906
+      ]
+    },
+    {
+      "id": "b05-tn-animal-sunna1",
+      "name": "小动物厚切亚克力立牌·千夏·2款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        162,
+        881,
+        187,
+        906
+      ]
+    },
+    {
+      "id": "b05-tn-animal-sunna2",
+      "name": "小动物厚切亚克力立牌·千夏·3款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        186,
+        881,
+        211,
+        906
+      ]
+    },
+    {
+      "id": "b05-tn-animal-sunna3",
+      "name": "小动物厚切亚克力立牌·千夏·4款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        138,
+        905,
+        163,
+        930
+      ]
+    },
+    {
+      "id": "b05-tn-animal-sunna4",
+      "name": "小动物厚切亚克力立牌·千夏·5款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        162,
+        905,
+        187,
+        930
+      ]
+    },
+    {
+      "id": "b05-tn-animal-sunna5",
+      "name": "小动物厚切亚克力立牌·千夏·6款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        186,
+        905,
+        211,
+        930
+      ]
+    },
+    {
+      "id": "b05-tn-animal-haru0",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·1款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        234,
+        881,
+        259,
+        906
+      ]
+    },
+    {
+      "id": "b05-tn-animal-haru1",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·2款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        258,
+        881,
+        283,
+        906
+      ]
+    },
+    {
+      "id": "b05-tn-animal-haru2",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·3款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        282,
+        881,
+        307,
+        906
+      ]
+    },
+    {
+      "id": "b05-tn-animal-haru3",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·4款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        234,
+        905,
+        259,
+        930
+      ]
+    },
+    {
+      "id": "b05-tn-animal-haru4",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·5款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        258,
+        905,
+        283,
+        930
+      ]
+    },
+    {
+      "id": "b05-tn-animal-haru5",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·6款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "box": [
+        282,
+        905,
+        307,
+        930
+      ]
+    },
+    {
+      "id": "b05-tn-stickers",
+      "name": "小动物转印贴套组",
+      "sourceImage": 2,
+      "price": 25,
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "unit": "个",
+      "box": [
+        440,
+        230,
+        703,
+        324
+      ]
+    },
+    {
+      "id": "b05-tn-pvc-heart",
+      "name": "爱心镂空PVC卡套",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "卡套",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "限定款。",
+      "unit": "个",
+      "box": [
+        444,
+        386,
+        565,
+        481
+      ]
+    },
+    {
+      "id": "b05-tn-pvc-threeinch",
+      "name": "3寸PVC卡套",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "卡套",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "限定款。",
+      "unit": "个",
+      "box": [
+        570,
+        386,
+        691,
+        481
+      ]
+    },
+    {
+      "id": "b05-tn-gift-any",
+      "name": "任意消费赠虚狩明信片",
+      "sourceImage": 2,
+      "price": null,
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [],
+      "note": "仅一般路过的同人女个人消费参与，与五万五分开计算。送完即止。",
+      "unit": "个",
+      "box": [
+        489,
+        630,
+        653,
+        724
+      ]
+    },
+    {
+      "id": "b05-tn-gift35-0",
+      "name": "满35赠小卡·浅羽悠真",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "个人消费满35元，两款任选一张；两作者分开计算，送完即止。",
+      "unit": "个",
+      "box": [
+        477,
+        803,
+        570,
+        896
+      ]
+    },
+    {
+      "id": "b05-tn-gift35-1",
+      "name": "满35赠小卡·艾莲",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "个人消费满35元，两款任选一张；两作者分开计算，送完即止。",
+      "unit": "个",
+      "box": [
+        572,
+        803,
+        663,
+        896
+      ]
+    },
+    {
+      "id": "b05-tn-gift88-0",
+      "name": "满88赠纸袋·浅羽悠真",
+      "sourceImage": 2,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [],
+      "note": "个人消费满88元，两款任选一款；两作者分开计算，送完即止。",
+      "unit": "个",
+      "box": [
+        850,
+        228,
+        939,
+        345
+      ]
+    },
+    {
+      "id": "b05-tn-gift88-1",
+      "name": "满88赠纸袋·妄想天使",
+      "sourceImage": 2,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [],
+      "note": "个人消费满88元，两款任选一款；两作者分开计算，送完即止。",
+      "unit": "个",
+      "box": [
+        951,
+        228,
+        1043,
+        345
+      ]
+    },
+    {
+      "id": "b05-tn-gift150",
+      "name": "满150赠幽灵亚克力三款套组",
+      "sourceImage": 2,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "gift",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "个人消费满150元，赠一套共3个；两作者分开计算，送完即止。",
+      "unit": "个",
+      "box": [
+        850,
+        459,
+        1045,
+        550
+      ]
+    },
+    {
+      "id": "b05-tn-free-card-0",
+      "name": "关注或赞藏无料卡·浅羽悠真",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "关注小红书一般路过的同人女，或收藏并点赞摊宣，满足任意一条即可，数量有限。",
+      "unit": "个",
+      "box": [
+        848,
+        832,
+        937,
+        937
+      ]
+    },
+    {
+      "id": "b05-tn-free-card-1",
+      "name": "关注或赞藏无料卡·赛维里安",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "关注小红书一般路过的同人女，或收藏并点赞摊宣，满足任意一条即可，数量有限。",
+      "unit": "个",
+      "box": [
+        950,
+        832,
+        1043,
+        937
+      ]
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "random_coaster_characters",
+      "reason": "21款随机杯垫未逐款印角色名；用原图序号供选图，避免猜角色。"
+    },
+    {
+      "field": "hidden_cards",
+      "reason": "菜单中随机杯垫图下方额外两张标满赠，与35元满赠卡图一致；未当作第22/23款杯垫出售。"
+    }
+  ]
+}

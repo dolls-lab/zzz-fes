@@ -1,0 +1,206 @@
+[
+  {
+    "id": "b08-yan-shikishi-0",
+    "source": "menu-1.webp",
+    "box": [
+      60,
+      249,
+      248,
+      528
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-shikishi-0.webp",
+    "sha256": "ab0cb8565d8b5960bfe16e0563304e4f1285425e51f5db5baa7b16c7e0a9dc8f"
+  },
+  {
+    "id": "b08-yan-shikishi-1",
+    "source": "menu-1.webp",
+    "box": [
+      61,
+      545,
+      249,
+      819
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-shikishi-1.webp",
+    "sha256": "e8dea89f6dba2ff02b4cfdd08369bcb42bd8e352cefb8d5b573445b9e09dce43"
+  },
+  {
+    "id": "b08-yan-polaroid-0",
+    "source": "menu-1.webp",
+    "box": [
+      261,
+      299,
+      532,
+      536
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-polaroid-0.webp",
+    "sha256": "7d94ac5c800b1aa96c5be9807a3e16d89e7df4ecda686d47e2a6ac8b568447ed"
+  },
+  {
+    "id": "b08-yan-polaroid-1",
+    "source": "menu-1.webp",
+    "box": [
+      513,
+      317,
+      779,
+      539
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-polaroid-1.webp",
+    "sha256": "3c7db9ac58a374dd1e425197da0bca890d6f7a480dcd370a82b0ca6c75694c1a"
+  },
+  {
+    "id": "b08-yan-badge-set-0",
+    "source": "menu-1.webp",
+    "box": [
+      269,
+      607,
+      400,
+      819
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-badge-set-0.webp",
+    "sha256": "ebadf8373df1ebd8d3b8a7304250ef4a125ebf4cd76b802ea87a63218f0af019"
+  },
+  {
+    "id": "b08-yan-badge-set-1",
+    "source": "menu-1.webp",
+    "box": [
+      405,
+      607,
+      536,
+      819
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-badge-set-1.webp",
+    "sha256": "f69a0298c43df3f1146bca8dc609cd97de2135ca07830a9da1f7157f53fd9787"
+  },
+  {
+    "id": "b08-yan-badge-set-2",
+    "source": "menu-1.webp",
+    "box": [
+      540,
+      605,
+      671,
+      819
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-badge-set-2.webp",
+    "sha256": "5aa50b98812601d3552c1390d34ef76d9377711e27c4dcce7b751b61ae18a6d2"
+  },
+  {
+    "id": "b08-yan-badge-set-3",
+    "source": "menu-1.webp",
+    "box": [
+      673,
+      605,
+      805,
+      819
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-badge-set-3.webp",
+    "sha256": "f278728363a65436863b80487413604cb876813c41b7e33502c414923f8d196a"
+  },
+  {
+    "id": "b08-yan-lightcard-0",
+    "source": "menu-1.webp",
+    "box": [
+      820,
+      319,
+      982,
+      558
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-lightcard-0.webp",
+    "sha256": "fd8fa5557cb33d5467c07d507c90d326eebdb0da22de7fb811adf5e08d19208c"
+  },
+  {
+    "id": "b08-yan-lightcard-1",
+    "source": "menu-1.webp",
+    "box": [
+      824,
+      587,
+      985,
+      814
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-lightcard-1.webp",
+    "sha256": "aa44626220689ac7028298324d73c41515bdee16efb83b35f5f5c21da7c4418a"
+  },
+  {
+    "id": "b08-yan-astra-lentibadge",
+    "source": "menu-1.webp",
+    "box": [
+      295,
+      882,
+      428,
+      1092
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-astra-lentibadge.webp",
+    "sha256": "bedf74134340204f9b05c7c545482891abfc302ecd1078b307d9bebbe4039669"
+  },
+  {
+    "id": "b08-yan-astra-lentishikishi",
+    "source": "menu-1.webp",
+    "box": [
+      627,
+      863,
+      817,
+      1142
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-astra-lentishikishi.webp",
+    "sha256": "a2b8c2ebb451cfd95fb2c10a2489aa5613f5fef2b5bbf328cbc4fc35abacbfae"
+  },
+  {
+    "id": "b08-yan-bigdog-badge",
+    "source": "menu-2.webp",
+    "box": [
+      258,
+      225,
+      401,
+      613
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-bigdog-badge.webp",
+    "sha256": "a99f7de9b5ed8a036f016b6a2e6d7621d6ab6f621731d9a93c042a59faf76501"
+  },
+  {
+    "id": "b08-yan-bigdog-charm",
+    "source": "menu-2.webp",
+    "box": [
+      565,
+      146,
+      852,
+      617
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-bigdog-charm.webp",
+    "sha256": "68ab9a29db5beb6ee1bbcac7ef1eeff9d69881eb2d95478b7ddc17f3ae337eb6"
+  },
+  {
+    "id": "b08-yan-judgement-badge",
+    "source": "menu-2.webp",
+    "box": [
+      87,
+      735,
+      318,
+      969
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-judgement-badge.webp",
+    "sha256": "9f700b929ab6b1fb2193a9768ec3e1265fe0b26d99e81caad0290e3786daad27"
+  },
+  {
+    "id": "b08-yan-judgement-paper",
+    "source": "menu-2.webp",
+    "box": [
+      335,
+      748,
+      657,
+      969
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-judgement-paper.webp",
+    "sha256": "1d9bc466a076a05c61871c158fe6f09ef4378998e1e7afd5f6b9e9a24cec702a"
+  },
+  {
+    "id": "b08-yan-judgement-acrylic",
+    "source": "menu-2.webp",
+    "box": [
+      698,
+      748,
+      1018,
+      969
+    ],
+    "file": "assets/b08-lvtu-part2/products/b08-yan-judgement-acrylic.webp",
+    "sha256": "4588823301d37c71656a6cf71efbeae701102a92db5f8e6acc5a90535fad5012"
+  }
+]

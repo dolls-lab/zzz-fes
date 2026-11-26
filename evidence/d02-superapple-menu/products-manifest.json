@@ -1,0 +1,342 @@
+[
+  {
+    "productId": "d02-apple-soft-charm-1",
+    "source": "evidence/d02-superapple-menu/menu-1.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 83,
+      "y": 429,
+      "width": 253,
+      "height": 301
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-1.webp",
+    "dimensions": {
+      "width": 253,
+      "height": 301
+    }
+  },
+  {
+    "productId": "d02-apple-soft-charm-2",
+    "source": "evidence/d02-superapple-menu/menu-1.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 401,
+      "y": 426,
+      "width": 283,
+      "height": 310
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-2.webp",
+    "dimensions": {
+      "width": 283,
+      "height": 310
+    }
+  },
+  {
+    "productId": "d02-apple-soft-charm-3",
+    "source": "evidence/d02-superapple-menu/menu-1.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 743,
+      "y": 401,
+      "width": 254,
+      "height": 316
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-3.webp",
+    "dimensions": {
+      "width": 254,
+      "height": 316
+    }
+  },
+  {
+    "productId": "d02-apple-magnetic-pair-1",
+    "source": "evidence/d02-superapple-menu/menu-1.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 60,
+      "y": 986,
+      "width": 458,
+      "height": 297
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-magnetic-pair-1.webp",
+    "dimensions": {
+      "width": 458,
+      "height": 297
+    }
+  },
+  {
+    "productId": "d02-apple-magnetic-pair-2",
+    "source": "evidence/d02-superapple-menu/menu-1.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-1.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 568,
+      "y": 1007,
+      "width": 465,
+      "height": 277
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-magnetic-pair-2.webp",
+    "dimensions": {
+      "width": 465,
+      "height": 277
+    }
+  },
+  {
+    "productId": "d02-apple-plush-10cm",
+    "source": "evidence/d02-superapple-menu/menu-2.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 180,
+      "y": 203,
+      "width": 266,
+      "height": 238
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-plush-10cm.webp",
+    "dimensions": {
+      "width": 266,
+      "height": 238
+    }
+  },
+  {
+    "productId": "d02-apple-plush-15cm",
+    "source": "evidence/d02-superapple-menu/menu-2.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 667,
+      "y": 187,
+      "width": 289,
+      "height": 267
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-plush-15cm.webp",
+    "dimensions": {
+      "width": 289,
+      "height": 267
+    }
+  },
+  {
+    "productId": "d02-apple-acrylic-burnice",
+    "source": "evidence/d02-superapple-menu/menu-2.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 38,
+      "y": 630,
+      "width": 234,
+      "height": 215
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-acrylic-burnice.webp",
+    "dimensions": {
+      "width": 234,
+      "height": 215
+    }
+  },
+  {
+    "productId": "d02-apple-acrylic-zhao",
+    "source": "evidence/d02-superapple-menu/menu-2.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 317,
+      "y": 630,
+      "width": 195,
+      "height": 229
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-acrylic-zhao.webp",
+    "dimensions": {
+      "width": 195,
+      "height": 229
+    }
+  },
+  {
+    "productId": "d02-apple-soft-miyabi",
+    "source": "evidence/d02-superapple-menu/menu-2.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 814,
+      "y": 875,
+      "width": 186,
+      "height": 332
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-soft-miyabi.webp",
+    "dimensions": {
+      "width": 186,
+      "height": 332
+    }
+  },
+  {
+    "productId": "d02-apple-sunbringer-card-pack",
+    "source": "evidence/d02-superapple-menu/menu-2.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 26,
+      "y": 1243,
+      "width": 579,
+      "height": 222
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-sunbringer-card-pack.webp",
+    "dimensions": {
+      "width": 579,
+      "height": 222
+    }
+  },
+  {
+    "productId": "d02-apple-lenticular-fiona",
+    "source": "evidence/d02-superapple-menu/menu-3.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 102,
+      "y": 63,
+      "width": 354,
+      "height": 353
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-lenticular-fiona.webp",
+    "dimensions": {
+      "width": 354,
+      "height": 353
+    }
+  },
+  {
+    "productId": "d02-apple-acrylic-remiel",
+    "source": "evidence/d02-superapple-menu/menu-3.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 671,
+      "y": 408,
+      "width": 316,
+      "height": 279
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-acrylic-remiel.webp",
+    "dimensions": {
+      "width": 316,
+      "height": 279
+    }
+  },
+  {
+    "productId": "d02-apple-angels-brick",
+    "source": "evidence/d02-superapple-menu/menu-3.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 45,
+      "y": 779,
+      "width": 475,
+      "height": 225
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-angels-brick.webp",
+    "dimensions": {
+      "width": 475,
+      "height": 225
+    }
+  },
+  {
+    "productId": "d02-apple-memo-addon",
+    "source": "evidence/d02-superapple-menu/menu-3.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 415,
+      "y": 1104,
+      "width": 280,
+      "height": 285
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-memo-addon.webp",
+    "dimensions": {
+      "width": 280,
+      "height": 285
+    }
+  },
+  {
+    "productId": "d02-apple-bag-addon",
+    "source": "evidence/d02-superapple-menu/menu-3.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 762,
+      "y": 1080,
+      "width": 244,
+      "height": 328
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-bag-addon.webp",
+    "dimensions": {
+      "width": 244,
+      "height": 328
+    }
+  },
+  {
+    "productId": "d02-apple-gift-100",
+    "source": "evidence/d02-superapple-menu/menu-3.webp",
+    "sourcePoster": "assets/d02-superapple-menu/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1528
+    },
+    "crop": {
+      "x": 415,
+      "y": 1080,
+      "width": 591,
+      "height": 328
+    },
+    "output": "dist/assets/d02-superapple-menu/products/d02-apple-gift-100.webp",
+    "dimensions": {
+      "width": 591,
+      "height": 328
+    }
+  }
+]

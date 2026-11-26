@@ -1,0 +1,1852 @@
+{
+  "boothFacts": {
+    "number": "A01",
+    "name": "万谷丰登",
+    "hall": "4号馆同人区",
+    "event": "绝区零FES2026",
+    "source": "各页顶部印有绝区零FES2026、4号馆同人区、A01、万谷丰登；具体日期未在这三页单独标出。",
+    "creator": {
+      "name": "万谷丰登",
+      "xhsId": "6786535142",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/635216f7000000001901cfd1?channel_type=web_note_detail_r10&parent_page_channel_type=web_profile_board&xsec_token=ABkfIZNOwb-cNY-iczYevwcqWP7IOAlMRYDgaUi44HMR4=&xsec_source=pc_user"
+    },
+    "creatorVerification": "小红书号由root通过作者主页直接核对后提供。",
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source="
+  },
+  "products": [
+    {
+      "id": "a01-p1-badge-astra",
+      "name": "零号底片·双闪吧唧·耀嘉音款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-astra.webp",
+        "alt": "零号底片·双闪吧唧·耀嘉音款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-astra",
+      "name": "零号底片·双面拍立得·耀嘉音款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-astra.webp",
+        "alt": "零号底片·双面拍立得·耀嘉音款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-astra",
+      "name": "零号底片·触感银色纸·耀嘉音款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-astra.webp",
+        "alt": "零号底片·触感银色纸·耀嘉音款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-yeshunguang",
+      "name": "零号底片·双闪吧唧·叶瞬光款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-yeshunguang.webp",
+        "alt": "零号底片·双闪吧唧·叶瞬光款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-yeshunguang",
+      "name": "零号底片·双面拍立得·叶瞬光款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-yeshunguang.webp",
+        "alt": "零号底片·双面拍立得·叶瞬光款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-yeshunguang",
+      "name": "零号底片·触感银色纸·叶瞬光款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-yeshunguang.webp",
+        "alt": "零号底片·触感银色纸·叶瞬光款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-yuzuha",
+      "name": "零号底片·双闪吧唧·浮波柚叶款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-yuzuha.webp",
+        "alt": "零号底片·双闪吧唧·浮波柚叶款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-yuzuha",
+      "name": "零号底片·双面拍立得·浮波柚叶款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-yuzuha.webp",
+        "alt": "零号底片·双面拍立得·浮波柚叶款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-yuzuha",
+      "name": "零号底片·触感银色纸·浮波柚叶款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-yuzuha.webp",
+        "alt": "零号底片·触感银色纸·浮波柚叶款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-yanagi",
+      "name": "零号底片·双闪吧唧·月城柳款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-yanagi.webp",
+        "alt": "零号底片·双闪吧唧·月城柳款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-yanagi",
+      "name": "零号底片·双面拍立得·月城柳款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-yanagi.webp",
+        "alt": "零号底片·双面拍立得·月城柳款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-yanagi",
+      "name": "零号底片·触感银色纸·月城柳款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-yanagi.webp",
+        "alt": "零号底片·触感银色纸·月城柳款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-yixuan",
+      "name": "零号底片·双闪吧唧·仪玄款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-yixuan.webp",
+        "alt": "零号底片·双闪吧唧·仪玄款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-yixuan",
+      "name": "零号底片·双面拍立得·仪玄款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-yixuan.webp",
+        "alt": "零号底片·双面拍立得·仪玄款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-yixuan",
+      "name": "零号底片·触感银色纸·仪玄款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-yixuan.webp",
+        "alt": "零号底片·触感银色纸·仪玄款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-alice",
+      "name": "零号底片·双闪吧唧·爱丽丝款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-alice.webp",
+        "alt": "零号底片·双闪吧唧·爱丽丝款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-alice",
+      "name": "零号底片·双面拍立得·爱丽丝款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-alice.webp",
+        "alt": "零号底片·双面拍立得·爱丽丝款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-alice",
+      "name": "零号底片·触感银色纸·爱丽丝款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-alice.webp",
+        "alt": "零号底片·触感银色纸·爱丽丝款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-evelyn",
+      "name": "零号底片·双闪吧唧·伊芙琳款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-evelyn.webp",
+        "alt": "零号底片·双闪吧唧·伊芙琳款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-evelyn",
+      "name": "零号底片·双面拍立得·伊芙琳款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-evelyn.webp",
+        "alt": "零号底片·双面拍立得·伊芙琳款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-evelyn",
+      "name": "零号底片·触感银色纸·伊芙琳款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-evelyn.webp",
+        "alt": "零号底片·触感银色纸·伊芙琳款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-harumasa",
+      "name": "零号底片·双闪吧唧·浅羽悠真款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-harumasa.webp",
+        "alt": "零号底片·双闪吧唧·浅羽悠真款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-harumasa",
+      "name": "零号底片·双面拍立得·浅羽悠真款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-harumasa.webp",
+        "alt": "零号底片·双面拍立得·浅羽悠真款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-harumasa",
+      "name": "零号底片·触感银色纸·浅羽悠真款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-harumasa.webp",
+        "alt": "零号底片·触感银色纸·浅羽悠真款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-miyabi",
+      "name": "零号底片·双闪吧唧·星见雅款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-miyabi.webp",
+        "alt": "零号底片·双闪吧唧·星见雅款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-miyabi",
+      "name": "零号底片·双面拍立得·星见雅款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-miyabi.webp",
+        "alt": "零号底片·双面拍立得·星见雅款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-miyabi",
+      "name": "零号底片·触感银色纸·星见雅款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-miyabi.webp",
+        "alt": "零号底片·触感银色纸·星见雅款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-jane",
+      "name": "零号底片·双闪吧唧·简·杜款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-jane.webp",
+        "alt": "零号底片·双闪吧唧·简·杜款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-jane",
+      "name": "零号底片·双面拍立得·简·杜款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-jane.webp",
+        "alt": "零号底片·双面拍立得·简·杜款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-jane",
+      "name": "零号底片·触感银色纸·简·杜款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-jane.webp",
+        "alt": "零号底片·触感银色纸·简·杜款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-hugo",
+      "name": "零号底片·双闪吧唧·雨果款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-hugo.webp",
+        "alt": "零号底片·双闪吧唧·雨果款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-hugo",
+      "name": "零号底片·双面拍立得·雨果款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-hugo.webp",
+        "alt": "零号底片·双面拍立得·雨果款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-hugo",
+      "name": "零号底片·触感银色纸·雨果款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-hugo.webp",
+        "alt": "零号底片·触感银色纸·雨果款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-badge-vivian",
+      "name": "零号底片·双闪吧唧·薇薇安款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-badge-vivian.webp",
+        "alt": "零号底片·双闪吧唧·薇薇安款 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-vivian",
+      "name": "零号底片·双面拍立得·薇薇安款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm；单面浮雕冷烫金/银，双面覆触感膜。小图展示正面，背面见完整原图。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-vivian.webp",
+        "alt": "零号底片·双面拍立得·薇薇安款 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-shikishi-vivian",
+      "name": "零号底片·触感银色纸·薇薇安款",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "14×21cm；亮银底，覆触感膜，流沙黑包边。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-shikishi-vivian.webp",
+        "alt": "零号底片·触感银色纸·薇薇安款 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-astra",
+      "name": "零号底片·名言条挂件·耀嘉音款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-astra.webp",
+        "alt": "零号底片·名言条挂件·耀嘉音款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-yuzuha",
+      "name": "零号底片·名言条挂件·浮波柚叶款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-yuzuha.webp",
+        "alt": "零号底片·名言条挂件·浮波柚叶款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-yanagi",
+      "name": "零号底片·名言条挂件·月城柳款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-yanagi.webp",
+        "alt": "零号底片·名言条挂件·月城柳款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-yeshunguang",
+      "name": "零号底片·名言条挂件·叶瞬光款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-yeshunguang.webp",
+        "alt": "零号底片·名言条挂件·叶瞬光款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-yixuan",
+      "name": "零号底片·名言条挂件·仪玄款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-yixuan.webp",
+        "alt": "零号底片·名言条挂件·仪玄款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-alice",
+      "name": "零号底片·名言条挂件·爱丽丝款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-alice.webp",
+        "alt": "零号底片·名言条挂件·爱丽丝款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-evelyn",
+      "name": "零号底片·名言条挂件·伊芙琳款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-evelyn.webp",
+        "alt": "零号底片·名言条挂件·伊芙琳款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-miyabi",
+      "name": "零号底片·名言条挂件·星见雅款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-miyabi.webp",
+        "alt": "零号底片·名言条挂件·星见雅款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-jane",
+      "name": "零号底片·名言条挂件·简·杜款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-jane.webp",
+        "alt": "零号底片·名言条挂件·简·杜款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-harumasa",
+      "name": "零号底片·名言条挂件·浅羽悠真款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-harumasa.webp",
+        "alt": "零号底片·名言条挂件·浅羽悠真款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-hugo",
+      "name": "零号底片·名言条挂件·雨果款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-hugo.webp",
+        "alt": "零号底片·名言条挂件·雨果款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-vivian",
+      "name": "零号底片·名言条挂件·薇薇安款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "2×9cm，1cm厚；全彩窗亚克力CNC切割，配银色珠链。原图另标全套12款168元。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-vivian.webp",
+        "alt": "零号底片·名言条挂件·薇薇安款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-instax-set",
+      "name": "零号底片·双面拍立得套装",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "叶瞬光",
+        "浮波柚叶",
+        "月城柳",
+        "仪玄",
+        "爱丽丝",
+        "伊芙琳",
+        "浅羽悠真",
+        "星见雅",
+        "简·杜",
+        "雨果",
+        "薇薇安"
+      ],
+      "price": 52,
+      "unit": "套",
+      "note": "原图同时标注5元/张、52元/套，展示12款；套装按原图整体保留，具体内容以现场为准。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-instax-set.webp",
+        "alt": "零号底片·双面拍立得套装 · 原摊宣独立裁图",
+        "sourceWidth": 450,
+        "sourceHeight": 400,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p1-quote-charm-set",
+      "name": "零号底片·名言条挂件全套12款",
+      "category": "套装",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音",
+        "浮波柚叶",
+        "月城柳",
+        "叶瞬光",
+        "仪玄",
+        "爱丽丝",
+        "伊芙琳",
+        "星见雅",
+        "简·杜",
+        "浅羽悠真",
+        "雨果",
+        "薇薇安"
+      ],
+      "price": 168,
+      "unit": "套",
+      "note": "原图明确全套12款168元；与单款16元/个作为不同购买选项。",
+      "sourceImage": 1,
+      "image": {
+        "src": "assets/a01/products/a01-p1-quote-charm-set.webp",
+        "alt": "零号底片·名言条挂件全套12款 · 原摊宣独立裁图",
+        "sourceWidth": 977,
+        "sourceHeight": 326,
+        "sourcePoster": "assets/a01/menu-1.webp"
+      }
+    },
+    {
+      "id": "a01-p2-matte-card",
+      "name": "哑光小卡（消费赠品）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "哲",
+        "铃",
+        "11号",
+        "妮可",
+        "安比",
+        "猫又",
+        "比利",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "莱特",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "摊位任意消费赠1张；33/66/99元档均含小卡1张。标示总数1000张。满赠不叠加，先到先得，赠完即止。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/a01/products/a01-p2-matte-card.webp",
+        "alt": "哑光小卡（消费赠品） · 原摊宣独立裁图",
+        "sourceWidth": 237,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a01/menu-2.webp"
+      }
+    },
+    {
+      "id": "a01-p2-instax-red",
+      "name": "红夜光拍立得（满赠）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "消费满33元档：小卡1张+拍立得1张；66/99元档也含拍立得1张。三款各100张，可指定款式，不指定则随机。满赠不叠加，先到先得，赠完即止。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/a01/products/a01-p2-instax-red.webp",
+        "alt": "红夜光拍立得（满赠） · 原摊宣独立裁图",
+        "sourceWidth": 211,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/a01/menu-2.webp"
+      }
+    },
+    {
+      "id": "a01-p2-instax-gold-a",
+      "name": "浮雕烫金拍立得·A款（满赠）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "雨果",
+        "薇薇安",
+        "月城柳",
+        "星见雅",
+        "浅羽悠真",
+        "简·杜"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "消费满33元档：小卡1张+拍立得1张；66/99元档也含拍立得1张。三款各100张，可指定款式，不指定则随机。满赠不叠加，先到先得，赠完即止。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/a01/products/a01-p2-instax-gold-a.webp",
+        "alt": "浮雕烫金拍立得·A款（满赠） · 原摊宣独立裁图",
+        "sourceWidth": 208,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/a01/menu-2.webp"
+      }
+    },
+    {
+      "id": "a01-p2-instax-gold-b",
+      "name": "浮雕烫金拍立得·B款（满赠）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "耀嘉音",
+        "叶瞬光",
+        "浮波柚叶",
+        "仪玄",
+        "爱丽丝",
+        "伊芙琳"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "消费满33元档：小卡1张+拍立得1张；66/99元档也含拍立得1张。三款各100张，可指定款式，不指定则随机。满赠不叠加，先到先得，赠完即止。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/a01/products/a01-p2-instax-gold-b.webp",
+        "alt": "浮雕烫金拍立得·B款（满赠） · 原摊宣独立裁图",
+        "sourceWidth": 209,
+        "sourceHeight": 139,
+        "sourcePoster": "assets/a01/menu-2.webp"
+      }
+    },
+    {
+      "id": "a01-p2-bag-winter",
+      "name": "纸袋·冬日妄想款（满赠）",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "消费满66元档：小卡1张+拍立得1张+纸袋1个；99元档也含纸袋1个。纸袋两款各50个，可指定款式；图中为同一款的不同面展示。满赠不叠加，先到先得，赠完即止。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/a01/products/a01-p2-bag-winter.webp",
+        "alt": "纸袋·冬日妄想款（满赠） · 原摊宣独立裁图",
+        "sourceWidth": 255,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/a01/menu-2.webp"
+      }
+    },
+    {
+      "id": "a01-p2-bag-negative",
+      "name": "纸袋·零号底片款（满赠）",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "雨果",
+        "薇薇安",
+        "月城柳",
+        "星见雅",
+        "浅羽悠真",
+        "简·杜",
+        "耀嘉音",
+        "叶瞬光",
+        "浮波柚叶",
+        "仪玄",
+        "爱丽丝",
+        "伊芙琳"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "消费满66元档：小卡1张+拍立得1张+纸袋1个；99元档也含纸袋1个。纸袋两款各50个，可指定款式；图中为同一款的不同面展示。满赠不叠加，先到先得，赠完即止。",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/a01/products/a01-p2-bag-negative.webp",
+        "alt": "纸袋·零号底片款（满赠） · 原摊宣独立裁图",
+        "sourceWidth": 299,
+        "sourceHeight": 222,
+        "sourcePoster": "assets/a01/menu-2.webp"
+      }
+    },
+    {
+      "id": "a01-p2-handdrawn-shikishi",
+      "name": "手绘小色纸（满赠，样图未公布）",
+      "category": "色纸",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "张",
+      "note": "消费满99元档：小卡1张+拍立得1张+纸袋1个+手绘小色纸1张。每日3—10张，单人单日限1；预制而非现场签绘。原图仅问号预告，没有可裁切的实际制品图。满赠不叠加，先到先得，赠完即止。",
+      "sourceImage": 2,
+      "imageStatus": "not_published",
+      "sourceKey": "a01",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+      "creatorName": "万谷丰登",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a01-p2-handdrawn-shikishi"
+      }
+    },
+    {
+      "id": "a01-p2-mini-squishy",
+      "name": "迷你捏捏（关注无料，可自选角色）",
+      "category": "其他",
+      "acquisition": "free",
+      "characters": [
+        "露西",
+        "浅羽悠真",
+        "比利",
+        "青衣",
+        "琉音",
+        "珂蕾妲"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "关注小红书「万谷丰登」赠1个，可自选角色；总数500个，三日分量。照片为多件混放样张，未列完整款名，因此暂不按不清晰款式拆条。",
+      "sourceImage": 2,
+      "imageStatus": "source_group_sample",
+      "image": {
+        "src": "assets/a01/products/a01-p2-mini-squishy.webp",
+        "alt": "迷你捏捏（关注无料，可自选角色） · 原摊宣独立裁图",
+        "sourceWidth": 459,
+        "sourceHeight": 187,
+        "sourcePoster": "assets/a01/menu-2.webp"
+      },
+      "sourceKey": "a01",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+      "creatorName": "万谷丰登",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a01-p2-mini-squishy"
+      }
+    },
+    {
+      "id": "a01-p3-winter-badge-aria",
+      "name": "冬日妄想曲·彩绘浮雕双闪吧唧·爱芮款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "75mm；仿彩绘浮雕工艺，幻彩蓝光星星底，赠背卡。角色对应同页海报英文标注ARIA。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-badge-aria.webp",
+        "alt": "冬日妄想曲·彩绘浮雕双闪吧唧·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 154,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-instax-aria",
+      "name": "冬日妄想曲·双面拍立得·爱芮款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "6.5×10cm；单面满烫浮雕镭射银，双面覆触感膜。小图保留正面，背面可查看原图。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-instax-aria.webp",
+        "alt": "冬日妄想曲·双面拍立得·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 113,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-clear-charm-aria",
+      "name": "冬日妄想曲·透卡挂件·爱芮款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "本体7.7×13.6cm；亚克力，果冻星星挂绳+仿獭兔毛球，配件均可拆卸。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-clear-charm-aria.webp",
+        "alt": "冬日妄想曲·透卡挂件·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 280,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-stand-aria",
+      "name": "冬日妄想曲·单插立牌·爱芮款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 28,
+      "unit": "个",
+      "note": "本体15cm，底座约6.5cm；亚克力。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-stand-aria.webp",
+        "alt": "冬日妄想曲·单插立牌·爱芮款 · 原摊宣独立裁图",
+        "sourceWidth": 143,
+        "sourceHeight": 278,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-badge-nangong",
+      "name": "冬日妄想曲·彩绘浮雕双闪吧唧·南宫羽款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "75mm；仿彩绘浮雕工艺，幻彩蓝光星星底，赠背卡。角色对应同页海报英文标注NANGONG。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-badge-nangong.webp",
+        "alt": "冬日妄想曲·彩绘浮雕双闪吧唧·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 154,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-instax-nangong",
+      "name": "冬日妄想曲·双面拍立得·南宫羽款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "6.5×10cm；单面满烫浮雕镭射银，双面覆触感膜。小图保留正面，背面可查看原图。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-instax-nangong.webp",
+        "alt": "冬日妄想曲·双面拍立得·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 113,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-clear-charm-nangong",
+      "name": "冬日妄想曲·透卡挂件·南宫羽款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "本体7.7×13.6cm；亚克力，果冻星星挂绳+仿獭兔毛球，配件均可拆卸。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-clear-charm-nangong.webp",
+        "alt": "冬日妄想曲·透卡挂件·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 154,
+        "sourceHeight": 280,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-stand-nangong",
+      "name": "冬日妄想曲·单插立牌·南宫羽款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 28,
+      "unit": "个",
+      "note": "本体15cm，底座约6.5cm；亚克力。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-stand-nangong.webp",
+        "alt": "冬日妄想曲·单插立牌·南宫羽款 · 原摊宣独立裁图",
+        "sourceWidth": 131,
+        "sourceHeight": 278,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-badge-sunna",
+      "name": "冬日妄想曲·彩绘浮雕双闪吧唧·千夏款",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "75mm；仿彩绘浮雕工艺，幻彩蓝光星星底，赠背卡。角色对应同页海报英文标注SUNNA。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-badge-sunna.webp",
+        "alt": "冬日妄想曲·彩绘浮雕双闪吧唧·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 154,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-instax-sunna",
+      "name": "冬日妄想曲·双面拍立得·千夏款",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "6.5×10cm；单面满烫浮雕镭射银，双面覆触感膜。小图保留正面，背面可查看原图。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-instax-sunna.webp",
+        "alt": "冬日妄想曲·双面拍立得·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 113,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-clear-charm-sunna",
+      "name": "冬日妄想曲·透卡挂件·千夏款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "本体7.7×13.6cm；亚克力，果冻星星挂绳+仿獭兔毛球，配件均可拆卸。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-clear-charm-sunna.webp",
+        "alt": "冬日妄想曲·透卡挂件·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 163,
+        "sourceHeight": 280,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-stand-sunna",
+      "name": "冬日妄想曲·单插立牌·千夏款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 28,
+      "unit": "个",
+      "note": "本体15cm，底座约6.5cm；亚克力。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-stand-sunna.webp",
+        "alt": "冬日妄想曲·单插立牌·千夏款 · 原摊宣独立裁图",
+        "sourceWidth": 109,
+        "sourceHeight": 278,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-puppet-dark-blue-yellow",
+      "name": "丽都STYLE·甩甩人偶挂件·深蓝发黄眼款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 28,
+      "unit": "只",
+      "note": "本体10cm+扣4.5cm；亚克力星星扣，赠长背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-puppet-dark-blue-yellow.webp",
+        "alt": "丽都STYLE·甩甩人偶挂件·深蓝发黄眼款 · 原摊宣独立裁图",
+        "sourceWidth": 76,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-magnet-dark-blue-yellow",
+      "name": "丽都STYLE·亚克力冰箱贴·深蓝发黄眼款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "约6.7—8.7cm；亚克力，背面满磁，赠背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-magnet-dark-blue-yellow.webp",
+        "alt": "丽都STYLE·亚克力冰箱贴·深蓝发黄眼款 · 原摊宣独立裁图",
+        "sourceWidth": 103,
+        "sourceHeight": 82,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-puppet-blue-green",
+      "name": "丽都STYLE·甩甩人偶挂件·蓝发绿眼款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 28,
+      "unit": "只",
+      "note": "本体10cm+扣4.5cm；亚克力星星扣，赠长背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-puppet-blue-green.webp",
+        "alt": "丽都STYLE·甩甩人偶挂件·蓝发绿眼款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-magnet-blue-green",
+      "name": "丽都STYLE·亚克力冰箱贴·蓝发绿眼款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "约6.7—8.7cm；亚克力，背面满磁，赠背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-magnet-blue-green.webp",
+        "alt": "丽都STYLE·亚克力冰箱贴·蓝发绿眼款 · 原摊宣独立裁图",
+        "sourceWidth": 105,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-puppet-white-wolf",
+      "name": "丽都STYLE·甩甩人偶挂件·白狼款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 28,
+      "unit": "只",
+      "note": "本体10cm+扣4.5cm；亚克力星星扣，赠长背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-puppet-white-wolf.webp",
+        "alt": "丽都STYLE·甩甩人偶挂件·白狼款 · 原摊宣独立裁图",
+        "sourceWidth": 71,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-magnet-white-wolf",
+      "name": "丽都STYLE·亚克力冰箱贴·白狼款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "约6.7—8.7cm；亚克力，背面满磁，赠背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-magnet-white-wolf.webp",
+        "alt": "丽都STYLE·亚克力冰箱贴·白狼款 · 原摊宣独立裁图",
+        "sourceWidth": 109,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-puppet-green-gold",
+      "name": "丽都STYLE·甩甩人偶挂件·绿发金眼款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 28,
+      "unit": "只",
+      "note": "本体10cm+扣4.5cm；亚克力星星扣，赠长背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-puppet-green-gold.webp",
+        "alt": "丽都STYLE·甩甩人偶挂件·绿发金眼款 · 原摊宣独立裁图",
+        "sourceWidth": 76,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-magnet-green-gold",
+      "name": "丽都STYLE·亚克力冰箱贴·绿发金眼款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "约6.7—8.7cm；亚克力，背面满磁，赠背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-magnet-green-gold.webp",
+        "alt": "丽都STYLE·亚克力冰箱贴·绿发金眼款 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-puppet-red-robot",
+      "name": "丽都STYLE·甩甩人偶挂件·红衣机器人款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "比利"
+      ],
+      "price": 28,
+      "unit": "只",
+      "note": "本体10cm+扣4.5cm；亚克力星星扣，赠长背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-puppet-red-robot.webp",
+        "alt": "丽都STYLE·甩甩人偶挂件·红衣机器人款 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-magnet-red-robot",
+      "name": "丽都STYLE·亚克力冰箱贴·红衣机器人款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "比利"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "约6.7—8.7cm；亚克力，背面满磁，赠背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-magnet-red-robot.webp",
+        "alt": "丽都STYLE·亚克力冰箱贴·红衣机器人款 · 原摊宣独立裁图",
+        "sourceWidth": 110,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-puppet-blond-heterochromia",
+      "name": "丽都STYLE·甩甩人偶挂件·金发异色瞳款",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 28,
+      "unit": "只",
+      "note": "本体10cm+扣4.5cm；亚克力星星扣，赠长背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-puppet-blond-heterochromia.webp",
+        "alt": "丽都STYLE·甩甩人偶挂件·金发异色瞳款 · 原摊宣独立裁图",
+        "sourceWidth": 78,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-magnet-blond-heterochromia",
+      "name": "丽都STYLE·亚克力冰箱贴·金发异色瞳款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "约6.7—8.7cm；亚克力，背面满磁，赠背卡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-magnet-blond-heterochromia.webp",
+        "alt": "丽都STYLE·亚克力冰箱贴·金发异色瞳款 · 原摊宣独立裁图",
+        "sourceWidth": 111,
+        "sourceHeight": 139,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-felt-board-dark-blue-yellow",
+      "name": "丽都STYLE·大毛毡板·深蓝发黄眼款（场限）",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "场限；21×30cm；毛毡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-felt-board-dark-blue-yellow.webp",
+        "alt": "丽都STYLE·大毛毡板·深蓝发黄眼款（场限） · 原摊宣独立裁图",
+        "sourceWidth": 223,
+        "sourceHeight": 157,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-felt-board-blue-green",
+      "name": "丽都STYLE·大毛毡板·蓝发绿眼款（场限）",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "场限；21×30cm；毛毡。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-felt-board-blue-green.webp",
+        "alt": "丽都STYLE·大毛毡板·蓝发绿眼款（场限） · 原摊宣独立裁图",
+        "sourceWidth": 223,
+        "sourceHeight": 160,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    },
+    {
+      "id": "a01-p3-winter-a3-poster",
+      "name": "冬日妄想曲·A3海报（场限）",
+      "category": "海报",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "南宫羽",
+        "千夏"
+      ],
+      "price": 33,
+      "unit": "张",
+      "note": "场限；29×40cm；艺术微喷，珠光铜面纸，配海报筒包装。",
+      "sourceImage": 3,
+      "image": {
+        "src": "assets/a01/products/a01-p3-winter-a3-poster.webp",
+        "alt": "冬日妄想曲·A3海报（场限） · 原摊宣独立裁图",
+        "sourceWidth": 382,
+        "sourceHeight": 278,
+        "sourcePoster": "assets/a01/menu-3.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "productIds": [
+        "a01-p2-handdrawn-shikishi"
+      ],
+      "field": "image",
+      "reason": "原摊宣仅问号预告，未发布具体手绘图案；没有编造商品图。"
+    },
+    {
+      "productIds": [
+        "a01-p2-mini-squishy"
+      ],
+      "field": "variant_names_and_individual_images",
+      "reason": "原图写可自选角色，但实物照片为多件混放且无款名；暂用原图样张，不推断完整可选款数。"
+    },
+    {
+      "productIds": [
+        "a01-p3-puppet-dark-blue-yellow",
+        "a01-p3-magnet-dark-blue-yellow",
+        "a01-p3-puppet-blue-green",
+        "a01-p3-magnet-blue-green",
+        "a01-p3-puppet-white-wolf",
+        "a01-p3-magnet-white-wolf",
+        "a01-p3-puppet-green-gold",
+        "a01-p3-magnet-green-gold",
+        "a01-p3-puppet-red-robot",
+        "a01-p3-magnet-red-robot",
+        "a01-p3-puppet-blond-heterochromia",
+        "a01-p3-magnet-blond-heterochromia",
+        "a01-p3-felt-board-dark-blue-yellow",
+        "a01-p3-felt-board-blue-green"
+      ],
+      "field": "characters",
+      "reason": "该页14个丽都STYLE选项未标角色姓名；用原图外观描述区分，并各自裁图，不凭不确定记忆填角色名。"
+    }
+  ],
+  "counts": {
+    "products": 85,
+    "independentImages": 84,
+    "sale": 77,
+    "gift": 7,
+    "free": 1
+  },
+  "method": "逐页视觉读取；原生像素范围精确裁切，lossless WebP；每张输出重新解码与原图对应像素逐一一致校验。"
+}

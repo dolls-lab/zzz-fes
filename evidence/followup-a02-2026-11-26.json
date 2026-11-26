@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-26",
+  "boothNumber": "A02",
+  "boothName": "甲板下的鸽子窝",
+  "targetEvent": {
+    "title": "绝区零2026 FES",
+    "city": "杭州",
+    "venue": "杭州大会展中心",
+    "dateFrom": "2026-11-27",
+    "dateTo": "2026-11-29"
+  },
+  "scope": "本轮重新补查其他公开平台；只使用web搜索，不使用CUA，不改data/app。根代理并行查小红书。",
+  "priorEvidenceReviewed": [
+    "evidence/research-checkpoint.json",
+    "evidence/collection-state.json",
+    "evidence/official-booth-names.json"
+  ],
+  "status": "no_current_event_primary_menu_found",
+  "result": {
+    "currentEventAnnouncementUrls": [],
+    "currentEventMenuUrls": [],
+    "currentEventProductsConfirmed": 0,
+    "newEvidence": "从创作者本人B站旧视频页面的公开账户简介找到主催身份关系。尚未核得本届一手菜单或2026 FES参展原帖。",
+    "meaning": "未检索到不等于作者没有发布；搜索索引可能不覆盖动态/图片，不能据此填造商品或判断其缺席。"
+  },
+  "identityLeads": [
+    {
+      "displayName": "雪之岚と异端丶",
+      "platform": "bilibili",
+      "relationship": "甲板下的鸽子窝主催&画师",
+      "pixivId": "17305623",
+      "evidenceUrl": "https://www.bilibili.com/video/BV12k4y1Q7pX/",
+      "evidenceTitle": "【海岚之街】关于同人周边圣芙蕾雅更衣室的一些碎碎念",
+      "publishedAt": "2024-01-14",
+      "observation": "web搜索缓存的一手视频页账户简介明确该关系。视频是崩坏3周边内容，只用来核身份，不作为本届菜单。",
+      "access": "搜索结果可读；直接open返回412 Precondition Failed。"
+    },
+    {
+      "displayName": "雪之岚と异端丶",
+      "platform": "bilibili",
+      "evidenceUrl": "https://www.bilibili.com/list/2140986?bvid=BV14PZ4YMESM&oid=114261112132747",
+      "evidenceTitle": "【开拓者来了】流萤不在家！开一局吧！",
+      "publishedAt": "2025-04-01",
+      "observation": "另一本人作品页同样显示主催&画师、PIXIVID=17305623。地址含list/2140986，未直接打开主页，因此2140986只作为账户列表定位线索，未认定为已核小红书ID。"
+    },
+    {
+      "displayName": "雪之岚と异端丶",
+      "platform": "bilibili",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1khieBdEQT/",
+      "evidenceTitle": "【绝区零】橘福福：不对，小师弟不是这么攻略的啊？",
+      "publishedAt": "2026-01-03",
+      "observation": "其他创作者视频署名画师为雪之岚と异端丶，说明有绝区零合作作品；不包含本届摊号/菜单。"
+    }
+  ],
+  "rejectedResults": [
+    {
+      "url": "https://www.sina.cn/news/detail/5348810911910191.html",
+      "date": "2026-09-30",
+      "reason": "Awaken与甲板下的鸽子窝合作的崩坏3布洛妮娅手办，正文明确WF；非11月杭州绝区零FES。"
+    },
+    {
+      "url": "https://www.sina.cn/media/5448140478",
+      "date": "2026-09-24",
+      "reason": "夜空Arozoy发布流萤花嫁、原画雪之岚，摊位W2-K8-04，明确WF上海2026；非本届FES。"
+    },
+    {
+      "url": "https://www.sina.cn/media/5371778373",
+      "reason": "Awaken的WF与Tonamo9作品/菜单，含雪之岚合作；活动日期、场地、摊号均不符目标。"
+    },
+    {
+      "url": "https://ngntipkolamrenang.twstalker.com/208793634Ethan",
+      "reason": "木_萤穿Tonamo9 A02摊位，非杭州FES，不能只因A02纳入。"
+    },
+    {
+      "url": "https://www.sina.cn/media/6380079703",
+      "date": "2026-07-29",
+      "reason": "鲨齿刀工作室极兽聚A02，8月2日上海，非本届。"
+    },
+    {
+      "url": "https://www.bilibili.com/list/2140986?bvid=BV1btP5eREDp&oid=114067956045443",
+      "date": "2025-02-26",
+      "reason": "本人旧星穹铁道作品，无本届摊宣信息。"
+    }
+  ],
+  "queries": [
+    {
+      "query": "\"甲板下的鸽子窝\" \"2026\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" \"FES\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"绝区零\" \"A02\" \"2026\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" site:bilibili.com",
+      "result": "identity-only"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" site:weibo.com",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" site:miyoushe.com",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下\" \"2026 FES\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"雪之岚\" \"2026\" \"fes\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"雪之岚\" \"绝区零\" \"摊宣\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" \"杭州\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"雪之岚と异端\" \"FES\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"雪之岚と异端丶\" \"绝区零\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" \"摊宣\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"2140986\" \"绝区零\" \"FES\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" \"2026\" \"11\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"雪之岚\" \"11月27\" \"绝区零\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"雪之岚\" \"FES\" site:bilibili.com/opus",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" site:t.bilibili.com",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"雪之岚と异端丶\" \"2026\" \"菜单\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"2140986\" \"雪之岚\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" \"绝区零fes\" -WF -Awaken",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"雪之岚\" \"A02\"",
+      "result": "no_verified_current_event_menu"
+    },
+    {
+      "query": "\"甲板下的鸽子窝\" \"布梦嘉年华\"",
+      "result": "no_verified_current_event_menu"
+    }
+  ],
+  "accessLimitations": [
+    {
+      "url": "https://www.bilibili.com/video/BV12k4y1Q7pX/",
+      "tool": "web.open",
+      "result": "412 Precondition Failed",
+      "action": "不绕过限制；保留搜索缓存所见身份线索。"
+    },
+    {
+      "domain": "weibo.com",
+      "tool": "web.search",
+      "result": "robots.txt blocked",
+      "action": "只使用公开索引/新浪镜像结果作为线索，已排除不符活动的WF帖子。"
+    }
+  ],
+  "recommendedNextStep": "根代理如在已登录小红书搜索创作者，可补试雪之岚と异端丶/雪之岚；需拿到明确指向2026-11-27～29杭州FES、A02的本人原帖才收录商品。"
+}

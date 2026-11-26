@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-26",
+  "proposals": [
+    {
+      "id": "a05-yuya-p5-lowell-brothers",
+      "oldCharacters": [
+        "洛威尔兄弟"
+      ],
+      "newCharacters": [
+        "赛维里安",
+        "赛斯"
+      ],
+      "evidence": [
+        "dist/assets/a05-yuya/products/a05-yuya-p5-lowell-brothers.webp",
+        "dist/assets/a05-yuya/menu-5.webp",
+        "https://zenless.hoyoverse.com/zh-cn/character",
+        "https://zenless.hoyoverse.com/zh-cn/character/detail?id=155657"
+      ],
+      "reason": "作者菜单名洛威尔兄弟（幼年）；单品画面为金眼、蓝耳的年长孩子和紫眼、白发的婴儿两人，结合官方全名赛维里安·洛威尔/赛斯·洛威尔确认。保留商品原名与同一商品ID，将角色字段展开为两人。"
+    }
+  ]
+}

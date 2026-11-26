@@ -1,0 +1,3434 @@
+{
+  "boothFacts": {
+    "number": "A04",
+    "name": "吼吼方薯八重奏",
+    "author": "方person也",
+    "creatorXhsId": "6138737789",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "sourcePages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "sourceNoteId": "6b056287000000002203a3e6",
+    "notes": [
+      "第1张为封面；第2张补充菜单；第3、4张正式菜单。",
+      "PVC摆件不参与满赠。"
+    ]
+  },
+  "products": [
+    {
+      "id": "a04-fp-p2-crush-coaster",
+      "name": "Crush·莱卡恩纸质杯垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图2；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 2,
+      "groupId": "a04-fp-p2-crush-coaster",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p2-crush-coaster.webp",
+        "alt": "Crush·莱卡恩纸质杯垫 · 原摊宣切图",
+        "sourceWidth": 385,
+        "sourceHeight": 383,
+        "sourcePoster": "assets/a04-fangperson/menu-2.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p2-crush-poster",
+      "name": "Crush·莱卡恩A3海报",
+      "category": "海报／挂画",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 18,
+      "unit": "张",
+      "note": "原摊宣图2；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 2,
+      "groupId": "a04-fp-p2-crush-poster",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p2-crush-poster.webp",
+        "alt": "Crush·莱卡恩A3海报 · 原摊宣切图",
+        "sourceWidth": 391,
+        "sourceHeight": 550,
+        "sourcePoster": "assets/a04-fangperson/menu-2.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p2-vivian-postcard",
+      "name": "薇薇安·明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图2；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 2,
+      "groupId": "a04-fp-p2-vivian-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p2-vivian-postcard.webp",
+        "alt": "薇薇安·明信片 · 原摊宣切图",
+        "sourceWidth": 315,
+        "sourceHeight": 470,
+        "sourcePoster": "assets/a04-fangperson/menu-2.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-midsummer-badge-01",
+      "name": "仲夏晴光·双闪吧唧·款01",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-midsummer-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-midsummer-badge-01.webp",
+        "alt": "仲夏晴光·双闪吧唧·款01 · 原摊宣切图",
+        "sourceWidth": 87,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-midsummer-badge-02",
+      "name": "仲夏晴光·双闪吧唧·款02",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-midsummer-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-midsummer-badge-02.webp",
+        "alt": "仲夏晴光·双闪吧唧·款02 · 原摊宣切图",
+        "sourceWidth": 90,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-midsummer-acrylic-01",
+      "name": "仲夏晴光·亚克力立牌·款01",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "原图该项写“亚克力普牌”（小字待复核），此处以亚克力立牌归类。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-midsummer-acrylic",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-midsummer-acrylic-01.webp",
+        "alt": "仲夏晴光·亚克力立牌·款01 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-midsummer-acrylic-02",
+      "name": "仲夏晴光·亚克力立牌·款02",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "原图该项写“亚克力普牌”（小字待复核），此处以亚克力立牌归类。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-midsummer-acrylic",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-midsummer-acrylic-02.webp",
+        "alt": "仲夏晴光·亚克力立牌·款02 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-midsummer-postcard-01",
+      "name": "仲夏晴光·触感银明信片·款01",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "同款前后叠放为正反面示意，未拆成两个商品。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-midsummer-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-midsummer-postcard-01.webp",
+        "alt": "仲夏晴光·触感银明信片·款01 · 原摊宣切图",
+        "sourceWidth": 107,
+        "sourceHeight": 140,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-midsummer-postcard-02",
+      "name": "仲夏晴光·触感银明信片·款02",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "同款前后叠放为正反面示意，未拆成两个商品。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-midsummer-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-midsummer-postcard-02.webp",
+        "alt": "仲夏晴光·触感银明信片·款02 · 原摊宣切图",
+        "sourceWidth": 109,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-midsummer-wallart-01",
+      "name": "仲夏晴光·白画布挂画·款01",
+      "category": "海报／挂画",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 45,
+      "unit": "幅",
+      "note": "原图列有挂画价格，但未给独立实物图；暂使用同系列对应画面示意，挂画成品形式待确认。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-midsummer-wallart",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-midsummer-wallart-01.webp",
+        "alt": "仲夏晴光·白画布挂画·款01 · 原摊宣切图",
+        "sourceWidth": 107,
+        "sourceHeight": 140,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-midsummer-wallart-02",
+      "name": "仲夏晴光·白画布挂画·款02",
+      "category": "海报／挂画",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 45,
+      "unit": "幅",
+      "note": "原图列有挂画价格，但未给独立实物图；暂使用同系列对应画面示意，挂画成品形式待确认。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-midsummer-wallart",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-midsummer-wallart-02.webp",
+        "alt": "仲夏晴光·白画布挂画·款02 · 原摊宣切图",
+        "sourceWidth": 109,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-supper-badge-01",
+      "name": "最后的晚宴·双闪吧唧·款01",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-supper-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-supper-badge-01.webp",
+        "alt": "最后的晚宴·双闪吧唧·款01 · 原摊宣切图",
+        "sourceWidth": 91,
+        "sourceHeight": 93,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-supper-badge-02",
+      "name": "最后的晚宴·双闪吧唧·款02",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-supper-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-supper-badge-02.webp",
+        "alt": "最后的晚宴·双闪吧唧·款02 · 原摊宣切图",
+        "sourceWidth": 92,
+        "sourceHeight": 93,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-supper-polaroid-01",
+      "name": "最后的晚宴·逆向镭射拍立得·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "前后叠放为同款正反面。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-supper-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-supper-polaroid-01.webp",
+        "alt": "最后的晚宴·逆向镭射拍立得·款01 · 原摊宣切图",
+        "sourceWidth": 102,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-supper-polaroid-02",
+      "name": "最后的晚宴·逆向镭射拍立得·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "前后叠放为同款正反面。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-supper-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-supper-polaroid-02.webp",
+        "alt": "最后的晚宴·逆向镭射拍立得·款02 · 原摊宣切图",
+        "sourceWidth": 101,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-supper-clearcard-01",
+      "name": "最后的晚宴·亚克力透卡·款01",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-supper-clearcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-supper-clearcard-01.webp",
+        "alt": "最后的晚宴·亚克力透卡·款01 · 原摊宣切图",
+        "sourceWidth": 136,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-supper-clearcard-02",
+      "name": "最后的晚宴·亚克力透卡·款02",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-supper-clearcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-supper-clearcard-02.webp",
+        "alt": "最后的晚宴·亚克力透卡·款02 · 原摊宣切图",
+        "sourceWidth": 134,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-season-polaroid-01",
+      "name": "季隙·拍立得·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "工艺修饰词在源图过小，未强行转录。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-season-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-season-polaroid-01.webp",
+        "alt": "季隙·拍立得·款01 · 原摊宣切图",
+        "sourceWidth": 88,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-season-polaroid-02",
+      "name": "季隙·拍立得·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "工艺修饰词在源图过小，未强行转录。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-season-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-season-polaroid-02.webp",
+        "alt": "季隙·拍立得·款02 · 原摊宣切图",
+        "sourceWidth": 77,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-season-postcard-01",
+      "name": "季隙·触感银明信片·款01",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-season-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-season-postcard-01.webp",
+        "alt": "季隙·触感银明信片·款01 · 原摊宣切图",
+        "sourceWidth": 107,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-season-postcard-02",
+      "name": "季隙·触感银明信片·款02",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-season-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-season-postcard-02.webp",
+        "alt": "季隙·触感银明信片·款02 · 原摊宣切图",
+        "sourceWidth": 105,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-season-fridge-01",
+      "name": "季隙·冰箱贴摆件·款01",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 28,
+      "unit": "个",
+      "note": "同款图示含主件及配件，按完整一件保留。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-season-fridge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-season-fridge-01.webp",
+        "alt": "季隙·冰箱贴摆件·款01 · 原摊宣切图",
+        "sourceWidth": 124,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-season-fridge-02",
+      "name": "季隙·冰箱贴摆件·款02",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 28,
+      "unit": "个",
+      "note": "同款图示含主件及配件，按完整一件保留。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-season-fridge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-season-fridge-02.webp",
+        "alt": "季隙·冰箱贴摆件·款02 · 原摊宣切图",
+        "sourceWidth": 129,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-drift-badge",
+      "name": "游离态·双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-drift-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-drift-badge.webp",
+        "alt": "游离态·双闪吧唧 · 原摊宣切图",
+        "sourceWidth": 90,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-drift-polaroid",
+      "name": "游离态·逆向镭射拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "前后叠放为同款正反面。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-drift-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-drift-polaroid.webp",
+        "alt": "游离态·逆向镭射拍立得 · 原摊宣切图",
+        "sourceWidth": 123,
+        "sourceHeight": 90,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-drift-shikishi",
+      "name": "游离态·艺术微喷色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-drift-shikishi",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-drift-shikishi.webp",
+        "alt": "游离态·艺术微喷色纸 · 原摊宣切图",
+        "sourceWidth": 189,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-dream-badge",
+      "name": "清醒梦·双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。原图未提供清晰可核对的中文角色名，按图示款号记录，角色待确认。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-dream-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-dream-badge.webp",
+        "alt": "清醒梦·双闪吧唧 · 原摊宣切图",
+        "sourceWidth": 119,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      },
+      "sourceKey": "a04-fangperson",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+      "creatorName": "方person也",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a04-fp-p3-dream-badge"
+      }
+    },
+    {
+      "id": "a04-fp-p3-dream-polaroid",
+      "name": "清醒梦·拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 6,
+      "unit": "张",
+      "note": "工艺修饰词在源图过小，未强行转录。；原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。原图未提供清晰可核对的中文角色名，按图示款号记录，角色待确认。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-dream-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-dream-polaroid.webp",
+        "alt": "清醒梦·拍立得 · 原摊宣切图",
+        "sourceWidth": 73,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      },
+      "sourceKey": "a04-fangperson",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+      "creatorName": "方person也",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a04-fp-p3-dream-polaroid"
+      }
+    },
+    {
+      "id": "a04-fp-p3-dream-postcard",
+      "name": "清醒梦·触感银明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 8,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。原图未提供清晰可核对的中文角色名，按图示款号记录，角色待确认。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-dream-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-dream-postcard.webp",
+        "alt": "清醒梦·触感银明信片 · 原摊宣切图",
+        "sourceWidth": 101,
+        "sourceHeight": 129,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      },
+      "sourceKey": "a04-fangperson",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+      "creatorName": "方person也",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a04-fp-p3-dream-postcard"
+      }
+    },
+    {
+      "id": "a04-fp-p3-writeprotect-charm",
+      "name": "写保护·仿软盘挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "赛斯"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "同一挂件正反面示意，不拆为两款。；原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。原图未提供清晰可核对的中文角色名，按图示款号记录，角色待确认。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-writeprotect-charm",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-writeprotect-charm.webp",
+        "alt": "写保护·仿软盘挂件 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 89,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      },
+      "sourceKey": "a04-fangperson",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+      "creatorName": "方person也",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a04-fp-p3-writeprotect-charm"
+      }
+    },
+    {
+      "id": "a04-fp-p3-writeprotect-polaroid",
+      "name": "写保护·逆向镭射拍立得",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "赛斯"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。原图未提供清晰可核对的中文角色名，按图示款号记录，角色待确认。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-writeprotect-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-writeprotect-polaroid.webp",
+        "alt": "写保护·逆向镭射拍立得 · 原摊宣切图",
+        "sourceWidth": 84,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      },
+      "sourceKey": "a04-fangperson",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+      "creatorName": "方person也",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a04-fp-p3-writeprotect-polaroid"
+      }
+    },
+    {
+      "id": "a04-fp-p3-wonder-card-01",
+      "name": "Wonder·方卡·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-wonder-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-wonder-card-01.webp",
+        "alt": "Wonder·方卡·款01 · 原摊宣切图",
+        "sourceWidth": 94,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-wonder-card-02",
+      "name": "Wonder·方卡·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-wonder-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-wonder-card-02.webp",
+        "alt": "Wonder·方卡·款02 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-wonder-card-03",
+      "name": "Wonder·方卡·款03",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-wonder-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-wonder-card-03.webp",
+        "alt": "Wonder·方卡·款03 · 原摊宣切图",
+        "sourceWidth": 94,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-wonder-card-04",
+      "name": "Wonder·方卡·款04",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-wonder-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-wonder-card-04.webp",
+        "alt": "Wonder·方卡·款04 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-one-badge-01",
+      "name": "the One·双闪吧唧·款01",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-one-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-one-badge-01.webp",
+        "alt": "the One·双闪吧唧·款01 · 原摊宣切图",
+        "sourceWidth": 85,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-one-badge-02",
+      "name": "the One·双闪吧唧·款02",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-one-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-one-badge-02.webp",
+        "alt": "the One·双闪吧唧·款02 · 原摊宣切图",
+        "sourceWidth": 86,
+        "sourceHeight": 86,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-one-polaroid-01",
+      "name": "the One·触感银拍立得·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-one-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-01.webp",
+        "alt": "the One·触感银拍立得·款01 · 原摊宣切图",
+        "sourceWidth": 91,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-one-polaroid-02",
+      "name": "the One·触感银拍立得·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。原图未提供清晰可核对的中文角色名，按图示款号记录，角色待确认。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-one-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-02.webp",
+        "alt": "the One·触感银拍立得·款02 · 原摊宣切图",
+        "sourceWidth": 92,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      },
+      "sourceKey": "a04-fangperson",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+      "creatorName": "方person也",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a04-fp-p3-one-polaroid-02"
+      }
+    },
+    {
+      "id": "a04-fp-p3-one-polaroid-03",
+      "name": "the One·触感银拍立得·款03",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-one-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-03.webp",
+        "alt": "the One·触感银拍立得·款03 · 原摊宣切图",
+        "sourceWidth": 91,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-one-polaroid-04",
+      "name": "the One·触感银拍立得·款04",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-one-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-04.webp",
+        "alt": "the One·触感银拍立得·款04 · 原摊宣切图",
+        "sourceWidth": 91,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-01",
+      "name": "PVC摆件·普通款·款01",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-01.webp",
+        "alt": "PVC摆件·普通款·款01 · 原摊宣切图",
+        "sourceWidth": 59,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-02",
+      "name": "PVC摆件·普通款·款02",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-02.webp",
+        "alt": "PVC摆件·普通款·款02 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-03",
+      "name": "PVC摆件·普通款·款03",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-03.webp",
+        "alt": "PVC摆件·普通款·款03 · 原摊宣切图",
+        "sourceWidth": 60,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-04",
+      "name": "PVC摆件·普通款·款04",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-04.webp",
+        "alt": "PVC摆件·普通款·款04 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-05",
+      "name": "PVC摆件·普通款·款05",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-05.webp",
+        "alt": "PVC摆件·普通款·款05 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-06",
+      "name": "PVC摆件·普通款·款06",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-06.webp",
+        "alt": "PVC摆件·普通款·款06 · 原摊宣切图",
+        "sourceWidth": 59,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-07",
+      "name": "PVC摆件·普通款·款07",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-07.webp",
+        "alt": "PVC摆件·普通款·款07 · 原摊宣切图",
+        "sourceWidth": 65,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-08",
+      "name": "PVC摆件·普通款·款08",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-08.webp",
+        "alt": "PVC摆件·普通款·款08 · 原摊宣切图",
+        "sourceWidth": 60,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-09",
+      "name": "PVC摆件·普通款·款09",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-09.webp",
+        "alt": "PVC摆件·普通款·款09 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 69,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-10",
+      "name": "PVC摆件·普通款·款10",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-10.webp",
+        "alt": "PVC摆件·普通款·款10 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-11",
+      "name": "PVC摆件·普通款·款11",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "照"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-11.webp",
+        "alt": "PVC摆件·普通款·款11 · 原摊宣切图",
+        "sourceWidth": 65,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-12",
+      "name": "PVC摆件·普通款·款12",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-12.webp",
+        "alt": "PVC摆件·普通款·款12 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 75,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-13",
+      "name": "PVC摆件·普通款·款13",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "第2张补充说明：PVC摆件不参与满赠；款号依菜单先上后下、从左到右。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-13.webp",
+        "alt": "PVC摆件·普通款·款13 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 75,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-pvc-angel",
+      "name": "PVC摆件·小天使款",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "price": 52,
+      "unit": "个",
+      "note": "原图单独标注小天使款52R；PVC摆件不参与满赠。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-pvc",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-pvc-angel.webp",
+        "alt": "PVC摆件·小天使款 · 原摊宣切图",
+        "sourceWidth": 65,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-summer-box-01",
+      "name": "悠悠夏日·亚克力盒子（单人）·款01",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原图给一个盒子成品和其余单人图案；图案示意的款式尚无独立成品照片。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-summer-box",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-summer-box-01.webp",
+        "alt": "悠悠夏日·亚克力盒子（单人）·款01 · 原摊宣切图",
+        "sourceWidth": 104,
+        "sourceHeight": 119,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-summer-box-02",
+      "name": "悠悠夏日·亚克力盒子（单人）·款02",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原图给一个盒子成品和其余单人图案；图案示意的款式尚无独立成品照片。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-summer-box",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-summer-box-02.webp",
+        "alt": "悠悠夏日·亚克力盒子（单人）·款02 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 66,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-summer-box-03",
+      "name": "悠悠夏日·亚克力盒子（单人）·款03",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原图给一个盒子成品和其余单人图案；图案示意的款式尚无独立成品照片。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-summer-box",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-summer-box-03.webp",
+        "alt": "悠悠夏日·亚克力盒子（单人）·款03 · 原摊宣切图",
+        "sourceWidth": 58,
+        "sourceHeight": 68,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-summer-box-04",
+      "name": "悠悠夏日·亚克力盒子（单人）·款04",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原图给一个盒子成品和其余单人图案；图案示意的款式尚无独立成品照片。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-summer-box",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-summer-box-04.webp",
+        "alt": "悠悠夏日·亚克力盒子（单人）·款04 · 原摊宣切图",
+        "sourceWidth": 45,
+        "sourceHeight": 68,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-summer-cardset",
+      "name": "悠悠夏日·小卡套组（4人）",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "雨果",
+        "莱卡恩",
+        "莱特"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "原图明示4人套组，四张完整保留，不拆单张。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-summer-cardset",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-summer-cardset.webp",
+        "alt": "悠悠夏日·小卡套组（4人） · 原摊宣切图",
+        "sourceWidth": 151,
+        "sourceHeight": 213,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-gift-paper",
+      "name": "满38·任意纸片套组",
+      "category": "拍立得／卡片",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "赛斯"
+      ],
+      "price": 0,
+      "unit": "套",
+      "note": "消费满38赠任意纸片套组一套；图片展示多种纸片，具体套组组成、可选范围未写明，因此整组记录，不拆售。PVC摆件不参与满赠。；原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。原图未提供清晰可核对的中文角色名，按图示款号记录，角色待确认。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-gift-paper",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-gift-paper.webp",
+        "alt": "满38·任意纸片套组 · 原摊宣切图",
+        "sourceWidth": 333,
+        "sourceHeight": 292,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      },
+      "sourceKey": "a04-fangperson",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
+      "creatorName": "方person也",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a04-fp-p3-gift-paper"
+      }
+    },
+    {
+      "id": "a04-fp-p3-gift-fes-set",
+      "name": "满68·FES限定异亚＋杯垫套组",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "雨果",
+        "薇薇安"
+      ],
+      "price": 0,
+      "unit": "套",
+      "note": "消费满68赠FES限定异亚＋杯垫一套；“异亚”沿用原图写法，套组完整保留。PVC摆件不参与满赠。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-gift-fes-set",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-gift-fes-set.webp",
+        "alt": "满68·FES限定异亚＋杯垫套组 · 原摊宣切图",
+        "sourceWidth": 196,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-gift-bag-01",
+      "name": "满38·白卡纸袋·款01",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 0,
+      "unit": "份",
+      "note": "消费满38赠任意白卡纸袋一份；同款多只/正反面仅为示意。PVC摆件不参与满赠。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-gift-bag",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-gift-bag-01.webp",
+        "alt": "满38·白卡纸袋·款01 · 原摊宣切图",
+        "sourceWidth": 186,
+        "sourceHeight": 145,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-gift-bag-02",
+      "name": "满38·白卡纸袋·款02",
+      "category": "生活用品",
+      "acquisition": "gift",
+      "characters": [
+        "赛维里安",
+        "浅羽悠真"
+      ],
+      "price": 0,
+      "unit": "份",
+      "note": "消费满38赠任意白卡纸袋一份；同款多只/正反面仅为示意。PVC摆件不参与满赠。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-gift-bag",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-gift-bag-02.webp",
+        "alt": "满38·白卡纸袋·款02 · 原摊宣切图",
+        "sourceWidth": 138,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p3-gift-stand",
+      "name": "满128·亚克力立牌",
+      "category": "立牌",
+      "acquisition": "gift",
+      "characters": [
+        "照"
+      ],
+      "price": 0,
+      "unit": "份",
+      "note": "消费满128赠亚克力立牌一份；PVC摆件不参与满赠。原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 3,
+      "groupId": "a04-fp-p3-gift-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p3-gift-stand.webp",
+        "alt": "满128·亚克力立牌 · 原摊宣切图",
+        "sourceWidth": 106,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a04-fangperson/menu-3.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-relax-postcard",
+      "name": "放空日·触感银明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-relax-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-relax-postcard.webp",
+        "alt": "放空日·触感银明信片 · 原摊宣切图",
+        "sourceWidth": 130,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-relax-shikishi",
+      "name": "放空日·双闪色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-relax-shikishi",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-relax-shikishi.webp",
+        "alt": "放空日·双闪色纸 · 原摊宣切图",
+        "sourceWidth": 137,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-relax-album",
+      "name": "放空日·皮质卡册",
+      "category": "收纳",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 45,
+      "unit": "本",
+      "note": "同一卡册前后视图。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-relax-album",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-relax-album.webp",
+        "alt": "放空日·皮质卡册 · 原摊宣切图",
+        "sourceWidth": 115,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-relax-wallart",
+      "name": "放空日·白画布挂画",
+      "category": "海报／挂画",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 45,
+      "unit": "幅",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-relax-wallart",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-relax-wallart.webp",
+        "alt": "放空日·白画布挂画 · 原摊宣切图",
+        "sourceWidth": 149,
+        "sourceHeight": 104,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-curtain-postcard",
+      "name": "银幕之间·逆向镭射明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-curtain-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-curtain-postcard.webp",
+        "alt": "银幕之间·逆向镭射明信片 · 原摊宣切图",
+        "sourceWidth": 128,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-curtain-shikishi",
+      "name": "银幕之间·无边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 20,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-curtain-shikishi",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-curtain-shikishi.webp",
+        "alt": "银幕之间·无边色纸 · 原摊宣切图",
+        "sourceWidth": 134,
+        "sourceHeight": 90,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-curtain-film",
+      "name": "银幕之间·菲林胶片",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-curtain-film",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-curtain-film.webp",
+        "alt": "银幕之间·菲林胶片 · 原摊宣切图",
+        "sourceWidth": 111,
+        "sourceHeight": 82,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-curtain-wallart",
+      "name": "银幕之间·白画布挂画",
+      "category": "海报／挂画",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 45,
+      "unit": "幅",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-curtain-wallart",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-curtain-wallart.webp",
+        "alt": "银幕之间·白画布挂画 · 原摊宣切图",
+        "sourceWidth": 157,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-hatching-fridge-01",
+      "name": "天使孵化中·亚克力冰箱贴·款01",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-hatching-fridge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-01.webp",
+        "alt": "天使孵化中·亚克力冰箱贴·款01 · 原摊宣切图",
+        "sourceWidth": 65,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-hatching-fridge-02",
+      "name": "天使孵化中·亚克力冰箱贴·款02",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-hatching-fridge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-02.webp",
+        "alt": "天使孵化中·亚克力冰箱贴·款02 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-hatching-fridge-03",
+      "name": "天使孵化中·亚克力冰箱贴·款03",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-hatching-fridge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-03.webp",
+        "alt": "天使孵化中·亚克力冰箱贴·款03 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 60,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-hatching-fridge-04",
+      "name": "天使孵化中·亚克力冰箱贴·款04",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-hatching-fridge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-hatching-fridge-04.webp",
+        "alt": "天使孵化中·亚克力冰箱贴·款04 · 原摊宣切图",
+        "sourceWidth": 59,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-hatching-charm-01",
+      "name": "天使孵化中·仿拓麻歌子挂件·款01",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-hatching-charm",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-01.webp",
+        "alt": "天使孵化中·仿拓麻歌子挂件·款01 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 75,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-hatching-charm-02",
+      "name": "天使孵化中·仿拓麻歌子挂件·款02",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-hatching-charm",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-02.webp",
+        "alt": "天使孵化中·仿拓麻歌子挂件·款02 · 原摊宣切图",
+        "sourceWidth": 62,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-hatching-charm-03",
+      "name": "天使孵化中·仿拓麻歌子挂件·款03",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-hatching-charm",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-hatching-charm-03.webp",
+        "alt": "天使孵化中·仿拓麻歌子挂件·款03 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 66,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-card-01",
+      "name": "妄想色心跳·对裱小卡·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "同款正反两面叠放；第一款在源图下部被第三款卡片遮挡，保留源图实际可见部分。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-01.webp",
+        "alt": "妄想色心跳·对裱小卡·款01 · 原摊宣切图",
+        "sourceWidth": 70,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-card-02",
+      "name": "妄想色心跳·对裱小卡·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "同款正反两面叠放；第一款在源图下部被第三款卡片遮挡，保留源图实际可见部分。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-02.webp",
+        "alt": "妄想色心跳·对裱小卡·款02 · 原摊宣切图",
+        "sourceWidth": 72,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-card-03",
+      "name": "妄想色心跳·对裱小卡·款03",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "同款正反两面叠放；第一款在源图下部被第三款卡片遮挡，保留源图实际可见部分。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-card-03.webp",
+        "alt": "妄想色心跳·对裱小卡·款03 · 原摊宣切图",
+        "sourceWidth": 69,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-clearcard-01",
+      "name": "妄想色心跳·爱心透卡·款01",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-clearcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-01.webp",
+        "alt": "妄想色心跳·爱心透卡·款01 · 原摊宣切图",
+        "sourceWidth": 98,
+        "sourceHeight": 68,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-clearcard-02",
+      "name": "妄想色心跳·爱心透卡·款02",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-clearcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-02.webp",
+        "alt": "妄想色心跳·爱心透卡·款02 · 原摊宣切图",
+        "sourceWidth": 98,
+        "sourceHeight": 78,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-clearcard-03",
+      "name": "妄想色心跳·爱心透卡·款03",
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-clearcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-clearcard-03.webp",
+        "alt": "妄想色心跳·爱心透卡·款03 · 原摊宣切图",
+        "sourceWidth": 98,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-stand-01",
+      "name": "妄想色心跳·亚克力立牌·款01",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-01.webp",
+        "alt": "妄想色心跳·亚克力立牌·款01 · 原摊宣切图",
+        "sourceWidth": 70,
+        "sourceHeight": 169,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-stand-02",
+      "name": "妄想色心跳·亚克力立牌·款02",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-02.webp",
+        "alt": "妄想色心跳·亚克力立牌·款02 · 原摊宣切图",
+        "sourceWidth": 70,
+        "sourceHeight": 169,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-stand-03",
+      "name": "妄想色心跳·亚克力立牌·款03",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-stand-03.webp",
+        "alt": "妄想色心跳·亚克力立牌·款03 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 169,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-postcardset",
+      "name": "妄想色心跳·明信片套组",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "price": 15,
+      "unit": "套",
+      "note": "原图明示“明信片套组15R”，按展示的三张整体记录，不拆单张。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-postcardset",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-postcardset.webp",
+        "alt": "妄想色心跳·明信片套组 · 原摊宣切图",
+        "sourceWidth": 254,
+        "sourceHeight": 113,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-photostick-01",
+      "name": "妄想色心跳·Q版打卡棒·款01",
+      "category": "拍照道具",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-photostick",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-01.webp",
+        "alt": "妄想色心跳·Q版打卡棒·款01 · 原摊宣切图",
+        "sourceWidth": 60,
+        "sourceHeight": 125,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-photostick-02",
+      "name": "妄想色心跳·Q版打卡棒·款02",
+      "category": "拍照道具",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-photostick",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-02.webp",
+        "alt": "妄想色心跳·Q版打卡棒·款02 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 125,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-heartbeat-photostick-03",
+      "name": "妄想色心跳·Q版打卡棒·款03",
+      "category": "拍照道具",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-heartbeat-photostick",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-heartbeat-photostick-03.webp",
+        "alt": "妄想色心跳·Q版打卡棒·款03 · 原摊宣切图",
+        "sourceWidth": 60,
+        "sourceHeight": 126,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-01",
+      "name": "限时邀约·双闪吧唧·款01",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-01.webp",
+        "alt": "限时邀约·双闪吧唧·款01 · 原摊宣切图",
+        "sourceWidth": 57,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-02",
+      "name": "限时邀约·双闪吧唧·款02",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "格莉丝"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-02.webp",
+        "alt": "限时邀约·双闪吧唧·款02 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-03",
+      "name": "限时邀约·双闪吧唧·款03",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-03.webp",
+        "alt": "限时邀约·双闪吧唧·款03 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-04",
+      "name": "限时邀约·双闪吧唧·款04",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-04.webp",
+        "alt": "限时邀约·双闪吧唧·款04 · 原摊宣切图",
+        "sourceWidth": 58,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-05",
+      "name": "限时邀约·双闪吧唧·款05",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-05.webp",
+        "alt": "限时邀约·双闪吧唧·款05 · 原摊宣切图",
+        "sourceWidth": 57,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-01",
+      "name": "限时邀约·拍立得·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "格莉丝"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "工艺修饰词在源图过小，未强行转录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-01.webp",
+        "alt": "限时邀约·拍立得·款01 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-02",
+      "name": "限时邀约·拍立得·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "工艺修饰词在源图过小，未强行转录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-02.webp",
+        "alt": "限时邀约·拍立得·款02 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-03",
+      "name": "限时邀约·拍立得·款03",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "工艺修饰词在源图过小，未强行转录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-03.webp",
+        "alt": "限时邀约·拍立得·款03 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-04",
+      "name": "限时邀约·拍立得·款04",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "工艺修饰词在源图过小，未强行转录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-04.webp",
+        "alt": "限时邀约·拍立得·款04 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-05",
+      "name": "限时邀约·拍立得·款05",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "工艺修饰词在源图过小，未强行转录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-05.webp",
+        "alt": "限时邀约·拍立得·款05 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-01",
+      "name": "限时邀约·亚克力立牌·款01",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-01.webp",
+        "alt": "限时邀约·亚克力立牌·款01 · 原摊宣切图",
+        "sourceWidth": 70,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-02",
+      "name": "限时邀约·亚克力立牌·款02",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-02.webp",
+        "alt": "限时邀约·亚克力立牌·款02 · 原摊宣切图",
+        "sourceWidth": 68,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-03",
+      "name": "限时邀约·亚克力立牌·款03",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-03.webp",
+        "alt": "限时邀约·亚克力立牌·款03 · 原摊宣切图",
+        "sourceWidth": 68,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-04",
+      "name": "限时邀约·亚克力立牌·款04",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "格莉丝"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-04.webp",
+        "alt": "限时邀约·亚克力立牌·款04 · 原摊宣切图",
+        "sourceWidth": 68,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-05",
+      "name": "限时邀约·亚克力立牌·款05",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-05.webp",
+        "alt": "限时邀约·亚克力立牌·款05 · 原摊宣切图",
+        "sourceWidth": 68,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-01",
+      "name": "限时邀约·Q版立牌·款01",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-qstand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-01.webp",
+        "alt": "限时邀约·Q版立牌·款01 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-02",
+      "name": "限时邀约·Q版立牌·款02",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-qstand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-02.webp",
+        "alt": "限时邀约·Q版立牌·款02 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-03",
+      "name": "限时邀约·Q版立牌·款03",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "格莉丝"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-qstand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-03.webp",
+        "alt": "限时邀约·Q版立牌·款03 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-04",
+      "name": "限时邀约·Q版立牌·款04",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-qstand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-04.webp",
+        "alt": "限时邀约·Q版立牌·款04 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-05",
+      "name": "限时邀约·Q版立牌·款05",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-qstand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-05.webp",
+        "alt": "限时邀约·Q版立牌·款05 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 80,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-01",
+      "name": "限时邀约·小卡套组·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "格莉丝"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "每款保留原图相邻的同人物普通版与Q版两张；原图标注小卡套组8R，未拆为单张。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-cardset",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-01.webp",
+        "alt": "限时邀约·小卡套组·款01 · 原摊宣切图",
+        "sourceWidth": 99,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-02",
+      "name": "限时邀约·小卡套组·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "每款保留原图相邻的同人物普通版与Q版两张；原图标注小卡套组8R，未拆为单张。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-cardset",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-02.webp",
+        "alt": "限时邀约·小卡套组·款02 · 原摊宣切图",
+        "sourceWidth": 100,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-03",
+      "name": "限时邀约·小卡套组·款03",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "每款保留原图相邻的同人物普通版与Q版两张；原图标注小卡套组8R，未拆为单张。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-cardset",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-03.webp",
+        "alt": "限时邀约·小卡套组·款03 · 原摊宣切图",
+        "sourceWidth": 93,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-04",
+      "name": "限时邀约·小卡套组·款04",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "每款保留原图相邻的同人物普通版与Q版两张；原图标注小卡套组8R，未拆为单张。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-cardset",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-04.webp",
+        "alt": "限时邀约·小卡套组·款04 · 原摊宣切图",
+        "sourceWidth": 100,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-05",
+      "name": "限时邀约·小卡套组·款05",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "每款保留原图相邻的同人物普通版与Q版两张；原图标注小卡套组8R，未拆为单张。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-invite-cardset",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-05.webp",
+        "alt": "限时邀约·小卡套组·款05 · 原摊宣切图",
+        "sourceWidth": 93,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-card-01",
+      "name": "海岸绮梦·逆镭小卡·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "格莉丝"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "同款正反面在原图叠放，此处切取正面可见区域；少量边角被邻近款式遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-card-01.webp",
+        "alt": "海岸绮梦·逆镭小卡·款01 · 原摊宣切图",
+        "sourceWidth": 49,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-card-02",
+      "name": "海岸绮梦·逆镭小卡·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "同款正反面在原图叠放，此处切取正面可见区域；少量边角被邻近款式遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-card-02.webp",
+        "alt": "海岸绮梦·逆镭小卡·款02 · 原摊宣切图",
+        "sourceWidth": 49,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-card-03",
+      "name": "海岸绮梦·逆镭小卡·款03",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "同款正反面在原图叠放，此处切取正面可见区域；少量边角被邻近款式遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-card-03.webp",
+        "alt": "海岸绮梦·逆镭小卡·款03 · 原摊宣切图",
+        "sourceWidth": 48,
+        "sourceHeight": 77,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-card-04",
+      "name": "海岸绮梦·逆镭小卡·款04",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "同款正反面在原图叠放，此处切取正面可见区域；少量边角被邻近款式遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-card-04.webp",
+        "alt": "海岸绮梦·逆镭小卡·款04 · 原摊宣切图",
+        "sourceWidth": 45,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-card-05",
+      "name": "海岸绮梦·逆镭小卡·款05",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "同款正反面在原图叠放，此处切取正面可见区域；少量边角被邻近款式遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-card-05.webp",
+        "alt": "海岸绮梦·逆镭小卡·款05 · 原摊宣切图",
+        "sourceWidth": 46,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-01",
+      "name": "海岸绮梦·满版立牌·款01",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "格莉丝"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "第五款展示整版未组装板件，按一个完整立牌记录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-01.webp",
+        "alt": "海岸绮梦·满版立牌·款01 · 原摊宣切图",
+        "sourceWidth": 75,
+        "sourceHeight": 132,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-02",
+      "name": "海岸绮梦·满版立牌·款02",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "第五款展示整版未组装板件，按一个完整立牌记录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-02.webp",
+        "alt": "海岸绮梦·满版立牌·款02 · 原摊宣切图",
+        "sourceWidth": 57,
+        "sourceHeight": 133,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-03",
+      "name": "海岸绮梦·满版立牌·款03",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "第五款展示整版未组装板件，按一个完整立牌记录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-03.webp",
+        "alt": "海岸绮梦·满版立牌·款03 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 131,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-04",
+      "name": "海岸绮梦·满版立牌·款04",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "第五款展示整版未组装板件，按一个完整立牌记录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-04.webp",
+        "alt": "海岸绮梦·满版立牌·款04 · 原摊宣切图",
+        "sourceWidth": 68,
+        "sourceHeight": 132,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-coast-stand-05",
+      "name": "海岸绮梦·满版立牌·款05",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "第五款展示整版未组装板件，按一个完整立牌记录。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-coast-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-coast-stand-05.webp",
+        "alt": "海岸绮梦·满版立牌·款05 · 原摊宣切图",
+        "sourceWidth": 163,
+        "sourceHeight": 139,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-sweet-badge-01",
+      "name": "甜梦之约·双闪吧唧·薇薇安",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-sweet-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-sweet-badge-01.webp",
+        "alt": "甜梦之约·双闪吧唧·薇薇安 · 原摊宣切图",
+        "sourceWidth": 65,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-sweet-badge-02",
+      "name": "甜梦之约·双闪吧唧·艾莲",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 16,
+      "unit": "枚",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-sweet-badge",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-sweet-badge-02.webp",
+        "alt": "甜梦之约·双闪吧唧·艾莲 · 原摊宣切图",
+        "sourceWidth": 66,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-sweet-polaroid-01",
+      "name": "甜梦之约·触感银拍立得·薇薇安",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-sweet-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-sweet-polaroid-01.webp",
+        "alt": "甜梦之约·触感银拍立得·薇薇安 · 原摊宣切图",
+        "sourceWidth": 64,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-sweet-polaroid-02",
+      "name": "甜梦之约·触感银拍立得·艾莲",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-sweet-polaroid",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-sweet-polaroid-02.webp",
+        "alt": "甜梦之约·触感银拍立得·艾莲 · 原摊宣切图",
+        "sourceWidth": 67,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-sweet-stand-01",
+      "name": "甜梦之约·亚克力立牌·薇薇安",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-sweet-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-sweet-stand-01.webp",
+        "alt": "甜梦之约·亚克力立牌·薇薇安 · 原摊宣切图",
+        "sourceWidth": 78,
+        "sourceHeight": 161,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-sweet-stand-02",
+      "name": "甜梦之约·亚克力立牌·艾莲",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 25,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-sweet-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-sweet-stand-02.webp",
+        "alt": "甜梦之约·亚克力立牌·艾莲 · 原摊宣切图",
+        "sourceWidth": 77,
+        "sourceHeight": 161,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-sweet-lacecard-01",
+      "name": "甜梦之约·白瓷蕾丝卡·艾莲",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 68,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-sweet-lacecard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-sweet-lacecard-01.webp",
+        "alt": "甜梦之约·白瓷蕾丝卡·艾莲 · 原摊宣切图",
+        "sourceWidth": 74,
+        "sourceHeight": 101,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-sweet-lacecard-02",
+      "name": "甜梦之约·白瓷蕾丝卡·薇薇安",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 68,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-sweet-lacecard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-sweet-lacecard-02.webp",
+        "alt": "甜梦之约·白瓷蕾丝卡·薇薇安 · 原摊宣切图",
+        "sourceWidth": 74,
+        "sourceHeight": 101,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-dance-postcard",
+      "name": "影池独舞·触感银明信片",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-dance-postcard",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-dance-postcard.webp",
+        "alt": "影池独舞·触感银明信片 · 原摊宣切图",
+        "sourceWidth": 103,
+        "sourceHeight": 130,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-dance-stand",
+      "name": "影池独舞·立体立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 68,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-dance-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-dance-stand.webp",
+        "alt": "影池独舞·立体立牌 · 原摊宣切图",
+        "sourceWidth": 126,
+        "sourceHeight": 143,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-dance-shikishi",
+      "name": "影池独舞·双闪色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 25,
+      "unit": "张",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-dance-shikishi",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-dance-shikishi.webp",
+        "alt": "影池独舞·双闪色纸 · 原摊宣切图",
+        "sourceWidth": 122,
+        "sourceHeight": 178,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-knight-cardset",
+      "name": "圣骑士·触感银拍立得＋异形卡",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "原图价格写为拍立得＋异形卡12R，完整两件组合，未拆单卖；异形卡的工艺小字待确认。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-knight-cardset",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-knight-cardset.webp",
+        "alt": "圣骑士·触感银拍立得＋异形卡 · 原摊宣切图",
+        "sourceWidth": 95,
+        "sourceHeight": 222,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-knight-stand",
+      "name": "圣骑士·双插立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 68,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-knight-stand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-knight-stand.webp",
+        "alt": "圣骑士·双插立牌 · 原摊宣切图",
+        "sourceWidth": 130,
+        "sourceHeight": 173,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-card-01",
+      "name": "天使来电·逆镭小卡·款01",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "原图为正反面示意，此处切取正面可见区域；后排卡片有少量边角被前排局部遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-card-01.webp",
+        "alt": "天使来电·逆镭小卡·款01 · 原摊宣切图",
+        "sourceWidth": 44,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-card-02",
+      "name": "天使来电·逆镭小卡·款02",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "原图为正反面示意，此处切取正面可见区域；后排卡片有少量边角被前排局部遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-card-02.webp",
+        "alt": "天使来电·逆镭小卡·款02 · 原摊宣切图",
+        "sourceWidth": 44,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-card-03",
+      "name": "天使来电·逆镭小卡·款03",
+      "category": "拍立得／卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "原图为正反面示意，此处切取正面可见区域；后排卡片有少量边角被前排局部遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-card",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-card-03.webp",
+        "alt": "天使来电·逆镭小卡·款03 · 原摊宣切图",
+        "sourceWidth": 44,
+        "sourceHeight": 68,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-bag-01",
+      "name": "天使来电·果冻包·款01",
+      "category": "包袋",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "后排包在原图局部被前排包遮挡，保留实际可见原图。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-bag",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-bag-01.webp",
+        "alt": "天使来电·果冻包·款01 · 原摊宣切图",
+        "sourceWidth": 88,
+        "sourceHeight": 88,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-bag-02",
+      "name": "天使来电·果冻包·款02",
+      "category": "包袋",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "后排包在原图局部被前排包遮挡，保留实际可见原图。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-bag",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-bag-02.webp",
+        "alt": "天使来电·果冻包·款02 · 原摊宣切图",
+        "sourceWidth": 100,
+        "sourceHeight": 88,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-bag-03",
+      "name": "天使来电·果冻包·款03",
+      "category": "包袋",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 45,
+      "unit": "个",
+      "note": "后排包在原图局部被前排包遮挡，保留实际可见原图。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-bag",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-bag-03.webp",
+        "alt": "天使来电·果冻包·款03 · 原摊宣切图",
+        "sourceWidth": 101,
+        "sourceHeight": 88,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-fridgestand-01",
+      "name": "天使来电·手机支架冰箱贴·款01",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "每款为一个手机支架冰箱贴；绿色款源图下部被粉色款遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-fridgestand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-01.webp",
+        "alt": "天使来电·手机支架冰箱贴·款01 · 原摊宣切图",
+        "sourceWidth": 66,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-fridgestand-02",
+      "name": "天使来电·手机支架冰箱贴·款02",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "每款为一个手机支架冰箱贴；绿色款源图下部被粉色款遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-fridgestand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-02.webp",
+        "alt": "天使来电·手机支架冰箱贴·款02 · 原摊宣切图",
+        "sourceWidth": 67,
+        "sourceHeight": 74,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-fridgestand-03",
+      "name": "天使来电·手机支架冰箱贴·款03",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "每款为一个手机支架冰箱贴；绿色款源图下部被粉色款遮挡。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-fridgestand",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-fridgestand-03.webp",
+        "alt": "天使来电·手机支架冰箱贴·款03 · 原摊宣切图",
+        "sourceWidth": 61,
+        "sourceHeight": 131,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-phonechain",
+      "name": "天使来电·拓麻歌子手机链",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 35,
+      "unit": "个",
+      "note": "原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-phonechain",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-phonechain.webp",
+        "alt": "天使来电·拓麻歌子手机链 · 原摊宣切图",
+        "sourceWidth": 105,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-charm-01",
+      "name": "天使来电·拓麻歌子挂件·款01",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "左款显示金属挂扣，另外两款为机身图示；售价均按原图挂件12R。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-charm",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-charm-01.webp",
+        "alt": "天使来电·拓麻歌子挂件·款01 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 104,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-charm-02",
+      "name": "天使来电·拓麻歌子挂件·款02",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "左款显示金属挂扣，另外两款为机身图示；售价均按原图挂件12R。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-charm",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-charm-02.webp",
+        "alt": "天使来电·拓麻歌子挂件·款02 · 原摊宣切图",
+        "sourceWidth": 54,
+        "sourceHeight": 63,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-call-charm-03",
+      "name": "天使来电·拓麻歌子挂件·款03",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "左款显示金属挂扣，另外两款为机身图示；售价均按原图挂件12R。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-call-charm",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-call-charm-03.webp",
+        "alt": "天使来电·拓麻歌子挂件·款03 · 原摊宣切图",
+        "sourceWidth": 52,
+        "sourceHeight": 63,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-free-arrival-01",
+      "name": "到摊无料·图示款01",
+      "category": "拍立得／卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 0,
+      "unit": "份",
+      "note": "原图只标“到摊无料”，未写材质、尺寸、领取数量及是否可自选，需摊位现场确认。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-free-arrival",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-free-arrival-01.webp",
+        "alt": "到摊无料·图示款01 · 原摊宣切图",
+        "sourceWidth": 108,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    },
+    {
+      "id": "a04-fp-p4-free-arrival-02",
+      "name": "到摊无料·图示款02",
+      "category": "拍立得／卡片",
+      "acquisition": "free",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 0,
+      "unit": "份",
+      "note": "原图只标“到摊无料”，未写材质、尺寸、领取数量及是否可自选，需摊位现场确认。原摊宣图4；图片为原图实际裁切，宣图示意以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a04-fp-p4-free-arrival",
+      "image": {
+        "src": "assets/a04-fangperson/products/a04-fp-p4-free-arrival-02.webp",
+        "alt": "到摊无料·图示款02 · 原摊宣切图",
+        "sourceWidth": 111,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a04-fangperson/menu-4.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "page": 3,
+      "field": "仲夏晴光亚克力商品工艺名",
+      "detail": "30R标签疑似“亚克力普牌”；按亚克力立牌录入，完整原图保留。"
+    },
+    {
+      "page": 3,
+      "field": "季隙及清醒梦拍立得工艺词",
+      "detail": "6R明确，前缀小字未能可靠辨别，使用通用拍立得名称。"
+    },
+    {
+      "page": 4,
+      "field": "限时邀约拍立得工艺词",
+      "detail": "6R明确，前缀小字未能可靠辨别，使用通用拍立得名称。"
+    },
+    {
+      "page": 4,
+      "field": "圣骑士异形卡工艺词",
+      "detail": "与触感银拍立得合售12R明确，异形卡的工艺小字待确认。"
+    },
+    {
+      "page": [
+        3,
+        4
+      ],
+      "field": "多数角色名字",
+      "detail": "无清晰可核对文字时以款号记录，characters留空；未凭外观强行猜测。"
+    },
+    {
+      "page": 3,
+      "field": "满38纸片套组",
+      "detail": "套组具体组成、是否自选、各款领取规则未写明；以完整赠品选项记录。"
+    },
+    {
+      "page": 4,
+      "field": "到摊无料",
+      "detail": "两张预览图但未写材质、尺寸、是否自选及每人数量。"
+    }
+  ],
+  "counts": {
+    "total": 156,
+    "page2": 3,
+    "page3": 62,
+    "page4": 91,
+    "sale": 149,
+    "gift": 5,
+    "free": 2
+  },
+  "reviewNotes": [
+    "图片均以原始像素裁切保存，不重绘、不凭空补全被遮挡部分。",
+    "同一件的前后面保持在一张图；明确套组保持整体。",
+    "仲夏晴光挂画未单独展示成品，采用对应画面预览并注明。",
+    "部分小卡、果冻包、手机支架原海报存在遮挡，商品注释中标记。"
+  ]
+}

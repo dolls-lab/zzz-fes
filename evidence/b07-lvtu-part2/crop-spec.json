@@ -1,0 +1,1577 @@
+{
+  "boothFacts": {
+    "number": "B07",
+    "name": "旅涂剧社"
+  },
+  "products": [
+    {
+      "id": "b07-maguazuo-summer-badge0",
+      "name": "夏夜星语·ROXY·58mm双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        40,
+        248,
+        164,
+        389
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-key0",
+      "name": "夏夜星语·ROXY·70mm钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        40,
+        395,
+        163,
+        678
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-badge1",
+      "name": "夏夜星语·千夏·58mm双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        161,
+        248,
+        285,
+        389
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-key1",
+      "name": "夏夜星语·千夏·70mm钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        161,
+        395,
+        284,
+        678
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-badge2",
+      "name": "夏夜星语·叶瞬光·58mm双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        282,
+        248,
+        406,
+        389
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-key2",
+      "name": "夏夜星语·叶瞬光·70mm钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        282,
+        395,
+        405,
+        678
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-badge3",
+      "name": "夏夜星语·VELINA·58mm双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        403,
+        248,
+        527,
+        389
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "VELINA"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-key3",
+      "name": "夏夜星语·VELINA·70mm钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        403,
+        395,
+        526,
+        678
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "VELINA"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-badge4",
+      "name": "夏夜星语·伊芙琳·58mm双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        524,
+        248,
+        648,
+        389
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-key4",
+      "name": "夏夜星语·伊芙琳·70mm钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        524,
+        395,
+        647,
+        678
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-badge5",
+      "name": "夏夜星语·安比·58mm双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        645,
+        248,
+        769,
+        389
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-key5",
+      "name": "夏夜星语·安比·70mm钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        645,
+        395,
+        768,
+        678
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-badge6",
+      "name": "夏夜星语·艾莲·58mm双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        766,
+        248,
+        890,
+        389
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-key6",
+      "name": "夏夜星语·艾莲·70mm钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        766,
+        395,
+        889,
+        678
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-badge7",
+      "name": "夏夜星语·简·58mm双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        887,
+        248,
+        1011,
+        389
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-key7",
+      "name": "夏夜星语·简·70mm钥匙扣",
+      "sourceImage": 1,
+      "box": [
+        887,
+        395,
+        1010,
+        678
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-summer-stand0",
+      "name": "夏夜星语·ROXY·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        38,
+        708,
+        161,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-stand1",
+      "name": "夏夜星语·千夏·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        153,
+        708,
+        267,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-stand2",
+      "name": "夏夜星语·叶瞬光·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        246,
+        708,
+        397,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-stand3",
+      "name": "夏夜星语·VELINA·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        369,
+        708,
+        518,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "VELINA"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-stand4",
+      "name": "夏夜星语·伊芙琳·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        493,
+        708,
+        632,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-stand5",
+      "name": "夏夜星语·安比·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        614,
+        708,
+        739,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-stand6",
+      "name": "夏夜星语·仪玄·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        719,
+        708,
+        830,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-stand7",
+      "name": "夏夜星语·简·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        817,
+        708,
+        957,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-stand8",
+      "name": "夏夜星语·薇薇安·180mm立牌",
+      "sourceImage": 1,
+      "box": [
+        933,
+        708,
+        1058,
+        1014
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。"
+    },
+    {
+      "id": "b07-maguazuo-summer-allin",
+      "name": "夏夜星语 ALL IN套组",
+      "sourceImage": 1,
+      "box": [
+        40,
+        248,
+        1058,
+        1014
+      ],
+      "price": 608,
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY",
+        "千夏",
+        "叶瞬光",
+        "VELINA",
+        "伊芙琳",
+        "安比",
+        "艾莲",
+        "简",
+        "仪玄",
+        "薇薇安"
+      ],
+      "unit": "套",
+      "creatorName": "麻瓜佐",
+      "note": "原图明确标608元；展示的25件逐项相加为582元，套组具体内容或标价须向摊主确认。"
+    },
+    {
+      "id": "b07-maguazuo-gift-summer-bag",
+      "name": "浪尖假日插画纸袋",
+      "sourceImage": 2,
+      "box": [
+        437,
+        941,
+        690,
+        1127
+      ],
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "unknown",
+      "characters": [
+        "铃",
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "在满赠页展示但未标对应门槛，不能据此计算领取资格。"
+    },
+    {
+      "id": "b07-maguazuo-edge-photo",
+      "name": "锋芒·Eldreda·烫色拍立得",
+      "sourceImage": 3,
+      "box": [
+        73,
+        282,
+        257,
+        508
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色保留原图英文。拍立得正反面为一款，不分成两件。"
+    },
+    {
+      "id": "b07-maguazuo-edge-badge",
+      "name": "锋芒·Eldreda·58mm双闪徽章",
+      "sourceImage": 3,
+      "box": [
+        269,
+        311,
+        467,
+        508
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色保留原图英文。"
+    },
+    {
+      "id": "b07-maguazuo-edge-key",
+      "name": "锋芒·Eldreda·70mm钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        472,
+        173,
+        665,
+        510
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色保留原图英文。"
+    },
+    {
+      "id": "b07-maguazuo-edge-shikishi",
+      "name": "锋芒·Eldreda·亚克力色纸",
+      "sourceImage": 3,
+      "box": [
+        684,
+        274,
+        1007,
+        495
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色保留原图英文。"
+    },
+    {
+      "id": "b07-maguazuo-silver-photo",
+      "name": "银灰·莱卡恩·烫色拍立得",
+      "sourceImage": 3,
+      "box": [
+        138,
+        698,
+        375,
+        971
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "拍立得正反面为一款。"
+    },
+    {
+      "id": "b07-maguazuo-silver-badge",
+      "name": "银灰·莱卡恩·双闪徽章",
+      "sourceImage": 3,
+      "box": [
+        458,
+        711,
+        630,
+        969
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-silver-shikishi",
+      "name": "银灰·莱卡恩·亚克力色纸",
+      "sourceImage": 3,
+      "box": [
+        692,
+        741,
+        988,
+        947
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-lucky-badge0",
+      "name": "一笼好彩·爱芮·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        93,
+        314,
+        244,
+        539
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-lucky-key0",
+      "name": "一笼好彩·爱芮·钥匙扣",
+      "sourceImage": 4,
+      "box": [
+        555,
+        198,
+        688,
+        539
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-lucky-badge1",
+      "name": "一笼好彩·千夏·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        244,
+        314,
+        393,
+        539
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-lucky-key1",
+      "name": "一笼好彩·千夏·钥匙扣",
+      "sourceImage": 4,
+      "box": [
+        694,
+        198,
+        829,
+        539
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-lucky-badge2",
+      "name": "一笼好彩·南宫羽·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        396,
+        314,
+        547,
+        539
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-lucky-key2",
+      "name": "一笼好彩·南宫羽·钥匙扣",
+      "sourceImage": 4,
+      "box": [
+        833,
+        198,
+        968,
+        539
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-lucky-shikishi",
+      "name": "一笼好彩·妄想天使·亚克力色纸",
+      "sourceImage": 4,
+      "box": [
+        140,
+        602,
+        504,
+        808
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-lucky-stand",
+      "name": "一笼好彩·妄想天使·亚克力立牌",
+      "sourceImage": 4,
+      "box": [
+        531,
+        598,
+        946,
+        814
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-splash-photo",
+      "name": "浪尖假日·烫色拍立得",
+      "sourceImage": 5,
+      "box": [
+        95,
+        273,
+        343,
+        528
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔",
+        "铃"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图两张重叠展示，未说明是正反面或两款；先保留一个购买选项，具体款数与5元计价单位待核。"
+    },
+    {
+      "id": "b07-maguazuo-splash-badge",
+      "name": "浪尖假日·蕾米尔·双闪徽章",
+      "sourceImage": 5,
+      "box": [
+        421,
+        300,
+        652,
+        521
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图画面为圆形，尺寸文字写4.3×7cm；按原帖价格记录，实际尺寸待核。"
+    },
+    {
+      "id": "b07-maguazuo-splash-key0",
+      "name": "浪尖假日·蕾米尔·钥匙扣",
+      "sourceImage": 5,
+      "box": [
+        717,
+        102,
+        843,
+        523
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-splash-key1",
+      "name": "浪尖假日·铃·钥匙扣",
+      "sourceImage": 5,
+      "box": [
+        842,
+        102,
+        959,
+        523
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-splash-shikishi",
+      "name": "浪尖假日·蕾米尔/铃·亚克力色纸",
+      "sourceImage": 5,
+      "box": [
+        144,
+        640,
+        441,
+        845
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔",
+        "铃"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-splash-stand",
+      "name": "浪尖假日·蕾米尔/铃·亚克力立牌",
+      "sourceImage": 5,
+      "box": [
+        570,
+        606,
+        897,
+        853
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔",
+        "铃"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-card0",
+      "name": "大丰小卡·黑发兽耳款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "box": [
+        112,
+        326,
+        379,
+        610
+      ],
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。"
+    },
+    {
+      "id": "b07-maguazuo-card1",
+      "name": "大丰小卡·深绿长发款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "box": [
+        396,
+        326,
+        661,
+        610
+      ],
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。"
+    },
+    {
+      "id": "b07-maguazuo-card2",
+      "name": "大丰小卡·白发红饰款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "box": [
+        678,
+        326,
+        941,
+        610
+      ],
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。"
+    },
+    {
+      "id": "b07-maguazuo-card3",
+      "name": "大丰小卡·金发款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "box": [
+        112,
+        624,
+        380,
+        912
+      ],
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。"
+    },
+    {
+      "id": "b07-maguazuo-card4",
+      "name": "大丰小卡·白发金饰款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "box": [
+        396,
+        624,
+        662,
+        912
+      ],
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。"
+    },
+    {
+      "id": "b07-maguazuo-card5",
+      "name": "大丰小卡·粉发款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "box": [
+        678,
+        624,
+        942,
+        912
+      ],
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。"
+    },
+    {
+      "id": "b07-maguazuo-belly-photo",
+      "name": "肚兜·千夏·烫色拍立得",
+      "sourceImage": 7,
+      "box": [
+        62,
+        265,
+        270,
+        520
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-belly-badge",
+      "name": "肚兜·千夏·双闪徽章",
+      "sourceImage": 7,
+      "box": [
+        290,
+        298,
+        510,
+        520
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-belly-key",
+      "name": "肚兜·千夏·钥匙扣",
+      "sourceImage": 7,
+      "box": [
+        535,
+        201,
+        728,
+        520
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-belly-stand",
+      "name": "肚兜·千夏·亚克力立牌",
+      "sourceImage": 7,
+      "box": [
+        763,
+        187,
+        981,
+        521
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-hongdou-badge",
+      "name": "黄金万两·红豆·双闪徽章",
+      "sourceImage": 7,
+      "box": [
+        57,
+        720,
+        256,
+        918
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "红豆"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-hongdou-photo",
+      "name": "黄金万两·红豆·烫色拍立得",
+      "sourceImage": 7,
+      "box": [
+        258,
+        657,
+        506,
+        914
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "红豆"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-mingxing-badge",
+      "name": "情人节礼物·君明星·双闪徽章",
+      "sourceImage": 7,
+      "box": [
+        567,
+        720,
+        760,
+        919
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "君明星"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-mingxing-photo",
+      "name": "情人节礼物·君明星·烫色拍立得",
+      "sourceImage": 7,
+      "box": [
+        778,
+        653,
+        1030,
+        914
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "君明星"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-badge58-0",
+      "name": "蕾米尔双人款·58mm双闪徽章",
+      "sourceImage": 8,
+      "box": [
+        92,
+        283,
+        368,
+        559
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-badge58-1",
+      "name": "蕾米尔女仆款·58mm双闪徽章",
+      "sourceImage": 8,
+      "box": [
+        390,
+        283,
+        669,
+        559
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-badge58-2",
+      "name": "灰发女仆款·58mm双闪徽章",
+      "sourceImage": 8,
+      "box": [
+        687,
+        280,
+        964,
+        559
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色名未清晰标示。"
+    },
+    {
+      "id": "b07-maguazuo-watermelon-badge",
+      "name": "西瓜汽水·艾莲·58mm双闪徽章",
+      "sourceImage": 8,
+      "box": [
+        202,
+        733,
+        467,
+        999
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-watermelon-stand",
+      "name": "西瓜汽水·艾莲·155mm亚克力立牌",
+      "sourceImage": 8,
+      "box": [
+        540,
+        605,
+        802,
+        991
+      ],
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-movie-key0",
+      "name": "映画·KRAMPUS·90mm钥匙扣",
+      "sourceImage": 9,
+      "box": [
+        60,
+        246,
+        332,
+        619
+      ],
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "KRAMPUS"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-movie-key1",
+      "name": "映画·叶瞬光·90mm钥匙扣",
+      "sourceImage": 9,
+      "box": [
+        294,
+        253,
+        566,
+        620
+      ],
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": ""
+    },
+    {
+      "id": "b07-maguazuo-movie-key2",
+      "name": "映画·白发红饰角色·90mm钥匙扣",
+      "sourceImage": 9,
+      "box": [
+        522,
+        253,
+        796,
+        620
+      ],
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图角色名不完整，待确认。"
+    },
+    {
+      "id": "b07-maguazuo-movie-key3",
+      "name": "映画·金发角色·90mm钥匙扣",
+      "sourceImage": 9,
+      "box": [
+        754,
+        253,
+        1026,
+        620
+      ],
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "末款原图英文/中文角色名未完整可读，暂不强认。"
+    },
+    {
+      "id": "b07-maguazuo-winter-yixuan-card",
+      "name": "冬雪留影·黑发红装角色·65×95mm透卡",
+      "sourceImage": 9,
+      "box": [
+        155,
+        740,
+        467,
+        947
+      ],
+      "price": 12,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图未标角色名，暂不凭画风推断。"
+    },
+    {
+      "id": "b07-maguazuo-winter-yixuan-key",
+      "name": "冬雪留影·黑发红装角色·90mm钥匙扣",
+      "sourceImage": 9,
+      "box": [
+        568,
+        689,
+        882,
+        947
+      ],
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图未标角色名，暂不凭画风推断。"
+    },
+    {
+      "id": "b07-maguazuo-winter-miyabi-card",
+      "name": "冬雪留影·雅/柳·65×95mm透卡",
+      "sourceImage": 10,
+      "box": [
+        77,
+        298,
+        342,
+        681
+      ],
+      "price": 12,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "月城柳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "画面包含雅与柳。拍立得正反面展示合一款。"
+    },
+    {
+      "id": "b07-maguazuo-winter-miyabi-badge",
+      "name": "冬雪留影·雅/柳·93×63mm烫色徽章",
+      "sourceImage": 10,
+      "box": [
+        392,
+        310,
+        649,
+        679
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "月城柳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "画面包含雅与柳。拍立得正反面展示合一款。"
+    },
+    {
+      "id": "b07-maguazuo-winter-miyabi-photo",
+      "name": "冬雪留影·雅/柳·65×100mm烫色拍立得",
+      "sourceImage": 10,
+      "box": [
+        718,
+        297,
+        976,
+        678
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "月城柳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "画面包含雅与柳。拍立得正反面展示合一款。"
+    },
+    {
+      "id": "b07-maguazuo-winter-miyabi-allin",
+      "name": "冬雪留影·雅/柳·ALL IN套组",
+      "sourceImage": 10,
+      "box": [
+        76,
+        297,
+        976,
+        681
+      ],
+      "price": 45,
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "月城柳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图标45元，展示单品12+18+5元共35元，套组范围或价格需现场确认。"
+    },
+    {
+      "id": "b07-maguazuo-rabbit-mini",
+      "name": "摸摸兔头·5cm小粒牌",
+      "sourceImage": 10,
+      "box": [
+        378,
+        799,
+        722,
+        1099
+      ],
+      "price": 18,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "狛野真斗",
+        "波可娜"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "1cm厚；双人共一件。"
+    }
+  ],
+  "unreadable": [
+    "第2页多数赠品与第1弹同款，已合并保留一次；纸袋新补“交换即领”条件。",
+    "夏夜星语及冬雪留影ALL IN标价与可见单品合计不一致，保留原价并提示确认。",
+    "第6页部分角色文字、第8/9页少数角色不清晰；保留图示款，不凭猜测归入角色。",
+    "双面及重叠展示已谨慎合并；浪尖假日拍立得是否两款未明确。",
+    "徽章个别尺寸文案与图形不符，原帖信息待核。"
+  ]
+}

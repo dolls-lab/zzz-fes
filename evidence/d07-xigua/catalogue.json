@@ -1,0 +1,1194 @@
+{
+  "boothFacts": {
+    "number": "D07",
+    "zone": "D",
+    "name": "新艾利都小猫批发商",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "venue": "杭州大会展中心",
+    "creator": {
+      "name": "西瓜啵啵好喝",
+      "xhsId": "2221372165",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a",
+      "verifiedAt": "2026-11-25"
+    },
+    "artistCredit": "葡萄奶绿好喝（原图署名）",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+    "sourceImageCount": 4
+  },
+  "products": [
+    {
+      "id": "d07-xigua-p2-silver-badge-harumasa",
+      "name": "触感银吧唧·浅羽悠真",
+      "category": "徽章",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-silver-badge-harumasa.webp",
+        "alt": "触感银吧唧·浅羽悠真（原帖局部）",
+        "sourceWidth": 314,
+        "sourceHeight": 316,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-silver-badge-blue",
+      "name": "触感银吧唧·图示蓝白发猫耳款",
+      "category": "徽章",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-silver-badge-blue.webp",
+        "alt": "触感银吧唧·图示蓝白发猫耳款（原帖局部）",
+        "sourceWidth": 313,
+        "sourceHeight": 316,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-silver-badge-glasses",
+      "name": "触感银吧唧·图示白发眼镜款（角色待核）",
+      "category": "徽章",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-silver-badge-glasses.webp",
+        "alt": "触感银吧唧·图示白发眼镜款（角色待核）（原帖局部）",
+        "sourceWidth": 314,
+        "sourceHeight": 316,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-oval",
+      "name": "双闪小椭圆吧唧",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原图彩色成品及相邻效果/背卡展示作为同款保留，不将装饰展示额外计为可买款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-oval.webp",
+        "alt": "双闪小椭圆吧唧（原帖局部）",
+        "sourceWidth": 237,
+        "sourceHeight": 329,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-scent",
+      "name": "棉卡香片",
+      "category": "生活用品",
+      "price": 5,
+      "unit": "个",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "原帖标爱马仕·大地香型",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-scent.webp",
+        "alt": "棉卡香片（原帖局部）",
+        "sourceWidth": 313,
+        "sourceHeight": 399,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-silver-board",
+      "name": "触感银无边色纸",
+      "category": "色纸",
+      "price": 22,
+      "unit": "个",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-silver-board.webp",
+        "alt": "触感银无边色纸（原帖局部）",
+        "sourceWidth": 510,
+        "sourceHeight": 340,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-1",
+      "name": "逆银明信片·图示款1",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-1.webp",
+        "alt": "逆银明信片·图示款1（原帖局部）",
+        "sourceWidth": 310,
+        "sourceHeight": 213,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-2",
+      "name": "逆银明信片·图示款2",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-2.webp",
+        "alt": "逆银明信片·图示款2（原帖局部）",
+        "sourceWidth": 311,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-3",
+      "name": "逆银明信片·图示款3",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-3.webp",
+        "alt": "逆银明信片·图示款3（原帖局部）",
+        "sourceWidth": 316,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-4",
+      "name": "逆银明信片·图示款4",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-4.webp",
+        "alt": "逆银明信片·图示款4（原帖局部）",
+        "sourceWidth": 312,
+        "sourceHeight": 214,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-5",
+      "name": "逆银明信片·图示款5",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-5.webp",
+        "alt": "逆银明信片·图示款5（原帖局部）",
+        "sourceWidth": 311,
+        "sourceHeight": 218,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-6",
+      "name": "逆银明信片·图示款6",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-6.webp",
+        "alt": "逆银明信片·图示款6（原帖局部）",
+        "sourceWidth": 312,
+        "sourceHeight": 211,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-7",
+      "name": "逆银明信片·图示款7",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-7.webp",
+        "alt": "逆银明信片·图示款7（原帖局部）",
+        "sourceWidth": 313,
+        "sourceHeight": 213,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-8",
+      "name": "逆银明信片·图示款8",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-8.webp",
+        "alt": "逆银明信片·图示款8（原帖局部）",
+        "sourceWidth": 311,
+        "sourceHeight": 213,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-9",
+      "name": "逆银明信片·图示款9",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-9.webp",
+        "alt": "逆银明信片·图示款9（原帖局部）",
+        "sourceWidth": 313,
+        "sourceHeight": 214,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-10",
+      "name": "逆银明信片·图示款10",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-10.webp",
+        "alt": "逆银明信片·图示款10（原帖局部）",
+        "sourceWidth": 312,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-11",
+      "name": "逆银明信片·图示款11",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-11.webp",
+        "alt": "逆银明信片·图示款11（原帖局部）",
+        "sourceWidth": 311,
+        "sourceHeight": 217,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-12",
+      "name": "逆银明信片·图示款12",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-12.webp",
+        "alt": "逆银明信片·图示款12（原帖局部）",
+        "sourceWidth": 312,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-13",
+      "name": "逆银明信片·图示款13",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-13.webp",
+        "alt": "逆银明信片·图示款13（原帖局部）",
+        "sourceWidth": 311,
+        "sourceHeight": 218,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-14",
+      "name": "逆银明信片·图示款14",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-14.webp",
+        "alt": "逆银明信片·图示款14（原帖局部）",
+        "sourceWidth": 311,
+        "sourceHeight": 216,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-15",
+      "name": "逆银明信片·图示款15",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "赛斯"
+      ],
+      "note": "原图15个正面图案，背面排版不另拆款。单张8元，任选五张35元。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-15.webp",
+        "alt": "逆银明信片·图示款15（原帖局部）",
+        "sourceWidth": 312,
+        "sourceHeight": 213,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-postcard-five",
+      "name": "逆银明信片·任选五张",
+      "category": "明信片",
+      "price": 35,
+      "unit": "5张",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "原帖35元/5张任选五张；套组图保留15款陈列，实际只选5张，不代表15张全套。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-postcard-five.webp",
+        "alt": "逆银明信片·任选五张（原帖局部）",
+        "sourceWidth": 713,
+        "sourceHeight": 2175,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      },
+      "sourceKey": "d07-xigua",
+      "creatorName": "西瓜啵啵好喝",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d07-xigua-p2-postcard-five"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-gift-id",
+      "name": "身份证套",
+      "category": "生活用品",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "出示关注截图即得；所有赠品每日数量有限，先到先得。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-gift-id.webp",
+        "alt": "身份证套（原帖局部）",
+        "sourceWidth": 510,
+        "sourceHeight": 326,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-gift-card-1",
+      "name": "满赠方卡·图示款1",
+      "category": "卡片",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "满50元随机赠一，可叠加。款图仅供识别，不能按想要图案保证自选；每日数量有限。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-gift-card-1.webp",
+        "alt": "满赠方卡·图示款1（原帖局部）",
+        "sourceWidth": 203,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-gift-card-2",
+      "name": "满赠方卡·图示款2",
+      "category": "卡片",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "满50元随机赠一，可叠加。款图仅供识别，不能按想要图案保证自选；每日数量有限。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-gift-card-2.webp",
+        "alt": "满赠方卡·图示款2（原帖局部）",
+        "sourceWidth": 199,
+        "sourceHeight": 214,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-gift-card-3",
+      "name": "满赠方卡·图示款3",
+      "category": "卡片",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "满50元随机赠一，可叠加。款图仅供识别，不能按想要图案保证自选；每日数量有限。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-gift-card-3.webp",
+        "alt": "满赠方卡·图示款3（原帖局部）",
+        "sourceWidth": 206,
+        "sourceHeight": 214,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-gift-card-4",
+      "name": "满赠方卡·图示款4",
+      "category": "卡片",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "满50元随机赠一，可叠加。款图仅供识别，不能按想要图案保证自选；每日数量有限。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-gift-card-4.webp",
+        "alt": "满赠方卡·图示款4（原帖局部）",
+        "sourceWidth": 199,
+        "sourceHeight": 199,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p2-gift-pill",
+      "name": "药丸吧唧套组",
+      "category": "徽章",
+      "price": null,
+      "unit": "组",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "满250元赠；图示6枚一组及背卡背面，不拆作单独兑换。每日数量有限。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p2-gift-pill.webp",
+        "alt": "药丸吧唧套组（原帖局部）",
+        "sourceWidth": 646,
+        "sourceHeight": 577,
+        "sourcePoster": "assets/d07-xigua/menu-2.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-flash-badge-1",
+      "name": "双闪吧唧·图示款1",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "背卡及正面效果作为该款一件保留。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-flash-badge-1.webp",
+        "alt": "双闪吧唧·图示款1（原帖局部）",
+        "sourceWidth": 427,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-flash-badge-2",
+      "name": "双闪吧唧·图示款2",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "背卡及正面效果作为该款一件保留。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-flash-badge-2.webp",
+        "alt": "双闪吧唧·图示款2（原帖局部）",
+        "sourceWidth": 410,
+        "sourceHeight": 355,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-flash-badge-3",
+      "name": "双闪吧唧·图示款3",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "背卡及正面效果作为该款一件保留。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-flash-badge-3.webp",
+        "alt": "双闪吧唧·图示款3（原帖局部）",
+        "sourceWidth": 389,
+        "sourceHeight": 430,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-flash-badge-4",
+      "name": "双闪吧唧·图示款4",
+      "category": "徽章",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "背卡及正面效果作为该款一件保留。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-flash-badge-4.webp",
+        "alt": "双闪吧唧·图示款4（原帖局部）",
+        "sourceWidth": 395,
+        "sourceHeight": 377,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-photo-1",
+      "name": "仿真拍立得·图示款1",
+      "category": "卡片",
+      "price": 5,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "每款正反展示同一张，不拆成两张。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-photo-1.webp",
+        "alt": "仿真拍立得·图示款1（原帖局部）",
+        "sourceWidth": 387,
+        "sourceHeight": 325,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-photo-2",
+      "name": "仿真拍立得·图示款2",
+      "category": "卡片",
+      "price": 5,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "每款正反展示同一张，不拆成两张。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-photo-2.webp",
+        "alt": "仿真拍立得·图示款2（原帖局部）",
+        "sourceWidth": 387,
+        "sourceHeight": 329,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-photo-3",
+      "name": "仿真拍立得·图示款3",
+      "category": "卡片",
+      "price": 5,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "每款正反展示同一张，不拆成两张。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-photo-3.webp",
+        "alt": "仿真拍立得·图示款3（原帖局部）",
+        "sourceWidth": 389,
+        "sourceHeight": 331,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-photo-4",
+      "name": "仿真拍立得·图示款4",
+      "category": "卡片",
+      "price": 5,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "每款正反展示同一张，不拆成两张。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-photo-4.webp",
+        "alt": "仿真拍立得·图示款4（原帖局部）",
+        "sourceWidth": 390,
+        "sourceHeight": 326,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-wood-fridge",
+      "name": "木头冰箱贴",
+      "category": "生活用品",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-wood-fridge.webp",
+        "alt": "木头冰箱贴（原帖局部）",
+        "sourceWidth": 330,
+        "sourceHeight": 351,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-depth-fridge",
+      "name": "亚克力景深冰箱贴",
+      "category": "生活用品",
+      "price": 22,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-depth-fridge.webp",
+        "alt": "亚克力景深冰箱贴（原帖局部）",
+        "sourceWidth": 539,
+        "sourceHeight": 326,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-folded-set",
+      "name": "折页明信片套组",
+      "category": "套装",
+      "price": 35,
+      "unit": "套",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原帖35元/套；折页正反及效果图、四款明信片正反作为一个套组，不拆售。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-folded-set.webp",
+        "alt": "折页明信片套组（原帖局部）",
+        "sourceWidth": 839,
+        "sourceHeight": 1010,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p3-mica-charm",
+      "name": "云母板亚克力挂件",
+      "category": "挂件",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "左侧为配套图案展示，商品为右侧带挂绳挂件。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p3-mica-charm.webp",
+        "alt": "云母板亚克力挂件（原帖局部）",
+        "sourceWidth": 413,
+        "sourceHeight": 312,
+        "sourcePoster": "assets/d07-xigua/menu-3.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-board-1",
+      "name": "触感银逆向无边色纸·图示款1",
+      "category": "色纸",
+      "price": 25,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-board-1.webp",
+        "alt": "触感银逆向无边色纸·图示款1（原帖局部）",
+        "sourceWidth": 485,
+        "sourceHeight": 348,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-board-2",
+      "name": "触感银逆向无边色纸·图示款2",
+      "category": "色纸",
+      "price": 25,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-board-2.webp",
+        "alt": "触感银逆向无边色纸·图示款2（原帖局部）",
+        "sourceWidth": 483,
+        "sourceHeight": 348,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-board-3",
+      "name": "触感银逆向无边色纸·图示款3",
+      "category": "色纸",
+      "price": 25,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-board-3.webp",
+        "alt": "触感银逆向无边色纸·图示款3（原帖局部）",
+        "sourceWidth": 486,
+        "sourceHeight": 351,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-board-4",
+      "name": "触感银逆向无边色纸·图示款4",
+      "category": "色纸",
+      "price": 25,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-board-4.webp",
+        "alt": "触感银逆向无边色纸·图示款4（原帖局部）",
+        "sourceWidth": 485,
+        "sourceHeight": 350,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-double-board",
+      "name": "亚克力双层色纸",
+      "category": "色纸",
+      "price": 35,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-double-board.webp",
+        "alt": "亚克力双层色纸（原帖局部）",
+        "sourceWidth": 608,
+        "sourceHeight": 351,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-desk-lie",
+      "name": "桌边立牌·趴卧款",
+      "category": "摆件",
+      "price": 38,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原帖统一单插立牌/桌边立牌38元一个。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-desk-lie.webp",
+        "alt": "桌边立牌·趴卧款（原帖局部）",
+        "sourceWidth": 431,
+        "sourceHeight": 243,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-desk-bird",
+      "name": "桌边立牌·鸟款",
+      "category": "摆件",
+      "price": 38,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原帖统一单插立牌/桌边立牌38元一个。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-desk-bird.webp",
+        "alt": "桌边立牌·鸟款（原帖局部）",
+        "sourceWidth": 516,
+        "sourceHeight": 310,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-single-summer",
+      "name": "单插立牌·夏装款",
+      "category": "摆件",
+      "price": 38,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原帖统一单插立牌/桌边立牌38元一个。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-single-summer.webp",
+        "alt": "单插立牌·夏装款（原帖局部）",
+        "sourceWidth": 177,
+        "sourceHeight": 490,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-single-overalls",
+      "name": "单插立牌·背带裤款",
+      "category": "摆件",
+      "price": 38,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原帖统一单插立牌/桌边立牌38元一个。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-single-overalls.webp",
+        "alt": "单插立牌·背带裤款（原帖局部）",
+        "sourceWidth": 207,
+        "sourceHeight": 522,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-single-coat",
+      "name": "单插立牌·长外套款",
+      "category": "摆件",
+      "price": 38,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原帖统一单插立牌/桌边立牌38元一个。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-single-coat.webp",
+        "alt": "单插立牌·长外套款（原帖局部）",
+        "sourceWidth": 239,
+        "sourceHeight": 506,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-triple-set",
+      "name": "三插亚克力立牌套组",
+      "category": "摆件",
+      "price": 55,
+      "unit": "套",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "按完整三插立牌套组保留；赠厚粒粒×1。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-triple-set.webp",
+        "alt": "三插亚克力立牌套组（原帖局部）",
+        "sourceWidth": 659,
+        "sourceHeight": 436,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    },
+    {
+      "id": "d07-xigua-p4-gift-thick",
+      "name": "厚粒粒·三插立牌随赠",
+      "category": "摆件",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "购买三插亚克力立牌套组随赠1个，不单独出售。",
+      "acquisition": "gift",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6461d2fe000000001203489a/6b02e9d8000000002a024831?xsec_token=ABiARdW8TY_KwFxv4o6tmLgx-sPZiG7TAu7HMqJo9jloc=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/d07-xigua/products/d07-xigua-p4-gift-thick.webp",
+        "alt": "厚粒粒·三插立牌随赠（原帖局部）",
+        "sourceWidth": 165,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/d07-xigua/menu-4.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "白发眼镜猫耳角色",
+      "note": "图中文字未明确标名，不凭外观猜填角色；相关图示仍已全部裁出。"
+    },
+    {
+      "field": "赠品可叠加范围",
+      "note": "满50随机方卡明确可叠加；满250药丸吧唧未写叠加，不扩大解释。"
+    }
+  ],
+  "counts": {
+    "originalImages": 4,
+    "products": 52,
+    "saleProducts": 45,
+    "giftProducts": 7
+  },
+  "checkedAt": "2026-11-25",
+  "extractionNote": "三张长菜单逐段读取；原图正反面/背卡/效果图不拆售，任选五张与固定套组保留实际购买单位。"
+}

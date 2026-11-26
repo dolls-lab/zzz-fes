@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-26",
+  "requestedBooths": [
+    "A02",
+    "D03",
+    "D06",
+    "D08"
+  ],
+  "newConfirmedMenus": 0,
+  "newConfirmedProducts": 0,
+  "browserVerification": {
+    "surface": "Codex in-app browser",
+    "initialObservation": "Matched existing logged-in Xiaohongshu tabs 1 and 3; matching URL was ambiguous.",
+    "attempts": [
+      {
+        "method": "getTab existing IAB tab 1",
+        "result": "timeout; no page state returned"
+      },
+      {
+        "method": "create new IAB search tab for 绝区零fes D03",
+        "result": "timeout; no page state returned"
+      },
+      {
+        "method": "native Codex app observation fallback",
+        "result": "aborted before dispatch; no page read"
+      }
+    ],
+    "retryAfterUserLogin": {
+      "result": "success",
+      "method": "Read rendered Xiaohongshu search, public profile and post DOM through Codex in-app browser",
+      "checkedProfiles": [
+        {"booth": "D03", "name": "一万根韭菜", "xiaohongshuId": "117338620", "profileUrl": "https://www.xiaohongshu.com/user/profile/5b3ad6dcf7e8b97142d161d5", "latestRelevantPost": "绝区零fes2026摊宣D03", "postId": "6af454430000000026027636", "observation": "Current profile list has no newer FES menu. Reopened original post contains one unique announcement image; body confirms joint booth 海棠韭号 with 姬海棠羽笠果. Visible comment dated 昨天 21:36 asks 还不发菜单吗？, with no visible author response."},
+        {"booth": "D03", "name": "姬海棠羽笠果", "xiaohongshuId": "4377075668", "profileUrl": "https://www.xiaohongshu.com/user/profile/64ccf5a4000000000b005826", "latestRelevantPost": "绝区零fes我来啦", "postId": "6af455840000000022038524", "observation": "Loaded recent profile list includes the previously captured participation announcement; no newer menu shown."},
+        {"booth": "D06", "name": "ONANA Robotics", "xiaohongshuId": "49299532604", "profileUrl": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b", "latestRelevantPosts": ["澄清声明", "2026绝区零FES 参展确认！"], "observation": "Loaded profile list shows these two previously captured FES-related notes, two older pinned posts and an older company post; no new menu shown."},
+        {"booth": "D08", "name": "哈米伦的弄笛者", "xiaohongshuId": "7137128699", "profileUrl": "https://www.xiaohongshu.com/user/profile/659fb8d8000000001f038d2a", "latestRelevantPost": "绝区零乐队 live 开演！【绝fes参展】", "postId": "6afd7333000000002501e7f2", "observation": "Latest visible profile post is the previously captured FES animation/participation announcement. No separate newer menu shown; older 星铁land posts excluded."}
+      ],
+      "a02Search": {"query": "甲板下的鸽子窝 绝区零fes", "observation": "Loaded results were community collections and venue navigation; no confirmed booth creator menu found."}
+    },
+    "limitation": "Only the rendered search results, loaded recent public profile lists and the specified original post were checked. No menu found in these surfaces does not establish that no menu exists elsewhere."
+  },
+  "publicXhsIndexQueries": [
+    "site:xiaohongshu.com \"绝区零\" \"D03\"",
+    "site:xiaohongshu.com \"绝区零\" \"ONANA\"",
+    "site:xiaohongshu.com \"绝区零\" \"哈米伦\" \"摊宣\"",
+    "site:xiaohongshu.com \"甲板下的鸽子窝\""
+  ],
+  "publicXhsIndexResult": "No results returned",
+  "reports": [
+    "followup-a02-2026-11-26.json",
+    "followup-d03-2026-11-26.json",
+    "followup-d06-d08-2026-11-26.json"
+  ],
+  "newLead": {
+    "booth": "A02",
+    "name": "雪之岚と异端丶",
+    "relationship": "Creator self-description: 甲板下的鸽子窝主催&画师",
+    "evidenceUrl": "https://www.bilibili.com/video/BV12k4y1Q7pX/",
+    "evidenceDate": "2024-01-14",
+    "status": "Identity lead only, not 2026 FES menu evidence"
+  },
+  "catalogueChanged": false,
+  "userDisposition": "User requested stopping further searches for booths whose menus remain undiscovered or apparently unpublished. Keep A02, D03, D06 and D08 pending; do not invent products or continue repeated searches."
+}

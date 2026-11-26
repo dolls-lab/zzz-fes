@@ -1,0 +1,191 @@
+{
+  "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d374985000000001200274b/6b010261000000002501216b?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TENM-LnDkmf7SrjXM6fzSGU=&xsec_source=pc_user",
+  "sourceImage": "evidence/c09-noon/menu-2.webp",
+  "description": "创作者原帖所附FES官方模板摊位图；人工按区域逐格转录，字形不清者留空而非猜测，非官方网页直接读取。",
+  "booths": [
+    {
+      "number": "A01",
+      "name": "万谷丰登",
+      "verified": true
+    },
+    {
+      "number": "A02",
+      "name": "甲板下的鸽子窝",
+      "verified": true
+    },
+    {
+      "number": "A03",
+      "name": "四色绮想&淬火红茶馆",
+      "verified": true
+    },
+    {
+      "number": "A04",
+      "name": "吼吼方薯八重奏",
+      "verified": true
+    },
+    {
+      "number": "A05",
+      "name": "AAA萌妹批发中心",
+      "verified": true
+    },
+    {
+      "number": "A06",
+      "name": "猫猫头工作室",
+      "verified": true
+    },
+    {
+      "number": "A07",
+      "name": null,
+      "verified": false,
+      "partialText": "三分甜…麦…猫饼（中间字待高清原图核对）"
+    },
+    {
+      "number": "A08",
+      "name": null,
+      "verified": false,
+      "partialText": "严…茶 × 摩卡北北（前半待核对）"
+    },
+    {
+      "number": "A09",
+      "name": "是悠咪的漫长假期",
+      "verified": true
+    },
+    {
+      "number": "B01",
+      "name": "空巡局",
+      "verified": true
+    },
+    {
+      "number": "B02",
+      "name": "转学生背后身份竟是！",
+      "verified": true
+    },
+    {
+      "number": "B03",
+      "name": null,
+      "verified": false,
+      "partialText": "…精选（前两字待核对）"
+    },
+    {
+      "number": "B04",
+      "name": "猫毛过敏中心",
+      "verified": true
+    },
+    {
+      "number": "B05",
+      "name": "大狗嚼嚼嚼",
+      "verified": true
+    },
+    {
+      "number": "B06",
+      "name": "Level 咖啡厅",
+      "verified": true
+    },
+    {
+      "number": "B07",
+      "name": "旅涂剧社",
+      "verified": true
+    },
+    {
+      "number": "B08",
+      "name": "反应过来已是豪饮",
+      "verified": true
+    },
+    {
+      "number": "B09",
+      "name": "徐萌萌",
+      "verified": true
+    },
+    {
+      "number": "C01",
+      "name": null,
+      "verified": false,
+      "partialText": "鱼…的养生鱼塘（前半待核对）"
+    },
+    {
+      "number": "C02",
+      "name": "猫狗豆line & 可爱公馆",
+      "verified": true
+    },
+    {
+      "number": "C03",
+      "name": "蔷薇石英",
+      "verified": true
+    },
+    {
+      "number": "C04",
+      "name": "今天中午吃什么",
+      "verified": true
+    },
+    {
+      "number": "C05",
+      "name": "娃娃菜特供粥铺",
+      "verified": true
+    },
+    {
+      "number": "C06",
+      "name": "AA贝果专业空洞拾遗",
+      "verified": true
+    },
+    {
+      "number": "C07",
+      "name": "一生的请求",
+      "verified": true
+    },
+    {
+      "number": "C08",
+      "name": "异世界狂欢",
+      "verified": true
+    },
+    {
+      "number": "C09",
+      "name": "午起的鸟儿搜打撤",
+      "verified": true
+    },
+    {
+      "number": "D01",
+      "name": "原汁云喵 × 喵游星辰",
+      "verified": true
+    },
+    {
+      "number": "D02",
+      "name": "那个S什么N的",
+      "verified": true
+    },
+    {
+      "number": "D03",
+      "name": "海棠韭号",
+      "verified": true
+    },
+    {
+      "number": "D04",
+      "name": "心跳第七次",
+      "verified": true
+    },
+    {
+      "number": "D05",
+      "name": "寰宇诺亚的小摊儿",
+      "verified": true
+    },
+    {
+      "number": "D06",
+      "name": "ONANA Robotics",
+      "verified": true
+    },
+    {
+      "number": "D07",
+      "name": "新艾利都小猫批发商",
+      "verified": true
+    },
+    {
+      "number": "D08",
+      "name": "哈米伦&中天无限公司",
+      "verified": true
+    },
+    {
+      "number": "D09",
+      "name": "邦布帮&KKOMDA",
+      "verified": true
+    }
+  ]
+}

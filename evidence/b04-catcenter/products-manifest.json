@@ -1,0 +1,1994 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "productId": "b04-cat-birthday-blind",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 36,
+        "y": 235,
+        "width": 185,
+        "height": 115
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-blind.webp",
+      "width": 185,
+      "height": 115
+    },
+    {
+      "productId": "b04-cat-birthday-cable-01",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 133,
+        "y": 349,
+        "width": 78,
+        "height": 26
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-cable-01.webp",
+      "width": 78,
+      "height": 26
+    },
+    {
+      "productId": "b04-cat-birthday-cable-02",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 212,
+        "y": 366,
+        "width": 47,
+        "height": 26
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-cable-02.webp",
+      "width": 47,
+      "height": 26
+    },
+    {
+      "productId": "b04-cat-birthday-cable-03",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 133,
+        "y": 378,
+        "width": 78,
+        "height": 25
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-cable-03.webp",
+      "width": 78,
+      "height": 25
+    },
+    {
+      "productId": "b04-cat-birthday-cable-04",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 212,
+        "y": 393,
+        "width": 47,
+        "height": 26
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-cable-04.webp",
+      "width": 47,
+      "height": 26
+    },
+    {
+      "productId": "b04-cat-birthday-cable-05",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 133,
+        "y": 404,
+        "width": 78,
+        "height": 26
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-cable-05.webp",
+      "width": 78,
+      "height": 26
+    },
+    {
+      "productId": "b04-cat-birthday-cable-06",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 212,
+        "y": 420,
+        "width": 47,
+        "height": 26
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-cable-06.webp",
+      "width": 47,
+      "height": 26
+    },
+    {
+      "productId": "b04-cat-birthday-cable-07",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 133,
+        "y": 432,
+        "width": 78,
+        "height": 26
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-cable-07.webp",
+      "width": 78,
+      "height": 26
+    },
+    {
+      "productId": "b04-cat-birthday-cable-08",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 212,
+        "y": 447,
+        "width": 47,
+        "height": 23
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-cable-08.webp",
+      "width": 47,
+      "height": 23
+    },
+    {
+      "productId": "b04-cat-birthday-charm-01",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 49,
+        "y": 476,
+        "width": 47,
+        "height": 48
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-charm-01.webp",
+      "width": 47,
+      "height": 48
+    },
+    {
+      "productId": "b04-cat-birthday-charm-02",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 98,
+        "y": 474,
+        "width": 51,
+        "height": 52
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-charm-02.webp",
+      "width": 51,
+      "height": 52
+    },
+    {
+      "productId": "b04-cat-birthday-charm-03",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 145,
+        "y": 474,
+        "width": 58,
+        "height": 59
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-charm-03.webp",
+      "width": 58,
+      "height": 59
+    },
+    {
+      "productId": "b04-cat-birthday-charm-04",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 194,
+        "y": 473,
+        "width": 47,
+        "height": 60
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-charm-04.webp",
+      "width": 47,
+      "height": 60
+    },
+    {
+      "productId": "b04-cat-birthday-charm-05",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 76,
+        "y": 515,
+        "width": 47,
+        "height": 60
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-charm-05.webp",
+      "width": 47,
+      "height": 60
+    },
+    {
+      "productId": "b04-cat-birthday-charm-06",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 118,
+        "y": 514,
+        "width": 54,
+        "height": 58
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-charm-06.webp",
+      "width": 54,
+      "height": 58
+    },
+    {
+      "productId": "b04-cat-birthday-charm-07",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 169,
+        "y": 518,
+        "width": 51,
+        "height": 57
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-charm-07.webp",
+      "width": 51,
+      "height": 57
+    },
+    {
+      "productId": "b04-cat-birthday-charm-08",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 222,
+        "y": 511,
+        "width": 43,
+        "height": 67
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-birthday-charm-08.webp",
+      "width": 43,
+      "height": 67
+    },
+    {
+      "productId": "b04-cat-phoenix-love-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 35,
+        "y": 629,
+        "width": 111,
+        "height": 101
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-love-stand.webp",
+      "width": 111,
+      "height": 101
+    },
+    {
+      "productId": "b04-cat-phoenix-love-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 155,
+        "y": 600,
+        "width": 57,
+        "height": 87
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-love-shikishi.webp",
+      "width": 57,
+      "height": 87
+    },
+    {
+      "productId": "b04-cat-phoenix-love-lace",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 217,
+        "y": 645,
+        "width": 58,
+        "height": 78
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-love-lace.webp",
+      "width": 58,
+      "height": 78
+    },
+    {
+      "productId": "b04-cat-phoenix-love-heart",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 162,
+        "y": 688,
+        "width": 57,
+        "height": 63
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-love-heart.webp",
+      "width": 57,
+      "height": 63
+    },
+    {
+      "productId": "b04-cat-phoenix-love-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 39,
+        "y": 732,
+        "width": 36,
+        "height": 39
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-love-badge.webp",
+      "width": 36,
+      "height": 39
+    },
+    {
+      "productId": "b04-cat-phoenix-fantasy-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 35,
+        "y": 817,
+        "width": 114,
+        "height": 108
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-fantasy-stand.webp",
+      "width": 114,
+      "height": 108
+    },
+    {
+      "productId": "b04-cat-phoenix-fantasy-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 154,
+        "y": 801,
+        "width": 59,
+        "height": 89
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-fantasy-shikishi.webp",
+      "width": 59,
+      "height": 89
+    },
+    {
+      "productId": "b04-cat-phoenix-fantasy-lace",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 218,
+        "y": 850,
+        "width": 57,
+        "height": 77
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-fantasy-lace.webp",
+      "width": 57,
+      "height": 77
+    },
+    {
+      "productId": "b04-cat-phoenix-fantasy-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 153,
+        "y": 903,
+        "width": 59,
+        "height": 50
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-fantasy-badge.webp",
+      "width": 59,
+      "height": 50
+    },
+    {
+      "productId": "b04-cat-corin-oil-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 32,
+        "y": 986,
+        "width": 44,
+        "height": 66
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-corin-oil-shikishi.webp",
+      "width": 44,
+      "height": 66
+    },
+    {
+      "productId": "b04-cat-corin-oil-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 62,
+        "y": 1004,
+        "width": 33,
+        "height": 32
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-corin-oil-badge.webp",
+      "width": 33,
+      "height": 32
+    },
+    {
+      "productId": "b04-cat-phoenix-mat-mat",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 159,
+        "y": 985,
+        "width": 67,
+        "height": 71
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-phoenix-mat-mat.webp",
+      "width": 67,
+      "height": 71
+    },
+    {
+      "productId": "b04-cat-remiel-night-stand-white",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 284,
+        "y": 212,
+        "width": 135,
+        "height": 114
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-night-stand-white.webp",
+      "width": 135,
+      "height": 114
+    },
+    {
+      "productId": "b04-cat-remiel-night-stand-black",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 420,
+        "y": 211,
+        "width": 139,
+        "height": 115
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-night-stand-black.webp",
+      "width": 139,
+      "height": 115
+    },
+    {
+      "productId": "b04-cat-remiel-night-shikishi-white",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 299,
+        "y": 345,
+        "width": 64,
+        "height": 98
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-night-shikishi-white.webp",
+      "width": 64,
+      "height": 98
+    },
+    {
+      "productId": "b04-cat-remiel-night-shikishi-black",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 365,
+        "y": 345,
+        "width": 68,
+        "height": 99
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-night-shikishi-black.webp",
+      "width": 68,
+      "height": 99
+    },
+    {
+      "productId": "b04-cat-remiel-night-lace-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 491,
+        "y": 409,
+        "width": 79,
+        "height": 89
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-night-lace-set.webp",
+      "width": 79,
+      "height": 89
+    },
+    {
+      "productId": "b04-cat-remiel-night-polaroid-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 298,
+        "y": 445,
+        "width": 65,
+        "height": 84
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-night-polaroid-set.webp",
+      "width": 65,
+      "height": 84
+    },
+    {
+      "productId": "b04-cat-remiel-night-badge-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 394,
+        "y": 495,
+        "width": 83,
+        "height": 43
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-night-badge-set.webp",
+      "width": 83,
+      "height": 43
+    },
+    {
+      "productId": "b04-cat-seed-stars-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 294,
+        "y": 573,
+        "width": 71,
+        "height": 150
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-stars-stand.webp",
+      "width": 71,
+      "height": 150
+    },
+    {
+      "productId": "b04-cat-seed-stars-shell",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 415,
+        "y": 559,
+        "width": 53,
+        "height": 72
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-stars-shell.webp",
+      "width": 53,
+      "height": 72
+    },
+    {
+      "productId": "b04-cat-seed-stars-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 356,
+        "y": 613,
+        "width": 42,
+        "height": 49
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-stars-badge.webp",
+      "width": 42,
+      "height": 49
+    },
+    {
+      "productId": "b04-cat-seed-stars-mirrorbadge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 355,
+        "y": 688,
+        "width": 40,
+        "height": 37
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-stars-mirrorbadge.webp",
+      "width": 40,
+      "height": 37
+    },
+    {
+      "productId": "b04-cat-seed-stars-ticket",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 485,
+        "y": 611,
+        "width": 40,
+        "height": 106
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-stars-ticket.webp",
+      "width": 40,
+      "height": 106
+    },
+    {
+      "productId": "b04-cat-seed-butterfly-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 295,
+        "y": 762,
+        "width": 156,
+        "height": 94
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-butterfly-stand.webp",
+      "width": 156,
+      "height": 94
+    },
+    {
+      "productId": "b04-cat-seed-butterfly-shell",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 458,
+        "y": 746,
+        "width": 47,
+        "height": 84
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-butterfly-shell.webp",
+      "width": 47,
+      "height": 84
+    },
+    {
+      "productId": "b04-cat-seed-butterfly-polaroid",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 430,
+        "y": 851,
+        "width": 34,
+        "height": 53
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-butterfly-polaroid.webp",
+      "width": 34,
+      "height": 53
+    },
+    {
+      "productId": "b04-cat-duo-dream-stamp",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 299,
+        "y": 943,
+        "width": 56,
+        "height": 50
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-duo-dream-stamp.webp",
+      "width": 56,
+      "height": 50
+    },
+    {
+      "productId": "b04-cat-duo-dream-charm-01",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 297,
+        "y": 985,
+        "width": 38,
+        "height": 44
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-duo-dream-charm-01.webp",
+      "width": 38,
+      "height": 44
+    },
+    {
+      "productId": "b04-cat-duo-dream-charm-02",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 326,
+        "y": 993,
+        "width": 34,
+        "height": 47
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-duo-dream-charm-02.webp",
+      "width": 34,
+      "height": 47
+    },
+    {
+      "productId": "b04-cat-duo-dream-badge-01",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 417,
+        "y": 950,
+        "width": 39,
+        "height": 43
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-duo-dream-badge-01.webp",
+      "width": 39,
+      "height": 43
+    },
+    {
+      "productId": "b04-cat-duo-dream-badge-02",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 441,
+        "y": 981,
+        "width": 30,
+        "height": 32
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-duo-dream-badge-02.webp",
+      "width": 30,
+      "height": 32
+    },
+    {
+      "productId": "b04-cat-remiel-ruin-mat",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 602,
+        "y": 225,
+        "width": 163,
+        "height": 74
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-ruin-mat.webp",
+      "width": 163,
+      "height": 74
+    },
+    {
+      "productId": "b04-cat-remiel-ruin-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 605,
+        "y": 302,
+        "width": 40,
+        "height": 34
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-ruin-badge.webp",
+      "width": 40,
+      "height": 34
+    },
+    {
+      "productId": "b04-cat-remiel-ruin-mirrorbadge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 721,
+        "y": 327,
+        "width": 33,
+        "height": 34
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-ruin-mirrorbadge.webp",
+      "width": 33,
+      "height": 34
+    },
+    {
+      "productId": "b04-cat-remiel-ruin-polaroid",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 779,
+        "y": 262,
+        "width": 40,
+        "height": 57
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-ruin-polaroid.webp",
+      "width": 40,
+      "height": 57
+    },
+    {
+      "productId": "b04-cat-remiel-oldcity-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 594,
+        "y": 393,
+        "width": 125,
+        "height": 109
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-stand.webp",
+      "width": 125,
+      "height": 109
+    },
+    {
+      "productId": "b04-cat-remiel-oldcity-lace",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 722,
+        "y": 393,
+        "width": 50,
+        "height": 73
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-lace.webp",
+      "width": 50,
+      "height": 73
+    },
+    {
+      "productId": "b04-cat-remiel-oldcity-ovalbadge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 772,
+        "y": 426,
+        "width": 47,
+        "height": 69
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-ovalbadge.webp",
+      "width": 47,
+      "height": 69
+    },
+    {
+      "productId": "b04-cat-remiel-oldcity-frame",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 609,
+        "y": 509,
+        "width": 32,
+        "height": 45
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-frame.webp",
+      "width": 32,
+      "height": 45
+    },
+    {
+      "productId": "b04-cat-remiel-oldcity-uv",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 715,
+        "y": 507,
+        "width": 39,
+        "height": 53
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-oldcity-uv.webp",
+      "width": 39,
+      "height": 53
+    },
+    {
+      "productId": "b04-cat-seed-spring-polaroid",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 554,
+        "y": 599,
+        "width": 54,
+        "height": 76
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-spring-polaroid.webp",
+      "width": 54,
+      "height": 76
+    },
+    {
+      "productId": "b04-cat-seed-spring-lace",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 666,
+        "y": 576,
+        "width": 51,
+        "height": 74
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-spring-lace.webp",
+      "width": 51,
+      "height": 74
+    },
+    {
+      "productId": "b04-cat-seed-spring-ovalbadge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 556,
+        "y": 680,
+        "width": 45,
+        "height": 48
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-spring-ovalbadge.webp",
+      "width": 45,
+      "height": 48
+    },
+    {
+      "productId": "b04-cat-seed-spring-label",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 666,
+        "y": 677,
+        "width": 50,
+        "height": 54
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-spring-label.webp",
+      "width": 50,
+      "height": 54
+    },
+    {
+      "productId": "b04-cat-seed-chibi-mat",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 558,
+        "y": 777,
+        "width": 71,
+        "height": 83
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-chibi-mat.webp",
+      "width": 71,
+      "height": 83
+    },
+    {
+      "productId": "b04-cat-seed-chibi-charm",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 638,
+        "y": 790,
+        "width": 40,
+        "height": 46
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seed-chibi-charm.webp",
+      "width": 40,
+      "height": 46
+    },
+    {
+      "productId": "b04-cat-promela-hunt-shikishi-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 548,
+        "y": 895,
+        "width": 105,
+        "height": 97
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-promela-hunt-shikishi-set.webp",
+      "width": 105,
+      "height": 97
+    },
+    {
+      "productId": "b04-cat-promela-hunt-webcard",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 612,
+        "y": 953,
+        "width": 45,
+        "height": 64
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-promela-hunt-webcard.webp",
+      "width": 45,
+      "height": 64
+    },
+    {
+      "productId": "b04-cat-promela-hunt-mirrorbadge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 552,
+        "y": 994,
+        "width": 45,
+        "height": 47
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-promela-hunt-mirrorbadge.webp",
+      "width": 45,
+      "height": 47
+    },
+    {
+      "productId": "b04-cat-wanzhou-day-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 734,
+        "y": 783,
+        "width": 69,
+        "height": 70
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-wanzhou-day-shikishi.webp",
+      "width": 69,
+      "height": 70
+    },
+    {
+      "productId": "b04-cat-wanzhou-day-scent",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 840,
+        "y": 817,
+        "width": 49,
+        "height": 48
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-wanzhou-day-scent.webp",
+      "width": 49,
+      "height": 48
+    },
+    {
+      "productId": "b04-cat-wanzhou-day-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 735,
+        "y": 855,
+        "width": 44,
+        "height": 40
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-wanzhou-day-badge.webp",
+      "width": 44,
+      "height": 40
+    },
+    {
+      "productId": "b04-cat-yixuan-feather-bookmark",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 733,
+        "y": 932,
+        "width": 35,
+        "height": 110
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yixuan-feather-bookmark.webp",
+      "width": 35,
+      "height": 110
+    },
+    {
+      "productId": "b04-cat-yixuan-feather-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 770,
+        "y": 972,
+        "width": 53,
+        "height": 55
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yixuan-feather-badge.webp",
+      "width": 53,
+      "height": 55
+    },
+    {
+      "productId": "b04-cat-yixuan-feather-polaroid",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 853,
+        "y": 1003,
+        "width": 40,
+        "height": 51
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yixuan-feather-polaroid.webp",
+      "width": 40,
+      "height": 51
+    },
+    {
+      "productId": "b04-cat-remiel-lily-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 849,
+        "y": 217,
+        "width": 72,
+        "height": 102
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-lily-stand.webp",
+      "width": 72,
+      "height": 102
+    },
+    {
+      "productId": "b04-cat-remiel-lily-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1007,
+        "y": 201,
+        "width": 70,
+        "height": 71
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-lily-shikishi.webp",
+      "width": 70,
+      "height": 71
+    },
+    {
+      "productId": "b04-cat-remiel-lily-lace",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 938,
+        "y": 252,
+        "width": 50,
+        "height": 73
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-lily-lace.webp",
+      "width": 50,
+      "height": 73
+    },
+    {
+      "productId": "b04-cat-remiel-lily-heartbadge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 857,
+        "y": 321,
+        "width": 46,
+        "height": 45
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-lily-heartbadge.webp",
+      "width": 46,
+      "height": 45
+    },
+    {
+      "productId": "b04-cat-remiel-lily-mirrorbadge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 920,
+        "y": 345,
+        "width": 34,
+        "height": 36
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-lily-mirrorbadge.webp",
+      "width": 34,
+      "height": 36
+    },
+    {
+      "productId": "b04-cat-remiel-lily-polaroid",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1022,
+        "y": 308,
+        "width": 39,
+        "height": 56
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-lily-polaroid.webp",
+      "width": 39,
+      "height": 56
+    },
+    {
+      "productId": "b04-cat-remiel-chibi-mat",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 842,
+        "y": 415,
+        "width": 78,
+        "height": 79
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-chibi-mat.webp",
+      "width": 78,
+      "height": 79
+    },
+    {
+      "productId": "b04-cat-remiel-chibi-standcharm",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 936,
+        "y": 439,
+        "width": 32,
+        "height": 46
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-chibi-standcharm.webp",
+      "width": 32,
+      "height": 46
+    },
+    {
+      "productId": "b04-cat-remiel-echo-stamp",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 994,
+        "y": 433,
+        "width": 35,
+        "height": 49
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-remiel-echo-stamp.webp",
+      "width": 35,
+      "height": 49
+    },
+    {
+      "productId": "b04-cat-angels-beat-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 913,
+        "y": 532,
+        "width": 123,
+        "height": 80
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-beat-stand.webp",
+      "width": 123,
+      "height": 80
+    },
+    {
+      "productId": "b04-cat-angels-beat-memo",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1040,
+        "y": 542,
+        "width": 55,
+        "height": 62
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-beat-memo.webp",
+      "width": 55,
+      "height": 62
+    },
+    {
+      "productId": "b04-cat-angels-beat-stamp-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 913,
+        "y": 639,
+        "width": 97,
+        "height": 44
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-beat-stamp-set.webp",
+      "width": 97,
+      "height": 44
+    },
+    {
+      "productId": "b04-cat-chinatsu-cat-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1108,
+        "y": 214,
+        "width": 45,
+        "height": 98
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-chinatsu-cat-stand.webp",
+      "width": 45,
+      "height": 98
+    },
+    {
+      "productId": "b04-cat-chinatsu-cat-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1216,
+        "y": 209,
+        "width": 61,
+        "height": 82
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-chinatsu-cat-shikishi.webp",
+      "width": 61,
+      "height": 82
+    },
+    {
+      "productId": "b04-cat-chinatsu-cat-polaroid",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1229,
+        "y": 295,
+        "width": 40,
+        "height": 56
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-chinatsu-cat-polaroid.webp",
+      "width": 40,
+      "height": 56
+    },
+    {
+      "productId": "b04-cat-chinatsu-cat-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1113,
+        "y": 324,
+        "width": 37,
+        "height": 37
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-chinatsu-cat-badge.webp",
+      "width": 37,
+      "height": 37
+    },
+    {
+      "productId": "b04-cat-chinatsu-summer-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1118,
+        "y": 405,
+        "width": 61,
+        "height": 85
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-chinatsu-summer-shikishi.webp",
+      "width": 61,
+      "height": 85
+    },
+    {
+      "productId": "b04-cat-chinatsu-summer-postcard",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1233,
+        "y": 435,
+        "width": 47,
+        "height": 59
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-chinatsu-summer-postcard.webp",
+      "width": 47,
+      "height": 59
+    },
+    {
+      "productId": "b04-cat-chinatsu-summer-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1124,
+        "y": 493,
+        "width": 39,
+        "height": 40
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-chinatsu-summer-badge.webp",
+      "width": 39,
+      "height": 40
+    },
+    {
+      "productId": "b04-cat-angels-parfait-parfait-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1112,
+        "y": 573,
+        "width": 110,
+        "height": 66
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-parfait-parfait-set.webp",
+      "width": 110,
+      "height": 66
+    },
+    {
+      "productId": "b04-cat-angels-parfait-stand-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1192,
+        "y": 640,
+        "width": 105,
+        "height": 45
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-parfait-stand-set.webp",
+      "width": 105,
+      "height": 45
+    },
+    {
+      "productId": "b04-cat-angels-sky-postcard-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1125,
+        "y": 716,
+        "width": 60,
+        "height": 68
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-sky-postcard-set.webp",
+      "width": 60,
+      "height": 68
+    },
+    {
+      "productId": "b04-cat-angels-sky-clearcard-01",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1214,
+        "y": 745,
+        "width": 65,
+        "height": 19
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-01.webp",
+      "width": 65,
+      "height": 19
+    },
+    {
+      "productId": "b04-cat-angels-sky-clearcard-02",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1220,
+        "y": 766,
+        "width": 65,
+        "height": 18
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-02.webp",
+      "width": 65,
+      "height": 18
+    },
+    {
+      "productId": "b04-cat-angels-sky-clearcard-03",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1229,
+        "y": 786,
+        "width": 64,
+        "height": 45
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-03.webp",
+      "width": 64,
+      "height": 45
+    },
+    {
+      "productId": "b04-cat-velina-classic-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1294,
+        "y": 221,
+        "width": 64,
+        "height": 98
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-velina-classic-shikishi.webp",
+      "width": 64,
+      "height": 98
+    },
+    {
+      "productId": "b04-cat-velina-classic-lace",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1422,
+        "y": 214,
+        "width": 49,
+        "height": 73
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-velina-classic-lace.webp",
+      "width": 49,
+      "height": 73
+    },
+    {
+      "productId": "b04-cat-velina-classic-window-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1356,
+        "y": 269,
+        "width": 56,
+        "height": 77
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-velina-classic-window-set.webp",
+      "width": 56,
+      "height": 77
+    },
+    {
+      "productId": "b04-cat-velina-classic-stamp",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1298,
+        "y": 324,
+        "width": 30,
+        "height": 46
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-velina-classic-stamp.webp",
+      "width": 30,
+      "height": 46
+    },
+    {
+      "productId": "b04-cat-yeshunguang-christmas-mat",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1318,
+        "y": 407,
+        "width": 93,
+        "height": 83
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yeshunguang-christmas-mat.webp",
+      "width": 93,
+      "height": 83
+    },
+    {
+      "productId": "b04-cat-yeshunguang-christmas-charm",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1422,
+        "y": 433,
+        "width": 49,
+        "height": 55
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yeshunguang-christmas-charm.webp",
+      "width": 49,
+      "height": 55
+    },
+    {
+      "productId": "b04-cat-yeshunguang-christmas-badge-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1326,
+        "y": 496,
+        "width": 79,
+        "height": 52
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yeshunguang-christmas-badge-set.webp",
+      "width": 79,
+      "height": 52
+    },
+    {
+      "productId": "b04-cat-yan-banquet-cd",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1426,
+        "y": 585,
+        "width": 69,
+        "height": 62
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yan-banquet-cd.webp",
+      "width": 69,
+      "height": 62
+    },
+    {
+      "productId": "b04-cat-yan-banquet-polaroid-set",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1321,
+        "y": 588,
+        "width": 61,
+        "height": 90
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yan-banquet-polaroid-set.webp",
+      "width": 61,
+      "height": 90
+    },
+    {
+      "productId": "b04-cat-yan-banquet-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1436,
+        "y": 639,
+        "width": 49,
+        "height": 45
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-yan-banquet-badge.webp",
+      "width": 49,
+      "height": 45
+    },
+    {
+      "productId": "b04-cat-vivian-mat-mat",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1324,
+        "y": 738,
+        "width": 85,
+        "height": 94
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-mat-mat.webp",
+      "width": 85,
+      "height": 94
+    },
+    {
+      "productId": "b04-cat-vivian-night-shikishi",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 917,
+        "y": 894,
+        "width": 72,
+        "height": 103
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-night-shikishi.webp",
+      "width": 72,
+      "height": 103
+    },
+    {
+      "productId": "b04-cat-vivian-night-heart",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 987,
+        "y": 936,
+        "width": 70,
+        "height": 68
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-night-heart.webp",
+      "width": 70,
+      "height": 68
+    },
+    {
+      "productId": "b04-cat-vivian-night-ovalbadge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1062,
+        "y": 869,
+        "width": 49,
+        "height": 76
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-night-ovalbadge.webp",
+      "width": 49,
+      "height": 76
+    },
+    {
+      "productId": "b04-cat-vivian-night-polaroid",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1132,
+        "y": 918,
+        "width": 46,
+        "height": 70
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-night-polaroid.webp",
+      "width": 46,
+      "height": 70
+    },
+    {
+      "productId": "b04-cat-vivian-night-ticket",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 918,
+        "y": 1000,
+        "width": 111,
+        "height": 39
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-night-ticket.webp",
+      "width": 111,
+      "height": 39
+    },
+    {
+      "productId": "b04-cat-vivian-summer-stand",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1205,
+        "y": 865,
+        "width": 208,
+        "height": 126
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-summer-stand.webp",
+      "width": 208,
+      "height": 126
+    },
+    {
+      "productId": "b04-cat-vivian-summer-lace",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1426,
+        "y": 857,
+        "width": 62,
+        "height": 89
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-summer-lace.webp",
+      "width": 62,
+      "height": 89
+    },
+    {
+      "productId": "b04-cat-vivian-summer-badge",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1243,
+        "y": 998,
+        "width": 46,
+        "height": 44
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-summer-badge.webp",
+      "width": 46,
+      "height": 44
+    },
+    {
+      "productId": "b04-cat-vivian-summer-polaroid",
+      "source": "evidence/b04-catcenter/menu-1.webp",
+      "crop": {
+        "x": 1370,
+        "y": 979,
+        "width": 48,
+        "height": 68
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-vivian-summer-polaroid.webp",
+      "width": 48,
+      "height": 68
+    },
+    {
+      "productId": "b04-cat-astra-shine-stand",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 43,
+        "y": 212,
+        "width": 68,
+        "height": 135
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-astra-shine-stand.webp",
+      "width": 68,
+      "height": 135
+    },
+    {
+      "productId": "b04-cat-astra-shine-shikishi",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 194,
+        "y": 231,
+        "width": 119,
+        "height": 82
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-astra-shine-shikishi.webp",
+      "width": 119,
+      "height": 82
+    },
+    {
+      "productId": "b04-cat-astra-shine-badge",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 126,
+        "y": 345,
+        "width": 49,
+        "height": 49
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-astra-shine-badge.webp",
+      "width": 49,
+      "height": 49
+    },
+    {
+      "productId": "b04-cat-astra-shine-polaroid",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 177,
+        "y": 350,
+        "width": 67,
+        "height": 44
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-astra-shine-polaroid.webp",
+      "width": 67,
+      "height": 44
+    },
+    {
+      "productId": "b04-cat-miyabi-break-stand",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 40,
+        "y": 433,
+        "width": 83,
+        "height": 145
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-miyabi-break-stand.webp",
+      "width": 83,
+      "height": 145
+    },
+    {
+      "productId": "b04-cat-miyabi-break-photostick",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 202,
+        "y": 453,
+        "width": 55,
+        "height": 64
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-miyabi-break-photostick.webp",
+      "width": 55,
+      "height": 64
+    },
+    {
+      "productId": "b04-cat-miyabi-break-badge",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 128,
+        "y": 557,
+        "width": 58,
+        "height": 52
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-miyabi-break-badge.webp",
+      "width": 58,
+      "height": 52
+    },
+    {
+      "productId": "b04-cat-miyabi-break-stamp",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 199,
+        "y": 559,
+        "width": 40,
+        "height": 49
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-miyabi-break-stamp.webp",
+      "width": 40,
+      "height": 49
+    },
+    {
+      "productId": "b04-cat-harumasa-letter-postcard",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 83,
+        "y": 679,
+        "width": 78,
+        "height": 109
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-harumasa-letter-postcard.webp",
+      "width": 78,
+      "height": 109
+    },
+    {
+      "productId": "b04-cat-harumasa-letter-stamp",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 175,
+        "y": 731,
+        "width": 38,
+        "height": 50
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-harumasa-letter-stamp.webp",
+      "width": 38,
+      "height": 50
+    },
+    {
+      "productId": "b04-cat-harumasa-letter-polaroid",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 80,
+        "y": 796,
+        "width": 92,
+        "height": 60
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-harumasa-letter-polaroid.webp",
+      "width": 92,
+      "height": 60
+    },
+    {
+      "productId": "b04-cat-siblings-postcard",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 65,
+        "y": 901,
+        "width": 53,
+        "height": 74
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-siblings-postcard.webp",
+      "width": 53,
+      "height": 74
+    },
+    {
+      "productId": "b04-cat-harumasa-pale-postcard-set",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 172,
+        "y": 920,
+        "width": 139,
+        "height": 97
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-harumasa-pale-postcard-set.webp",
+      "width": 139,
+      "height": 97
+    },
+    {
+      "productId": "b04-cat-ellen-music-stand",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 341,
+        "y": 224,
+        "width": 74,
+        "height": 139
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-ellen-music-stand.webp",
+      "width": 74,
+      "height": 139
+    },
+    {
+      "productId": "b04-cat-ellen-music-stamp",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 489,
+        "y": 344,
+        "width": 36,
+        "height": 48
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-ellen-music-stamp.webp",
+      "width": 36,
+      "height": 48
+    },
+    {
+      "productId": "b04-cat-ellen-music-badge",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 349,
+        "y": 364,
+        "width": 52,
+        "height": 51
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-ellen-music-badge.webp",
+      "width": 52,
+      "height": 51
+    },
+    {
+      "productId": "b04-cat-ellen-maid-squarecard",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 338,
+        "y": 464,
+        "width": 74,
+        "height": 73
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-ellen-maid-squarecard.webp",
+      "width": 74,
+      "height": 73
+    },
+    {
+      "productId": "b04-cat-ellen-maid-badge",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 479,
+        "y": 473,
+        "width": 59,
+        "height": 58
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-ellen-maid-badge.webp",
+      "width": 59,
+      "height": 58
+    },
+    {
+      "productId": "b04-cat-ju-fufu-spring-stand",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 340,
+        "y": 581,
+        "width": 60,
+        "height": 142
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-ju-fufu-spring-stand.webp",
+      "width": 60,
+      "height": 142
+    },
+    {
+      "productId": "b04-cat-ju-fufu-spring-postcard",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 397,
+        "y": 620,
+        "width": 67,
+        "height": 94
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-ju-fufu-spring-postcard.webp",
+      "width": 67,
+      "height": 94
+    },
+    {
+      "productId": "b04-cat-ju-fufu-spring-badge",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 475,
+        "y": 664,
+        "width": 47,
+        "height": 47
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-ju-fufu-spring-badge.webp",
+      "width": 47,
+      "height": 47
+    },
+    {
+      "productId": "b04-cat-hugo-clandestine-shell",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 343,
+        "y": 810,
+        "width": 63,
+        "height": 92
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-hugo-clandestine-shell.webp",
+      "width": 63,
+      "height": 92
+    },
+    {
+      "productId": "b04-cat-hugo-clandestine-polaroid",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 408,
+        "y": 849,
+        "width": 47,
+        "height": 69
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-hugo-clandestine-polaroid.webp",
+      "width": 47,
+      "height": 69
+    },
+    {
+      "productId": "b04-cat-seth-pastel-set",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 342,
+        "y": 981,
+        "width": 114,
+        "height": 80
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-seth-pastel-set.webp",
+      "width": 114,
+      "height": 80
+    },
+    {
+      "productId": "b04-cat-gift-group",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 593,
+        "y": 302,
+        "width": 111,
+        "height": 156
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-group.webp",
+      "width": 111,
+      "height": 156
+    },
+    {
+      "productId": "b04-cat-gift-purchase",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 590,
+        "y": 511,
+        "width": 179,
+        "height": 120
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-purchase.webp",
+      "width": 179,
+      "height": 120
+    },
+    {
+      "productId": "b04-cat-gift-bag",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 674,
+        "y": 696,
+        "width": 104,
+        "height": 159
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-bag.webp",
+      "width": 104,
+      "height": 159
+    },
+    {
+      "productId": "b04-cat-gift-blind",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 614,
+        "y": 902,
+        "width": 171,
+        "height": 113
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-blind.webp",
+      "width": 171,
+      "height": 113
+    },
+    {
+      "productId": "b04-cat-gift-angels",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 878,
+        "y": 311,
+        "width": 152,
+        "height": 148
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-angels.webp",
+      "width": 152,
+      "height": 148
+    },
+    {
+      "productId": "b04-cat-gift-cable",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 883,
+        "y": 550,
+        "width": 237,
+        "height": 143
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-cable.webp",
+      "width": 237,
+      "height": 143
+    },
+    {
+      "productId": "b04-cat-gift-seed-postcard",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 892,
+        "y": 812,
+        "width": 97,
+        "height": 135
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-seed-postcard.webp",
+      "width": 97,
+      "height": 135
+    },
+    {
+      "productId": "b04-cat-gift-seed-mahjong",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 1013,
+        "y": 956,
+        "width": 81,
+        "height": 85
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-seed-mahjong.webp",
+      "width": 81,
+      "height": 85
+    },
+    {
+      "productId": "b04-cat-gift-hugo",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 1191,
+        "y": 305,
+        "width": 117,
+        "height": 163
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-hugo.webp",
+      "width": 117,
+      "height": 163
+    },
+    {
+      "productId": "b04-cat-gift-yan",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 1189,
+        "y": 555,
+        "width": 133,
+        "height": 136
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-yan.webp",
+      "width": 133,
+      "height": 136
+    },
+    {
+      "productId": "b04-cat-gift-fufu",
+      "source": "evidence/b04-catcenter/menu-2.webp",
+      "crop": {
+        "x": 1188,
+        "y": 805,
+        "width": 115,
+        "height": 125
+      },
+      "output": "assets/b04-catcenter/products/b04-cat-gift-fufu.webp",
+      "width": 115,
+      "height": 125
+    }
+  ]
+}

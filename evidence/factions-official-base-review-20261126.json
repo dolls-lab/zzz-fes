@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-26",
+  "scope": "先核查官网代理人宣传主表；随后按用户明确要求补核游戏代理人属性/详情的所属阵营字段。两类名称不得互相代替。",
+  "retrieval": "官方主站SPA直接open有时无可读文本，本次通过web搜索获取该官方URL的完整索引内容；公告同样使用官方URL索引正文。",
+  "reviewed": [
+    {
+      "name": "狡兔屋",
+      "members": [
+        "妮可",
+        "安比",
+        "比利",
+        "星徽·比利",
+        "猫又"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+        "https://zenless.hoyoverse.com/zh-tw/main?catchSpider=1"
+      ],
+      "finding": "简中主页列安比·德玛拉等成员；繁中主页也明确狡兔屋与星徽·比利对应。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "白祇重工",
+      "members": [
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "finding": "官方主站使用白祇重工。主站文字抓取有部分图片式标签空缺；角色资料直接自述珂蕾妲为社长、安东为干部。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "维多利亚家政",
+      "members": [
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+        "https://zenless.hoyoverse.com/zh-cn/news/124065"
+      ],
+      "finding": "官方代理人总表及官方阵营介绍均直接使用维多利亚家政。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "对空六课",
+      "members": [
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "finding": "官网代理人主表使用对空六课。游戏字段全称对空洞特别行动部第六课本次尚未取得可核实的官方属性字段；官网简称不能据此冒充游戏字段。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "治安局·刑侦特勤组",
+      "members": [
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/news/163253"
+      ],
+      "finding": "2.7官方公告明确代理人详情页使用治安局·刑侦特勤组；但代理人/邦布筛选项改为新艾利都治安局。官网主页的刑侦特勤组仍是旧短标签，优先使用更新公告并明确选择哪一层。",
+      "sourceLayer": "official release note explicitly names Agent details UI"
+    },
+    {
+      "name": "卡吕冬之子",
+      "members": [
+        "凯撒",
+        "露西",
+        "派派",
+        "柏妮思",
+        "莱特",
+        "波可娜"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ],
+      "finding": "本轮官方总表按此名称标注六位代理人。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "奥波勒斯小队",
+      "members": [
+        "11号",
+        "扳机",
+        "席德",
+        "奥菲丝",
+        "鬼火"
+      ],
+      "officialAgentLabels": [
+        "11号",
+        "扳机",
+        "席德",
+        "奥菲丝&「鬼火」"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+        "https://zenless.hoyoverse.com/zh-cn/news/167088"
+      ],
+      "finding": "官网主表直接使用奥波勒斯小队；奥菲丝&鬼火是联合代理人名字，可在图片角色层拆开，但两者不变成两个官方代理人。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "天琴座",
+      "members": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ],
+      "finding": "官网代理人主表直接使用天琴座。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "反舌鸟",
+      "members": [
+        "雨果",
+        "薇薇安"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "finding": "官网主表使用反舌鸟；雨果官方介绍明确提及反舌鸟身份。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "云岿山",
+      "members": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶瞬光"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+        "https://zenless.hoyoverse.com/zh-cn/character/detail?id=155657"
+      ],
+      "finding": "官网使用云岿山；角色页有仪玄、潘引壶、橘福福相互师门关联。叶瞬光在主表直接标注。未为叶释渊推断当前代理人阵营。",
+      "sourceLayer": "official-promotional-index (not automatically an in-game Attributes field)"
+    },
+    {
+      "name": "防卫军·白银小队",
+      "members": [
+        "零号·安比"
+      ],
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+        "https://wiki.hoyolab.com/m/zzz/entry/618?lang=zh-cn"
+      ],
+      "finding": "官网代理人主表明确将零号·安比列在防卫军·白银小队，官方HoYoWiki角色字段亦同。它属于官方阵营；用户刚要求隐藏是显示偏好，并不能把零号安比的官方阵营事实改成狡兔屋。",
+      "sourceLayer": "official HoYoWiki basic information faction field + official promotional index"
+    }
+  ],
+  "decisionsForParent": [
+    "当前用户已明确采用游戏代理人属性页所属阵营字段，不再询问类别。",
+    "刑侦采用治安局·刑侦特勤组；新艾利都治安局只是2.7公告中的游戏筛选大类。",
+    "奥波勒斯可确定带Defense Force前缀；防卫军·奥波勒斯小队为中文建议，但本轮未直接取到中文字段。",
+    "对空洞特别行动部第六课仍缺本轮官方属性字段核验，不能宣称全量字段已核实。",
+    "白银选项按明确用户要求隐藏；零号·安比原形态所属保留防卫军·白银小队，角色别名合并不能强改阵营。"
+  ],
+  "latestInstruction": "以游戏代理人属性页所属阵营为准；白银选项按用户要求隐藏，原形态数据不强改狡兔屋。",
+  "attributeFieldFollowup": [
+    {
+      "agents": [
+        "简",
+        "朱鸢",
+        "青衣",
+        "赛斯"
+      ],
+      "field": "代理人详情界面阵营名称",
+      "value": "治安局·刑侦特勤组",
+      "verification": "direct official release note",
+      "source": "https://zenless.hoyoverse.com/zh-cn/news/163253",
+      "contrast": {
+        "field": "代理人、邦布筛选项",
+        "value": "新艾利都治安局"
+      },
+      "finding": "官方2.7公告明确列出两个不同字段的改名，按当前用户请求保留详情名称，不以筛选大类替代。"
+    },
+    {
+      "agents": [
+        "零号·安比"
+      ],
+      "field": "基础信息 / 阵营",
+      "value": "防卫军·白银小队",
+      "verification": "direct simplified Chinese official HoYoWiki field in search-index page content",
+      "source": "https://wiki.hoyolab.com/m/zzz/entry/618?lang=zh-cn",
+      "finding": "原形态所属不能归入狡兔屋；用户要求隐藏此阵营选项可独立执行。"
+    },
+    {
+      "agents": [
+        "席德"
+      ],
+      "field": "Attributes / Faction",
+      "value": "Defense Force - Obol Squad",
+      "suggestedChinese": "防卫军·奥波勒斯小队",
+      "verification": "direct English official HoYoWiki field; simplified Chinese exact text not retrieved in this pass",
+      "source": "https://wiki.hoyolab.com/pc/zzz/entry/901?lang=en-us",
+      "sameFactionObserved": [
+        "Orphie Magnusson & \"Magus\"",
+        "Trigger",
+        "Soldier 11",
+        "Mercury"
+      ],
+      "finding": "官方字段包含Defense Force前缀，区别官网宣传主表的奥波勒斯小队短名。Same Faction明确包含11号、扳机及奥菲丝&鬼火；不从此处新增未收录人物。"
+    },
+    {
+      "agents": [
+        "11号"
+      ],
+      "field": "Attributes / Faction",
+      "value": null,
+      "verification": "official entry URL found, page is client-rendered and no readable field obtained",
+      "source": "https://wiki.hoyolab.com/pc/zzz/entry/22?lang=zh-cn",
+      "support": "席德官方HoYoWiki的Same Faction明确列Soldier 11，可核实同阵营关系；未取得11号中文属性页字段。"
+    },
+    {
+      "agents": [
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角"
+      ],
+      "field": "游戏代理人属性 / 所属阵营",
+      "candidate": "对空洞特别行动部第六课",
+      "verification": "not independently verified from official attribute page in this pass",
+      "officialPromotionalName": "对空六课",
+      "sources": [
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ],
+      "finding": "目前只能分别记录官网简称与二手游戏字段候选；不把候选写作已完成官方字段核验。"
+    }
+  ],
+  "limitations": "部分HoYoWiki页面为客户端渲染，直接open无文本；最后一次公开脚本读取超时，未继续扩搜。已得到的HoYoWiki字段取自官方域名搜索索引全文。"
+}

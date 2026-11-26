@@ -1,0 +1,708 @@
+{
+  "date": "2026-11-26",
+  "reviewed": 67,
+  "changedProducts": 58,
+  "unchangedConfirmed": 8,
+  "titleCorrections": 3,
+  "proposalFiles": [
+    "lowell-character-proposal.json",
+    "team-character-proposals.json",
+    "qq-card-character-proposals.json",
+    "multichar-missing-proposals.json"
+  ],
+  "sourceFiles": [
+    "evidence/a05-yuya/catalogue.json",
+    "evidence/a06-maomaotou/catalogue.json",
+    "evidence/b01-goukong/catalogue.json",
+    "evidence/b04-catcenter/catalogue.json",
+    "evidence/b07-lvtu-part4/catalogue.json",
+    "evidence/c02-thoyadoggy/catalogue.json",
+    "evidence/c05-wawacai/catalogue.json",
+    "evidence/c06/catalogue.json",
+    "evidence/c07-via/catalogue.json",
+    "evidence/d05-noah/catalogue.json",
+    "evidence/d09-kkomda/catalogue.json"
+  ],
+  "changes": [
+    {
+      "id": "a05-yuya-p5-lowell-brothers",
+      "oldCharacters": [
+        "洛威尔兄弟"
+      ],
+      "newCharacters": [
+        "赛维里安",
+        "赛斯"
+      ]
+    },
+    {
+      "id": "a05-yuya-p7-obol-sticker-set",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ]
+    },
+    {
+      "id": "b04-cat-angels-beat-stand",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b04-cat-angels-beat-memo",
+      "oldCharacters": [
+        "妄想天使"
+      ],
+      "newCharacters": []
+    },
+    {
+      "id": "b04-cat-angels-beat-stamp-set",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b04-cat-angels-parfait-parfait-set",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b04-cat-angels-parfait-stand-set",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b04-cat-angels-sky-postcard-set",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-01",
+      "oldCharacters": [
+        "妄想天使",
+        "千夏"
+      ],
+      "newCharacters": [
+        "千夏"
+      ]
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-02",
+      "oldCharacters": [
+        "妄想天使",
+        "爱芮"
+      ],
+      "newCharacters": [
+        "爱芮"
+      ]
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-03",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽"
+      ],
+      "newCharacters": [
+        "南宫羽"
+      ]
+    },
+    {
+      "id": "b04-cat-gift-angels",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b07-noah-angel-instax-set",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b07-noah-angel-scroll",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b07-noah-angel-shikishi",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b07-noah-angel-lenticular",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b07-noah-angel-bag",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "b07-noah-obol-instax-set",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "扳机",
+        "奥菲丝",
+        "席德"
+      ]
+    },
+    {
+      "id": "b07-noah-obol-scroll",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ]
+    },
+    {
+      "id": "b07-noah-obol-shikishi",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ]
+    },
+    {
+      "id": "b07-noah-obol-lenticular",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ]
+    },
+    {
+      "id": "b07-noah-obol-bag",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ]
+    },
+    {
+      "id": "b07-noah-section6-lenticular",
+      "oldCharacters": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "newCharacters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ]
+    },
+    {
+      "id": "b07-noah-section6-scroll",
+      "oldCharacters": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "newCharacters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ]
+    },
+    {
+      "id": "b07-noah-section6-shikishi",
+      "oldCharacters": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "newCharacters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ]
+    },
+    {
+      "id": "c05-wwc-bracelet",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真",
+        "苍角",
+        "月城柳",
+        "星见雅"
+      ]
+    },
+    {
+      "id": "d05-noah-archive-angels-folder",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "d05-noah-archive-angels-postcard",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "d05-noah-archive-angels-poster",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "d05-noah-archive-angels-acrylic",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-6",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-7",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-8",
+      "oldCharacters": [],
+      "newCharacters": [
+        "比利"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-9",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-11",
+      "oldCharacters": [],
+      "newCharacters": [
+        "丽娜"
+      ]
+    },
+    {
+      "id": "c02-thoya-p11-clear-card-12",
+      "oldCharacters": [],
+      "newCharacters": [
+        "可琳"
+      ]
+    },
+    {
+      "id": "b01-gk-rosca-silver",
+      "oldCharacters": [],
+      "newCharacters": [
+        "维琳娜",
+        "诺姆"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-1",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "耀嘉音",
+        "伊芙琳"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-2",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "爱丽丝",
+        "浮波柚叶"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-badge-4",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "克拉蕾",
+        "洛克茜"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-1",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "耀嘉音",
+        "伊芙琳"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-2",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "爱丽丝",
+        "浮波柚叶"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-stamp-4",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "克拉蕾",
+        "洛克茜"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-1",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "耀嘉音",
+        "伊芙琳"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-2",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "爱丽丝",
+        "浮波柚叶"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p5-shell-charm-4",
+      "oldCharacters": [
+        "雨果"
+      ],
+      "newCharacters": [
+        "克拉蕾",
+        "洛克茜"
+      ]
+    },
+    {
+      "id": "c06-p10-animal-left",
+      "oldCharacters": [],
+      "newCharacters": [
+        "克拉蕾",
+        "洛克茜"
+      ]
+    },
+    {
+      "id": "c07-via-exchange-butterfly",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ]
+    },
+    {
+      "id": "kkomda-blanket-phaethon",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "伊埃斯"
+      ]
+    },
+    {
+      "id": "d05-noah-archive-robot-folder",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "newName": "随便观合影旧版·文件夹"
+    },
+    {
+      "id": "d05-noah-archive-robot-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "newName": "随便观合影旧版·逆向明信片"
+    },
+    {
+      "id": "d05-noah-archive-robot-poster",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶释渊"
+      ],
+      "newName": "随便观合影旧版·艺术微喷海报"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "b04-cat-angels-beat-memo",
+      "reason": "单品裁图仅55×62像素，以粉绿边框、蝴蝶结及字样为主；原菜单也无足够清晰个体。不能仅以妄想天使系列标题自动补全三位。建议清空团体角色标签、保留角色待确认。"
+    },
+    {
+      "id": "c04-bc-clear-card-group",
+      "reason": "已看单品和原菜单，确有多人Q版，但人物太小，不能可靠命名；不按附近系列或发色套入阵营名单。"
+    }
+  ],
+  "verification": {
+    "onlyReviewedFieldsChanged": true,
+    "productIdsPreserved": true,
+    "pricesAndImagesPreserved": true,
+    "catalogueAndRuntimeChanges": 58,
+    "nodeTests": 61,
+    "scriptSyntax": "passed",
+    "offlineArchive": "passed",
+    "ui": {
+      "Chrome": "passed",
+      "Codex IAB": "passed",
+      "LowellGroups": [
+        "赛斯",
+        "赛维里安"
+      ],
+      "LowellFilterEachCharacter": "1 unique product, 2 corresponding groups",
+      "A06PairCorrections": "three variants each displayed under both corrected character groups",
+      "removedCollectiveCharacterOptions": true
+    },
+    "catalogueTotals": {
+      "products": 4217,
+      "tagged": 3391,
+      "untagged": 826,
+      "bangboo": 115
+    }
+  },
+  "staleNotesRemoved": [
+    "a06-maomaotou-p5-shell-badge-1",
+    "a06-maomaotou-p5-shell-stamp-1",
+    "a06-maomaotou-p5-shell-charm-1",
+    "a06-maomaotou-p5-shell-badge-2",
+    "a06-maomaotou-p5-shell-stamp-2",
+    "a06-maomaotou-p5-shell-charm-2",
+    "a06-maomaotou-p5-shell-badge-3",
+    "a06-maomaotou-p5-shell-stamp-3",
+    "a06-maomaotou-p5-shell-charm-3",
+    "a06-maomaotou-p5-shell-badge-4",
+    "a06-maomaotou-p5-shell-stamp-4",
+    "a06-maomaotou-p5-shell-charm-4"
+  ]
+}

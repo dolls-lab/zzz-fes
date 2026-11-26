@@ -1,0 +1,581 @@
+{
+  "boothFacts": {
+    "number": "D09",
+    "name": "邦布帮&KKOMDA",
+    "hall": "4号馆同人区",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "venue": "杭州大会展中心",
+    "creator": {
+      "name": "KKOMDA",
+      "xhsId": "42207877907",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/66f613e1000000001e00d422?channel_type=web_note_detail_r10&parent_page_channel_type=web_profile_board&xsec_token=ABaRK5HhfZp7v8YMS_RdpLkjs1_A5cjTHcHAF58YS3sQI=&xsec_source=pc_user"
+    },
+    "creatorVerification": "小红书号由root通过作者主页直接核对后写入source.json。",
+    "source": "参展时间、地点、摊号及联合摊位名见menu-1；制品和活动见menu-2、menu-3。",
+    "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed"
+  },
+  "products": [
+    {
+      "id": "kkomda-faction-stand-angels",
+      "name": "阵营小立牌·妄想天使款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 50,
+      "unit": "件",
+      "note": "整版阵营款50元/件；原图未列其中单个角色的独立售价。角色依据阵营图样辨识。",
+      "sourceImage": 2,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-faction-stand-angels.webp",
+        "alt": "阵营小立牌·妄想天使款 · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 324,
+        "sourcePoster": "assets/d09-kkomda/menu-2.webp"
+      }
+    },
+    {
+      "id": "kkomda-faction-stand-cunning-hares",
+      "name": "阵营小立牌·狡兔屋款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "妮可",
+        "安比",
+        "猫又",
+        "比利"
+      ],
+      "price": 50,
+      "unit": "件",
+      "note": "整版阵营款50元/件；原图未列其中单个角色的独立售价。角色依据阵营图样辨识。",
+      "sourceImage": 2,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-faction-stand-cunning-hares.webp",
+        "alt": "阵营小立牌·狡兔屋款 · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 324,
+        "sourcePoster": "assets/d09-kkomda/menu-2.webp"
+      }
+    },
+    {
+      "id": "kkomda-faction-stand-section6",
+      "name": "阵营小立牌·对空六课款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳",
+        "星见雅",
+        "苍角",
+        "浅羽悠真"
+      ],
+      "price": 50,
+      "unit": "件",
+      "note": "原图标注少量。整版阵营款50元/件；原图未列其中单个角色的独立售价。角色依据阵营图样辨识。",
+      "sourceImage": 2,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-faction-stand-section6.webp",
+        "alt": "阵营小立牌·对空六课款 · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 324,
+        "sourcePoster": "assets/d09-kkomda/menu-2.webp"
+      }
+    },
+    {
+      "id": "kkomda-faction-stand-victoria",
+      "name": "阵营小立牌·维多利亚家政款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "莱卡恩"
+      ],
+      "price": 50,
+      "unit": "件",
+      "note": "原图标注少量。整版阵营款50元/件；原图未列其中单个角色的独立售价。角色依据阵营图样辨识。",
+      "sourceImage": 2,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-faction-stand-victoria.webp",
+        "alt": "阵营小立牌·维多利亚家政款 · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 324,
+        "sourcePoster": "assets/d09-kkomda/menu-2.webp"
+      }
+    },
+    {
+      "id": "kkomda-care-sticker-pack",
+      "name": "别忘记查收关心贴纸包",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "赛维里安",
+        "橘福福",
+        "艾莲",
+        "星见雅",
+        "月城柳",
+        "仪玄"
+      ],
+      "price": 20,
+      "unit": "套",
+      "note": "按整套贴纸包售卖；原图未写贴纸总张数及逐款角色名，保留整套图样。",
+      "sourceImage": 2,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-care-sticker-pack.webp",
+        "alt": "别忘记查收关心贴纸包 · 原摊宣独立裁图",
+        "sourceWidth": 696,
+        "sourceHeight": 245,
+        "sourcePoster": "assets/d09-kkomda/menu-2.webp"
+      },
+      "sourceKey": "d09-kkomda",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "kkomda-care-sticker-pack"
+      }
+    },
+    {
+      "id": "kkomda-phaethon-random-postcard-gift",
+      "name": "法厄同进阶攻略·随机明信片（满赠）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "薇薇安",
+        "希希芙",
+        "星徽·比利",
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "张",
+      "note": "购物每满100元赠随机明信片1张；共4款，随机发放，可按消费金额累计赠送。不是可自选的4个单款。按KKOMDA原摊宣记录；是否与联合摊主活动共用消费金额未说明。",
+      "sourceImage": 2,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-phaethon-random-postcard-gift.webp",
+        "alt": "法厄同进阶攻略·随机明信片（满赠） · 原摊宣独立裁图",
+        "sourceWidth": 757,
+        "sourceHeight": 382,
+        "sourcePoster": "assets/d09-kkomda/menu-2.webp"
+      }
+    },
+    {
+      "id": "kkomda-blanket-phaethon",
+      "name": "牛奶羊羔绒毛毯·法厄同进阶攻略款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃",
+        "伊埃斯"
+      ],
+      "price": 128,
+      "unit": "件",
+      "note": "原图未标尺寸；图示为完整毛毯款式。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-blanket-phaethon.webp",
+        "alt": "牛奶羊羔绒毛毯·法厄同进阶攻略款 · 原摊宣独立裁图",
+        "sourceWidth": 308,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-blanket-care",
+      "name": "牛奶羊羔绒毛毯·别忘记查收关心款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真",
+        "月城柳",
+        "艾莲",
+        "星见雅",
+        "橘福福"
+      ],
+      "price": 128,
+      "unit": "件",
+      "note": "原图未标尺寸；图示为完整毛毯款式。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-blanket-care.webp",
+        "alt": "牛奶羊羔绒毛毯·别忘记查收关心款 · 原摊宣独立裁图",
+        "sourceWidth": 310,
+        "sourceHeight": 166,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      },
+      "sourceKey": "d09-kkomda",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "kkomda-blanket-care"
+      }
+    },
+    {
+      "id": "kkomda-dual-stand-vivian",
+      "name": "两用小立牌·薇薇安款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 28,
+      "unit": "款",
+      "note": "同一款的两用展示，按完整包装图裁切，不拆分为两件。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-dual-stand-vivian.webp",
+        "alt": "两用小立牌·薇薇安款 · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-dual-stand-starlight-billy",
+      "name": "两用小立牌·星徽·比利款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "星徽·比利"
+      ],
+      "price": 28,
+      "unit": "款",
+      "note": "同一款的两用展示，按完整包装图裁切，不拆分为两件。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-dual-stand-starlight-billy.webp",
+        "alt": "两用小立牌·星徽·比利款 · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-dual-stand-cissia",
+      "name": "两用小立牌·希希芙款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 28,
+      "unit": "款",
+      "note": "同一款的两用展示，按完整包装图裁切，不拆分为两件。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-dual-stand-cissia.webp",
+        "alt": "两用小立牌·希希芙款 · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-dual-stand-remielle",
+      "name": "两用小立牌·蕾米埃尔款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 28,
+      "unit": "款",
+      "note": "同一款的两用展示，按完整包装图裁切，不拆分为两件。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-dual-stand-remielle.webp",
+        "alt": "两用小立牌·蕾米埃尔款 · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-dual-stand-phaethon",
+      "name": "两用小立牌·法厄同款",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "price": 28,
+      "unit": "款",
+      "note": "同一款的两用展示，按完整包装图裁切，不拆分为两件。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-dual-stand-phaethon.webp",
+        "alt": "两用小立牌·法厄同款 · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-liuyin-badge-set",
+      "name": "琉音吧唧套组",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "琉音"
+      ],
+      "price": 28,
+      "unit": "件",
+      "note": "包装内文为「琉音双闪吧唧套组」；图示3枚徽章，按完整套组售卖。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-liuyin-badge-set.webp",
+        "alt": "琉音吧唧套组 · 原摊宣独立裁图",
+        "sourceWidth": 289,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-liuyin-door-hanger",
+      "name": "琉音门挂",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "琉音"
+      ],
+      "price": 10,
+      "unit": "件",
+      "note": "原图注明「图为正背面展示」；两面图案对应同一件门挂。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-liuyin-door-hanger.webp",
+        "alt": "琉音门挂 · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 323,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-liuyin-zhao-wood-stand",
+      "name": "琉音&照木质立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "琉音",
+        "照"
+      ],
+      "price": 30,
+      "unit": "件",
+      "note": "两角色同框的完整木质立牌，未拆售。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-liuyin-zhao-wood-stand.webp",
+        "alt": "琉音&照木质立牌 · 原摊宣独立裁图",
+        "sourceWidth": 253,
+        "sourceHeight": 245,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-remielle-badge-set",
+      "name": "蕾米埃尔徽章套组",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 25,
+      "unit": "件",
+      "note": "图示2枚徽章，按完整套组售卖。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-remielle-badge-set.webp",
+        "alt": "蕾米埃尔徽章套组 · 原摊宣独立裁图",
+        "sourceWidth": 290,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-yeshunguang-wood-stand",
+      "name": "叶瞬光木质多插立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 36,
+      "unit": "件",
+      "note": "多插结构属于一件完整立牌。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-yeshunguang-wood-stand.webp",
+        "alt": "叶瞬光木质多插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 325,
+        "sourceHeight": 200,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-yeshunguang-memo",
+      "name": "叶瞬光便签本",
+      "category": "文具",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 20,
+      "unit": "件",
+      "note": "原图注明「图为封面+内页展示」；保留整体展示，不把内页分成单售商品。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-yeshunguang-memo.webp",
+        "alt": "叶瞬光便签本 · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 324,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-angels-ceramic-coaster",
+      "name": "妄想天使浮雕陶瓷杯垫",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "price": 20,
+      "unit": "件",
+      "note": "三角色同框的一个杯垫。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-angels-ceramic-coaster.webp",
+        "alt": "妄想天使浮雕陶瓷杯垫 · 原摊宣独立裁图",
+        "sourceWidth": 335,
+        "sourceHeight": 322,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    },
+    {
+      "id": "kkomda-frank-laser-card-set",
+      "name": "FRANK镭射明信片方卡套组",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "南宫羽",
+        "千夏",
+        "橘福福",
+        "薇薇安",
+        "艾莲"
+      ],
+      "price": 30,
+      "unit": "套",
+      "note": "原图明确一套6张；未列单张售价，保留完整六张套组图。",
+      "sourceImage": 3,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-frank-laser-card-set.webp",
+        "alt": "FRANK镭射明信片方卡套组 · 原摊宣独立裁图",
+        "sourceWidth": 299,
+        "sourceHeight": 197,
+        "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "kkomda-event-stamping",
+      "title": "会场限定印章盖印活动",
+      "type": "stamping",
+      "sourceImage": 2,
+      "creatorName": "KKOMDA",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+      "condition": "在摊位任意消费并关注 @KKOMDA 和 @Frank_p_lee，即可获得会场限定印章盖印机会。",
+      "note": "图示4款印章；原文没有说明款式选择或次数。该活动提供盖印机会，不是赠送实体印章。",
+      "image": {
+        "src": "assets/d09-kkomda/products/kkomda-event-stamping.webp",
+        "alt": "会场限定印章款式展示 · 原摊宣独立裁图",
+        "sourceWidth": 821,
+        "sourceHeight": 235,
+        "sourcePoster": "assets/d09-kkomda/menu-2.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "productIds": [
+        "kkomda-care-sticker-pack",
+        "kkomda-frank-laser-card-set"
+      ],
+      "field": "individual_character_names",
+      "reason": "菜单没有逐款写角色姓名；两项都为整套售卖，不推断额外的独立可选款。"
+    },
+    {
+      "activityIds": [
+        "kkomda-event-stamping"
+      ],
+      "field": "selection_and_frequency",
+      "reason": "原文仅列盖印条件和4款预览，未说明一次可盖多少款或如何选款。"
+    }
+  ],
+  "counts": {
+    "products": 21,
+    "independentProductImages": 21,
+    "sale": 20,
+    "gift": 1,
+    "free": 0,
+    "activities": 1,
+    "activityImages": 1,
+    "savedOriginals": 3
+  },
+  "method": "逐页视觉读取；保留套组与随机赠品的原始售卖/领取单位；原生像素精确裁切为lossless WebP，重新解码与原图对应区域逐像素校验。",
+  "deduplication": "menu-1是封面，无商品条目；menu-2与menu-3的20个售卖选项无重复。相同角色不同载体保留为不同商品。"
+}

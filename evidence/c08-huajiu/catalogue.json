@@ -1,0 +1,987 @@
+{
+  "boothFacts": {
+    "number": "C08",
+    "name": "异世界狂欢",
+    "event": "绝区零FES2026",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "location": "杭州大会展中心4号馆",
+    "creator": {
+      "name": "花久花酒",
+      "xhsId": "26586135124",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+    "description": "The Wonderland同人企划，三天均在；每天10—11点可签名，到场有随机无料小卡。"
+  },
+  "products": [
+    {
+      "id": "c08-hj-angel-badge",
+      "name": "蕾米埃尔·修女·烫色双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "96×63mm，热烫镭射银、素面镭射。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-badge.webp",
+        "alt": "蕾米埃尔·修女·烫色双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 304,
+        "sourceHeight": 427,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-angel-instax",
+      "name": "蕾米埃尔·修女·触感银拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 7,
+      "unit": "个",
+      "note": "65×100mm，触感银。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-instax.webp",
+        "alt": "蕾米埃尔·修女·触感银拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 288,
+        "sourceHeight": 440,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-angel-lace",
+      "name": "蕾米埃尔·修女·蕾丝镂空明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "140×100mm，珠光。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-lace.webp",
+        "alt": "蕾米埃尔·修女·蕾丝镂空明信片 · 原摊宣独立裁图",
+        "sourceWidth": 307,
+        "sourceHeight": 418,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-angel-holo",
+      "name": "蕾米埃尔·修女·双面逆向镭射票",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "210×70mm，素面镭射。原图上、下为同一张正背面，单品小图优先展示正面，不拆成两款。",
+      "sourceImage": 4,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-holo.webp",
+        "alt": "蕾米埃尔·修女·双面逆向镭射票 · 原摊宣独立裁图",
+        "sourceWidth": 257,
+        "sourceHeight": 766,
+        "sourcePoster": "assets/c08-huajiu/menu-4.webp"
+      }
+    },
+    {
+      "id": "c08-hj-angel-shikishi",
+      "name": "蕾米埃尔·修女·包边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "210×140mm，流沙包边、触感膜。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-shikishi.webp",
+        "alt": "蕾米埃尔·修女·包边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 299,
+        "sourceHeight": 449,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-angel-stand",
+      "name": "蕾米埃尔·修女·双插立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 48,
+      "unit": "个",
+      "note": "200×130mm，彩窗、素面镭射；双插部件完整保留。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-stand.webp",
+        "alt": "蕾米埃尔·修女·双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 310,
+        "sourceHeight": 427,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-angel-gem",
+      "name": "蕾米埃尔·修女·宝石亚克力",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "70×50×8mm，双面宝石切割、镭射碎玻璃。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-gem.webp",
+        "alt": "蕾米埃尔·修女·宝石亚克力 · 原摊宣独立裁图",
+        "sourceWidth": 310,
+        "sourceHeight": 298,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-badge",
+      "name": "叶瞬光·骑士·烫色双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "96×63mm，热烫镭射银、素面镭射。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-badge.webp",
+        "alt": "叶瞬光·骑士·烫色双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 306,
+        "sourceHeight": 427,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-instax",
+      "name": "叶瞬光·骑士·触感银拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 7,
+      "unit": "个",
+      "note": "65×100mm，触感银。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-instax.webp",
+        "alt": "叶瞬光·骑士·触感银拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 287,
+        "sourceHeight": 440,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-lace",
+      "name": "叶瞬光·骑士·蕾丝镂空明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "140×100mm，珠光。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-lace.webp",
+        "alt": "叶瞬光·骑士·蕾丝镂空明信片 · 原摊宣独立裁图",
+        "sourceWidth": 306,
+        "sourceHeight": 418,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-holo",
+      "name": "叶瞬光·骑士·双面逆向镭射票",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "210×70mm，素面镭射。原图上、下为同一张正背面，单品小图优先展示正面，不拆成两款。",
+      "sourceImage": 4,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-holo.webp",
+        "alt": "叶瞬光·骑士·双面逆向镭射票 · 原摊宣独立裁图",
+        "sourceWidth": 257,
+        "sourceHeight": 766,
+        "sourcePoster": "assets/c08-huajiu/menu-4.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-shikishi",
+      "name": "叶瞬光·骑士·包边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "210×140mm，流沙包边、触感膜。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-shikishi.webp",
+        "alt": "叶瞬光·骑士·包边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 300,
+        "sourceHeight": 449,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-stand",
+      "name": "叶瞬光·骑士·双插立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 48,
+      "unit": "个",
+      "note": "200×130mm，彩窗、素面镭射；双插部件完整保留。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-stand.webp",
+        "alt": "叶瞬光·骑士·双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 312,
+        "sourceHeight": 427,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-gem",
+      "name": "叶瞬光·骑士·宝石亚克力",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "70×50×8mm，双面宝石切割、镭射碎玻璃。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-gem.webp",
+        "alt": "叶瞬光·骑士·宝石亚克力 · 原摊宣独立裁图",
+        "sourceWidth": 312,
+        "sourceHeight": 298,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-succubus-badge",
+      "name": "蕾米埃尔·魅魔·烫色双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "96×63mm，热烫镭射银、素面镭射。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-badge.webp",
+        "alt": "蕾米埃尔·魅魔·烫色双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 307,
+        "sourceHeight": 427,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-succubus-instax",
+      "name": "蕾米埃尔·魅魔·触感银拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 7,
+      "unit": "个",
+      "note": "65×100mm，触感银。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-instax.webp",
+        "alt": "蕾米埃尔·魅魔·触感银拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 289,
+        "sourceHeight": 440,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-succubus-lace",
+      "name": "蕾米埃尔·魅魔·蕾丝镂空明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "140×100mm，珠光。",
+      "sourceImage": 3,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-lace.webp",
+        "alt": "蕾米埃尔·魅魔·蕾丝镂空明信片 · 原摊宣独立裁图",
+        "sourceWidth": 306,
+        "sourceHeight": 418,
+        "sourcePoster": "assets/c08-huajiu/menu-3.webp"
+      }
+    },
+    {
+      "id": "c08-hj-succubus-holo",
+      "name": "蕾米埃尔·魅魔·双面逆向镭射票",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "个",
+      "note": "210×70mm，素面镭射。原图上、下为同一张正背面，单品小图优先展示正面，不拆成两款。",
+      "sourceImage": 4,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-holo.webp",
+        "alt": "蕾米埃尔·魅魔·双面逆向镭射票 · 原摊宣独立裁图",
+        "sourceWidth": 258,
+        "sourceHeight": 766,
+        "sourcePoster": "assets/c08-huajiu/menu-4.webp"
+      }
+    },
+    {
+      "id": "c08-hj-succubus-shikishi",
+      "name": "蕾米埃尔·魅魔·包边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "210×140mm，流沙包边、触感膜。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-shikishi.webp",
+        "alt": "蕾米埃尔·魅魔·包边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 300,
+        "sourceHeight": 449,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-succubus-stand",
+      "name": "蕾米埃尔·魅魔·双插立牌",
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 48,
+      "unit": "个",
+      "note": "200×130mm，彩窗、素面镭射；双插部件完整保留。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-stand.webp",
+        "alt": "蕾米埃尔·魅魔·双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 310,
+        "sourceHeight": 427,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-succubus-gem",
+      "name": "蕾米埃尔·魅魔·宝石亚克力",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "70×50×8mm，双面宝石切割、镭射碎玻璃。",
+      "sourceImage": 5,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-gem.webp",
+        "alt": "蕾米埃尔·魅魔·宝石亚克力 · 原摊宣独立裁图",
+        "sourceWidth": 310,
+        "sourceHeight": 298,
+        "sourcePoster": "assets/c08-huajiu/menu-5.webp"
+      }
+    },
+    {
+      "id": "c08-hj-angel-set",
+      "name": "蕾米埃尔·修女整套周边（7件）",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 145,
+      "unit": "套",
+      "note": "包含吧唧、拍立得、蕾丝明信片、双面镭射票、包边色纸、双插立牌、宝石亚克力。购买单套赠对应纸袋、合影透卡、一套小卡；若库存凑不齐角色套组则改为满145赠，现场为准。纸袋每款限300个，送完为止。图为原帖7件单品裁片组成的内容概览。",
+      "sourceImage": 6,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "componentIds": [
+        "c08-hj-angel-badge",
+        "c08-hj-angel-instax",
+        "c08-hj-angel-lace",
+        "c08-hj-angel-holo",
+        "c08-hj-angel-shikishi",
+        "c08-hj-angel-stand",
+        "c08-hj-angel-gem"
+      ],
+      "imageStatus": "component_overview",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-set.webp",
+        "alt": "蕾米埃尔·修女套组 · 真实单品内容概览",
+        "sourceWidth": 1200,
+        "sourceHeight": 800,
+        "sourcePoster": "assets/c08-huajiu/menu-6.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-set",
+      "name": "叶瞬光·骑士整套周边（7件）",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 145,
+      "unit": "套",
+      "note": "包含吧唧、拍立得、蕾丝明信片、双面镭射票、包边色纸、双插立牌、宝石亚克力。购买单套赠对应纸袋、合影透卡、一套小卡；若库存凑不齐角色套组则改为满145赠，现场为准。纸袋每款限300个，送完为止。图为原帖7件单品裁片组成的内容概览。",
+      "sourceImage": 6,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "componentIds": [
+        "c08-hj-swordsman-badge",
+        "c08-hj-swordsman-instax",
+        "c08-hj-swordsman-lace",
+        "c08-hj-swordsman-holo",
+        "c08-hj-swordsman-shikishi",
+        "c08-hj-swordsman-stand",
+        "c08-hj-swordsman-gem"
+      ],
+      "imageStatus": "component_overview",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-set.webp",
+        "alt": "叶瞬光·骑士套组 · 真实单品内容概览",
+        "sourceWidth": 1200,
+        "sourceHeight": 800,
+        "sourcePoster": "assets/c08-huajiu/menu-6.webp"
+      }
+    },
+    {
+      "id": "c08-hj-succubus-set",
+      "name": "蕾米埃尔·魅魔整套周边（7件）",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 145,
+      "unit": "套",
+      "note": "包含吧唧、拍立得、蕾丝明信片、双面镭射票、包边色纸、双插立牌、宝石亚克力。购买单套赠对应纸袋、合影透卡、一套小卡；若库存凑不齐角色套组则改为满145赠，现场为准。纸袋每款限300个，送完为止。图为原帖7件单品裁片组成的内容概览。",
+      "sourceImage": 6,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "componentIds": [
+        "c08-hj-succubus-badge",
+        "c08-hj-succubus-instax",
+        "c08-hj-succubus-lace",
+        "c08-hj-succubus-holo",
+        "c08-hj-succubus-shikishi",
+        "c08-hj-succubus-stand",
+        "c08-hj-succubus-gem"
+      ],
+      "imageStatus": "component_overview",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-set.webp",
+        "alt": "蕾米埃尔·魅魔套组 · 真实单品内容概览",
+        "sourceWidth": 1200,
+        "sourceHeight": 800,
+        "sourcePoster": "assets/c08-huajiu/menu-6.webp"
+      }
+    },
+    {
+      "id": "c08-hj-promeia-badge",
+      "name": "PROMEIA·双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "PROMEIA"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "70×43mm，素面镭射。角色名称按商品大字PROMEIA保留，中文名未见本来源。",
+      "sourceImage": 7,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-promeia-badge.webp",
+        "alt": "PROMEIA·双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 586,
+        "sourceHeight": 585,
+        "sourcePoster": "assets/c08-huajiu/menu-7.webp"
+      }
+    },
+    {
+      "id": "c08-hj-promeia-instax",
+      "name": "PROMEIA·双面逆向拍立得",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "PROMEIA"
+      ],
+      "price": 7,
+      "unit": "个",
+      "note": "65×100mm，素面镭射；正背面同一张。角色名称按商品大字PROMEIA保留，中文名未见本来源。",
+      "sourceImage": 7,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-promeia-instax.webp",
+        "alt": "PROMEIA·双面逆向拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 691,
+        "sourceHeight": 573,
+        "sourcePoster": "assets/c08-huajiu/menu-7.webp"
+      }
+    },
+    {
+      "id": "c08-hj-promeia-postcard",
+      "name": "PROMEIA·触感银明信片",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "PROMEIA"
+      ],
+      "price": 10,
+      "unit": "个",
+      "note": "140×100mm，触感银。角色名称按商品大字PROMEIA保留，中文名未见本来源。",
+      "sourceImage": 7,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-promeia-postcard.webp",
+        "alt": "PROMEIA·触感银明信片 · 原摊宣独立裁图",
+        "sourceWidth": 421,
+        "sourceHeight": 589,
+        "sourcePoster": "assets/c08-huajiu/menu-7.webp"
+      }
+    },
+    {
+      "id": "c08-hj-promeia-gem",
+      "name": "PROMEIA·宝石亚克力",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "PROMEIA"
+      ],
+      "price": 30,
+      "unit": "个",
+      "note": "70×52×8mm，双面宝石切割、镭射光柱。角色名称按商品大字PROMEIA保留，中文名未见本来源。",
+      "sourceImage": 7,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-promeia-gem.webp",
+        "alt": "PROMEIA·宝石亚克力 · 原摊宣独立裁图",
+        "sourceWidth": 586,
+        "sourceHeight": 585,
+        "sourcePoster": "assets/c08-huajiu/menu-7.webp"
+      }
+    },
+    {
+      "id": "c08-hj-promeia-shikishi",
+      "name": "PROMEIA·包边色纸",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "PROMEIA"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "210×140mm，镭射包边、亮膜。角色名称按商品大字PROMEIA保留，中文名未见本来源。",
+      "sourceImage": 7,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-promeia-shikishi.webp",
+        "alt": "PROMEIA·包边色纸 · 原摊宣独立裁图",
+        "sourceWidth": 407,
+        "sourceHeight": 609,
+        "sourcePoster": "assets/c08-huajiu/menu-7.webp"
+      }
+    },
+    {
+      "id": "c08-hj-demon-badge",
+      "name": "蕾米埃尔Q版·双闪吧唧",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "58mm，珍珠白。",
+      "sourceImage": 8,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-demon-badge.webp",
+        "alt": "蕾米埃尔Q版·双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 520,
+        "sourceHeight": 518,
+        "sourcePoster": "assets/c08-huajiu/menu-8.webp"
+      }
+    },
+    {
+      "id": "c08-hj-demon-magnet",
+      "name": "蕾米埃尔Q版·磁吸冰箱贴",
+      "category": "冰箱贴",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "60×60×6mm，软磁。",
+      "sourceImage": 8,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-demon-magnet.webp",
+        "alt": "蕾米埃尔Q版·磁吸冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 467,
+        "sourceHeight": 468,
+        "sourcePoster": "assets/c08-huajiu/menu-8.webp"
+      }
+    },
+    {
+      "id": "c08-hj-demon-thick",
+      "name": "蕾米埃尔Q版·厚坨坨",
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "57×60×8mm，彩窗。",
+      "sourceImage": 8,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-demon-thick.webp",
+        "alt": "蕾米埃尔Q版·厚坨坨 · 原摊宣独立裁图",
+        "sourceWidth": 518,
+        "sourceHeight": 513,
+        "sourcePoster": "assets/c08-huajiu/menu-8.webp"
+      }
+    },
+    {
+      "id": "c08-hj-demon-spring",
+      "name": "蕾米埃尔Q版·弹簧摇摇乐",
+      "category": "其他",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 16,
+      "unit": "个",
+      "note": "53×47mm，弹簧结构。",
+      "sourceImage": 8,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-demon-spring.webp",
+        "alt": "蕾米埃尔Q版·弹簧摇摇乐 · 原摊宣独立裁图",
+        "sourceWidth": 345,
+        "sourceHeight": 544,
+        "sourcePoster": "assets/c08-huajiu/menu-8.webp"
+      }
+    },
+    {
+      "id": "c08-hj-demon-charm",
+      "name": "蕾米埃尔Q版·仿滴胶挂件",
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "65×57mm，彩窗。",
+      "sourceImage": 8,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-demon-charm.webp",
+        "alt": "蕾米埃尔Q版·仿滴胶挂件 · 原摊宣独立裁图",
+        "sourceWidth": 520,
+        "sourceHeight": 517,
+        "sourcePoster": "assets/c08-huajiu/menu-8.webp"
+      }
+    },
+    {
+      "id": "c08-hj-swordsman-bag-gift",
+      "name": "叶瞬光骑士纸袋（套组赠品）",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "购买对应角色145元单套赠对应纸袋、合影透卡和一套小卡。若库存凑不齐角色套组则改为满145元赠，以现场为准；纸袋每款限300个，数量有限送完为止。原图正背两面为同一袋；底部赠品装饰覆盖部分外观。",
+      "sourceImage": 6,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-swordsman-bag-gift.webp",
+        "alt": "叶瞬光骑士纸袋（套组赠品） · 原摊宣独立裁图",
+        "sourceWidth": 209,
+        "sourceHeight": 243,
+        "sourcePoster": "assets/c08-huajiu/menu-6.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "c08-hj-angel-bag-gift",
+      "name": "蕾米埃尔修女纸袋（套组赠品）",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "购买对应角色145元单套赠对应纸袋、合影透卡和一套小卡。若库存凑不齐角色套组则改为满145元赠，以现场为准；纸袋每款限300个，数量有限送完为止。原图正背两面为同一袋；底部赠品装饰覆盖部分外观。",
+      "sourceImage": 6,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-angel-bag-gift.webp",
+        "alt": "蕾米埃尔修女纸袋（套组赠品） · 原摊宣独立裁图",
+        "sourceWidth": 209,
+        "sourceHeight": 246,
+        "sourcePoster": "assets/c08-huajiu/menu-6.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "c08-hj-succubus-bag-gift",
+      "name": "蕾米埃尔魅魔纸袋（套组赠品）",
+      "category": "包袋",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": null,
+      "unit": "个",
+      "note": "购买对应角色145元单套赠对应纸袋、合影透卡和一套小卡。若库存凑不齐角色套组则改为满145元赠，以现场为准；纸袋每款限300个，数量有限送完为止。原图正背两面为同一袋；底部赠品装饰覆盖部分外观。",
+      "sourceImage": 6,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-succubus-bag-gift.webp",
+        "alt": "蕾米埃尔魅魔纸袋（套组赠品） · 原摊宣独立裁图",
+        "sourceWidth": 209,
+        "sourceHeight": 248,
+        "sourcePoster": "assets/c08-huajiu/menu-6.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "c08-hj-card-set-gift",
+      "name": "小卡一套（套组赠品）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "蕾米埃尔",
+        "叶瞬光"
+      ],
+      "price": null,
+      "unit": "套",
+      "note": "购买对应角色145元单套赠对应纸袋、合影透卡和一套小卡。若库存凑不齐角色套组则改为满145元赠，以现场为准；纸袋每款限300个，数量有限送完为止。图示叠放小卡为整体赠送一套，不拆单张领取；具体张数未明确，原图尺寸很小。",
+      "sourceImage": 6,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c08-huajiu/products/c08-hj-card-set-gift.webp",
+        "alt": "小卡一套（套组赠品） · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 78,
+        "sourcePoster": "assets/c08-huajiu/menu-6.webp"
+      },
+      "imageStatus": "low_resolution"
+    },
+    {
+      "id": "c08-hj-clear-photo-gift",
+      "name": "合影透卡（套组赠品，图样待公布）",
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [],
+      "price": null,
+      "unit": "张",
+      "note": "购买对应角色145元单套赠对应纸袋、合影透卡和一套小卡。若库存凑不齐角色套组则改为满145元赠，以现场为准；纸袋每款限300个，数量有限送完为止。原图故意打码并带问号，暂无可用商品实图，不用问号或其他商品替代。",
+      "sourceImage": 6,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "imageStatus": "placeholder",
+      "sourceKey": "c08-huajiu",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c08-hj-clear-photo-gift"
+      }
+    },
+    {
+      "id": "c08-hj-random-free-card",
+      "name": "到场随机无料小卡",
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [],
+      "price": null,
+      "unit": "张",
+      "note": "原帖正文说明到场有随机无料小卡领取；没有公布具体款式、数量、尺寸或实图。",
+      "sourceImage": null,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "imageStatus": "missing",
+      "sourceKey": "c08-huajiu",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c08-hj-random-free-card"
+      }
+    },
+    {
+      "id": "c08-hj-signature",
+      "name": "花久花酒现场签名（每天10—11点）",
+      "category": "活动",
+      "acquisition": "unknown",
+      "characters": [],
+      "price": null,
+      "unit": "次",
+      "note": "原帖正文明确三天都在，每天上午10—11点可签名；这是活动机会，不是出售签名制品。是否收费、可签载体与其他条件未写。",
+      "sourceImage": null,
+      "creatorName": "花久花酒",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+      "imageStatus": "missing",
+      "sourceKey": "c08-huajiu",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c08-hj-signature"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "image",
+      "productIds": [
+        "c08-hj-clear-photo-gift",
+        "c08-hj-random-free-card",
+        "c08-hj-signature"
+      ],
+      "reason": "合影透卡故意打码未公布；随机无料和签名仅见正文，无实图。"
+    },
+    {
+      "field": "characters",
+      "reason": "PROMEIA未见中文名；该页小字同时出现SYLVIA/Soukaku等模板文字，未据此改名，保留商品大标题PROMEIA。"
+    },
+    {
+      "field": "imageResolution",
+      "productIds": [
+        "c08-hj-card-set-gift"
+      ],
+      "reason": "小卡套组只在套餐赠品缩略图出现，具体数量未写；裁图保留完整叠放概览。"
+    }
+  ],
+  "counts": {
+    "products": 41,
+    "sale": 34,
+    "gift": 5,
+    "free": 1,
+    "unknown": 1,
+    "exactCrops": 35,
+    "componentOverviews": 3,
+    "missingImages": 3,
+    "savedOriginals": 8
+  },
+  "method": "原图公开的单品逐款裁图；正背面和套组不误拆；未公布赠品与仅文字活动如实留空。"
+}

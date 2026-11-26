@@ -1,0 +1,470 @@
+[
+  {
+    "id": "a09-yl-coaster",
+    "source": "menu-1.webp",
+    "box": [
+      18,
+      1066,
+      367,
+      1384
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-coaster.webp",
+    "sha256": "9d936bc29f4e5097bbdb03b1234ce863cdbcf17dc9d41ce82e2b89657d3b3d4e"
+  },
+  {
+    "id": "a09-yl-sponge",
+    "source": "menu-1.webp",
+    "box": [
+      586,
+      1097,
+      858,
+      1369
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-sponge.webp",
+    "sha256": "597620dd3a498bded3b7752dc499bd644b1bafa2d0612e3f04d0111d6147b2fc"
+  },
+  {
+    "id": "a09-yl-sticky",
+    "source": "menu-1.webp",
+    "box": [
+      25,
+      1607,
+      257,
+      1840
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-sticky.webp",
+    "sha256": "40c6b79c8de8369ab627d528fc5f2c2b2a0eaf6c95fea73d8ba358e026ff2585"
+  },
+  {
+    "id": "a09-yl-brick-smile",
+    "source": "menu-1.webp",
+    "box": [
+      26,
+      2051,
+      255,
+      2281
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-brick-smile.webp",
+    "sha256": "447d401663dde2c76374242102829c888817ee2a9e0868beadcbef80a6ce7008"
+  },
+  {
+    "id": "a09-yl-brick-flat",
+    "source": "menu-1.webp",
+    "box": [
+      27,
+      2292,
+      244,
+      2529
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-brick-flat.webp",
+    "sha256": "225acee0d59818d606100d7606d81880ca54564815649fcb98e7587cbf240fea"
+  },
+  {
+    "id": "a09-yl-key",
+    "source": "menu-3.webp",
+    "box": [
+      46,
+      1019,
+      304,
+      1389
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-key.webp",
+    "sha256": "d7d9b118c710273cf095634c81a56c6ad97486c7f94b089801a2659d26b10d2b"
+  },
+  {
+    "id": "a09-yl-poster-gift-0",
+    "source": "menu-3.webp",
+    "box": [
+      52,
+      1567,
+      281,
+      1859
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-poster-gift-0.webp",
+    "sha256": "98dbfd90dfd80e4bbfb8201b59f05ed75fe09c7b995303c1fa418cb01f501b2f"
+  },
+  {
+    "id": "a09-yl-poster-gift-1",
+    "source": "menu-3.webp",
+    "box": [
+      327,
+      1568,
+      550,
+      1859
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-poster-gift-1.webp",
+    "sha256": "fbf621c4b293ac7cdff652bbe21d0e27327e687622eebd82e77b301aec337799"
+  },
+  {
+    "id": "a09-yl-checkin",
+    "source": "menu-3.webp",
+    "box": [
+      61,
+      2116,
+      459,
+      2511
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-checkin.webp",
+    "sha256": "2ade87f16a65c1f03684f2edc807a6f5d5a207319a9c510156cfb2fccf4551b1"
+  },
+  {
+    "id": "a09-yl-polaroid-frame",
+    "source": "menu-2.webp",
+    "box": [
+      190,
+      435,
+      721,
+      1037
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-polaroid-frame.webp",
+    "sha256": "55b70f63d343ff5ef52022f6f13c9fbe1013c6346b4f187157c0c2762253d8cc"
+  },
+  {
+    "id": "a09-yl-exchange-key-0",
+    "source": "menu-4.webp",
+    "box": [
+      278,
+      349,
+      399,
+      554
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-exchange-key-0.webp",
+    "sha256": "2a3e769b57024d110113f13d5b76dcb05b225f26d8d1142c5c6025e8ab544151"
+  },
+  {
+    "id": "a09-yl-exchange-key-1",
+    "source": "menu-4.webp",
+    "box": [
+      359,
+      326,
+      462,
+      540
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-exchange-key-1.webp",
+    "sha256": "d99c64cd3a8c11d7cea4fbaaaa9ba6de3da383dcc67d7164c115235c7af23abe"
+  },
+  {
+    "id": "a09-yl-exchange-key-2",
+    "source": "menu-4.webp",
+    "box": [
+      437,
+      327,
+      543,
+      542
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-exchange-key-2.webp",
+    "sha256": "6448c4e8139c19ea463c499c976b7f66294215aa9f29e832d43d08e3ca6e2ae6"
+  },
+  {
+    "id": "a09-yl-exchange-key-3",
+    "source": "menu-4.webp",
+    "box": [
+      527,
+      350,
+      639,
+      542
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-exchange-key-3.webp",
+    "sha256": "5481bd782b9384ddef014c27671d23461f051876bacddc9bf0f4d2c5a588c93a"
+  },
+  {
+    "id": "a09-yl-exchange-badge-set",
+    "source": "menu-4.webp",
+    "box": [
+      47,
+      614,
+      400,
+      785
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-exchange-badge-set.webp",
+    "sha256": "ef606c32a9eaab5df8695fe21fc2b061af28f37d65fa8dff9548483732b13054"
+  },
+  {
+    "id": "a09-yl-free-stickers",
+    "source": "menu-4.webp",
+    "box": [
+      966,
+      223,
+      1274,
+      425
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-stickers.webp",
+    "sha256": "15de70444becadaee271b1de8047a5e1c86c1596b3eab9a39c16079f5b6df016"
+  },
+  {
+    "id": "a09-yl-free-card-0",
+    "source": "menu-4.webp",
+    "box": [
+      695,
+      490,
+      821,
+      644
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-card-0.webp",
+    "sha256": "36550a622aa35c80aaecb6f372f92338f84270e4ee12a7f7bdf5b4136691b732"
+  },
+  {
+    "id": "a09-yl-free-card-1",
+    "source": "menu-4.webp",
+    "box": [
+      799,
+      475,
+      900,
+      652
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-card-1.webp",
+    "sha256": "322f3128d5028f5a59e5f25a24d69c8669bb6bb0d54b496aedd1578eac1904d8"
+  },
+  {
+    "id": "a09-yl-free-card-2",
+    "source": "menu-4.webp",
+    "box": [
+      865,
+      500,
+      982,
+      654
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-card-2.webp",
+    "sha256": "334af8a1e7aada0b45844a64dca9247ccc51cc64ede72c96d4210cc8fdb6724d"
+  },
+  {
+    "id": "a09-yl-free-card-3",
+    "source": "menu-4.webp",
+    "box": [
+      959,
+      521,
+      1096,
+      659
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-card-3.webp",
+    "sha256": "604fcfc5feb49751dda9a8dea260455f20778f4f9f11721e6417a902f6edc520"
+  },
+  {
+    "id": "a09-yl-free-mini-0",
+    "source": "menu-4.webp",
+    "box": [
+      981,
+      768,
+      1020,
+      822
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-0.webp",
+    "sha256": "fa8eca030c7724462049591e1e9bc236ffe93fd72eaa6c6afaab30d4f499f4a6"
+  },
+  {
+    "id": "a09-yl-free-mini-1",
+    "source": "menu-4.webp",
+    "box": [
+      1016,
+      750,
+      1073,
+      801
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-1.webp",
+    "sha256": "cd3a1fc85a8b47061b8760f68a9fe95e14fcb7efc84a6d9dd53450be886bfcb3"
+  },
+  {
+    "id": "a09-yl-free-mini-2",
+    "source": "menu-4.webp",
+    "box": [
+      1071,
+      779,
+      1127,
+      833
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-2.webp",
+    "sha256": "6c74d56dedbf7f6caa72dbbe7bb8ffe6574fee0832b476259ba491fd6eaa4d4d"
+  },
+  {
+    "id": "a09-yl-free-mini-3",
+    "source": "menu-4.webp",
+    "box": [
+      1087,
+      824,
+      1137,
+      873
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-3.webp",
+    "sha256": "9f9339f9dbe5867bab1cd99a187345368028f6d8c89390a8fc6cad45ec11a647"
+  },
+  {
+    "id": "a09-yl-free-mini-4",
+    "source": "menu-4.webp",
+    "box": [
+      1083,
+      866,
+      1132,
+      912
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-4.webp",
+    "sha256": "ba9709e6f995442d67f7f174ecd2d748113d727aea13cd219f370ffb9a1237db"
+  },
+  {
+    "id": "a09-yl-free-mini-5",
+    "source": "menu-4.webp",
+    "box": [
+      1046,
+      900,
+      1101,
+      947
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-5.webp",
+    "sha256": "50937cf0a9b1409f7f479ec54046701b836e681e25b5b8e4c134f65ce74e1809"
+  },
+  {
+    "id": "a09-yl-free-mini-6",
+    "source": "menu-4.webp",
+    "box": [
+      1005,
+      902,
+      1061,
+      952
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-6.webp",
+    "sha256": "9cadf332f24639827b2b47f1c8bd64437202077277ff906b09b3aca7af4c270e"
+  },
+  {
+    "id": "a09-yl-free-mini-7",
+    "source": "menu-4.webp",
+    "box": [
+      973,
+      886,
+      1018,
+      939
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-7.webp",
+    "sha256": "bf1d0cdeec016822b18d1a709292d06ac89056be2f4cb62145e7b069b5ea7e5d"
+  },
+  {
+    "id": "a09-yl-free-mini-8",
+    "source": "menu-4.webp",
+    "box": [
+      940,
+      865,
+      983,
+      915
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-8.webp",
+    "sha256": "26de5b7ec3c312c2ccf0b70ec7f3fabeea7fea7c7f3ca1dc8455f5cc8f76e7bc"
+  },
+  {
+    "id": "a09-yl-free-mini-9",
+    "source": "menu-4.webp",
+    "box": [
+      931,
+      825,
+      980,
+      871
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-9.webp",
+    "sha256": "e9c6f262415fc94ca49b3130d4342c3b2104c2a6717b9bb0538d8c482d99f1ff"
+  },
+  {
+    "id": "a09-yl-free-mini-10",
+    "source": "menu-4.webp",
+    "box": [
+      942,
+      785,
+      985,
+      834
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-10.webp",
+    "sha256": "d9a09bd9d590ae581528d6337e4fae24c9b3d94043718249f48c29d4066b0a43"
+  },
+  {
+    "id": "a09-yl-free-mini-dessert-0",
+    "source": "menu-4.webp",
+    "box": [
+      1190,
+      756,
+      1267,
+      819
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-dessert-0.webp",
+    "sha256": "e0c52e1f19fb36f2f755f4c936218eab5621137178a952d98d0a4a5e503b0b4b"
+  },
+  {
+    "id": "a09-yl-free-mini-dessert-1",
+    "source": "menu-4.webp",
+    "box": [
+      1148,
+      810,
+      1200,
+      874
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-dessert-1.webp",
+    "sha256": "7452e800553cbec892cd4f8751d18e2f58f373b5fba4318b356f9d198618ca69"
+  },
+  {
+    "id": "a09-yl-free-mini-dessert-2",
+    "source": "menu-4.webp",
+    "box": [
+      1281,
+      811,
+      1343,
+      876
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-dessert-2.webp",
+    "sha256": "a19e442a406ec6330ad8714877e83f3c343960bd5f5d1f60780b293630a60c58"
+  },
+  {
+    "id": "a09-yl-free-mini-dessert-3",
+    "source": "menu-4.webp",
+    "box": [
+      1178,
+      875,
+      1252,
+      950
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-dessert-3.webp",
+    "sha256": "d235ebc8f722efe4f100dbfeeed96049156338106bf2b3ccc308e9f3e2acc505"
+  },
+  {
+    "id": "a09-yl-free-mini-dessert-4",
+    "source": "menu-4.webp",
+    "box": [
+      1250,
+      874,
+      1313,
+      936
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-free-mini-dessert-4.webp",
+    "sha256": "93c54e492c74b806b5305d1bcdcd2bdff404944e22000cf9fdc3fccf85c5271d"
+  },
+  {
+    "id": "a09-yl-tail-plush-0",
+    "source": "menu-5.webp",
+    "box": [
+      324,
+      81,
+      767,
+      997
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-tail-plush-0.webp",
+    "sha256": "525e515cc412f8aeaff883ea44ef5feb2f65639e389686540684faec83eb1746"
+  },
+  {
+    "id": "a09-yl-tail-plush-1",
+    "source": "menu-6.webp",
+    "box": [
+      324,
+      81,
+      767,
+      997
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-tail-plush-1.webp",
+    "sha256": "4a9641286c96e794a0fee32431464415226e6dcdb6bcaed8641fa3dd726529ae"
+  },
+  {
+    "id": "a09-yl-milk-badge",
+    "source": "menu-7.webp",
+    "box": [
+      282,
+      178,
+      872,
+      965
+    ],
+    "file": "assets/a09-yeli/products/a09-yl-milk-badge.webp",
+    "sha256": "e0ad4817bdf53237899f066b25ace26a7424956b1376760dd0a442e9a63e255c"
+  }
+]

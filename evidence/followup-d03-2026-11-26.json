@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-25T16:29:32.451030+00:00",
+  "checkedLocalDate": "2026-11-26",
+  "booth": {
+    "number": "D03",
+    "name": "海棠韭号",
+    "creators": [
+      "姬海棠羽笠果",
+      "一万根韭菜"
+    ]
+  },
+  "scope": "公开Web检索其他平台的一手2026杭州绝区零FES菜单；未使用CUA，未修改app/data。小红书内置浏览器复查由根任务独立进行。",
+  "status": "no_new_verified_menu_found",
+  "newVerifiedMenus": [],
+  "newVerifiedProducts": [],
+  "newImagesSaved": [],
+  "summary": "完成23组检索及作者公开主页入口核查，未找到可核验为本届D03摊位菜单或可录入周边明细的新一手结果。该结论只表示本轮可访问来源未检得，不表示作者未发布。保留既有两份2026参展声明，不用旧届、新春会或生日会作品推断本届商品。",
+  "existingEvidence": [
+    {
+      "path": "evidence/d03-haitang/source.json",
+      "author": "姬海棠羽笠果",
+      "xhsId": "4377075668",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ccf5a4000000000b005826/6af455840000000022038524?xsec_token=ABfJyBmhGcqnpIP_YCxxZludFmp0_xRtlAH8LFP7TY3_c=&xsec_source=pc_user",
+      "title": "绝区零fes我来啦",
+      "knownFacts": "D03电子天使雷米埃尔主题，和一万根韭菜合摊经营海棠韭号。"
+    },
+    {
+      "path": "evidence/d03-leek/source.json",
+      "author": "一万根韭菜",
+      "xhsId": "117338620",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b3ad6dcf7e8b97142d161d5/6af454430000000026027636?xsec_token=ABfJyBmhGcqnpIP_YCxxZluWJA7jSCFfH5rNsH_lnycZY=&xsec_source=pc_user",
+      "title": "绝区零fes2026摊宣D03",
+      "knownFacts": "杭州绝区零fes D03，与姬海棠羽笠果合摊海棠韭号，做了很多小周边。"
+    }
+  ],
+  "queries": [
+    {
+      "q": "\"绝区零\" \"海棠韭号\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"姬海棠羽笠果\" \"fes\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"一万根韭菜\" \"2026\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"姬海棠羽笠果\" \"摊宣\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"一万根韭菜\" \"绝区零\" \"fes\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"海棠韭号\" 菜单",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"D03\" \"绝区零\" \"2026\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "姬海棠羽笠果 绝区零 FES 摊宣 2026",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "一万根韭菜 绝区零 FES 周边 杭州",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "site.bilibili.com/opus \"姬海棠羽笠果\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "site.bilibili.com/opus \"一万根韭菜\" \"FES\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"姬海棠羽笠果\" \"周边\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"一万根韭菜\" \"摊宣\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"海棠韭号\" \"D03\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"姬海棠羽笠果\" \"微博\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "姬海棠羽笠果 fes",
+      "domains": [
+        "bilibili.com"
+      ],
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "一万根韭菜 fes",
+      "domains": [
+        "bilibili.com"
+      ],
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "海棠韭号",
+      "domains": [
+        "miyoushe.com",
+        "weibo.com",
+        "douyin.com"
+      ],
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "姬海棠羽笠果 杭州",
+      "domains": [
+        "weibo.com",
+        "miyoushe.com",
+        "bilibili.com"
+      ],
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"姬海棠羽笠果\" \"蕾米埃尔\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"一万根韭菜\" \"布梦\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"海棠\" \"D03\" \"FES\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    },
+    {
+      "q": "\"姬海棠羽笠果\" \"11月\" \"2026\"",
+      "outcome": "未返回可核验为2026杭州FES D03菜单的结果"
+    }
+  ],
+  "checkedResults": [
+    {
+      "url": "https://www.bilibili.com/opus/1171053198724562962",
+      "author": "一万根韭菜",
+      "publishedAt": "2026-02-19 18:04",
+      "readState": "opened",
+      "finding": "原神同人新春会倒计时动态，非11月杭州绝区零FES菜单。",
+      "useForCatalogue": false
+    },
+    {
+      "url": "https://www.bilibili.com/opus/1016659204712169494",
+      "author": "姬海棠羽笠果",
+      "publishedAt": "2024-12-30 16:36",
+      "readState": "search-index-only; open cache miss",
+      "finding": "2025米游新春会公告，年份与活动不符。",
+      "useForCatalogue": false
+    },
+    {
+      "url": "https://www.bilibili.com/festival/zzz2026birthday?bvid=BV1ZV3i6bEwf",
+      "readState": "search-index",
+      "finding": "绝区零2026生日会节目页，列姬海棠羽笠果动画节目；无本届FES售价、制品或D03菜单信息。",
+      "useForCatalogue": false
+    },
+    {
+      "url": "https://www.bilibili.com/list/287551041/?bvid=BV1eVPezjERM&oid=116186515833157",
+      "author": "一万根韭菜",
+      "publishedAt": "2026-11-15 12:00:00",
+      "readState": "search-index",
+      "finding": "作者近期无用联萌动画投稿，并非FES菜单。",
+      "useForCatalogue": false
+    },
+    {
+      "url": "https://www.miyoushe.com/zzz/topicDetail/336",
+      "readState": "search-index",
+      "finding": "线下活动话题能检得D09邦布帮2026参展，但没有D03两位作者的新菜单；未将他摊内容归给D03。",
+      "useForCatalogue": false
+    }
+  ],
+  "discoveredCreatorEntrypoints": [
+    {
+      "author": "一万根韭菜",
+      "platform": "bilibili",
+      "url": "https://space.bilibili.com/287551041/dynamic",
+      "identityEvidence": "同UID公开视频结果显示一万根韭菜；仅用于定位后续核查入口。"
+    },
+    {
+      "author": "姬海棠羽笠果",
+      "platform": "bilibili",
+      "url": "https://space.bilibili.com/1529788/video",
+      "identityEvidence": "第三方作者目录链接发现，主页读取未成功，未据此新增已验证身份字段。",
+      "discoveryUrl": "https://vant1032.github.io/awesome-mihoyo/README"
+    },
+    {
+      "author": "姬海棠羽笠果",
+      "platform": "douyin",
+      "url": "https://www.douyin.com/user/MS4wLjABAAAAXQeX6KjihKiMoGmwFi5x_Yj6nf7RJIk4VbPD9sXBqLM6AFP7v3Md5IeaMmKtWuGB",
+      "identityEvidence": "第三方目录链接，Web返回空正文，待平台内核验。",
+      "discoveryUrl": "https://vant1032.github.io/awesome-mihoyo/README"
+    }
+  ],
+  "accessLimitations": [
+    {
+      "target": "https://space.bilibili.com/287551041/dynamic",
+      "method": "web.open",
+      "result": "URL not accessible via tool，无法检查完整最新动态流"
+    },
+    {
+      "target": "https://space.bilibili.com/1529788/video",
+      "method": "web.click",
+      "result": "Cache miss"
+    },
+    {
+      "target": "https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/space?host_mid=287551041",
+      "method": "web.open",
+      "result": "URL not accessible via tool"
+    },
+    {
+      "target": "B站公开动态接口（1529788、287551041）",
+      "method": "read-only urllib request without login/cookies",
+      "result": "本地网络沙箱Operation not permitted；未升级权限或读取浏览器登录状态"
+    },
+    {
+      "target": "weibo.com",
+      "method": "web search domain restriction",
+      "result": "robots.txt blocked，工具标记non-retryable"
+    },
+    {
+      "target": "抖音姬海棠羽笠果公开主页",
+      "method": "web.open",
+      "result": "返回0行正文，未获得当前图文动态"
+    }
+  ],
+  "nextAction": "根任务在已登录内置浏览器复查两位作者小红书主页、正文与新笔记；若出现菜单，需核11/27—29杭州2026本届并保存原图后逐品录入。"
+}

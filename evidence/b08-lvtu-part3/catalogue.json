@@ -1,0 +1,618 @@
+{
+  "boothFacts": {
+    "number": "B08",
+    "name": "反应过来已是豪饮"
+  },
+  "unreadable": [
+    {
+      "field": "女仆系列套组",
+      "reason": "原菜单同时标SET48元、单个58mm12元，仅展示3款；单款按明确12元录入，未推测套组所含内容。"
+    },
+    {
+      "field": "钥匙扣正反/连挂结构",
+      "reason": "原图每列展示两张面板与连接环，按3列3件收录；若后续实物确认可独立购买再拆分。"
+    }
+  ],
+  "products": [
+    {
+      "id": "b08-kkr-lumi-badge-1",
+      "name": "绘梦映像·蕾米埃尔·LUMI 01双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；白瓷闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-1.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 01双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 239,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-badge-2",
+      "name": "绘梦映像·蕾米埃尔·LUMI 02双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；银葱闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-2.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 02双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 240,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-badge-3",
+      "name": "绘梦映像·蕾米埃尔·LUMI 03双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；白瓷闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-3.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 03双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 241,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-badge-4",
+      "name": "绘梦映像·蕾米埃尔·LUMI 04双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；白素闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-4.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 04双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 240,
+        "sourceHeight": 242,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-badge-5",
+      "name": "绘梦映像·蕾米埃尔·LUMI 05双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；银色云纹。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-5.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 05双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 240,
+        "sourceHeight": 242,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-badge-6",
+      "name": "绘梦映像·蕾米埃尔·LUMI 06双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；白瓷闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-badge-6.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 06双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 241,
+        "sourceHeight": 242,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-1",
+      "name": "绘梦映像·蕾米埃尔·LUMI 01明信片（套组内单张）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-1.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 01明信片（套组内单张） · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part3",
+      "sourcePrice": null,
+      "sourcePriceLabel": "23元/六张套组",
+      "parentProductId": "b08-kkr-lumi-postcard-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-2",
+      "name": "绘梦映像·蕾米埃尔·LUMI 02明信片（套组内单张）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-2.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 02明信片（套组内单张） · 原摊宣独立裁图",
+        "sourceWidth": 150,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part3",
+      "sourcePrice": null,
+      "sourcePriceLabel": "23元/六张套组",
+      "parentProductId": "b08-kkr-lumi-postcard-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-3",
+      "name": "绘梦映像·蕾米埃尔·LUMI 03明信片（套组内单张）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-3.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 03明信片（套组内单张） · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part3",
+      "sourcePrice": null,
+      "sourcePriceLabel": "23元/六张套组",
+      "parentProductId": "b08-kkr-lumi-postcard-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-4",
+      "name": "绘梦映像·蕾米埃尔·LUMI 04明信片（套组内单张）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-4.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 04明信片（套组内单张） · 原摊宣独立裁图",
+        "sourceWidth": 146,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part3",
+      "sourcePrice": null,
+      "sourcePriceLabel": "23元/六张套组",
+      "parentProductId": "b08-kkr-lumi-postcard-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-5",
+      "name": "绘梦映像·蕾米埃尔·LUMI 05明信片（套组内单张）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-5.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 05明信片（套组内单张） · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part3",
+      "sourcePrice": null,
+      "sourcePriceLabel": "23元/六张套组",
+      "parentProductId": "b08-kkr-lumi-postcard-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-6",
+      "name": "绘梦映像·蕾米埃尔·LUMI 06明信片（套组内单张）",
+      "sourceImage": 1,
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-6.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 06明信片（套组内单张） · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      },
+      "sourceKey": "b08-lvtu-part3",
+      "sourcePrice": null,
+      "sourcePriceLabel": "23元/六张套组",
+      "parentProductId": "b08-kkr-lumi-postcard-set",
+      "saleUnit": "component"
+    },
+    {
+      "id": "b08-kkr-maid-badge-0",
+      "name": "女仆系列·爱芮·双闪徽章",
+      "sourceImage": 2,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "58mm；白素闪底。该页下方单价12元，页头另标SET48元；套组内容与单价关系未解释，套组价格待核对。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-maid-badge-0.webp",
+        "alt": "女仆系列·爱芮·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 295,
+        "sourceHeight": 302,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-maid-badge-1",
+      "name": "女仆系列·千夏·双闪徽章",
+      "sourceImage": 2,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "千夏"
+      ],
+      "note": "58mm；白素闪底。该页下方单价12元，页头另标SET48元；套组内容与单价关系未解释，套组价格待核对。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-maid-badge-1.webp",
+        "alt": "女仆系列·千夏·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 293,
+        "sourceHeight": 303,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-maid-badge-2",
+      "name": "女仆系列·南宫羽·双闪徽章",
+      "sourceImage": 2,
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "58mm；白素闪底。该页下方单价12元，页头另标SET48元；套组内容与单价关系未解释，套组价格待核对。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-maid-badge-2.webp",
+        "alt": "女仆系列·南宫羽·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 293,
+        "sourceHeight": 302,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-2.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-charm-0",
+      "name": "绘梦映像·蕾米埃尔·LUMI 04/02亚克力钥匙扣",
+      "sourceImage": 3,
+      "price": 18,
+      "category": "挂件",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "70mm；每列上下两图及连接环作为同组展示，按一件钥匙扣收录，避免将正反或连挂组件重复算件。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-charm-0.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 04/02亚克力钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 242,
+        "sourceHeight": 726,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-charm-1",
+      "name": "绘梦映像·蕾米埃尔·LUMI 05/03亚克力钥匙扣",
+      "sourceImage": 3,
+      "price": 18,
+      "category": "挂件",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "70mm；每列上下两图及连接环作为同组展示，按一件钥匙扣收录，避免将正反或连挂组件重复算件。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-charm-1.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 05/03亚克力钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 239,
+        "sourceHeight": 720,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-charm-2",
+      "name": "绘梦映像·蕾米埃尔·LUMI 06/01亚克力钥匙扣",
+      "sourceImage": 3,
+      "price": 18,
+      "category": "挂件",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "70mm；每列上下两图及连接环作为同组展示，按一件钥匙扣收录，避免将正反或连挂组件重复算件。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-charm-2.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 06/01亚克力钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 240,
+        "sourceHeight": 724,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-3.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-stand-6",
+      "name": "绘梦映像·蕾米埃尔·LUMI 06亚克力立牌",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-6.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 06亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 286,
+        "sourceHeight": 320,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-stand-2",
+      "name": "绘梦映像·蕾米埃尔·LUMI 02亚克力立牌",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-2.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 02亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 280,
+        "sourceHeight": 309,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-stand-3",
+      "name": "绘梦映像·蕾米埃尔·LUMI 03亚克力立牌",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-3.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 03亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 292,
+        "sourceHeight": 312,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-stand-4",
+      "name": "绘梦映像·蕾米埃尔·LUMI 04亚克力立牌",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-4.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 04亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 279,
+        "sourceHeight": 341,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-stand-1",
+      "name": "绘梦映像·蕾米埃尔·LUMI 01亚克力立牌",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-1.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 01亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 272,
+        "sourceHeight": 319,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-stand-5",
+      "name": "绘梦映像·蕾米埃尔·LUMI 05亚克力立牌",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-stand-5.webp",
+        "alt": "绘梦映像·蕾米埃尔·LUMI 05亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 279,
+        "sourceHeight": 333,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-4.webp"
+      }
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-set",
+      "name": "绘梦映像系列蕾米埃尔明信片套组",
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 23,
+      "priceCurrency": "CNY",
+      "unit": "套",
+      "creatorName": "カケルKKR不会画画",
+      "sourceKey": "b08-lvtu-part3",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040a650000000018024f85?xsec_token=ABUWWNxvjB5Ua7yyS67SO81dpruqMHJxKtxpq2UA1YmYM=&xsec_source=pc_user",
+      "sourceImage": 1,
+      "note": "",
+      "image": {
+        "src": "assets/b08-lvtu-part3/products/b08-kkr-lumi-postcard-set.webp",
+        "alt": "绘梦映像系列蕾米埃尔明信片套组",
+        "sourceWidth": 901,
+        "sourceHeight": 230,
+        "sourcePoster": "assets/b08-lvtu-part3/menu-1.webp"
+      },
+      "saleUnit": "set",
+      "componentIds": [
+        "b08-kkr-lumi-postcard-1",
+        "b08-kkr-lumi-postcard-2",
+        "b08-kkr-lumi-postcard-3",
+        "b08-kkr-lumi-postcard-4",
+        "b08-kkr-lumi-postcard-5",
+        "b08-kkr-lumi-postcard-6"
+      ],
+      "saleUnitEvidence": {
+        "file": "evidence/set-sales-rereview-20261126.json",
+        "groupId": "b08-kkr-postcards"
+      }
+    }
+  ],
+  "counts": {
+    "products": 24,
+    "independentProductImages": 24
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

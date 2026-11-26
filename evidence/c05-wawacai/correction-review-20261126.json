@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-26",
+  "booth": "C05",
+  "changes": [
+    {
+      "id": "c05-wwc-stand-013",
+      "oldName": "阑洛伊斯·厚亚克力小立牌",
+      "name": "佩洛伊斯·厚亚克力小立牌",
+      "oldCharacters": [
+        "阑洛伊斯"
+      ],
+      "characters": [
+        "佩洛伊斯"
+      ],
+      "reason": "原摊宣角色名首字误读；官方角色名为佩洛伊斯。",
+      "sourceImage": "evidence/c05-wawacai/menu-1.webp"
+    },
+    {
+      "id": "c05-wwc-stand-063",
+      "oldName": "叶瞬光·待会小光·厚亚克力小立牌",
+      "name": "叶瞬光·撸会小光·厚亚克力小立牌",
+      "oldCharacters": [
+        "叶瞬光"
+      ],
+      "characters": [
+        "叶瞬光"
+      ],
+      "reason": "放大原图，款名为撸会小光。",
+      "sourceImage": "evidence/c05-wawacai/menu-1.webp"
+    },
+    {
+      "id": "c05-wwc-stand-065",
+      "oldName": "艾莲·鬼鬼崇崇·厚亚克力小立牌",
+      "name": "艾莲·鬼鬼祟祟·厚亚克力小立牌",
+      "oldCharacters": [
+        "艾莲"
+      ],
+      "characters": [
+        "艾莲"
+      ],
+      "reason": "原图款名鬼鬼祟祟，原录入误作崇崇。",
+      "sourceImage": "evidence/c05-wawacai/menu-1.webp"
+    }
+  ],
+  "officialNameSource": "https://zenless.hoyoverse.com/zh-cn/news/164716",
+  "idsPricesImagesAndPurchaseRulesPreserved": true,
+  "validation": {
+    "automatedPassed": 74,
+    "automatedFailed": 0,
+    "correctFactionFilter": "passed",
+    "erroneousNameRemovedFromRuntimeAndSources": true,
+    "products": 4217,
+    "peerVisualReview": "confirmed all three corrections; no further high-confidence role mismatches on menu-1",
+    "previewHTTP": "served data.js byte-identical to runtime data",
+    "zipCRC": "passed"
+  },
+  "recheckedUnchanged": [
+    {
+      "id": "c05-wwc-blanket",
+      "result": "100×150cm，88元，妄想天使三人，与原图一致。"
+    },
+    {
+      "id": "c05-wwc-canvasbag",
+      "result": "35×30cm，28元，妄想天使三人，与原图一致。"
+    }
+  ]
+}

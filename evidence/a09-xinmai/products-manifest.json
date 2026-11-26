@@ -1,0 +1,506 @@
+[
+  {
+    "id": "a09-xm-gold-card",
+    "source": "menu-3.webp",
+    "box": [
+      15,
+      1093,
+      285,
+      1372
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-gold-card.webp",
+    "sha256": "a294185a3d884bfc8cc67f78a14f7ed42d5ed7fd8df8204616babd2dcae5e711"
+  },
+  {
+    "id": "a09-xm-candy",
+    "source": "menu-3.webp",
+    "box": [
+      38,
+      1640,
+      444,
+      1884
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-candy.webp",
+    "sha256": "b8b4d0ac4c73eda4ae9413194ffefb7564ace44ad46d0a24c76a6260e0c58d52"
+  },
+  {
+    "id": "a09-xm-book1",
+    "source": "menu-4.webp",
+    "box": [
+      572,
+      1016,
+      935,
+      1364
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-book1.webp",
+    "sha256": "4b140c8492f885a017fc12d7e6366251235129f3ee4fb7ca9bc2eee5e28d7aa0"
+  },
+  {
+    "id": "a09-xm-book2",
+    "source": "menu-4.webp",
+    "box": [
+      588,
+      1603,
+      952,
+      1977
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-book2.webp",
+    "sha256": "b85abcae8187b548cad4840fe94faf49aba99c1732feeb01184e294f9a260bf6"
+  },
+  {
+    "id": "a09-xm-windchime",
+    "source": "menu-5.webp",
+    "box": [
+      384,
+      191,
+      529,
+      647
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-windchime.webp",
+    "sha256": "dca943a89b287007a4efa44aa98be61d37237214ec3815983b4a43a1a5b92e2d"
+  },
+  {
+    "id": "a09-xm-cat-mousepad",
+    "source": "menu-5.webp",
+    "box": [
+      565,
+      815,
+      925,
+      1113
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-cat-mousepad.webp",
+    "sha256": "cccf6ca3e25be2b372b8e2fa519b2edad08e178ec06268d787dda5341890eec7"
+  },
+  {
+    "id": "a09-xm-large-mousepad",
+    "source": "menu-5.webp",
+    "box": [
+      19,
+      840,
+      548,
+      1113
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-large-mousepad.webp",
+    "sha256": "e2d2445948fbd677dbda3ac5fd6e0de29262db907e087a29d02294f66032f888"
+  },
+  {
+    "id": "a09-xm-brick-0",
+    "source": "menu-5.webp",
+    "box": [
+      27,
+      1539,
+      397,
+      1747
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-brick-0.webp",
+    "sha256": "bc9b0050dbbcb2c272dbd434abe5be69171e913e983a2a1ade1383ab2e77ba8e"
+  },
+  {
+    "id": "a09-xm-brick-1",
+    "source": "menu-5.webp",
+    "box": [
+      342,
+      1680,
+      580,
+      1975
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-brick-1.webp",
+    "sha256": "ca5f54c1906201478a0928dc05a2ba4d691f163ba0d4344608844507b8c8e79e"
+  },
+  {
+    "id": "a09-xm-brick-2",
+    "source": "menu-5.webp",
+    "box": [
+      37,
+      1776,
+      238,
+      2134
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-brick-2.webp",
+    "sha256": "a8df6c838489e6e03b8c57782af684fed9538c268c039f87d8c64e803bf31702"
+  },
+  {
+    "id": "a09-xm-brick-3",
+    "source": "menu-5.webp",
+    "box": [
+      286,
+      2011,
+      468,
+      2330
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-brick-3.webp",
+    "sha256": "30be3eb58632281d6e540e7c1e9a3eb2b6dbe720482d56779c75b2ca2948a335"
+  },
+  {
+    "id": "a09-xm-brick-4",
+    "source": "menu-5.webp",
+    "box": [
+      31,
+      2335,
+      409,
+      2556
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-brick-4.webp",
+    "sha256": "60d61c1d5c78a532225e709367ca9f79e2aa0311870a5f3c7ee790694336f1cb"
+  },
+  {
+    "id": "a09-xm-brick-set",
+    "source": "menu-5.webp",
+    "box": [
+      27,
+      1539,
+      580,
+      2556
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-brick-set.webp",
+    "sha256": "f43432d2f4aeff5528e309081ec591482341cdbf438c4ca4d2713b2620e5ebbf"
+  },
+  {
+    "id": "a09-xm-fold-0",
+    "source": "menu-6.webp",
+    "box": [
+      24,
+      155,
+      189,
+      440
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-fold-0.webp",
+    "sha256": "b19131c6ea3e6bb5b9c8940523a1f7e5474e7bc6d2f14f1500935877c7dbd6a6"
+  },
+  {
+    "id": "a09-xm-fold-1",
+    "source": "menu-6.webp",
+    "box": [
+      23,
+      446,
+      189,
+      731
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-fold-1.webp",
+    "sha256": "4adf7e888e11c996615b590a4de6314c4c5457f26e0fdbd65aaa7969ecf52c16"
+  },
+  {
+    "id": "a09-xm-fold-2",
+    "source": "menu-6.webp",
+    "box": [
+      23,
+      735,
+      190,
+      1022
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-fold-2.webp",
+    "sha256": "dca48661b5ba69d8310b13e2f70e3be9ab4bf45bbfe1a5e24ca2745340674c60"
+  },
+  {
+    "id": "a09-xm-fold-3",
+    "source": "menu-6.webp",
+    "box": [
+      25,
+      1028,
+      340,
+      1215
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-fold-3.webp",
+    "sha256": "c8036c59237de52c0b5118d47a4fdf8ecb26785c2bd330b5eac6642e35a26476"
+  },
+  {
+    "id": "a09-xm-fold-set",
+    "source": "menu-6.webp",
+    "box": [
+      23,
+      155,
+      341,
+      1215
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-fold-set.webp",
+    "sha256": "f990f023d22adb0e4ff1f6c550b8c39603804381538ad3aaeefe2d3ad7708f77"
+  },
+  {
+    "id": "a09-xm-shikishi-0",
+    "source": "menu-6.webp",
+    "box": [
+      25,
+      1441,
+      236,
+      1757
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-shikishi-0.webp",
+    "sha256": "f131870203cb7d189fae3e4ea3430efe465b2e2025f53de43578ffd32eab5013"
+  },
+  {
+    "id": "a09-xm-shikishi-1",
+    "source": "menu-6.webp",
+    "box": [
+      190,
+      1448,
+      379,
+      1791
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-shikishi-1.webp",
+    "sha256": "50c16d673d1f1ed7479b5b39d5a782138bd8d12c5bc2d417044da0a768ccd818"
+  },
+  {
+    "id": "a09-xm-shikishi-2",
+    "source": "menu-6.webp",
+    "box": [
+      329,
+      1451,
+      508,
+      1796
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-shikishi-2.webp",
+    "sha256": "99cc6ab3de7ab46a8c5a802d785206c6490a4d4dc63d1f7379c398bf80bb6c7e"
+  },
+  {
+    "id": "a09-xm-shikishi-3",
+    "source": "menu-6.webp",
+    "box": [
+      468,
+      1457,
+      642,
+      1792
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-shikishi-3.webp",
+    "sha256": "5e970bbfcd0443df57fd1f135d3b4cd40575ba5b316e19385eef90e5445b84e4"
+  },
+  {
+    "id": "a09-xm-shikishi-set",
+    "source": "menu-6.webp",
+    "box": [
+      25,
+      1441,
+      642,
+      1796
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-shikishi-set.webp",
+    "sha256": "298cb890af8b1c1800a061c9f05986dfc142ec99428a6cbfbbc55096dc4aa084"
+  },
+  {
+    "id": "a09-xm-shikishi-e",
+    "source": "menu-6.webp",
+    "box": [
+      703,
+      1549,
+      934,
+      1783
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-shikishi-e.webp",
+    "sha256": "bb1f21fef777acec79099fdf57bc6a74c268c6490b7f5bd42c5ec5674bb4a10d"
+  },
+  {
+    "id": "a09-xm-resin-0",
+    "source": "menu-6.webp",
+    "box": [
+      27,
+      2091,
+      268,
+      2408
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-resin-0.webp",
+    "sha256": "58da53107999c22e7ea25c72c7cbc51795b3dcb5fd53ef1d1b0256d8fdf94e32"
+  },
+  {
+    "id": "a09-xm-resin-1",
+    "source": "menu-6.webp",
+    "box": [
+      216,
+      2106,
+      481,
+      2444
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-resin-1.webp",
+    "sha256": "8cc4ecfe7cd08103bd57c365752d2fbed2be5e6a624f173ac0dcce9fc131dacb"
+  },
+  {
+    "id": "a09-xm-resin-set",
+    "source": "menu-6.webp",
+    "box": [
+      27,
+      2091,
+      481,
+      2444
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-resin-set.webp",
+    "sha256": "2c9927bc41bce3f3b797f840aae6fa27bd10eb77ee09fba3af5ef2dd99de96ac"
+  },
+  {
+    "id": "a09-xm-bag-0",
+    "source": "menu-7.webp",
+    "box": [
+      29,
+      215,
+      403,
+      602
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bag-0.webp",
+    "sha256": "692d6d0db24e2caa1ab1791ec3db78325cf228ee9fc92cfaca9091e7fc5f9660"
+  },
+  {
+    "id": "a09-xm-bag-1",
+    "source": "menu-7.webp",
+    "box": [
+      431,
+      213,
+      809,
+      603
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bag-1.webp",
+    "sha256": "fee988c98ed37e3ab1c837ae2812708591572bd188bd00cf8ebf84aaa9ec6cf4"
+  },
+  {
+    "id": "a09-xm-bookmark-1",
+    "source": "menu-7.webp",
+    "box": [
+      26,
+      1005,
+      190,
+      1489
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-1.webp",
+    "sha256": "0b4677de71889fafd45f49768a6dba537d64238772f23156997dbe94ffb22a67"
+  },
+  {
+    "id": "a09-xm-bookmark-2",
+    "source": "menu-7.webp",
+    "box": [
+      200,
+      1005,
+      364,
+      1489
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-2.webp",
+    "sha256": "7439898aa7a19188491324a25df7b1d4a4dbe4db17037c7344e41e48a0048540"
+  },
+  {
+    "id": "a09-xm-bookmark-3",
+    "source": "menu-7.webp",
+    "box": [
+      374,
+      1005,
+      538,
+      1489
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-3.webp",
+    "sha256": "a1c15022cf52980e3713928c2ad76844eb8fc2bf4aa44ba31a0608b20ce47353"
+  },
+  {
+    "id": "a09-xm-bookmark-4",
+    "source": "menu-7.webp",
+    "box": [
+      548,
+      1005,
+      712,
+      1489
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-4.webp",
+    "sha256": "36752eb014fe41c87643bad787f07ad9a25a06a03b2694757f21c84bf2754b76"
+  },
+  {
+    "id": "a09-xm-bookmark-5",
+    "source": "menu-7.webp",
+    "box": [
+      722,
+      1005,
+      886,
+      1489
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-5.webp",
+    "sha256": "b09386e9b4d2a391b15cbf7a0f36c31c545263cf36dbf4434e14b7799687dd6b"
+  },
+  {
+    "id": "a09-xm-bookmark-6",
+    "source": "menu-7.webp",
+    "box": [
+      26,
+      1541,
+      190,
+      2025
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-6.webp",
+    "sha256": "27ae60f2b652ae64e8d1c7959fe428813922f6681a13947d29a45c04d64edea1"
+  },
+  {
+    "id": "a09-xm-bookmark-7",
+    "source": "menu-7.webp",
+    "box": [
+      200,
+      1541,
+      364,
+      2025
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-7.webp",
+    "sha256": "de2a9036b9424bedd9a8721a7d059bb464a9c6a5aa21a8931cd4b145dca704a7"
+  },
+  {
+    "id": "a09-xm-bookmark-8",
+    "source": "menu-7.webp",
+    "box": [
+      374,
+      1541,
+      538,
+      2025
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-8.webp",
+    "sha256": "7f98717d5f3b8af659a26f6771a124955ace5a7ed42229310af0c7d700102c3a"
+  },
+  {
+    "id": "a09-xm-bookmark-9",
+    "source": "menu-7.webp",
+    "box": [
+      548,
+      1541,
+      712,
+      2025
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-9.webp",
+    "sha256": "03ae216f3e63221a6ee9fba07fb362ad3fba64d1aa2ce80194d6ad866a729663"
+  },
+  {
+    "id": "a09-xm-bookmark-10",
+    "source": "menu-7.webp",
+    "box": [
+      722,
+      1541,
+      886,
+      2025
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-10.webp",
+    "sha256": "8d2bef35b5d75d0078e796e8bfc1248f326dc2b2c5e3c0e66b68c519bf9be51f"
+  },
+  {
+    "id": "a09-xm-bookmark-11",
+    "source": "menu-7.webp",
+    "box": [
+      26,
+      2072,
+      190,
+      2558
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-11.webp",
+    "sha256": "be189de065d3d5636dc03e7d2cc0aef272d18af3bdbb5717d7c2c123b24ccf35"
+  },
+  {
+    "id": "a09-xm-bookmark-12",
+    "source": "menu-7.webp",
+    "box": [
+      200,
+      2072,
+      364,
+      2558
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-12.webp",
+    "sha256": "9058364dff6bcae8ae09635ec919468bf59f78f5abadb116783ad9be85b32e5e"
+  },
+  {
+    "id": "a09-xm-bookmark-13",
+    "source": "menu-7.webp",
+    "box": [
+      374,
+      2072,
+      538,
+      2558
+    ],
+    "file": "assets/a09-xinmai/products/a09-xm-bookmark-13.webp",
+    "sha256": "a16824f4b9c914bf289f6ffbaec98d999cf9048981e60f2c97dbee5bd0fb66af"
+  }
+]

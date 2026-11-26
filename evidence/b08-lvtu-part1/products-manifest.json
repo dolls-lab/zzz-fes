@@ -1,0 +1,578 @@
+[
+  {
+    "id": "b08-yuyi-gem-badge-0",
+    "source": "menu-1.webp",
+    "box": [
+      251,
+      213,
+      521,
+      656
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-gem-badge-0.webp",
+    "sha256": "5f7043b308f8bbe029686e92f7c28e7f0a6f09030a86ca9cd790cd4ac8b54d78"
+  },
+  {
+    "id": "b08-yuyi-gem-badge-1",
+    "source": "menu-1.webp",
+    "box": [
+      553,
+      213,
+      832,
+      656
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-gem-badge-1.webp",
+    "sha256": "83046954eab17c21a4fafb0c8aa3d2f55f8e666188b714ccdc7fa5eb8e49521a"
+  },
+  {
+    "id": "b08-yuyi-gem-charm-0",
+    "source": "menu-1.webp",
+    "box": [
+      247,
+      659,
+      530,
+      1023
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-gem-charm-0.webp",
+    "sha256": "9ffe5a7fed29b43b335af885f8d6cd14400f5c3199563b045031df4dd6fe735a"
+  },
+  {
+    "id": "b08-yuyi-gem-charm-1",
+    "source": "menu-1.webp",
+    "box": [
+      552,
+      659,
+      836,
+      1023
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-gem-charm-1.webp",
+    "sha256": "1c813d93f16cfbe2178bad14aabd5fde3cc5153bbf54bb359a7cc352e4c4f285"
+  },
+  {
+    "id": "b08-yuyi-gift-postcard",
+    "source": "menu-2.webp",
+    "box": [
+      230,
+      522,
+      479,
+      690
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-gift-postcard.webp",
+    "sha256": "8ce915680845234a68e0feb6f0df77bd639505f57150ccf71b57cd17b590ee70"
+  },
+  {
+    "id": "b08-yuyi-gift-poster",
+    "source": "menu-2.webp",
+    "box": [
+      659,
+      493,
+      925,
+      705
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-gift-poster.webp",
+    "sha256": "a48e4a1e0f17df0dce37e5b94550309c257a76858fa677f801b3fcc97669c931"
+  },
+  {
+    "id": "b08-yuyi-poster-badge-0",
+    "source": "menu-3.webp",
+    "box": [
+      77,
+      228,
+      229,
+      474
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-badge-0.webp",
+    "sha256": "a1eb8842802bf7099cbacecaa4f0471ee361fe25de2a9d3eff628b2a0536abeb"
+  },
+  {
+    "id": "b08-yuyi-poster-badge-1",
+    "source": "menu-3.webp",
+    "box": [
+      259,
+      228,
+      412,
+      474
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-badge-1.webp",
+    "sha256": "bec8e4499e80b48f7f6c2313c245bad77f473cd561e706ee4b7198f19fff3a32"
+  },
+  {
+    "id": "b08-yuyi-poster-badge-2",
+    "source": "menu-3.webp",
+    "box": [
+      439,
+      228,
+      595,
+      474
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-badge-2.webp",
+    "sha256": "88792ea914b58be0c81b21b341103f06872c5fc49db44c5479bbdc757184e4de"
+  },
+  {
+    "id": "b08-yuyi-poster-badge-3",
+    "source": "menu-3.webp",
+    "box": [
+      619,
+      221,
+      784,
+      476
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-badge-3.webp",
+    "sha256": "fe625a80fa9c9f1258ce6164c1dea15473cc7939d5b2068f8820cb76f97d5753"
+  },
+  {
+    "id": "b08-yuyi-poster-badge-4",
+    "source": "menu-3.webp",
+    "box": [
+      810,
+      220,
+      971,
+      476
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-badge-4.webp",
+    "sha256": "61195ffa736d395d9346bf4cae9f31869f5dc7894bed65b25bd12a5241e2056a"
+  },
+  {
+    "id": "b08-yuyi-poster-polaroid-0",
+    "source": "menu-3.webp",
+    "box": [
+      73,
+      507,
+      220,
+      724
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-polaroid-0.webp",
+    "sha256": "0aae11ade01ffc2ed05b049c4a61d8b26fec1d447ab3eb5309ef90f96073b5ff"
+  },
+  {
+    "id": "b08-yuyi-poster-polaroid-1",
+    "source": "menu-3.webp",
+    "box": [
+      226,
+      507,
+      370,
+      724
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-polaroid-1.webp",
+    "sha256": "9981c06fd9f615d5a077db48d7214463163aa5982e29879933762f49237b0c26"
+  },
+  {
+    "id": "b08-yuyi-poster-polaroid-2",
+    "source": "menu-3.webp",
+    "box": [
+      378,
+      507,
+      524,
+      724
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-polaroid-2.webp",
+    "sha256": "00c7f431b34c3cfc3c9e040302214c9faabea9e9c35b2b598bf7accefb5e9511"
+  },
+  {
+    "id": "b08-yuyi-poster-polaroid-3",
+    "source": "menu-3.webp",
+    "box": [
+      529,
+      507,
+      676,
+      724
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-polaroid-3.webp",
+    "sha256": "fe572149e1ab916c7b7c36a6b13c7632ede8343c4cdd94248959bf09f9e8d5e0"
+  },
+  {
+    "id": "b08-yuyi-poster-polaroid-4",
+    "source": "menu-3.webp",
+    "box": [
+      681,
+      507,
+      827,
+      724
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-polaroid-4.webp",
+    "sha256": "170fddd1edda69380d7b962490278a9788e4adcc6059d0516880931db1a06f16"
+  },
+  {
+    "id": "b08-yuyi-poster-polaroid-5",
+    "source": "menu-3.webp",
+    "box": [
+      834,
+      507,
+      980,
+      724
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-polaroid-5.webp",
+    "sha256": "f053daf4567c7358a4af84278e08b235e2cf8de9bed9f783591c1efb9447466c"
+  },
+  {
+    "id": "b08-yuyi-poster-charm-0",
+    "source": "menu-3.webp",
+    "box": [
+      150,
+      772,
+      301,
+      1027
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-charm-0.webp",
+    "sha256": "c702b53e791d4e687d744b47493aec152f039c38f26f855f8e6919960baf78ba"
+  },
+  {
+    "id": "b08-yuyi-poster-charm-1",
+    "source": "menu-3.webp",
+    "box": [
+      352,
+      773,
+      501,
+      1027
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-charm-1.webp",
+    "sha256": "bdbbb745c71f9c24bf86da3b05703c2028739c901ce840d933ecb060a29526a8"
+  },
+  {
+    "id": "b08-yuyi-poster-charm-2",
+    "source": "menu-3.webp",
+    "box": [
+      555,
+      772,
+      706,
+      1027
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-charm-2.webp",
+    "sha256": "8acdad098177d4712d91d17669bbcf858f564273841ab752b05836fe4f6533f7"
+  },
+  {
+    "id": "b08-yuyi-poster-charm-3",
+    "source": "menu-3.webp",
+    "box": [
+      758,
+      772,
+      908,
+      1027
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-poster-charm-3.webp",
+    "sha256": "0426b55e2731390de84eac63081cbf0903d1673a53d853e23d151d1aafd1aab0"
+  },
+  {
+    "id": "b08-yuyi-battle-badge-0",
+    "source": "menu-4.webp",
+    "box": [
+      44,
+      253,
+      165,
+      378
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-badge-0.webp",
+    "sha256": "f0057dda80b287c98e83628fc6735ca8e52699d06b7616c2b6b2eec78217a43c"
+  },
+  {
+    "id": "b08-yuyi-battle-badge-1",
+    "source": "menu-4.webp",
+    "box": [
+      162,
+      253,
+      284,
+      378
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-badge-1.webp",
+    "sha256": "385fccb8c766cd615963bf4a42e9fc285ef59bb32dd86466f22af57bc4593bb1"
+  },
+  {
+    "id": "b08-yuyi-battle-badge-2",
+    "source": "menu-4.webp",
+    "box": [
+      283,
+      253,
+      404,
+      378
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-badge-2.webp",
+    "sha256": "6fa629cb893153a863e4d9c0e34dc19a130b442ffaf379a9c19de06f4ec1fa0d"
+  },
+  {
+    "id": "b08-yuyi-battle-badge-3",
+    "source": "menu-4.webp",
+    "box": [
+      402,
+      253,
+      522,
+      378
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-badge-3.webp",
+    "sha256": "ce3df29584913905e8ffb288e5c17f2095541ad4905f59b0c3b4e5b618ffe1fa"
+  },
+  {
+    "id": "b08-yuyi-battle-badge-4",
+    "source": "menu-4.webp",
+    "box": [
+      521,
+      253,
+      642,
+      378
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-badge-4.webp",
+    "sha256": "e611eae3c512ad4211f73eb69dd303ea3a86fbe98b92662ef80492b9d4adfa42"
+  },
+  {
+    "id": "b08-yuyi-battle-badge-5",
+    "source": "menu-4.webp",
+    "box": [
+      641,
+      253,
+      763,
+      378
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-badge-5.webp",
+    "sha256": "72f4cca3f41e89ef863baafd0294eca4acdeafbb77bbad601bc09715e9798502"
+  },
+  {
+    "id": "b08-yuyi-battle-badge-6",
+    "source": "menu-4.webp",
+    "box": [
+      761,
+      253,
+      881,
+      378
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-badge-6.webp",
+    "sha256": "d5b5880c3d6dbcb787fef07097fd95d02863ffa92b6964e7d56382a4990bd077"
+  },
+  {
+    "id": "b08-yuyi-battle-badge-7",
+    "source": "menu-4.webp",
+    "box": [
+      879,
+      253,
+      1002,
+      378
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-badge-7.webp",
+    "sha256": "d4a565c5c74f108e20282be3f8abd8df36004fdd1a0dd4bf8eefe636f29c301c"
+  },
+  {
+    "id": "b08-yuyi-battle-polaroid-0",
+    "source": "menu-4.webp",
+    "box": [
+      59,
+      443,
+      214,
+      551
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-polaroid-0.webp",
+    "sha256": "6d39039d96f1cadb1371a8b12ac356b5fdf9cfa597939b859275f97b78c002f6"
+  },
+  {
+    "id": "b08-yuyi-battle-polaroid-1",
+    "source": "menu-4.webp",
+    "box": [
+      154,
+      480,
+      312,
+      582
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-polaroid-1.webp",
+    "sha256": "4ed83884761e36244a8e78adb83162d56011316099a3ed1ecbe7eb29c43eeee6"
+  },
+  {
+    "id": "b08-yuyi-battle-polaroid-2",
+    "source": "menu-4.webp",
+    "box": [
+      299,
+      443,
+      454,
+      551
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-polaroid-2.webp",
+    "sha256": "263859aa7b6c1b91784c59254a78263b02a3ef435f207cdb099eaf7d947d18dc"
+  },
+  {
+    "id": "b08-yuyi-battle-polaroid-3",
+    "source": "menu-4.webp",
+    "box": [
+      393,
+      480,
+      551,
+      582
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-polaroid-3.webp",
+    "sha256": "91d8a68be1b9bddf90065653f77e34baafd51eead8dd3db171d9d42ce185a94e"
+  },
+  {
+    "id": "b08-yuyi-battle-polaroid-4",
+    "source": "menu-4.webp",
+    "box": [
+      530,
+      443,
+      690,
+      551
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-polaroid-4.webp",
+    "sha256": "e505068cb25779789e1a0e298d3398610adf56732b250c671cfdc3ebe29550ff"
+  },
+  {
+    "id": "b08-yuyi-battle-polaroid-5",
+    "source": "menu-4.webp",
+    "box": [
+      630,
+      480,
+      789,
+      582
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-polaroid-5.webp",
+    "sha256": "c23efea09319708380dec23f35d3430afe9181dae628eaa781be989b8755ac7f"
+  },
+  {
+    "id": "b08-yuyi-battle-polaroid-6",
+    "source": "menu-4.webp",
+    "box": [
+      766,
+      443,
+      924,
+      551
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-polaroid-6.webp",
+    "sha256": "efeee2590f1f86fbec6c6043d1cdb5e9cb4dd6398ef8292735a2c7ae8362e228"
+  },
+  {
+    "id": "b08-yuyi-battle-polaroid-7",
+    "source": "menu-4.webp",
+    "box": [
+      868,
+      480,
+      1026,
+      582
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-polaroid-7.webp",
+    "sha256": "234a82955f94a5fba19a0cdb4565d725d058948e61385e60853a961d51e68405"
+  },
+  {
+    "id": "b08-yuyi-battle-shikishi-0",
+    "source": "menu-4.webp",
+    "box": [
+      70,
+      652,
+      328,
+      827
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-shikishi-0.webp",
+    "sha256": "c7246da472fa564fdf294cd42c3d3d6696739c9f6e8203ca3bd1bf053075ba53"
+  },
+  {
+    "id": "b08-yuyi-battle-shikishi-1",
+    "source": "menu-4.webp",
+    "box": [
+      289,
+      667,
+      551,
+      843
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-shikishi-1.webp",
+    "sha256": "3a94578cf5c6a61210c29e84954aa2e69e6391b31c480f8fbd395ffaa77d2707"
+  },
+  {
+    "id": "b08-yuyi-battle-shikishi-2",
+    "source": "menu-4.webp",
+    "box": [
+      518,
+      646,
+      779,
+      827
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-shikishi-2.webp",
+    "sha256": "765d06cd5bb4903c9d589e4f7b6eee9a8fa088996c58245ed63abdf9a5ee706d"
+  },
+  {
+    "id": "b08-yuyi-battle-shikishi-3",
+    "source": "menu-4.webp",
+    "box": [
+      751,
+      668,
+      1014,
+      846
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-shikishi-3.webp",
+    "sha256": "340941b8a4f0058717f478a10310b758cedb60bde973ffc2035e4fd01e1925fe"
+  },
+  {
+    "id": "b08-yuyi-battle-vinyl-0",
+    "source": "menu-4.webp",
+    "box": [
+      184,
+      892,
+      548,
+      1080
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-vinyl-0.webp",
+    "sha256": "733163f5854a6ba9b0596c2f6093da6f147ec63c7114e6755849f099e7fe4dc9"
+  },
+  {
+    "id": "b08-yuyi-battle-vinyl-1",
+    "source": "menu-4.webp",
+    "box": [
+      550,
+      888,
+      914,
+      1076
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-battle-vinyl-1.webp",
+    "sha256": "6cf356535c7e52713163eda209e2e5135ce850b82873a8b56a27d080df2d21c9"
+  },
+  {
+    "id": "b08-yuyi-theatre-badge-0",
+    "source": "menu-5.webp",
+    "box": [
+      50,
+      342,
+      293,
+      585
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-theatre-badge-0.webp",
+    "sha256": "47a32f288788b457be44966db7d8df8957edc14d0d14a281bcb4cfaafa8d8443"
+  },
+  {
+    "id": "b08-yuyi-theatre-badge-1",
+    "source": "menu-5.webp",
+    "box": [
+      295,
+      342,
+      539,
+      585
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-theatre-badge-1.webp",
+    "sha256": "244ef542c1fdd60ca39afdab0f7327efb46da76e0940f4c07ef7f895286aa27a"
+  },
+  {
+    "id": "b08-yuyi-theatre-charm-0",
+    "source": "menu-5.webp",
+    "box": [
+      584,
+      230,
+      790,
+      571
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-theatre-charm-0.webp",
+    "sha256": "8eb4bcddf0ee1d0e84de4e2e1f15a372b24675343ba510a5909a40bb0d2c2002"
+  },
+  {
+    "id": "b08-yuyi-theatre-charm-1",
+    "source": "menu-5.webp",
+    "box": [
+      812,
+      230,
+      1007,
+      571
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-theatre-charm-1.webp",
+    "sha256": "5e3808a7d7a64ae5e33e56ce7287a0e4341d8f0d5e1a14b9e6a683a7e6c2bf2c"
+  },
+  {
+    "id": "b08-yuyi-theatre-shikishi",
+    "source": "menu-5.webp",
+    "box": [
+      236,
+      697,
+      886,
+      1021
+    ],
+    "file": "assets/b08-lvtu-part1/products/b08-yuyi-theatre-shikishi.webp",
+    "sha256": "e97fa69140208a0501a21585ecc5e5e2a68413fa56dd593f9114dff32858b8ae"
+  }
+]

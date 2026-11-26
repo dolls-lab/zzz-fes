@@ -1,0 +1,578 @@
+[
+  {
+    "id": "a07-santian-lidu-photo-1",
+    "source": "menu-2.webp",
+    "box": [
+      35,
+      241,
+      308,
+      611
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-1.webp",
+    "sha256": "a312a147a59cfc88af9f2c1c159851b11a2b3cbe31fac3949e6145289e22378f"
+  },
+  {
+    "id": "a07-santian-lidu-photo-2",
+    "source": "menu-2.webp",
+    "box": [
+      304,
+      248,
+      579,
+      610
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-2.webp",
+    "sha256": "00858f0766de6d2447863538b9db382609f6d258702569af57e91c160f18a091"
+  },
+  {
+    "id": "a07-santian-lidu-photo-3",
+    "source": "menu-2.webp",
+    "box": [
+      575,
+      248,
+      858,
+      614
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-3.webp",
+    "sha256": "fe80cf796b1f02bee786af199010f1620111815303a1cd064998d4ec84ba9d7c"
+  },
+  {
+    "id": "a07-santian-lidu-photo-4",
+    "source": "menu-2.webp",
+    "box": [
+      7,
+      613,
+      282,
+      977
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-4.webp",
+    "sha256": "9fa708620a87b4107ef218a756a87a3a249d1c2b62397030bf0424acb842003e"
+  },
+  {
+    "id": "a07-santian-lidu-photo-5",
+    "source": "menu-2.webp",
+    "box": [
+      278,
+      611,
+      556,
+      979
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-5.webp",
+    "sha256": "50353b97e780ebbec573d4a328cda419614cd281a1484c6550ad8197b2f5d8ea"
+  },
+  {
+    "id": "a07-santian-lidu-photo-6",
+    "source": "menu-2.webp",
+    "box": [
+      540,
+      613,
+      815,
+      979
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-6.webp",
+    "sha256": "d019b1404f3b999140a049b3c320c72c39203f3c6f6f4a98a48a6e00340fa232"
+  },
+  {
+    "id": "a07-santian-lidu-photo-7",
+    "source": "menu-2.webp",
+    "box": [
+      797,
+      610,
+      1078,
+      978
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-7.webp",
+    "sha256": "fb06d6ab03f8651ac5e5ebba8520f77d8221e06527076855f839560020091d35"
+  },
+  {
+    "id": "a07-santian-lidu-photo-8",
+    "source": "menu-2.webp",
+    "box": [
+      9,
+      983,
+      280,
+      1355
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-8.webp",
+    "sha256": "573c83e3448b36856bba8fb106e036bccbb8679d1a381abad752654b54d7b543"
+  },
+  {
+    "id": "a07-santian-lidu-photo-9",
+    "source": "menu-2.webp",
+    "box": [
+      275,
+      985,
+      550,
+      1356
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-9.webp",
+    "sha256": "9ee0e4af32db2cfc31c511708ae639f45db8b48c1666d3019c0703443825305b"
+  },
+  {
+    "id": "a07-santian-lidu-photo-10",
+    "source": "menu-2.webp",
+    "box": [
+      534,
+      994,
+      809,
+      1360
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-photo-10.webp",
+    "sha256": "845f2ebc05c746f3254b410d081f8413ace17155004b68d1de9dcd6419a31f9c"
+  },
+  {
+    "id": "a07-santian-lidu-heart-1",
+    "source": "menu-3.webp",
+    "box": [
+      77,
+      223,
+      349,
+      462
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-1.webp",
+    "sha256": "143ffc04ee5d44e661770f841afcd2cee41179daa561a730b227d5736122e30a"
+  },
+  {
+    "id": "a07-santian-lidu-heart-2",
+    "source": "menu-3.webp",
+    "box": [
+      407,
+      222,
+      678,
+      461
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-2.webp",
+    "sha256": "d5f378da314f6ed85069399faa292c86e148d4d55b6f8ebcf8730c1d216e465c"
+  },
+  {
+    "id": "a07-santian-lidu-heart-3",
+    "source": "menu-3.webp",
+    "box": [
+      746,
+      221,
+      1023,
+      462
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-3.webp",
+    "sha256": "800d7cd8a5c91d41f5b6869b63e6a7a9900cf5b8306c3e4fc590d5748ceab365"
+  },
+  {
+    "id": "a07-santian-lidu-heart-4",
+    "source": "menu-3.webp",
+    "box": [
+      76,
+      500,
+      351,
+      742
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-4.webp",
+    "sha256": "03be908f5ad627a4cd9abbadc2cb9a24d5afc14caad7f2374b508222574867ee"
+  },
+  {
+    "id": "a07-santian-lidu-heart-5",
+    "source": "menu-3.webp",
+    "box": [
+      409,
+      498,
+      679,
+      741
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-5.webp",
+    "sha256": "f2c6748280edd7aad0a3e4afebcd60a29615a2b2b8995daafecfefaded80b8eb"
+  },
+  {
+    "id": "a07-santian-lidu-heart-6",
+    "source": "menu-3.webp",
+    "box": [
+      747,
+      498,
+      1022,
+      743
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-6.webp",
+    "sha256": "d270d84e76782fcc76eba722b415637c3733a6db93c98cb6dc47e8f9d88c8715"
+  },
+  {
+    "id": "a07-santian-lidu-heart-7",
+    "source": "menu-3.webp",
+    "box": [
+      75,
+      776,
+      351,
+      1022
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-7.webp",
+    "sha256": "744f91f079f17338e967f12f8e3a92430da271fc2b822a88e8d4716ddb788416"
+  },
+  {
+    "id": "a07-santian-lidu-heart-8",
+    "source": "menu-3.webp",
+    "box": [
+      409,
+      776,
+      679,
+      1024
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-8.webp",
+    "sha256": "4f04fe2c5244df0335b605fe8ec2009d07fa69c62cdc1a6bbc9f4435efebdcd6"
+  },
+  {
+    "id": "a07-santian-lidu-heart-9",
+    "source": "menu-3.webp",
+    "box": [
+      746,
+      777,
+      1023,
+      1022
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-9.webp",
+    "sha256": "a7ad28f92f97921b4d73d6752ecb23432906a0a1bb0f0b5c41ca077cdbaed2e4"
+  },
+  {
+    "id": "a07-santian-lidu-heart-10",
+    "source": "menu-3.webp",
+    "box": [
+      79,
+      1080,
+      349,
+      1328
+    ],
+    "file": "assets/a07-santian/products/a07-santian-lidu-heart-10.webp",
+    "sha256": "50c85c194f0a9a8603bc10cfc0544004c388dd020b9ed4809dc1b78b5c7a9f32"
+  },
+  {
+    "id": "a07-santian-work-badge-1",
+    "source": "common-menu-5.webp",
+    "box": [
+      101,
+      167,
+      147,
+      284
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-badge-1.webp",
+    "sha256": "48f33c81fe2223ae725681526b5da961bb119cc481d1dc12b48a94d6d8a23b98"
+  },
+  {
+    "id": "a07-santian-work-card-1",
+    "source": "common-menu-5.webp",
+    "box": [
+      166,
+      219,
+      254,
+      380
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-card-1.webp",
+    "sha256": "69a694576b6f847d9fdabd15a2d02395dc1a546510e2c22960dd292ba37f7b94"
+  },
+  {
+    "id": "a07-santian-work-stand-1",
+    "source": "common-menu-5.webp",
+    "box": [
+      588,
+      163,
+      680,
+      345
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-stand-1.webp",
+    "sha256": "39b9b997c950cefb7b5df891d084d777fb4e9d9cbc95ab2252073fa318a66600"
+  },
+  {
+    "id": "a07-santian-work-badge-2",
+    "source": "common-menu-5.webp",
+    "box": [
+      258,
+      167,
+      303,
+      284
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-badge-2.webp",
+    "sha256": "b9728da34c2d9c45dbead4d75d69b2f953f42d0c1602b2279f5bcaa4e9f53ca6"
+  },
+  {
+    "id": "a07-santian-work-card-2",
+    "source": "common-menu-5.webp",
+    "box": [
+      315,
+      219,
+      404,
+      380
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-card-2.webp",
+    "sha256": "72f5a2df9a5d4f542194e138dbd777b7381def4e5fa610461acffe1391e80f63"
+  },
+  {
+    "id": "a07-santian-work-stand-2",
+    "source": "common-menu-5.webp",
+    "box": [
+      700,
+      162,
+      807,
+      345
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-stand-2.webp",
+    "sha256": "2453303a707f22bbf7fe6d8dcaa06200f9149a4e39c9752adc7e0b2516cffda5"
+  },
+  {
+    "id": "a07-santian-work-badge-3",
+    "source": "common-menu-5.webp",
+    "box": [
+      409,
+      166,
+      458,
+      284
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-badge-3.webp",
+    "sha256": "41316c484a7d2f4b62ec2b635d6167cb67acee1d7b1e112db247e51fca459344"
+  },
+  {
+    "id": "a07-santian-work-card-3",
+    "source": "common-menu-5.webp",
+    "box": [
+      460,
+      216,
+      550,
+      379
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-card-3.webp",
+    "sha256": "b08da9136520f44f318a4e0dfab0b4a68e9a651aa79dcda644a3c6689c5529fa"
+  },
+  {
+    "id": "a07-santian-work-stand-3",
+    "source": "common-menu-5.webp",
+    "box": [
+      831,
+      161,
+      932,
+      346
+    ],
+    "file": "assets/a07-santian/products/a07-santian-work-stand-3.webp",
+    "sha256": "b9bff7a824a51cf27e49646e8a0ea59943523c3ab1c335b11a76e4eb4a92a471"
+  },
+  {
+    "id": "a07-santian-remiel-heart-1",
+    "source": "common-menu-5.webp",
+    "box": [
+      102,
+      476,
+      278,
+      618
+    ],
+    "file": "assets/a07-santian/products/a07-santian-remiel-heart-1.webp",
+    "sha256": "14470be0f0685cfe2f7699daad7c37d883b3ed0d786b5aa7566e1019dbdfad9f"
+  },
+  {
+    "id": "a07-santian-remiel-cloth-1",
+    "source": "common-menu-5.webp",
+    "box": [
+      479,
+      481,
+      612,
+      604
+    ],
+    "file": "assets/a07-santian/products/a07-santian-remiel-cloth-1.webp",
+    "sha256": "e20c4298e8c0ec7c27ab8926373495a2fa77bab69a3e4433cac42a6a6122079e"
+  },
+  {
+    "id": "a07-santian-remiel-heart-2",
+    "source": "common-menu-5.webp",
+    "box": [
+      279,
+      464,
+      452,
+      619
+    ],
+    "file": "assets/a07-santian/products/a07-santian-remiel-heart-2.webp",
+    "sha256": "a034cfb92bc4e093a0510650905ac5d63262412a6abeabf327e9a43d477eb6e8"
+  },
+  {
+    "id": "a07-santian-remiel-cloth-2",
+    "source": "common-menu-5.webp",
+    "box": [
+      622,
+      481,
+      749,
+      602
+    ],
+    "file": "assets/a07-santian/products/a07-santian-remiel-cloth-2.webp",
+    "sha256": "9cf77880a15d6bc4ea7cb78550708b6904a0f74eafc93e6799f0b795dd3a3524"
+  },
+  {
+    "id": "a07-santian-remiel-bookmarks",
+    "source": "common-menu-5.webp",
+    "box": [
+      813,
+      454,
+      935,
+      620
+    ],
+    "file": "assets/a07-santian/products/a07-santian-remiel-bookmarks.webp",
+    "sha256": "b91be3fad372a932cd3b579c2bba33beb20e2f1515e37a563bed09bcd132f69f"
+  },
+  {
+    "id": "a07-santian-anby-badge-set",
+    "source": "common-menu-5.webp",
+    "box": [
+      765,
+      714,
+      982,
+      838
+    ],
+    "file": "assets/a07-santian/products/a07-santian-anby-badge-set.webp",
+    "sha256": "bbb53e16e9d781cd0a5b86c0722d902b4c62428579fa7f06c685a36d592b19a6"
+  },
+  {
+    "id": "a07-santian-patch-peloyis",
+    "source": "common-menu-4.webp",
+    "box": [
+      104,
+      999,
+      256,
+      1138
+    ],
+    "file": "assets/a07-santian/products/a07-santian-patch-peloyis.webp",
+    "sha256": "bc0af665a6689b14a4c9b0ddd4fae5d7f0b98a92574cda4590e15350f9506ce0"
+  },
+  {
+    "id": "a07-santian-patch-wise-belle",
+    "source": "common-menu-4.webp",
+    "box": [
+      307,
+      1016,
+      469,
+      1127
+    ],
+    "file": "assets/a07-santian/products/a07-santian-patch-wise-belle.webp",
+    "sha256": "98499959d7c422eacfa538dc82102f4a8a57cce849f833b020374bc63fec29ab"
+  },
+  {
+    "id": "a07-santian-patch-eous",
+    "source": "common-menu-4.webp",
+    "box": [
+      95,
+      1173,
+      249,
+      1245
+    ],
+    "file": "assets/a07-santian/products/a07-santian-patch-eous.webp",
+    "sha256": "e4c0fffafd7bb43ad6903fb6e8fa6d0f81cf6a355caac77c86deebcf28bffc99"
+  },
+  {
+    "id": "a07-santian-patch-fairy",
+    "source": "common-menu-4.webp",
+    "box": [
+      353,
+      1164,
+      440,
+      1249
+    ],
+    "file": "assets/a07-santian/products/a07-santian-patch-fairy.webp",
+    "sha256": "39bd27235eef89f9e27c69d468c7e58ae30664f7ad66d8e2770af2a20f9061fe"
+  },
+  {
+    "id": "a07-santian-angels-strap-1",
+    "source": "common-menu-4.webp",
+    "box": [
+      510,
+      1031,
+      548,
+      1202
+    ],
+    "file": "assets/a07-santian/products/a07-santian-angels-strap-1.webp",
+    "sha256": "03baf556a1e643423a4608ecbbe347e8386e5d18e351ed1b2898787be5601a0b"
+  },
+  {
+    "id": "a07-santian-angels-strap-2",
+    "source": "common-menu-4.webp",
+    "box": [
+      555,
+      1031,
+      595,
+      1202
+    ],
+    "file": "assets/a07-santian/products/a07-santian-angels-strap-2.webp",
+    "sha256": "9c35108f49d16079f0b9914967ce5b2d626fa3ecf8b7d0ca3ea421e55184d39c"
+  },
+  {
+    "id": "a07-santian-angels-strap-3",
+    "source": "common-menu-4.webp",
+    "box": [
+      603,
+      1031,
+      644,
+      1202
+    ],
+    "file": "assets/a07-santian/products/a07-santian-angels-strap-3.webp",
+    "sha256": "41fa9342ba28ed5b71220288d1416abf51ab39319a75bf7884d5a6206b123e7f"
+  },
+  {
+    "id": "a07-santian-angels-sticky",
+    "source": "common-menu-4.webp",
+    "box": [
+      672,
+      1025,
+      783,
+      1204
+    ],
+    "file": "assets/a07-santian/products/a07-santian-angels-sticky.webp",
+    "sha256": "420c6967f4a982738dbe5e52989f77770f7feb561fb0de7e175ee419006d5d76"
+  },
+  {
+    "id": "a07-santian-angels-tissue",
+    "source": "common-menu-4.webp",
+    "box": [
+      793,
+      1013,
+      1006,
+      1209
+    ],
+    "file": "assets/a07-santian/products/a07-santian-angels-tissue.webp",
+    "sha256": "e8111b36ed4e380f04ec68b4195b91d3ae15a83d1eb3e56dbf8287d0135e5823"
+  },
+  {
+    "id": "a07-santian-gift-velina-stamp",
+    "source": "common-menu-5.webp",
+    "box": [
+      134,
+      734,
+      206,
+      844
+    ],
+    "file": "assets/a07-santian/products/a07-santian-gift-velina-stamp.webp",
+    "sha256": "a098217ae8d86c4e13afef81afdacc89c83c89e931b57233f2c88b7d8b3f107f"
+  },
+  {
+    "id": "a07-santian-gift-remiel-bag",
+    "source": "common-menu-5.webp",
+    "box": [
+      244,
+      728,
+      358,
+      875
+    ],
+    "file": "assets/a07-santian/products/a07-santian-gift-remiel-bag.webp",
+    "sha256": "279af4f0a8ce4774fdc3e732eff52ced9919f1a730b399e80b802e2258cf4c80"
+  },
+  {
+    "id": "a07-santian-gift-remiel-badge",
+    "source": "common-menu-5.webp",
+    "box": [
+      448,
+      756,
+      524,
+      832
+    ],
+    "file": "assets/a07-santian/products/a07-santian-gift-remiel-badge.webp",
+    "sha256": "471e5fcdffa1a9fd3fb436f456ff7bfdaa3bbf37bdccf9c357223165d62b4701"
+  },
+  {
+    "id": "a07-santian-gift-phaethon-bag",
+    "source": "common-menu-5.webp",
+    "box": [
+      571,
+      716,
+      689,
+      874
+    ],
+    "file": "assets/a07-santian/products/a07-santian-gift-phaethon-bag.webp",
+    "sha256": "cb568772db19087fac1e97fee9652a862dd673aecd41b8b4abf4418b6a0bb5e9"
+  }
+]

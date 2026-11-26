@@ -1,0 +1,283 @@
+{
+  "date": "2026-11-26",
+  "scope": "重新检索官方简中代理人总表及官方公告，不使用百科和剧情地点推断。",
+  "retrieval": "web search indexed official page content; direct open of SPA may return no readable lines",
+  "sources": [
+    {
+      "url": "https://zzz.mihoyo.com/main/",
+      "type": "国内官网代理人列表",
+      "observedVersion": "3.3.0",
+      "detail": "角色区直接给出阵营标签；列表已公布但尚未随3.4实装的代理人也在列表中。"
+    },
+    {
+      "url": "https://zenless.hoyoverse.com/zh-cn/main?page=world",
+      "type": "国际官网简中代理人列表",
+      "detail": "成员基本一致，三个罗斯凯利法下属阵营在此省略前缀。"
+    }
+  ],
+  "requestedField": "游戏代理人属性页的所属阵营精确字段",
+  "recommendation": "本文件factions记录的是官网角色宣传组织分组，不能直接代替游戏属性页所属阵营。罗斯凯利法三个部门的属性页字段本轮未取得官方截图或官方Wiki证据，必须标待核；不据官网标题自行拆分，也不据邦布技能大类擅自合并。parent已取得BWIKI二手角色属性表，可单独注明证据级别交叉验证。",
+  "gameAffiliationEvidence": {
+    "officialPropertyScreenshotObtained": false,
+    "officialExplicitFactionAnnouncement": [{"agent": "佩洛伊斯", "faction": "法厄同", "url": "https://zzz.mihoyo.com/news/164823"}],
+    "officialIdentityDisplayAnnouncement": {"agent": "佩洛伊斯", "displays": ["哲", "铃"], "url": "https://zzz.mihoyo.com/news/165415"},
+    "roscaeliferDecision": "本轮仅核实官网分组，不判定所属阵营字段与技能判定大类相同",
+    "officialBangbooArticle": "https://zenless.hoyoverse.com/zh-cn/news/164910",
+    "officialBangbooImageRead": false,
+    "secondaryLeadsNotOfficialEvidence": ["https://wiki.biligame.com/zzz/超极杰克", "https://wiki.biligame.com/zzz/诺姆", "https://wiki.biligame.com/zzz/维琳娜"],
+    "secondaryLeadDetail": "第三方邦布技能文本使用罗斯凯利法判定；第三方诺姆、维琳娜角色表却列罗斯凯利法·外务筹策局。应区分技能大类与代理人属性字段。"
+  },
+  "factions": [
+    {
+      "officialDomesticName": "妄想天使",
+      "officialInternationalName": "妄想天使",
+      "catalogueMemberLabels": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "怪啖屋",
+      "officialInternationalName": "怪啖屋",
+      "catalogueMemberLabels": [
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "狛野真斗",
+        "伊德海莉"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "坎卜斯黑枝",
+      "officialInternationalName": "坎卜斯黑枝",
+      "catalogueMemberLabels": [
+        "琉音",
+        "般岳",
+        "照",
+        "普罗米娅",
+        "菲欧妮"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "法厄同",
+      "officialInternationalName": "法厄同",
+      "catalogueMemberLabels": [
+        "佩洛伊斯"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "都市秩序部",
+      "officialInternationalName": "都市秩序部",
+      "catalogueMemberLabels": [
+        "希希芙",
+        "赛维里安"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "罗斯凯利法·外务筹策局",
+      "officialInternationalName": "外务筹策局",
+      "catalogueMemberLabels": [
+        "维琳娜",
+        "诺姆"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "达识结社",
+      "officialInternationalName": "达识结社",
+      "catalogueMemberLabels": [
+        "蕾米埃尔"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "罗斯凯利法·空域巡戍局",
+      "officialInternationalName": "空域巡戍局",
+      "catalogueMemberLabels": [
+        "希格莉德"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "罗斯凯利法·弗林特工坊",
+      "officialInternationalName": "弗林特工坊",
+      "catalogueMemberLabels": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "罗斯凯利法",
+      "officialInternationalName": "罗斯凯利法",
+      "catalogueMemberLabels": [
+        "挽昼"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "未明界域",
+      "officialInternationalName": "未明界域",
+      "catalogueMemberLabels": [
+        "卡芙卡",
+        "知更鸟"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    },
+    {
+      "officialDomesticName": "云岿山",
+      "officialInternationalName": "云岿山",
+      "catalogueMemberLabels": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶瞬光"
+      ],
+      "evidence": [
+        "https://zzz.mihoyo.com/main/",
+        "https://zenless.hoyoverse.com/zh-cn/main?page=world"
+      ]
+    }
+  ],
+  "websiteLabelDifferencesOnly_notCodeChangeRecommendations": [
+    {
+      "old": "治安局·都市秩序部",
+      "new": "都市秩序部",
+      "reason": "两份官方代理人列表均为都市秩序部；人物简介里的治安局职务不能拼成新标签。"
+    },
+    {
+      "old": "外务筹策局",
+      "new": "罗斯凯利法·外务筹策局",
+      "reason": "按国内官网列表原样；国际简中短名是官方短名，可作为别名。"
+    },
+    {
+      "old": "空域巡戍局",
+      "new": "罗斯凯利法·空域巡戍局",
+      "reason": "同上。"
+    },
+    {
+      "old": "弗林特工坊",
+      "new": "罗斯凯利法·弗林特工坊",
+      "reason": "同上。"
+    }
+  ],
+  "membershipReview": [
+    {
+      "faction": "法厄同",
+      "directAgentLabels": [
+        "佩洛伊斯"
+      ],
+      "removeTeamInference": [
+        "Fairy",
+        "伊埃斯"
+      ],
+      "qualifiedLabels": [
+        "哲",
+        "铃"
+      ],
+      "detail": "旧映射哲/铃/Fairy/伊埃斯来自百科团队关系，不能当代理人名单。但哲/铃另有官方3.1公告显示关联，因此不应简单断言无官方依据。严格按代理人列表可仅保留佩洛伊斯；若保留哲/铃，需明确作为佩洛伊斯展示关联而非百科团队推断。",
+      "evidence": [
+        {
+          "url": "https://zzz.mihoyo.com/news/164823",
+          "fact": "3.0公告明确佩洛伊斯为法厄同阵营代理人。"
+        },
+        {
+          "url": "https://zzz.mihoyo.com/news/165415",
+          "fact": "3.1公告称佩洛伊斯详情界面新增哲或铃的形象展示。"
+        }
+      ]
+    },
+    {
+      "faction": "罗斯凯利法",
+      "directAgentLabels": [
+        "挽昼"
+      ],
+      "notSeparateAgentEntries": [
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "detail": "官方代理人档案确认挽昼代表三人，并非把三人当不同皮肤。旧代码将三人直接列为阵营成员可以是组合成员展开，但不是代理人列表逐条明列；严格列表不要把其当三条新代理人。",
+      "evidence": [
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/news/166997?catchSpider=1",
+          "fact": "官方代理人档案确认挽昼名号为三人共同承诺。"
+        },
+        {
+          "url": "https://zzz.mihoyo.com/news/166026?category=278",
+          "fact": "3.2公告称林德薇恩·挽昼、艾尔妲·挽昼为NPC。"
+        }
+      ]
+    },
+    {
+      "faction": "未明界域",
+      "directAgentLabels": [
+        "卡芙卡",
+        "知更鸟"
+      ],
+      "exclude": [
+        "星期日"
+      ],
+      "detail": "目前官网列出两位已公布联动代理人；不能扩展给同作品其他人物。",
+      "evidence": [
+        {
+          "url": "https://zzz.mihoyo.com/news/167408?category=280",
+          "fact": "3.4福利说明预告知更鸟与卡芙卡作为联动代理人加入。"
+        }
+      ]
+    },
+    {
+      "faction": "云岿山",
+      "directAgentLabels": [
+        "仪玄",
+        "潘引壶",
+        "橘福福",
+        "叶瞬光"
+      ],
+      "exclude": [
+        "叶释渊"
+      ],
+      "detail": "叶释渊未列入代理人名单，不由故事关系归入此代理人筛选。"
+    }
+  ],
+  "noCodeEdited": true
+}

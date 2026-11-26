@@ -1,0 +1,2763 @@
+{
+  "date": "2026-11-26",
+  "scope": "A/B empty-or-partial character labels plus explicitly assigned non-person labels and B02 group pictures",
+  "reviewedCount": 118,
+  "reviewedIds": [
+    "a01-p2-handdrawn-shikishi",
+    "a01-p2-mini-squishy",
+    "a01-p4-badge-24",
+    "a01-p4-badge-random-pack",
+    "a01-p4-badge-full-set",
+    "a01-p4-transfer-set-b",
+    "a01-p4-mousepad-blue-orange",
+    "a01-p4-mousepad-mint-pink",
+    "a03-ch-videostore",
+    "a03-ch-pancake",
+    "a03-ch-bath",
+    "a03-ch-temple-calendar",
+    "a03-ch-phone",
+    "a03-ch-impression-clip",
+    "a03-ch-gift-89",
+    "a03-ch-gift-138",
+    "a03-ch-gift-189",
+    "a04-fp-p3-dream-badge",
+    "a04-fp-p3-dream-polaroid",
+    "a04-fp-p3-dream-postcard",
+    "a04-fp-p3-writeprotect-charm",
+    "a04-fp-p3-writeprotect-polaroid",
+    "a04-fp-p3-one-polaroid-02",
+    "a04-fp-p3-gift-paper",
+    "a05-yuya-p2-gift-sketch",
+    "a06-maomaotou-p4-uncle-phone",
+    "a06-maomaotou-p4-uncle-squeeze",
+    "a06-maomaotou-p4-uncle-omamori",
+    "a06-maomaotou-p7-city-card-4",
+    "a06-maomaotou-p7-city-card-9",
+    "a06-maomaotou-p7-city-stamp-set",
+    "a06-maomaotou-p7-city-fold-book",
+    "a07-hamburger-card-holder",
+    "a07-hamburger-gift-sketch",
+    "a09-sx-stand",
+    "a09-sx-spoon",
+    "a09-yl-free-mini-dessert-0",
+    "a09-yl-free-mini-dessert-1",
+    "a09-yl-free-mini-dessert-2",
+    "a09-yl-free-mini-dessert-3",
+    "a09-yl-free-mini-dessert-4",
+    "b01-qs-tv-gold",
+    "b01-qs-tv-potion",
+    "b01-qs-blind-stand",
+    "b01-qs-flip-dance",
+    "b02-anyu-photo-1",
+    "b02-anyu-photo-2",
+    "b02-anyu-photo-3",
+    "b02-anyu-gift-sketch",
+    "b03-ls-rhapsody-photo",
+    "b03-ls-rhapsody-mahjong",
+    "b03-ls-camellia-scroll",
+    "b03-ls-camellia-photo",
+    "b03-ls-gift-stamp",
+    "b04-cat-angels-beat-memo",
+    "b04-cat-gift-bag",
+    "b05-tn-secret-1",
+    "b05-tn-secret-2",
+    "b05-tn-secret-3",
+    "b05-tn-secret-4",
+    "b05-tn-secret-5",
+    "b05-tn-secret-6",
+    "b05-tn-secret-7",
+    "b05-tn-secret-8",
+    "b05-tn-secret-9",
+    "b05-tn-secret-13",
+    "b05-tn-secret-14",
+    "b05-tn-secret-15",
+    "b05-tn-secret-16",
+    "b05-tn-secret-17",
+    "b05-tn-secret-18",
+    "b05-tn-secret-set",
+    "b05-tn-secret-poster-gift",
+    "b05-tn-pvc-threeinch",
+    "b05-tn-gift-any",
+    "b05-55-activity-card-1",
+    "b07-maguazuo-card1",
+    "b07-maguazuo-card2",
+    "b07-maguazuo-card3",
+    "b07-maguazuo-card5",
+    "b07-maguazuo-badge58-2",
+    "b07-maguazuo-movie-key0",
+    "b07-maguazuo-movie-key2",
+    "b07-maguazuo-movie-key3",
+    "b07-maguazuo-winter-yixuan-card",
+    "b07-maguazuo-winter-yixuan-key",
+    "b07-noah-lidu-postcard-set",
+    "b08-yuyi-gift-postcard",
+    "b08-yuyi-gift-poster",
+    "b08-yuyi-theatre-badge-0",
+    "b08-yuyi-theatre-charm-0",
+    "b08-yuyi-theatre-shikishi",
+    "b08-yan-bigdog-badge",
+    "b08-yan-bigdog-charm",
+    "b09-xmm-stand12",
+    "b09-xmm-key15",
+    "b09-xmm-badge584",
+    "b09-xmm-paper1012",
+    "b09-xmm-badge75-2",
+    "b09-xmm-soft7",
+    "b09-xmm-soft8",
+    "b09-xmm-soft9",
+    "b09-xmm-soft10",
+    "b09-xmm-soft13",
+    "b09-xmm-paper21-4",
+    "b09-xmm-paper21-8",
+    "b09-xmm-clear7",
+    "b09-xmm-clear8",
+    "b09-xmm-clear9",
+    "b09-xmm-clear12",
+    "b09-xmm-clear16",
+    "b09-xmm-clear20",
+    "b09-xmm-free-badge4",
+    "b09-xmm-gift-sketch",
+    "b07-maguazuo-hongdou-badge",
+    "b07-maguazuo-hongdou-photo",
+    "b07-maguazuo-mingxing-badge",
+    "b07-maguazuo-mingxing-photo"
+  ],
+  "method": "Actual crop images and original menus were visually inspected, including enlarged contact sheets. Product names and sale/set structure are unchanged. Specific appearance names are kept for the shared identity normalizer.",
+  "statusCounts": {
+    "not-shown": 10,
+    "partial": 12,
+    "confirmed": 55,
+    "non-character": 14,
+    "uncertain": 27
+  },
+  "changedCount": 60,
+  "reviews": [
+    {
+      "reviewedId": "a01-p2-handdrawn-shikishi",
+      "id": "a01-p2-handdrawn-shikishi",
+      "name": "手绘小色纸（满赠，样图未公布）",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": null,
+        "poster": null,
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a01-p2-mini-squishy",
+      "id": "a01-p2-mini-squishy",
+      "name": "迷你捏捏（关注无料，可自选角色）",
+      "status": "partial",
+      "reason": "放大袋装实物图，上方可见橙发、黑色圆形护目饰的珂蕾妲；其余被袋口或裁边遮挡的头像继续待确认。",
+      "oldCharacters": [
+        "露西",
+        "浅羽悠真",
+        "比利",
+        "青衣",
+        "琉音"
+      ],
+      "newCharacters": [
+        "露西",
+        "浅羽悠真",
+        "比利",
+        "青衣",
+        "琉音",
+        "珂蕾妲"
+      ],
+      "evidence": {
+        "image": "assets/a01/products/a01-p2-mini-squishy.webp",
+        "poster": "assets/a01/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "a01-p4-badge-24",
+      "id": "a01-p4-badge-24",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款24",
+      "status": "confirmed",
+      "reason": "银灰封闭式骑士头盔、黑色窄面罩、蓝色兜帽，与具名佩洛伊斯参考图的外观一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "佩洛伊斯"
+      ],
+      "evidence": {
+        "image": "assets/a01/products/a01-p4-badge-24.webp",
+        "poster": "assets/a01/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg",
+        "references": [
+          "evidence/bulk-character-c-contact/reference-5.jpg"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "a01-p4-badge-random-pack",
+      "id": "a01-p4-badge-random-pack",
+      "name": "迷你绝Q零·激推小吧唧 · 3枚盲抽包",
+      "status": "partial",
+      "reason": "套组/版面上实际显示同一银灰骑士头盔角色，补入佩洛伊斯；保留原有已核实人物，不拆商品。",
+      "oldCharacters": [
+        "妮可",
+        "零号·安比",
+        "安比",
+        "星徽·比利",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "浅羽悠真",
+        "星见雅",
+        "月城柳",
+        "苍角",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "哲",
+        "铃",
+        "雨果",
+        "薇薇安",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "波可娜",
+        "莱特",
+        "耀嘉音",
+        "伊芙琳",
+        "11号",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "维琳娜",
+        "诺姆",
+        "希格莉德",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙"
+      ],
+      "newCharacters": [
+        "妮可",
+        "零号·安比",
+        "安比",
+        "星徽·比利",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "浅羽悠真",
+        "星见雅",
+        "月城柳",
+        "苍角",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "哲",
+        "铃",
+        "雨果",
+        "薇薇安",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "波可娜",
+        "莱特",
+        "耀嘉音",
+        "伊芙琳",
+        "11号",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "维琳娜",
+        "诺姆",
+        "希格莉德",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "佩洛伊斯"
+      ],
+      "evidence": {
+        "image": "assets/a01/products/a01-p4-badge-random-pack.webp",
+        "poster": "assets/a01/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "a01-p4-badge-full-set",
+      "id": "a01-p4-badge-full-set",
+      "name": "迷你绝Q零·激推小吧唧 · 68枚全套",
+      "status": "partial",
+      "reason": "套组/版面上实际显示同一银灰骑士头盔角色，补入佩洛伊斯；保留原有已核实人物，不拆商品。",
+      "oldCharacters": [
+        "妮可",
+        "零号·安比",
+        "安比",
+        "星徽·比利",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "浅羽悠真",
+        "星见雅",
+        "月城柳",
+        "苍角",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "哲",
+        "铃",
+        "雨果",
+        "薇薇安",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "波可娜",
+        "莱特",
+        "耀嘉音",
+        "伊芙琳",
+        "11号",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "维琳娜",
+        "诺姆",
+        "希格莉德",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙"
+      ],
+      "newCharacters": [
+        "妮可",
+        "零号·安比",
+        "安比",
+        "星徽·比利",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "浅羽悠真",
+        "星见雅",
+        "月城柳",
+        "苍角",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "哲",
+        "铃",
+        "雨果",
+        "薇薇安",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "波可娜",
+        "莱特",
+        "耀嘉音",
+        "伊芙琳",
+        "11号",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "维琳娜",
+        "诺姆",
+        "希格莉德",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "佩洛伊斯"
+      ],
+      "evidence": {
+        "image": "assets/a01/products/a01-p4-badge-full-set.webp",
+        "poster": "assets/a01/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "a01-p4-transfer-set-b",
+      "id": "a01-p4-transfer-set-b",
+      "name": "迷你绝Q零·转印贴贴纸包 · B组",
+      "status": "partial",
+      "reason": "套组/版面上实际显示同一银灰骑士头盔角色，补入佩洛伊斯；保留原有已核实人物，不拆商品。",
+      "oldCharacters": [
+        "铃",
+        "哲",
+        "星徽·比利",
+        "耀嘉音",
+        "伊芙琳",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "希格莉德",
+        "维琳娜",
+        "诺姆",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "蕾米埃尔"
+      ],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "星徽·比利",
+        "耀嘉音",
+        "伊芙琳",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "希格莉德",
+        "维琳娜",
+        "诺姆",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "蕾米埃尔",
+        "佩洛伊斯"
+      ],
+      "evidence": {
+        "image": "assets/a01/products/a01-p4-transfer-set-b.webp",
+        "poster": "assets/a01/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "a01-p4-mousepad-blue-orange",
+      "id": "a01-p4-mousepad-blue-orange",
+      "name": "迷你绝Q零·长款鼠标垫 · 蓝橙款",
+      "status": "partial",
+      "reason": "已重新查看整块鼠标垫，现有标签对应可辨认头像；微小边缘头像尚不足以逐一确认，维持部分确认。",
+      "oldCharacters": [
+        "铃",
+        "哲",
+        "零号·安比",
+        "妮可",
+        "安比",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "11号",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角",
+        "凯撒",
+        "派派",
+        "柏妮思",
+        "露西",
+        "莱特",
+        "波可娜",
+        "雨果",
+        "薇薇安"
+      ],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "零号·安比",
+        "妮可",
+        "安比",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "11号",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角",
+        "凯撒",
+        "派派",
+        "柏妮思",
+        "露西",
+        "莱特",
+        "波可娜",
+        "雨果",
+        "薇薇安"
+      ],
+      "evidence": {
+        "image": "assets/a01/products/a01-p4-mousepad-blue-orange.webp",
+        "poster": "assets/a01/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "a01-p4-mousepad-mint-pink",
+      "id": "a01-p4-mousepad-mint-pink",
+      "name": "迷你绝Q零·长款鼠标垫 · 青粉款",
+      "status": "partial",
+      "reason": "套组/版面上实际显示同一银灰骑士头盔角色，补入佩洛伊斯；保留原有已核实人物，不拆商品。",
+      "oldCharacters": [
+        "铃",
+        "哲",
+        "耀嘉音",
+        "伊芙琳",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "希格莉德",
+        "维琳娜",
+        "诺姆",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "蕾米埃尔"
+      ],
+      "newCharacters": [
+        "铃",
+        "哲",
+        "耀嘉音",
+        "伊芙琳",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "希格莉德",
+        "维琳娜",
+        "诺姆",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "蕾米埃尔",
+        "佩洛伊斯"
+      ],
+      "evidence": {
+        "image": "assets/a01/products/a01-p4-mousepad-mint-pink.webp",
+        "poster": "assets/a01/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "a03-ch-videostore",
+      "id": "a03-ch-videostore",
+      "name": "录像店笔筒",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a03-cuihuoshe/products/a03-ch-videostore.webp",
+        "poster": "assets/a03-cuihuoshe/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a03-ch-pancake",
+      "id": "a03-ch-pancake",
+      "name": "吼吼饼铺收纳盒",
+      "status": "non-character",
+      "reason": "吼吼饼铺建筑含熊形店招吉祥物，未将吉祥物擅自当成某代理人。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a03-cuihuoshe/products/a03-ch-pancake.webp",
+        "poster": "assets/a03-cuihuoshe/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a03-ch-bath",
+      "id": "a03-ch-bath",
+      "name": "澡汤谷收纳盒",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a03-cuihuoshe/products/a03-ch-bath.webp",
+        "poster": "assets/a03-cuihuoshe/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a03-ch-temple-calendar",
+      "id": "a03-ch-temple-calendar",
+      "name": "随便观万年历",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a03-cuihuoshe/products/a03-ch-temple-calendar.webp",
+        "poster": "assets/a03-cuihuoshe/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a03-ch-phone",
+      "id": "a03-ch-phone",
+      "name": "404 livehouse 手机支架",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a03-cuihuoshe/products/a03-ch-phone.webp",
+        "poster": "assets/a03-cuihuoshe/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a03-ch-impression-clip",
+      "id": "a03-ch-impression-clip",
+      "name": "三小只印象发夹",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a03-cuihuoshe/products/a03-ch-impression-clip.webp",
+        "poster": "assets/a03-cuihuoshe/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a03-ch-gift-89",
+      "id": "a03-ch-gift-89",
+      "name": "满89元赠吧唧·1个",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": null,
+        "poster": null,
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a03-ch-gift-138",
+      "id": "a03-ch-gift-138",
+      "name": "满138元赠吧唧/钥匙扣·2个",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": null,
+        "poster": null,
+        "reviewSheet": "evidence/role-rereview-ab/sheet-00.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a03-ch-gift-189",
+      "id": "a03-ch-gift-189",
+      "name": "满189元赠吧唧/钥匙扣·3个",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": null,
+        "poster": null,
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a04-fp-p3-dream-badge",
+      "id": "a04-fp-p3-dream-badge",
+      "name": "清醒梦·双闪吧唧",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a04-fangperson/products/a04-fp-p3-dream-badge.webp",
+        "poster": "assets/a04-fangperson/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a04-fp-p3-dream-polaroid",
+      "id": "a04-fp-p3-dream-polaroid",
+      "name": "清醒梦·拍立得",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a04-fangperson/products/a04-fp-p3-dream-polaroid.webp",
+        "poster": "assets/a04-fangperson/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a04-fp-p3-dream-postcard",
+      "id": "a04-fp-p3-dream-postcard",
+      "name": "清醒梦·触感银明信片",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a04-fangperson/products/a04-fp-p3-dream-postcard.webp",
+        "poster": "assets/a04-fangperson/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a04-fp-p3-writeprotect-charm",
+      "id": "a04-fp-p3-writeprotect-charm",
+      "name": "写保护·仿软盘挂件",
+      "status": "confirmed",
+      "reason": "蓝白发、猫耳、黄眼与警服领口一致；两件为同一赛斯画稿。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛斯"
+      ],
+      "evidence": {
+        "image": "assets/a04-fangperson/products/a04-fp-p3-writeprotect-charm.webp",
+        "poster": "assets/a04-fangperson/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "a04-fp-p3-writeprotect-polaroid",
+      "id": "a04-fp-p3-writeprotect-polaroid",
+      "name": "写保护·逆向镭射拍立得",
+      "status": "confirmed",
+      "reason": "蓝白发、猫耳、黄眼与警服领口一致；两件为同一赛斯画稿。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛斯"
+      ],
+      "evidence": {
+        "image": "assets/a04-fangperson/products/a04-fp-p3-writeprotect-polaroid.webp",
+        "poster": "assets/a04-fangperson/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "a04-fp-p3-one-polaroid-02",
+      "id": "a04-fp-p3-one-polaroid-02",
+      "name": "the One·触感银拍立得·款02",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a04-fangperson/products/a04-fp-p3-one-polaroid-02.webp",
+        "poster": "assets/a04-fangperson/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a04-fp-p3-gift-paper",
+      "id": "a04-fp-p3-gift-paper",
+      "name": "满38·任意纸片套组",
+      "status": "partial",
+      "reason": "上方邮票三位分别是妄想天使的黑粉、粉、绿发形象；下方白蓝发猫耳可辨赛斯。其他线稿与小照暂不硬认。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "赛斯"
+      ],
+      "evidence": {
+        "image": "assets/a04-fangperson/products/a04-fp-p3-gift-paper.webp",
+        "poster": "assets/a04-fangperson/menu-3.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "a05-yuya-p2-gift-sketch",
+      "id": "a05-yuya-p2-gift-sketch",
+      "name": "自选神秘签绘·满赠",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a05-yuya/products/a05-yuya-p2-gift-sketch.webp",
+        "poster": "assets/a05-yuya/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a06-maomaotou-p4-uncle-phone",
+      "id": "a06-maomaotou-p4-uncle-phone",
+      "name": "手机支架满版立牌",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-phone.webp",
+        "poster": "assets/a06-maomaotou/frame-04.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a06-maomaotou-p4-uncle-squeeze",
+      "id": "a06-maomaotou-p4-uncle-squeeze",
+      "name": "硅胶可捏毛绒吧唧",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-squeeze.webp",
+        "poster": "assets/a06-maomaotou/frame-04.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a06-maomaotou-p4-uncle-omamori",
+      "id": "a06-maomaotou-p4-uncle-omamori",
+      "name": "御守（含挂绳）",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a06-maomaotou/products/a06-maomaotou-p4-uncle-omamori.webp",
+        "poster": "assets/a06-maomaotou/frame-04.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a06-maomaotou-p7-city-card-4",
+      "id": "a06-maomaotou-p7-city-card-4",
+      "name": "新艾利都画册·明信片·图示款4",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-4.webp",
+        "poster": "assets/a06-maomaotou/frame-07.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a06-maomaotou-p7-city-card-9",
+      "id": "a06-maomaotou-p7-city-card-9",
+      "name": "新艾利都画册·明信片·图示款9",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-9.webp",
+        "poster": "assets/a06-maomaotou/frame-07.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a06-maomaotou-p7-city-stamp-set",
+      "id": "a06-maomaotou-p7-city-stamp-set",
+      "name": "新艾利都画册·烫色邮票SET",
+      "status": "partial",
+      "reason": "整张邮票有多组细小场景与头像；本轮保留已核实人物，未将看不清的小人按场景名称补齐。",
+      "oldCharacters": [
+        "可琳",
+        "丽娜",
+        "艾莲",
+        "哲",
+        "铃",
+        "安比",
+        "简·杜",
+        "赛斯",
+        "朱鸢",
+        "青衣",
+        "雨果",
+        "薇薇安",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "可琳",
+        "丽娜",
+        "艾莲",
+        "哲",
+        "铃",
+        "安比",
+        "简·杜",
+        "赛斯",
+        "朱鸢",
+        "青衣",
+        "雨果",
+        "薇薇安",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "evidence": {
+        "image": "assets/a06-maomaotou/products/a06-maomaotou-p7-city-stamp-set.webp",
+        "poster": "assets/a06-maomaotou/frame-07.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "a06-maomaotou-p7-city-fold-book",
+      "id": "a06-maomaotou-p7-city-fold-book",
+      "name": "绳环仙踪·折叠打卡册",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": null,
+        "poster": null,
+        "reviewSheet": "evidence/role-rereview-ab/sheet-01.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a07-hamburger-card-holder",
+      "id": "a07-hamburger-card-holder",
+      "name": "布梦卡套（原款名待核）",
+      "status": "non-character",
+      "reason": "图样为吼吼饼铺熊形吉祥物及饮品，不属于可辨认的代理人人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a07-hamburger-part2/products/a07-hamburger-card-holder.webp",
+        "poster": "assets/a07-hamburger-part2/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a07-hamburger-gift-sketch",
+      "id": "a07-hamburger-gift-sketch",
+      "name": "麦麦满129赠·随机签绘卡",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a07-hamburger-part2/products/a07-hamburger-gift-sketch.webp",
+        "poster": "assets/a07-hamburger-part2/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a09-sx-stand",
+      "id": "a09-sx-stand",
+      "name": "无边小立牌",
+      "status": "uncertain",
+      "reason": "图中为黑猫形象，不能仅凭黑猫外形断言具体猫咪姓名。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a09-shangxue/products/a09-sx-stand.webp",
+        "poster": "assets/a09-shangxue/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a09-sx-spoon",
+      "id": "a09-sx-spoon",
+      "name": "咖啡勺",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a09-shangxue/products/a09-sx-spoon.webp",
+        "poster": "assets/a09-shangxue/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a09-yl-free-mini-dessert-0",
+      "id": "a09-yl-free-mini-dessert-0",
+      "name": "3cm亚克力小摆件·甜品1款",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a09-yeli/products/a09-yl-free-mini-dessert-0.webp",
+        "poster": "assets/a09-yeli/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a09-yl-free-mini-dessert-1",
+      "id": "a09-yl-free-mini-dessert-1",
+      "name": "3cm亚克力小摆件·甜品2款",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a09-yeli/products/a09-yl-free-mini-dessert-1.webp",
+        "poster": "assets/a09-yeli/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a09-yl-free-mini-dessert-2",
+      "id": "a09-yl-free-mini-dessert-2",
+      "name": "3cm亚克力小摆件·甜品3款",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a09-yeli/products/a09-yl-free-mini-dessert-2.webp",
+        "poster": "assets/a09-yeli/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a09-yl-free-mini-dessert-3",
+      "id": "a09-yl-free-mini-dessert-3",
+      "name": "3cm亚克力小摆件·甜品4款",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a09-yeli/products/a09-yl-free-mini-dessert-3.webp",
+        "poster": "assets/a09-yeli/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "a09-yl-free-mini-dessert-4",
+      "id": "a09-yl-free-mini-dessert-4",
+      "name": "3cm亚克力小摆件·甜品5款",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/a09-yeli/products/a09-yl-free-mini-dessert-4.webp",
+        "poster": "assets/a09-yeli/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b01-qs-tv-gold",
+      "id": "b01-qs-tv-gold",
+      "name": "光栅小电视·金色传说",
+      "status": "non-character",
+      "reason": "画面为建筑、场景标志或印象物，没有能落实姓名的角色人像；不按场所或系列名补出角色。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b01-qiyueshu/products/b01-qs-tv-gold.webp",
+        "poster": "assets/b01-qiyueshu/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b01-qs-tv-potion",
+      "id": "b01-qs-tv-potion",
+      "name": "光栅小电视·新艾利都药剂八完了",
+      "status": "confirmed",
+      "reason": "蓝紫短发、碧色眼睛、侧面橙色发饰及橙黑服装，与铃一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "evidence": {
+        "image": "assets/b01-qiyueshu/products/b01-qs-tv-potion.webp",
+        "poster": "assets/b01-qiyueshu/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b01-qs-blind-stand",
+      "id": "b01-qs-blind-stand",
+      "name": "盲盒小立牌·打卡礼",
+      "status": "partial",
+      "reason": "逐个放大盲盒展示图中可辨认的小立牌；边缘裁切和少量过小头像尚未落实，保持候选池为部分确认。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲",
+        "可琳",
+        "青衣",
+        "朱鸢",
+        "铃",
+        "伊埃斯",
+        "哲",
+        "莱卡恩",
+        "简·杜",
+        "浅羽悠真",
+        "星见雅",
+        "妮可",
+        "安比",
+        "猫又",
+        "莱特",
+        "柏妮思",
+        "苍角",
+        "派派",
+        "凯撒",
+        "露西",
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "evidence": {
+        "image": "assets/b01-qiyueshu/products/b01-qs-blind-stand.webp",
+        "poster": "assets/b01-qiyueshu/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "b01-qs-flip-dance",
+      "id": "b01-qs-flip-dance",
+      "name": "翻页动画机·Dance款",
+      "status": "confirmed",
+      "reason": "蓝紫短发、碧色眼睛、侧面橙色发饰及橙黑服装，与铃一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "evidence": {
+        "image": "assets/b01-qiyueshu/products/b01-qs-flip-dance.webp",
+        "poster": "assets/b01-qiyueshu/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b02-anyu-photo-1",
+      "id": "b02-anyu-photo-1",
+      "name": "来合照吧·录像店款",
+      "status": "confirmed",
+      "reason": "画面除灰发哲、紫发铃外，下方中央明确出现黑面绿眼的伊埃斯。",
+      "oldCharacters": [
+        "哲",
+        "铃"
+      ],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "伊埃斯"
+      ],
+      "evidence": {
+        "image": "assets/b02-anyu/products/b02-anyu-photo-1.webp",
+        "poster": "assets/b02-anyu/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b02-anyu-photo-2",
+      "id": "b02-anyu-photo-2",
+      "name": "来合照吧·云岿山款",
+      "status": "confirmed",
+      "reason": "原图只明确显示哲与铃；不按云岿山或夏日主题补入其他代理人。",
+      "oldCharacters": [
+        "哲",
+        "铃"
+      ],
+      "newCharacters": [
+        "哲",
+        "铃"
+      ],
+      "evidence": {
+        "image": "assets/b02-anyu/products/b02-anyu-photo-2.webp",
+        "poster": "assets/b02-anyu/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b02-anyu-photo-3",
+      "id": "b02-anyu-photo-3",
+      "name": "来合照吧·夏日款",
+      "status": "confirmed",
+      "reason": "原图只明确显示哲与铃；不按云岿山或夏日主题补入其他代理人。",
+      "oldCharacters": [
+        "哲",
+        "铃"
+      ],
+      "newCharacters": [
+        "哲",
+        "铃"
+      ],
+      "evidence": {
+        "image": "assets/b02-anyu/products/b02-anyu-photo-3.webp",
+        "poster": "assets/b02-anyu/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-02.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b02-anyu-gift-sketch",
+      "id": "b02-anyu-gift-sketch",
+      "name": "签绘·188档满赠",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b02-anyu/products/b02-anyu-gift-sketch.webp",
+        "poster": "assets/b02-anyu/menu-4.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b03-ls-rhapsody-photo",
+      "id": "b03-ls-rhapsody-photo",
+      "name": "狩猎狂想曲·逆向拍立得",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b03-lingshan/products/b03-ls-rhapsody-photo.webp",
+        "poster": "assets/b03-lingshan/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b03-ls-rhapsody-mahjong",
+      "id": "b03-ls-rhapsody-mahjong",
+      "name": "狩猎狂想曲·亚克力麻将",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b03-lingshan/products/b03-ls-rhapsody-mahjong.webp",
+        "poster": "assets/b03-lingshan/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b03-ls-camellia-scroll",
+      "id": "b03-ls-camellia-scroll",
+      "name": "银庭花信·挂画",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b03-lingshan/products/b03-ls-camellia-scroll.webp",
+        "poster": "assets/b03-lingshan/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b03-ls-camellia-photo",
+      "id": "b03-ls-camellia-photo",
+      "name": "银庭花信·透色UV拍立得",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b03-lingshan/products/b03-ls-camellia-photo.webp",
+        "poster": "assets/b03-lingshan/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b03-ls-gift-stamp",
+      "id": "b03-ls-gift-stamp",
+      "name": "透色邮票·满25随机赠",
+      "status": "confirmed",
+      "reason": "放大12张邮票逐个核对画面与英文署名：Wise/Belle/Vivian/Remielle/Miyabi/Hugo/Lighter/Manato/Ellen/Asaba/Ye Shunguang/Lycaon。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "薇薇安",
+        "蕾米埃尔",
+        "星见雅",
+        "雨果",
+        "莱特",
+        "狛野真斗",
+        "艾莲",
+        "浅羽悠真",
+        "叶瞬光",
+        "莱卡恩"
+      ],
+      "evidence": {
+        "image": "assets/b03-lingshan/products/b03-ls-gift-stamp.webp",
+        "poster": "assets/b03-lingshan/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg",
+        "references": [
+          "evidence/role-rereview-ab/stamp-zoom.png"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b04-cat-angels-beat-memo",
+      "id": "b04-cat-angels-beat-memo",
+      "name": "妄想天使·心跳节奏·异形便利贴",
+      "status": "confirmed",
+      "reason": "便签外缘可见三位的黑粉、粉、绿发头像，未因便签留白而删除实际小头像。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "evidence": {
+        "image": "assets/b04-catcenter/products/b04-cat-angels-beat-memo.webp",
+        "poster": "assets/b04-catcenter/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b04-cat-gift-bag",
+      "id": "b04-cat-gift-bag",
+      "name": "满40·牛皮纸袋",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b04-catcenter/products/b04-cat-gift-bag.webp",
+        "poster": "assets/b04-catcenter/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-1",
+      "id": "b05-tn-secret-1",
+      "name": "TOP SECRET FILE随机杯垫·1号",
+      "status": "confirmed",
+      "reason": "放大单色头像，与同源/具名参考图的发型、头饰及服装轮廓逐项对照后落实。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-1.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-2",
+      "id": "b05-tn-secret-2",
+      "name": "TOP SECRET FILE随机杯垫·2号",
+      "status": "confirmed",
+      "reason": "放大单色头像，与同源/具名参考图的发型、头饰及服装轮廓逐项对照后落实。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-2.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-3",
+      "id": "b05-tn-secret-3",
+      "name": "TOP SECRET FILE随机杯垫·3号",
+      "status": "confirmed",
+      "reason": "放大单色头像，与同源/具名参考图的发型、头饰及服装轮廓逐项对照后落实。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-3.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-4",
+      "id": "b05-tn-secret-4",
+      "name": "TOP SECRET FILE随机杯垫·4号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-4.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-5",
+      "id": "b05-tn-secret-5",
+      "name": "TOP SECRET FILE随机杯垫·5号",
+      "status": "confirmed",
+      "reason": "放大单色头像，与同源/具名参考图的发型、头饰及服装轮廓逐项对照后落实。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-5.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-6",
+      "id": "b05-tn-secret-6",
+      "name": "TOP SECRET FILE随机杯垫·6号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-6.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-7",
+      "id": "b05-tn-secret-7",
+      "name": "TOP SECRET FILE随机杯垫·7号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-7.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-8",
+      "id": "b05-tn-secret-8",
+      "name": "TOP SECRET FILE随机杯垫·8号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-8.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-03.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-9",
+      "id": "b05-tn-secret-9",
+      "name": "TOP SECRET FILE随机杯垫·9号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-9.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-13",
+      "id": "b05-tn-secret-13",
+      "name": "TOP SECRET FILE随机杯垫·13号",
+      "status": "confirmed",
+      "reason": "放大单色头像，与同源/具名参考图的发型、头饰及服装轮廓逐项对照后落实。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-13.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-14",
+      "id": "b05-tn-secret-14",
+      "name": "TOP SECRET FILE随机杯垫·14号",
+      "status": "confirmed",
+      "reason": "放大单色头像，与同源/具名参考图的发型、头饰及服装轮廓逐项对照后落实。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-14.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-15",
+      "id": "b05-tn-secret-15",
+      "name": "TOP SECRET FILE随机杯垫·15号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-15.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-16",
+      "id": "b05-tn-secret-16",
+      "name": "TOP SECRET FILE随机杯垫·16号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-16.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-17",
+      "id": "b05-tn-secret-17",
+      "name": "TOP SECRET FILE随机杯垫·17号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-17.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-18",
+      "id": "b05-tn-secret-18",
+      "name": "TOP SECRET FILE随机杯垫·18号",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-18.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-secret-set",
+      "id": "b05-tn-secret-set",
+      "name": "TOP SECRET FILE杯垫21款全套",
+      "status": "partial",
+      "reason": "21款整套保留一件商品，补入本轮在单款头像确认的六位；其余未能可靠辨别者仍为部分确认。",
+      "oldCharacters": [
+        "星见雅",
+        "浅羽悠真",
+        "莱卡恩",
+        "铃",
+        "哲"
+      ],
+      "newCharacters": [
+        "星见雅",
+        "浅羽悠真",
+        "莱卡恩",
+        "铃",
+        "哲",
+        "南宫羽",
+        "千夏",
+        "爱芮",
+        "薇薇安",
+        "仪玄",
+        "叶瞬光"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-secret-set.webp",
+        "poster": "assets/b05-tongrennv/menu-1.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "b05-tn-secret-poster-gift",
+      "id": "b05-tn-secret-poster-gift",
+      "name": "杯垫全套附赠海报",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": null,
+        "poster": null,
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b05-tn-pvc-threeinch",
+      "id": "b05-tn-pvc-threeinch",
+      "name": "3寸PVC卡套",
+      "status": "confirmed",
+      "reason": "卡套上沿及背面均为黑发、绿发、粉发的妄想天使三人小头像。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽",
+        "千夏",
+        "爱芮"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-pvc-threeinch.webp",
+        "poster": "assets/b05-tongrennv/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b05-tn-gift-any",
+      "id": "b05-tn-gift-any",
+      "name": "任意消费赠虚狩明信片",
+      "status": "partial",
+      "reason": "五人图中本轮仅能可靠复核已有星见雅、仪玄、叶瞬光，另两位单色侧脸尚未落实。",
+      "oldCharacters": [
+        "星见雅",
+        "仪玄",
+        "叶瞬光"
+      ],
+      "newCharacters": [
+        "星见雅",
+        "仪玄",
+        "叶瞬光"
+      ],
+      "evidence": {
+        "image": "assets/b05-tongrennv/products/b05-tn-gift-any.webp",
+        "poster": "assets/b05-tongrennv/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "b05-55-activity-card-1",
+      "id": "b05-55-activity-card-1",
+      "name": "关注与收藏礼·触感膜对裱小卡·2款",
+      "status": "uncertain",
+      "reason": "已逐图查看并放大；当前画面中的人物特征不足以可靠落实到姓名，暂不按商品标题推断。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b05-wuwanwu/products/b05-55-activity-card-1.webp",
+        "poster": "assets/b05-wuwanwu/frame-13.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-card1",
+      "id": "b07-maguazuo-card1",
+      "name": "大丰小卡·深绿长发款·双面光油浮雕镭射小卡",
+      "status": "confirmed",
+      "reason": "深绿长发、红瞳、齐刘海、绿色制服白袖，与青衣一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-card1.webp",
+        "poster": "assets/b07-lvtu-part2/menu-6.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-card2",
+      "id": "b07-maguazuo-card2",
+      "name": "大丰小卡·白发红饰款·双面光油浮雕镭射小卡",
+      "status": "confirmed",
+      "reason": "白发、黑色发冠、红色耳坠与黑白服装，和映画钥匙扣的仪玄同画稿特征一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-card2.webp",
+        "poster": "assets/b07-lvtu-part2/menu-6.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-card3",
+      "id": "b07-maguazuo-card3",
+      "name": "大丰小卡·金发款·双面光油浮雕镭射小卡",
+      "status": "confirmed",
+      "reason": "金色双马尾、黑色发结、粉红眼睛及女仆式领口，与爱丽丝参考画一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-card3.webp",
+        "poster": "assets/b07-lvtu-part2/menu-6.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-card5",
+      "id": "b07-maguazuo-card5",
+      "name": "大丰小卡·粉发款·双面光油浮雕镭射小卡",
+      "status": "confirmed",
+      "reason": "粉色短发、发侧星饰、羽翼耳饰及白色花边颈饰，与蕾米埃尔参考一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-card5.webp",
+        "poster": "assets/b07-lvtu-part2/menu-6.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-04.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-badge58-2",
+      "id": "b07-maguazuo-badge58-2",
+      "name": "灰发女仆款·58mm双闪徽章",
+      "status": "confirmed",
+      "reason": "灰短发中分长前刘海、青绿色眼睛，与哲一致；女仆服装不改变角色身份。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-badge58-2.webp",
+        "poster": "assets/b07-lvtu-part2/menu-8.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-movie-key0",
+      "id": "b07-maguazuo-movie-key0",
+      "name": "映画·KRAMPUS·90mm钥匙扣",
+      "status": "confirmed",
+      "reason": "蓝紫长发、遮眼刘海、紫瞳、黑色束衣及金属拘束，且挂件的KRAMPUS是阵营文字而非人名。",
+      "oldCharacters": [
+        "KRAMPUS"
+      ],
+      "newCharacters": [
+        "普罗米娅"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key0.webp",
+        "poster": "assets/b07-lvtu-part2/menu-9.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg",
+        "references": [
+          "https://zenless.hoyoverse.com/zh-tw/news/163280"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-movie-key2",
+      "id": "b07-maguazuo-movie-key2",
+      "name": "映画·白发红饰角色·90mm钥匙扣",
+      "status": "confirmed",
+      "reason": "白发、黑色发冠、红耳饰与白色长围巾；与同源小卡一致，图上亦有YI XUAN字样。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key2.webp",
+        "poster": "assets/b07-lvtu-part2/menu-9.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-movie-key3",
+      "id": "b07-maguazuo-movie-key3",
+      "name": "映画·金发角色·90mm钥匙扣",
+      "status": "confirmed",
+      "reason": "金色双马尾、黑蝴蝶结、粉瞳与紫白服装，和同源爱丽丝小卡一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key3.webp",
+        "poster": "assets/b07-lvtu-part2/menu-9.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-winter-yixuan-card",
+      "id": "b07-maguazuo-winter-yixuan-card",
+      "name": "冬雪留影·黑发红装角色·65×95mm透卡",
+      "status": "confirmed",
+      "reason": "深色长发、宽白发带、红袖、白色胸衣与珍珠金色吊坠，属于耀嘉音的外观。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "耀嘉音"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-yixuan-card.webp",
+        "poster": "assets/b07-lvtu-part2/menu-9.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg",
+        "references": [
+          "https://luako.com/zh/astra-yao-zenless-zone-zero"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-winter-yixuan-key",
+      "id": "b07-maguazuo-winter-yixuan-key",
+      "name": "冬雪留影·黑发红装角色·90mm钥匙扣",
+      "status": "confirmed",
+      "reason": "与冬日小卡相同画稿，深色长发宽白发带、红袖白胸衣与中央金色吊坠。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "耀嘉音"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-yixuan-key.webp",
+        "poster": "assets/b07-lvtu-part2/menu-9.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg",
+        "references": [
+          "https://luako.com/zh/astra-yao-zenless-zone-zero"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-noah-lidu-postcard-set",
+      "id": "b07-noah-lidu-postcard-set",
+      "name": "丽都日常明信片套组",
+      "status": "partial",
+      "reason": "六张明信片合图中，下方海边一张清晰出现红发双辫浮波柚叶、金发爱丽丝和戴帽的卢西娅；另有边缘/背身人物仍不足以确认，不拆套组。",
+      "oldCharacters": [
+        "薇薇安",
+        "雨果",
+        "莱特",
+        "浅羽悠真",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "11号",
+        "扳机",
+        "零号·安比",
+        "席德"
+      ],
+      "newCharacters": [
+        "薇薇安",
+        "雨果",
+        "莱特",
+        "浅羽悠真",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "11号",
+        "扳机",
+        "零号·安比",
+        "席德",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part4/products/b07-noah-lidu-postcard-set.webp",
+        "poster": "assets/b07-lvtu-part4/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "reviewedId": "b08-yuyi-gift-postcard",
+      "id": "b08-yuyi-gift-postcard",
+      "name": "珠光明信片（满30元赠）",
+      "status": "confirmed",
+      "reason": "图中左侧粉发翼饰为蕾米埃尔，右侧紫发碧眼、橙色发夹与棕外套为铃；两人均在实际画面内。",
+      "oldCharacters": [
+        "蕾米埃尔"
+      ],
+      "newCharacters": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "evidence": {
+        "image": "assets/b08-lvtu-part1/products/b08-yuyi-gift-postcard.webp",
+        "poster": "assets/b08-lvtu-part1/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b08-yuyi-gift-poster",
+      "id": "b08-yuyi-gift-poster",
+      "name": "20×30cm小挂画（满150元赠）",
+      "status": "confirmed",
+      "reason": "图中左侧粉发翼饰为蕾米埃尔，右侧紫发碧眼、橙色发夹与棕外套为铃；两人均在实际画面内。",
+      "oldCharacters": [
+        "蕾米埃尔"
+      ],
+      "newCharacters": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "evidence": {
+        "image": "assets/b08-lvtu-part1/products/b08-yuyi-gift-poster.webp",
+        "poster": "assets/b08-lvtu-part1/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b08-yuyi-theatre-badge-0",
+      "id": "b08-yuyi-theatre-badge-0",
+      "name": "赤焰剧场·Rosemary·烫色双闪徽章",
+      "status": "confirmed",
+      "reason": "灰绿短发、尖耳、红瞳、圆黑框眼镜及帽饰，与洛克茜一致；原Rosemary不是这位角色的规范名。",
+      "oldCharacters": [
+        "Rosemary"
+      ],
+      "newCharacters": [
+        "洛克茜"
+      ],
+      "evidence": {
+        "image": "assets/b08-lvtu-part1/products/b08-yuyi-theatre-badge-0.webp",
+        "poster": "assets/b08-lvtu-part1/menu-5.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg",
+        "references": [
+          "https://zzz.mihoyo.com/news/166043"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b08-yuyi-theatre-charm-0",
+      "id": "b08-yuyi-theatre-charm-0",
+      "name": "赤焰剧场·Rosemary·亚克力钥匙扣",
+      "status": "confirmed",
+      "reason": "灰绿短发、尖耳、红瞳、圆黑框眼镜及帽饰，与洛克茜一致；原Rosemary不是这位角色的规范名。",
+      "oldCharacters": [
+        "Rosemary"
+      ],
+      "newCharacters": [
+        "洛克茜"
+      ],
+      "evidence": {
+        "image": "assets/b08-lvtu-part1/products/b08-yuyi-theatre-charm-0.webp",
+        "poster": "assets/b08-lvtu-part1/menu-5.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg",
+        "references": [
+          "https://zzz.mihoyo.com/news/166043"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b08-yuyi-theatre-shikishi",
+      "id": "b08-yuyi-theatre-shikishi",
+      "name": "赤焰剧场·Rosemary&Claret·亚克力色纸",
+      "status": "confirmed",
+      "reason": "同系列剧院色纸有左侧灰绿短发眼镜的洛克茜，右侧金发克拉蕾。",
+      "oldCharacters": [
+        "Rosemary",
+        "克拉蕾"
+      ],
+      "newCharacters": [
+        "洛克茜",
+        "克拉蕾"
+      ],
+      "evidence": {
+        "image": "assets/b08-lvtu-part1/products/b08-yuyi-theatre-shikishi.webp",
+        "poster": "assets/b08-lvtu-part1/menu-5.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg",
+        "references": [
+          "assets/b08-lvtu-part1/menu-5.webp",
+          "https://zzz.mihoyo.com/news/166043"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b08-yan-bigdog-badge",
+      "id": "b08-yan-bigdog-badge",
+      "name": "诶？！大狗！·长条双闪徽章",
+      "status": "confirmed",
+      "reason": "青黑毛色、粉色螺旋耳饰的狼形人物，两件同稿；无法据“大狗”标题等同白毛莱卡恩或红发狛野真斗，维持待确认。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b08-lvtu-part2/products/b08-yan-bigdog-badge.webp",
+        "poster": "assets/b08-lvtu-part2/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b08-yan-bigdog-charm",
+      "id": "b08-yan-bigdog-charm",
+      "name": "诶？！大狗！·亚克力钥匙扣",
+      "status": "confirmed",
+      "reason": "青黑毛色、粉色螺旋耳饰的狼形人物，两件同稿；无法据“大狗”标题等同白毛莱卡恩或红发狛野真斗，维持待确认。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b08-lvtu-part2/products/b08-yan-bigdog-charm.webp",
+        "poster": "assets/b08-lvtu-part2/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-stand12",
+      "id": "b09-xmm-stand12",
+      "name": "绝区零宝宝·90mm双面亚克力立牌·红发双马尾角色（待核）",
+      "status": "confirmed",
+      "reason": "红色双辫、绿眼、圆形金属发饰与黑金配件，与具名浮波柚叶参考同款；色纸背景亦可读YUKINOMI YUZUHA。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-stand12.webp",
+        "poster": "assets/b09-xumengmeng/formal-7.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg",
+        "references": [
+          "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-key15",
+      "id": "b09-xmm-key15",
+      "name": "绝区零宝宝·90mm双面亚克力挂件·红发双马尾角色（待核）",
+      "status": "confirmed",
+      "reason": "红色双辫、绿眼、圆形金属发饰与黑金配件，与具名浮波柚叶参考同款；色纸背景亦可读YUKINOMI YUZUHA。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-key15.webp",
+        "poster": "assets/b09-xumengmeng/formal-7.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-05.jpg",
+        "references": [
+          "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-badge584",
+      "id": "b09-xmm-badge584",
+      "name": "绝区零宝宝·58mm双闪徽章·红发双马尾角色（待核）",
+      "status": "confirmed",
+      "reason": "红色双辫、绿眼、圆形金属发饰与黑金配件，与具名浮波柚叶参考同款；色纸背景亦可读YUKINOMI YUZUHA。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-badge584.webp",
+        "poster": "assets/b09-xumengmeng/formal-7.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-paper1012",
+      "id": "b09-xmm-paper1012",
+      "name": "绝区零宝宝·10cm磨砂色纸·红发双马尾角色（待核）",
+      "status": "confirmed",
+      "reason": "红色双辫、绿眼、圆形金属发饰与黑金配件，与具名浮波柚叶参考同款；色纸背景亦可读YUKINOMI YUZUHA。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-paper1012.webp",
+        "poster": "assets/b09-xumengmeng/formal-7.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-badge75-2",
+      "id": "b09-xmm-badge75-2",
+      "name": "75mm马口铁双闪徽章·红发双马尾角色（待核）",
+      "status": "confirmed",
+      "reason": "红色双辫、绿眼、圆形金属发饰与黑金配件，与具名浮波柚叶参考同款；色纸背景亦可读YUKINOMI YUZUHA。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-badge75-2.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-soft7",
+      "id": "b09-xmm-soft7",
+      "name": "5cm人造革PU皮软徽章·蓝发角色（待核）",
+      "status": "confirmed",
+      "reason": "深蓝侧分遮眼短前发、后方极长的金属环分节辫与紫瞳，是普罗米娅；衣着变化不另分人物。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "普罗米娅"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-soft7.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "https://zenless.hoyoverse.com/zh-tw/news/163280"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-soft8",
+      "id": "b09-xmm-soft8",
+      "name": "5cm人造革PU皮软徽章·银发红饰角色（待核）",
+      "status": "confirmed",
+      "reason": "银色长发、异色双眼、双侧竖起的黑色角形饰、红领与黑蓝外套，对照同库三挽昼具名立绘可落实艾尔妲。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾尔妲"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-soft8.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/a07-youmaobing/products/a07-youmaobing-trio-stand.webp",
+          "assets/d04-sevenhz-dream/products/d04-dream-badge-2.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-soft9",
+      "id": "b09-xmm-soft9",
+      "name": "5cm人造革PU皮软徽章·银发双角角色（待核）",
+      "status": "confirmed",
+      "reason": "银灰长发、金蓝异瞳、大型弯曲黑色双角、红颈饰与黑蓝无袖裙，对照三挽昼具名参考为林德薇恩。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "林德薇恩"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-soft9.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/a07-youmaobing/products/a07-youmaobing-trio-stand.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-soft10",
+      "id": "b09-xmm-soft10",
+      "name": "5cm人造革PU皮软徽章·银发黑领角色（待核）",
+      "status": "confirmed",
+      "reason": "灰色短发及小侧辫、金眼、黑色高领、金色胸前圆环与深蓝裙，对照具名参考为德蕾琪娜。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "德蕾琪娜"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-soft10.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/a07-youmaobing/products/a07-youmaobing-trio-stand.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-soft13",
+      "id": "b09-xmm-soft13",
+      "name": "5cm人造革PU皮软徽章·白发长发角色（待核）",
+      "status": "confirmed",
+      "reason": "长银灰发、毛绒猫耳、金眼、白色胸前上衣与深蓝袖，和具名维琳娜参考一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "维琳娜"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-soft13.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "evidence/bulk-character-c-contact/reference-2.jpg"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-paper21-4",
+      "id": "b09-xmm-paper21-4",
+      "name": "14×21cm双闪色纸·深发黄衫角色（待核）",
+      "status": "confirmed",
+      "reason": "灰发、青绿色眼睛、前额分向刘海及五官与哲一致；夏装不另分角色。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-paper21-4.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg"
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-paper21-8",
+      "id": "b09-xmm-paper21-8",
+      "name": "14×21cm双闪色纸·红发双马尾角色（待核）",
+      "status": "confirmed",
+      "reason": "红色双辫、绿眼、圆形金属发饰与黑金配件，与具名浮波柚叶参考同款；色纸背景亦可读YUKINOMI YUZUHA。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-paper21-8.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-clear7",
+      "id": "b09-xmm-clear7",
+      "name": "10×14cm PVC绳网透卡·银发红饰角色（待核）",
+      "status": "confirmed",
+      "reason": "银色长发、异色双眼、双侧竖起的黑色角形饰、红领与黑蓝外套，对照同库三挽昼具名立绘可落实艾尔妲。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾尔妲"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-clear7.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/a07-youmaobing/products/a07-youmaobing-trio-stand.webp",
+          "assets/d04-sevenhz-dream/products/d04-dream-badge-2.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-clear8",
+      "id": "b09-xmm-clear8",
+      "name": "10×14cm PVC绳网透卡·银发双角角色（待核）",
+      "status": "confirmed",
+      "reason": "银灰长发、金蓝异瞳、大型弯曲黑色双角、红颈饰与黑蓝无袖裙，对照三挽昼具名参考为林德薇恩。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "林德薇恩"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-clear8.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/a07-youmaobing/products/a07-youmaobing-trio-stand.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-clear9",
+      "id": "b09-xmm-clear9",
+      "name": "10×14cm PVC绳网透卡·银发黑领角色（待核）",
+      "status": "confirmed",
+      "reason": "灰色短发及小侧辫、金眼、黑色高领、金色胸前圆环与深蓝裙，对照具名参考为德蕾琪娜。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "德蕾琪娜"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-clear9.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/a07-youmaobing/products/a07-youmaobing-trio-stand.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-clear12",
+      "id": "b09-xmm-clear12",
+      "name": "10×14cm PVC绳网透卡·白发长发角色（待核）",
+      "status": "confirmed",
+      "reason": "长银灰发、毛绒猫耳、金眼、白色胸前上衣与深蓝袖，和具名维琳娜参考一致。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "维琳娜"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-clear12.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "evidence/bulk-character-c-contact/reference-2.jpg"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-clear16",
+      "id": "b09-xmm-clear16",
+      "name": "10×14cm PVC绳网透卡·红发双马尾角色（待核）",
+      "status": "confirmed",
+      "reason": "红色双辫、绿眼、圆形金属发饰与黑金配件，与具名浮波柚叶参考同款；色纸背景亦可读YUKINOMI YUZUHA。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-clear16.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-clear20",
+      "id": "b09-xmm-clear20",
+      "name": "10×14cm PVC绳网透卡·蓝发角色（待核）",
+      "status": "confirmed",
+      "reason": "深蓝侧分遮眼短前发、后方极长的金属环分节辫与紫瞳，是普罗米娅；衣着变化不另分人物。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "普罗米娅"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-clear20.webp",
+        "poster": "assets/b09-xumengmeng/menu-2.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-06.jpg",
+        "references": [
+          "https://zenless.hoyoverse.com/zh-tw/news/163280"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-free-badge4",
+      "id": "b09-xmm-free-badge4",
+      "name": "58mm磨砂细闪无料徽章·红发双马尾角色（待核）",
+      "status": "confirmed",
+      "reason": "红色双辫、绿眼、圆形金属发饰与黑金配件，与具名浮波柚叶参考同款；色纸背景亦可读YUKINOMI YUZUHA。",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "evidence": {
+        "image": "assets/b09-xumengmeng/products/b09-xmm-free-badge4.webp",
+        "poster": "assets/b09-xumengmeng/menu-5.webp",
+        "reviewSheet": "evidence/role-rereview-ab/sheet-07.jpg",
+        "references": [
+          "assets/b07-lvtu-part3/products/b07-lxae-q-key7.webp"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b09-xmm-gift-sketch",
+      "id": "b09-xmm-gift-sketch",
+      "name": "满100元赠送角色签绘",
+      "status": "not-shown",
+      "reason": "未提供实际赠品画稿，或画面仅有问号/待绘占位，无法从图像识别人像。",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "evidence": {
+        "image": null,
+        "poster": null,
+        "reviewSheet": "evidence/role-rereview-ab/sheet-07.jpg"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-hongdou-badge",
+      "id": "b07-maguazuo-hongdou-badge",
+      "name": "黄金万两·红豆·双闪徽章",
+      "status": "confirmed",
+      "reason": "菜单明确署红豆，图中浅金双辫、头顶墨镜、黑色旗袍及“饮茶仙/万两”扇子，与饮茶仙NPC红豆一致，不改为代理人。",
+      "oldCharacters": [
+        "红豆"
+      ],
+      "newCharacters": [
+        "红豆"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-hongdou-badge.webp",
+        "poster": "assets/b07-lvtu-part2/menu-7.webp",
+        "reviewSheet": "assets/b07-lvtu-part2/menu-7.webp",
+        "references": [
+          "https://zh.moegirl.tw/红豆(绝区零)",
+          "https://zenless.hoyoverse.com/zh-cn/character/detail?id=155657"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-hongdou-photo",
+      "id": "b07-maguazuo-hongdou-photo",
+      "name": "黄金万两·红豆·烫色拍立得",
+      "status": "confirmed",
+      "reason": "菜单明确署红豆，图中浅金双辫、头顶墨镜、黑色旗袍及“饮茶仙/万两”扇子，与饮茶仙NPC红豆一致，不改为代理人。",
+      "oldCharacters": [
+        "红豆"
+      ],
+      "newCharacters": [
+        "红豆"
+      ],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-hongdou-photo.webp",
+        "poster": "assets/b07-lvtu-part2/menu-7.webp",
+        "reviewSheet": "assets/b07-lvtu-part2/menu-7.webp",
+        "references": [
+          "https://zh.moegirl.tw/红豆(绝区零)",
+          "https://zenless.hoyoverse.com/zh-cn/character/detail?id=155657"
+        ]
+      },
+      "characterIdentification": "confirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-mingxing-badge",
+      "id": "b07-maguazuo-mingxing-badge",
+      "name": "情人节礼物·君明星·双闪徽章",
+      "status": "uncertain",
+      "reason": "原菜单写“君明星”，图为绿发绿眼、蓝帽橙衣人物；未找到可核对的角色资料，也未可靠识别成另一名人物，暂不将标题直接作为角色名。",
+      "oldCharacters": [
+        "君明星"
+      ],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-mingxing-badge.webp",
+        "poster": "assets/b07-lvtu-part2/menu-7.webp",
+        "reviewSheet": "assets/b07-lvtu-part2/menu-7.webp"
+      },
+      "characterIdentification": "unconfirmed"
+    },
+    {
+      "reviewedId": "b07-maguazuo-mingxing-photo",
+      "id": "b07-maguazuo-mingxing-photo",
+      "name": "情人节礼物·君明星·烫色拍立得",
+      "status": "uncertain",
+      "reason": "原菜单写“君明星”，图为绿发绿眼、蓝帽橙衣人物；未找到可核对的角色资料，也未可靠识别成另一名人物，暂不将标题直接作为角色名。",
+      "oldCharacters": [
+        "君明星"
+      ],
+      "newCharacters": [],
+      "evidence": {
+        "image": "assets/b07-lvtu-part2/products/b07-maguazuo-mingxing-photo.webp",
+        "poster": "assets/b07-lvtu-part2/menu-7.webp",
+        "reviewSheet": "assets/b07-lvtu-part2/menu-7.webp"
+      },
+      "characterIdentification": "unconfirmed"
+    }
+  ]
+}

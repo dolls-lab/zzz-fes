@@ -1,0 +1,314 @@
+[
+  {
+    "id": "d02-seseren-mahjong-fufu",
+    "source": "menu-1.webp",
+    "box": [
+      56,
+      413,
+      207,
+      551
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-mahjong-fufu.webp",
+    "sha256": "dd31e85beab234fa476e1bb9f744cdbfb4cf570bb1ca433124791c4b9a6b4b90"
+  },
+  {
+    "id": "d02-seseren-mahjong-cissia",
+    "source": "menu-1.webp",
+    "box": [
+      209,
+      414,
+      345,
+      552
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-mahjong-cissia.webp",
+    "sha256": "4fedb3394e0cea86341c2d162d6f7029c05d56ab1552e8b9be6f69973d2efc5b"
+  },
+  {
+    "id": "d02-seseren-mahjong-norm",
+    "source": "menu-1.webp",
+    "box": [
+      347,
+      414,
+      480,
+      552
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-mahjong-norm.webp",
+    "sha256": "fb30dfdbfc385d04d0857a96bb863df76e22b73f481286ada189c28ccb03104c"
+  },
+  {
+    "id": "d02-seseren-bangboo-phone",
+    "source": "menu-1.webp",
+    "box": [
+      546,
+      430,
+      698,
+      585
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-bangboo-phone.webp",
+    "sha256": "db5348b94f44bd1f879472d0ab55624fb659167e8e170f8c55492f9b39f032fe"
+  },
+  {
+    "id": "d02-seseren-eous-plush-keychain",
+    "source": "menu-1.webp",
+    "box": [
+      786,
+      404,
+      935,
+      487
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-eous-plush-keychain.webp",
+    "sha256": "1aee109752f5f34c8119f25ec4d791f32c570e32ac938d52b8c7c97d7168646a"
+  },
+  {
+    "id": "d02-seseren-shiyou-plush-keychain",
+    "source": "menu-1.webp",
+    "box": [
+      786,
+      491,
+      935,
+      562
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-shiyou-plush-keychain.webp",
+    "sha256": "656ceefb6c86c41577ecc494aabec0f01b6775cbab059e1ddee4416d82ab5640"
+  },
+  {
+    "id": "d02-seseren-eous-hat",
+    "source": "menu-1.webp",
+    "box": [
+      49,
+      669,
+      217,
+      814
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-eous-hat.webp",
+    "sha256": "f6132de28b65b45ab905c95ddf925e8b31d72f5e05a02d2b3b25bfc564839725"
+  },
+  {
+    "id": "d02-seseren-fione-accident",
+    "source": "menu-1.webp",
+    "box": [
+      326,
+      703,
+      457,
+      819
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-fione-accident.webp",
+    "sha256": "a1aac8d9e7b648821a18842e1279f619bf21f61583a6490a7ccc30eef4313aac"
+  },
+  {
+    "id": "d02-seseren-vivian-pillow",
+    "source": "menu-1.webp",
+    "box": [
+      524,
+      673,
+      739,
+      824
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-vivian-pillow.webp",
+    "sha256": "1bb33412fab830c2a2b5eadd6a72815e71417c96f00597e980371e666c966e73"
+  },
+  {
+    "id": "d02-seseren-dreqina-badge",
+    "source": "menu-1.webp",
+    "box": [
+      810,
+      675,
+      889,
+      761
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-dreqina-badge.webp",
+    "sha256": "e20e2cef6070335aacfe584079762f1d0ca34f16f1658d4ae18a4ce7748f1aaa"
+  },
+  {
+    "id": "d02-seseren-random-play-pull-badge",
+    "source": "menu-1.webp",
+    "box": [
+      805,
+      815,
+      910,
+      908
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-random-play-pull-badge.webp",
+    "sha256": "ff21ad2d1d235c2479e26b9cab3556a72c79e9402096cd2138189f056cb65d1f"
+  },
+  {
+    "id": "d02-seseren-cissia-rotating",
+    "source": "menu-1.webp",
+    "box": [
+      58,
+      888,
+      138,
+      1028
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-cissia-rotating.webp",
+    "sha256": "45cbf67a29a51e51359023410462e0c4e6ccfd54043a89f0fd7a3a49202cd00b"
+  },
+  {
+    "id": "d02-seseren-magnetic-phaethon",
+    "source": "menu-1.webp",
+    "box": [
+      322,
+      961,
+      416,
+      1064
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-magnetic-phaethon.webp",
+    "sha256": "4ca7ff0e94507adad6fa6d41437d5c893fb893565fd874131b2b45d503ef35cc"
+  },
+  {
+    "id": "d02-seseren-magnetic-siblings",
+    "source": "menu-1.webp",
+    "box": [
+      422,
+      958,
+      529,
+      1064
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-magnetic-siblings.webp",
+    "sha256": "42e95240b76ad837e6bc650b320985329d1c4873ab8bb1ff930b0f3651dd9bd5"
+  },
+  {
+    "id": "d02-seseren-magnetic-zhao-damian",
+    "source": "menu-1.webp",
+    "box": [
+      534,
+      962,
+      642,
+      1064
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-magnetic-zhao-damian.webp",
+    "sha256": "757e6fc4c74c283755648f866952a7db3df25b3db69462d615eaf105c97f70bd"
+  },
+  {
+    "id": "d02-seseren-magnetic-corin",
+    "source": "menu-1.webp",
+    "box": [
+      642,
+      958,
+      756,
+      1064
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-magnetic-corin.webp",
+    "sha256": "59e745a6a2b39d2d76d5df78a83d8462c6242a253eb9e00db7b56965544aec9b"
+  },
+  {
+    "id": "d02-seseren-magnetic-alice",
+    "source": "menu-1.webp",
+    "box": [
+      323,
+      1090,
+      420,
+      1200
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-magnetic-alice.webp",
+    "sha256": "d3446841b5f0a326f7e5d27432159ac700ade50909c3cd59bb8c4b7bf68c809f"
+  },
+  {
+    "id": "d02-seseren-magnetic-yuzuha-manato",
+    "source": "menu-1.webp",
+    "box": [
+      421,
+      1090,
+      530,
+      1200
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-magnetic-yuzuha-manato.webp",
+    "sha256": "ca082759a971783fb38746072ce22a360942fba62a9987b47fdff24bcfd71c65"
+  },
+  {
+    "id": "d02-seseren-magnetic-vivian-hugo",
+    "source": "menu-1.webp",
+    "box": [
+      532,
+      1090,
+      641,
+      1200
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-magnetic-vivian-hugo.webp",
+    "sha256": "5230a0d483145b43b2a55db70e2ca367ddd1573804af25f02778e0aee1f44ec9"
+  },
+  {
+    "id": "d02-seseren-magnetic-sigrid",
+    "source": "menu-1.webp",
+    "box": [
+      642,
+      1090,
+      757,
+      1200
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-magnetic-sigrid.webp",
+    "sha256": "571b8a75b6e9c1b34b78f727a608de23c36124a6b7f7336f1b1b6ceb6488d8af"
+  },
+  {
+    "id": "d02-seseren-eous-toast-badge",
+    "source": "menu-1.webp",
+    "box": [
+      63,
+      1088,
+      189,
+      1207
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-eous-toast-badge.webp",
+    "sha256": "9657dd8a83b73ba83e8a08bce02450e35270899b4499d05c05ce6b588b1fa0f4"
+  },
+  {
+    "id": "d02-seseren-random-play-wallet",
+    "source": "menu-1.webp",
+    "box": [
+      802,
+      1006,
+      1010,
+      1205
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-random-play-wallet.webp",
+    "sha256": "9da4adb88b6f8c1db2d681e7a96a6b42ee475484904390c6c10d40e5408a4752"
+  },
+  {
+    "id": "d02-seseren-chop-band-miyabi",
+    "source": "menu-1.webp",
+    "box": [
+      87,
+      1331,
+      199,
+      1475
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-chop-band-miyabi.webp",
+    "sha256": "d4442130ba8ca50b5ae98f4083f33f70e6d358780bd5bbf86ccebe87ca729782"
+  },
+  {
+    "id": "d02-seseren-chop-band-ellen",
+    "source": "menu-1.webp",
+    "box": [
+      199,
+      1328,
+      313,
+      1475
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-chop-band-ellen.webp",
+    "sha256": "88e6b93063c1cac0f7b29f0d8873a9829af74d657858d1ef35c839347104de06"
+  },
+  {
+    "id": "d02-seseren-chop-band-harumasa",
+    "source": "menu-1.webp",
+    "box": [
+      311,
+      1331,
+      429,
+      1475
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-chop-band-harumasa.webp",
+    "sha256": "fe735ea196ca2defc65a2a2bce67e60b1800a2df7f2737ec3021585f5c46f4cb"
+  },
+  {
+    "id": "d02-seseren-shark-cabinet",
+    "source": "menu-1.webp",
+    "box": [
+      584,
+      1340,
+      712,
+      1476
+    ],
+    "file": "assets/d02-seseren/products/d02-seseren-shark-cabinet.webp",
+    "sha256": "cb06e5b68a79f8f0a6989498578979880a4a70d6936186f504f2cf2b58d2f115"
+  }
+]

@@ -1,0 +1,510 @@
+{
+  "records": [
+    {
+      "id": "kkomda-faction-stand-angels",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-2.webp",
+      "sourceSize": [
+        1080,
+        3403
+      ],
+      "crop": {
+        "x": 159,
+        "y": 109,
+        "width": 335,
+        "height": 324
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-faction-stand-angels.webp",
+      "outputSize": [
+        335,
+        324
+      ],
+      "sourceSha256": "854711e2522909da1a28db7767d04e481a316f059dd8e8b82ea89f97a3a32cde",
+      "outputSha256": "54661f06670e4199decaf5771c7e44380dd9f3f7329d9c02f4ed25667b00469d",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-faction-stand-cunning-hares",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-2.webp",
+      "sourceSize": [
+        1080,
+        3403
+      ],
+      "crop": {
+        "x": 586,
+        "y": 109,
+        "width": 335,
+        "height": 324
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-faction-stand-cunning-hares.webp",
+      "outputSize": [
+        335,
+        324
+      ],
+      "sourceSha256": "854711e2522909da1a28db7767d04e481a316f059dd8e8b82ea89f97a3a32cde",
+      "outputSha256": "3a88d840d3cb1a3d2e2f5badeb0d5f50aa79b822d0736b25f470744e9906cb4e",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-faction-stand-section6",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-2.webp",
+      "sourceSize": [
+        1080,
+        3403
+      ],
+      "crop": {
+        "x": 159,
+        "y": 586,
+        "width": 335,
+        "height": 324
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-faction-stand-section6.webp",
+      "outputSize": [
+        335,
+        324
+      ],
+      "sourceSha256": "854711e2522909da1a28db7767d04e481a316f059dd8e8b82ea89f97a3a32cde",
+      "outputSha256": "5d2e7d0940c0948050f0ae2241530aa2f44930f29d456ab86ede8d4ccc2eaea1",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-faction-stand-victoria",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-2.webp",
+      "sourceSize": [
+        1080,
+        3403
+      ],
+      "crop": {
+        "x": 586,
+        "y": 586,
+        "width": 335,
+        "height": 324
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-faction-stand-victoria.webp",
+      "outputSize": [
+        335,
+        324
+      ],
+      "sourceSha256": "854711e2522909da1a28db7767d04e481a316f059dd8e8b82ea89f97a3a32cde",
+      "outputSha256": "af91491a056e3157a40906b3096f077313d0190fa956ef4d4eb6e8de1725f475",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-care-sticker-pack",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-2.webp",
+      "sourceSize": [
+        1080,
+        3403
+      ],
+      "crop": {
+        "x": 192,
+        "y": 1084,
+        "width": 696,
+        "height": 245
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-care-sticker-pack.webp",
+      "outputSize": [
+        696,
+        245
+      ],
+      "sourceSha256": "854711e2522909da1a28db7767d04e481a316f059dd8e8b82ea89f97a3a32cde",
+      "outputSha256": "c3dada57adccc2409236b22fcc91910dea3c0bd6e10f327c8faa7f4db1edf2f8",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-phaethon-random-postcard-gift",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-2.webp",
+      "sourceSize": [
+        1080,
+        3403
+      ],
+      "crop": {
+        "x": 164,
+        "y": 2841,
+        "width": 757,
+        "height": 382
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-phaethon-random-postcard-gift.webp",
+      "outputSize": [
+        757,
+        382
+      ],
+      "sourceSha256": "854711e2522909da1a28db7767d04e481a316f059dd8e8b82ea89f97a3a32cde",
+      "outputSha256": "d7f1c15c890da065d29da322ac93800d31519a7c89613036c25d15193f3ca786",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-blanket-phaethon",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 169,
+        "y": 368,
+        "width": 308,
+        "height": 177
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-blanket-phaethon.webp",
+      "outputSize": [
+        308,
+        177
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "020282000a2bf81348c41782201eab3bd909e20393189fa0be49c1cf8b7c5e93",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-blanket-care",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 596,
+        "y": 374,
+        "width": 310,
+        "height": 166
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-blanket-care.webp",
+      "outputSize": [
+        310,
+        166
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "ac486fe5cc0ceae283292be49759f7e4b1680e9e05dfb541ddace573b0ff2a20",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-dual-stand-vivian",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 174,
+        "y": 834,
+        "width": 134,
+        "height": 198
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-dual-stand-vivian.webp",
+      "outputSize": [
+        134,
+        198
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "01db0785f67080b49eb4f196f8a0831936f65eebb3981f1fa20d5cfe4c7db0a8",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-dual-stand-starlight-billy",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 323,
+        "y": 834,
+        "width": 134,
+        "height": 198
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-dual-stand-starlight-billy.webp",
+      "outputSize": [
+        134,
+        198
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "1b2b9ba3af615cd93537d3ea71252d344dc32e75fe31d6b98664208090fb4d5c",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-dual-stand-cissia",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 473,
+        "y": 834,
+        "width": 134,
+        "height": 198
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-dual-stand-cissia.webp",
+      "outputSize": [
+        134,
+        198
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "5b65c5abc044abdb9f2d124aa831f396db9ff7c7e2f8e478102537f25b6e8c5e",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-dual-stand-remielle",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 623,
+        "y": 834,
+        "width": 134,
+        "height": 198
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-dual-stand-remielle.webp",
+      "outputSize": [
+        134,
+        198
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "8f3bea0ef80e16a5e94efe60ae8de1472c4d37812ee0e4d2814aa4973c66a880",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-dual-stand-phaethon",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 773,
+        "y": 834,
+        "width": 134,
+        "height": 198
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-dual-stand-phaethon.webp",
+      "outputSize": [
+        134,
+        198
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "d9fa6e8b7891ebfa8033fcf74effabdfcf12be7c0a3b52589d818cb64f7746ec",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-liuyin-badge-set",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 179,
+        "y": 1310,
+        "width": 289,
+        "height": 194
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-liuyin-badge-set.webp",
+      "outputSize": [
+        289,
+        194
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "177d82ee33554e80c4705e5cb510ca74935828169fa6ce072758eeb90fa8fc46",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-liuyin-door-hanger",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 586,
+        "y": 1262,
+        "width": 335,
+        "height": 323
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-liuyin-door-hanger.webp",
+      "outputSize": [
+        335,
+        323
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "19b0682f7acffd8973afff467ae92961df6947e59986de7d2dec4ba0ef5283fc",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-liuyin-zhao-wood-stand",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 203,
+        "y": 1762,
+        "width": 253,
+        "height": 245
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-liuyin-zhao-wood-stand.webp",
+      "outputSize": [
+        253,
+        245
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "9bf19d2ba33c634863a7e58127ba1da1a548aa79fb9916efa41ab22ac23e5467",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-remielle-badge-set",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 606,
+        "y": 1783,
+        "width": 290,
+        "height": 194
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-remielle-badge-set.webp",
+      "outputSize": [
+        290,
+        194
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "1553d171f9fd5b0fa7d13538145a86cbdb346fe94c94207c0ce9c50ef8533c2a",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-yeshunguang-wood-stand",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 162,
+        "y": 2257,
+        "width": 325,
+        "height": 200
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-yeshunguang-wood-stand.webp",
+      "outputSize": [
+        325,
+        200
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "9e356c33b0eaee3482c59123f351310f6298fdd81a0bccf18d68c5abe76d13e1",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-yeshunguang-memo",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 586,
+        "y": 2213,
+        "width": 335,
+        "height": 324
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-yeshunguang-memo.webp",
+      "outputSize": [
+        335,
+        324
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "f403443bfeba517198f4a00f4d67bb7a1923e5e2ed36c214e83a987798d95752",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-angels-ceramic-coaster",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 159,
+        "y": 2698,
+        "width": 335,
+        "height": 322
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-angels-ceramic-coaster.webp",
+      "outputSize": [
+        335,
+        322
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "379cc287f374d7dd66d9c6e522f8b0a21ea60b41173a4f7a79437f9c1992074e",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-frank-laser-card-set",
+      "kind": "product",
+      "source": "evidence/d09-kkomda/menu-3.webp",
+      "sourceSize": [
+        1080,
+        3095
+      ],
+      "crop": {
+        "x": 602,
+        "y": 2740,
+        "width": 299,
+        "height": 197
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-frank-laser-card-set.webp",
+      "outputSize": [
+        299,
+        197
+      ],
+      "sourceSha256": "099d47bedf74bd557d1cf9ef2bf0e04b6c384e8d274aabfeb76ce19561b66725",
+      "outputSha256": "c8556c5a17ea2d65f9f615df7b405299390fc101fbe7f1c22c6ba0d87b369cde",
+      "pixelMatch": true
+    },
+    {
+      "id": "kkomda-event-stamping",
+      "kind": "activity",
+      "source": "evidence/d09-kkomda/menu-2.webp",
+      "sourceSize": [
+        1080,
+        3403
+      ],
+      "crop": {
+        "x": 134,
+        "y": 2165,
+        "width": 821,
+        "height": 235
+      },
+      "output": "dist/assets/d09-kkomda/products/kkomda-event-stamping.webp",
+      "outputSize": [
+        821,
+        235
+      ],
+      "sourceSha256": "854711e2522909da1a28db7767d04e481a316f059dd8e8b82ea89f97a3a32cde",
+      "outputSha256": "fbaa8c9896b4ec8d005a0f06a79601c970ed5f172a7f80311c76323f5bf2fb80",
+      "pixelMatch": true
+    }
+  ]
+}

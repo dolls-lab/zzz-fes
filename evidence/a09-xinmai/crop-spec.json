@@ -1,0 +1,851 @@
+{
+  "boothFacts": {
+    "number": "A09",
+    "name": "是悠咪的漫长假期"
+  },
+  "products": [
+    {
+      "id": "a09-xm-gold-card",
+      "name": "15×15烫金方卡",
+      "sourceImage": 3,
+      "price": null,
+      "category": "方卡",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "无领取条件，每日70份；图中另外两张为烫金区域示意。",
+      "unit": "份",
+      "box": [
+        15,
+        1093,
+        285,
+        1372
+      ]
+    },
+    {
+      "id": "a09-xm-candy",
+      "name": "悠悠糖果小包装",
+      "sourceImage": 3,
+      "price": null,
+      "category": "无料",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "无领取条件，每日30份。",
+      "unit": "份",
+      "box": [
+        38,
+        1640,
+        444,
+        1884
+      ]
+    },
+    {
+      "id": "a09-xm-skate-card",
+      "name": "花滑明信片（待完成）",
+      "sourceImage": 3,
+      "price": null,
+      "category": "明信片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "关注礼；原图仅问号占位，花滑线图尚未完成，不配虚构商品图。",
+      "unit": "份"
+    },
+    {
+      "id": "a09-xm-sketch-exchange",
+      "name": "手绘签绘互换·小签",
+      "sourceImage": 3,
+      "price": null,
+      "category": "签绘",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "签绘互换；图中仅问号占位，未公开成品。此图标共5份，正文所有签绘合计15份，以作者现场安排为准。",
+      "unit": "份"
+    },
+    {
+      "id": "a09-xm-book1",
+      "name": "《悠悠长梦集》上半图集",
+      "sourceImage": 4,
+      "price": 24,
+      "category": "图集",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "下半未完成；画册自带袋。",
+      "unit": "份",
+      "box": [
+        572,
+        1016,
+        935,
+        1364
+      ]
+    },
+    {
+      "id": "a09-xm-book2",
+      "name": "《悠生梦死》图集",
+      "sourceImage": 4,
+      "price": 52,
+      "category": "图集",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "画册自带袋。",
+      "unit": "份",
+      "box": [
+        588,
+        1603,
+        952,
+        1977
+      ]
+    },
+    {
+      "id": "a09-xm-windchime",
+      "name": "悠悠风车叙事·木质风铃钥匙扣",
+      "sourceImage": 5,
+      "price": 12,
+      "category": "钥匙扣",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "袋装有孔；图中多处为同一商品不同示意。",
+      "unit": "份",
+      "box": [
+        384,
+        191,
+        529,
+        647
+      ]
+    },
+    {
+      "id": "a09-xm-cat-mousepad",
+      "name": "好想请假喵鼠标垫",
+      "sourceImage": 5,
+      "price": 10,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        565,
+        815,
+        925,
+        1113
+      ]
+    },
+    {
+      "id": "a09-xm-large-mousepad",
+      "name": "久病成医超大鼠标垫",
+      "sourceImage": 5,
+      "price": 28,
+      "category": "鼠标垫",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "40×80，图中左侧横图对应超大款，右侧猫咪图对应小鼠标垫。",
+      "unit": "份",
+      "box": [
+        19,
+        840,
+        548,
+        1113
+      ]
+    },
+    {
+      "id": "a09-xm-brick-0",
+      "name": "厚亚克力·A款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        27,
+        1539,
+        397,
+        1747
+      ]
+    },
+    {
+      "id": "a09-xm-brick-1",
+      "name": "厚亚克力·B款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        342,
+        1680,
+        580,
+        1975
+      ]
+    },
+    {
+      "id": "a09-xm-brick-2",
+      "name": "厚亚克力·C款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        37,
+        1776,
+        238,
+        2134
+      ]
+    },
+    {
+      "id": "a09-xm-brick-3",
+      "name": "厚亚克力·D款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        286,
+        2011,
+        468,
+        2330
+      ]
+    },
+    {
+      "id": "a09-xm-brick-4",
+      "name": "厚亚克力·E款",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        31,
+        2335,
+        409,
+        2556
+      ]
+    },
+    {
+      "id": "a09-xm-brick-set",
+      "name": "厚亚克力ABCDE五款套组",
+      "sourceImage": 5,
+      "price": 71.9,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        27,
+        1539,
+        580,
+        2556
+      ]
+    },
+    {
+      "id": "a09-xm-fold-0",
+      "name": "镂空折页·海、花、浪",
+      "sourceImage": 6,
+      "price": 15,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        24,
+        155,
+        189,
+        440
+      ]
+    },
+    {
+      "id": "a09-xm-fold-1",
+      "name": "镂空折页·镜与镜",
+      "sourceImage": 6,
+      "price": 15,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        23,
+        446,
+        189,
+        731
+      ]
+    },
+    {
+      "id": "a09-xm-fold-2",
+      "name": "镂空折页·致被太阳烤得酥脆的向日葵们啊",
+      "sourceImage": 6,
+      "price": 15,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        23,
+        735,
+        190,
+        1022
+      ]
+    },
+    {
+      "id": "a09-xm-fold-3",
+      "name": "镂空折页·久病成医",
+      "sourceImage": 6,
+      "price": 15,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        25,
+        1028,
+        340,
+        1215
+      ]
+    },
+    {
+      "id": "a09-xm-fold-set",
+      "name": "镂空折页ABCD四款套组",
+      "sourceImage": 6,
+      "price": 47,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        23,
+        155,
+        341,
+        1215
+      ]
+    },
+    {
+      "id": "a09-xm-shikishi-0",
+      "name": "色纸·A款",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "示意图互有遮挡；单拆8元，四张全套28元并赠E。",
+      "unit": "份",
+      "box": [
+        25,
+        1441,
+        236,
+        1757
+      ]
+    },
+    {
+      "id": "a09-xm-shikishi-1",
+      "name": "色纸·B款",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "示意图互有遮挡；单拆8元，四张全套28元并赠E。",
+      "unit": "份",
+      "box": [
+        190,
+        1448,
+        379,
+        1791
+      ]
+    },
+    {
+      "id": "a09-xm-shikishi-2",
+      "name": "色纸·C款",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "示意图互有遮挡；单拆8元，四张全套28元并赠E。",
+      "unit": "份",
+      "box": [
+        329,
+        1451,
+        508,
+        1796
+      ]
+    },
+    {
+      "id": "a09-xm-shikishi-3",
+      "name": "色纸·D款",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "示意图互有遮挡；单拆8元，四张全套28元并赠E。",
+      "unit": "份",
+      "box": [
+        468,
+        1457,
+        642,
+        1792
+      ]
+    },
+    {
+      "id": "a09-xm-shikishi-set",
+      "name": "色纸ABCD四款套组（赠E）",
+      "sourceImage": 6,
+      "price": 28,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "菜单标全打包28元，均价7元并赠1张E。",
+      "unit": "份",
+      "box": [
+        25,
+        1441,
+        642,
+        1796
+      ]
+    },
+    {
+      "id": "a09-xm-shikishi-e",
+      "name": "色纸E·套组赠品",
+      "sourceImage": 6,
+      "price": null,
+      "category": "色纸",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "购买ABCD四款色纸套组附赠E，非单卖。",
+      "unit": "份",
+      "box": [
+        703,
+        1549,
+        934,
+        1783
+      ]
+    },
+    {
+      "id": "a09-xm-resin-0",
+      "name": "纸夹胶片·A款",
+      "sourceImage": 6,
+      "price": 12,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        27,
+        2091,
+        268,
+        2408
+      ]
+    },
+    {
+      "id": "a09-xm-resin-1",
+      "name": "纸夹胶片·B款",
+      "sourceImage": 6,
+      "price": 12,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        216,
+        2106,
+        481,
+        2444
+      ]
+    },
+    {
+      "id": "a09-xm-resin-set",
+      "name": "纸夹胶片两款套组",
+      "sourceImage": 6,
+      "price": 20,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "份",
+      "box": [
+        27,
+        2091,
+        481,
+        2444
+      ]
+    },
+    {
+      "id": "a09-xm-bag-0",
+      "name": "满52赠纸袋·久病成医",
+      "sourceImage": 7,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "歆麦why个人消费满52元；共三款，此图展示两款。未满也有店铺名小袋子。",
+      "unit": "份",
+      "box": [
+        29,
+        215,
+        403,
+        602
+      ]
+    },
+    {
+      "id": "a09-xm-bag-1",
+      "name": "满52赠纸袋·悠生梦死",
+      "sourceImage": 7,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "歆麦why个人消费满52元；共三款，此图展示两款。未满也有店铺名小袋子。",
+      "unit": "份",
+      "box": [
+        431,
+        213,
+        809,
+        603
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-1",
+      "name": "书签·1号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        26,
+        1005,
+        190,
+        1489
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-2",
+      "name": "书签·2号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        200,
+        1005,
+        364,
+        1489
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-3",
+      "name": "书签·3号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        374,
+        1005,
+        538,
+        1489
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-4",
+      "name": "书签·4号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        548,
+        1005,
+        712,
+        1489
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-5",
+      "name": "书签·5号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        722,
+        1005,
+        886,
+        1489
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-6",
+      "name": "书签·6号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        26,
+        1541,
+        190,
+        2025
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-7",
+      "name": "书签·7号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        200,
+        1541,
+        364,
+        2025
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-8",
+      "name": "书签·8号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        374,
+        1541,
+        538,
+        2025
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-9",
+      "name": "书签·9号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        548,
+        1541,
+        712,
+        2025
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-10",
+      "name": "书签·10号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        722,
+        1541,
+        886,
+        2025
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-11",
+      "name": "书签·11号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        26,
+        2072,
+        190,
+        2558
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-12",
+      "name": "书签·12号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        200,
+        2072,
+        364,
+        2558
+      ]
+    },
+    {
+      "id": "a09-xm-bookmark-13",
+      "name": "书签·13号",
+      "sourceImage": 7,
+      "price": 2,
+      "category": "书签",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "可单卖2元/张；消费每一支箭矢兑换1张（作者约述每满10元赠1张），最多13张，可自选编号。",
+      "unit": "份",
+      "box": [
+        374,
+        2072,
+        538,
+        2558
+      ]
+    },
+    {
+      "id": "a09-xm-sketch-allin",
+      "name": "全收集赠大签绘",
+      "sourceImage": 7,
+      "price": null,
+      "category": "签绘",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "个人制品all in可得一份大签绘；满赠与互换款共15张，数量有限。原图未公开具体图案。",
+      "unit": "份"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "unpictured_gifts",
+      "reason": "部分签绘和花滑明信片尚无成品图，纸袋共三款但只展示两款；未生成替代图片。"
+    }
+  ]
+}

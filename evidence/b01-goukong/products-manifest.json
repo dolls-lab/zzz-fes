@@ -1,0 +1,218 @@
+[
+  {
+    "id": "b01-gk-astra-robin",
+    "source": "menu-1.webp",
+    "box": [
+      24,
+      588,
+      384,
+      826
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-astra-robin.webp",
+    "sha256": "3703177fca9c5be6751c4fb10ea527a7b707038bb93f9b0ad95a99bb3fa214f1"
+  },
+  {
+    "id": "b01-gk-astra",
+    "source": "menu-1.webp",
+    "box": [
+      424,
+      588,
+      789,
+      829
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-astra.webp",
+    "sha256": "3b1c8a918ddcb01741ca3e5e8fd66149d23294187da9bac879d757b53bb6e1e6"
+  },
+  {
+    "id": "b01-gk-angels",
+    "source": "menu-1.webp",
+    "box": [
+      24,
+      830,
+      386,
+      1067
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-angels.webp",
+    "sha256": "25a9bb5cc23ce40d5b054474f16cef5f331ff59cd4dfb491685b3daed5c30542"
+  },
+  {
+    "id": "b01-gk-ellen",
+    "source": "menu-1.webp",
+    "box": [
+      424,
+      829,
+      792,
+      1067
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-ellen.webp",
+    "sha256": "ea3a88e1bc740f9a61dca8926fa7db1489e0188cdcd9ce586362c51516596b75"
+  },
+  {
+    "id": "b01-gk-yixuan",
+    "source": "menu-1.webp",
+    "box": [
+      24,
+      1166,
+      378,
+      1394
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-yixuan.webp",
+    "sha256": "70705b1b3b6d85f5181453f1b45cb0f850dc5dd748547288f5d7c8f9406a9f55"
+  },
+  {
+    "id": "b01-gk-yeshunguang",
+    "source": "menu-1.webp",
+    "box": [
+      384,
+      1167,
+      730,
+      1395
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-yeshunguang.webp",
+    "sha256": "039ac82ac997b796de8a80c0d502a5c5f9db578c9ded734107f444a6c9db78e8"
+  },
+  {
+    "id": "b01-gk-claret",
+    "source": "menu-1.webp",
+    "box": [
+      737,
+      1165,
+      1079,
+      1393
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-claret.webp",
+    "sha256": "5d6b7cefd8482235274c88bd863ddd24ae97eb0d61613def02862072dcab1bd6"
+  },
+  {
+    "id": "b01-gk-miyabi",
+    "source": "menu-3.webp",
+    "box": [
+      12,
+      88,
+      373,
+      326
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-miyabi.webp",
+    "sha256": "2a4f3b2c415dc3433a12ac787b698ad0bfdd0f8dfb10754fb862735ca3bb4972"
+  },
+  {
+    "id": "b01-gk-harumasa",
+    "source": "menu-3.webp",
+    "box": [
+      412,
+      88,
+      782,
+      326
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-harumasa.webp",
+    "sha256": "c521b3fc07e1b76e44c07b910d23e85a44da5fee50882edf6aac534a2cfbba33"
+  },
+  {
+    "id": "b01-gk-cissia",
+    "source": "menu-3.webp",
+    "box": [
+      12,
+      397,
+      382,
+      638
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-cissia.webp",
+    "sha256": "e28a4464deae170ee19396d66448dc33a11d9b236a6b41a35a750df709dac312"
+  },
+  {
+    "id": "b01-gk-severian",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      396,
+      783,
+      638
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-severian.webp",
+    "sha256": "fb574cd5e72448b9296ca0dc44c231b7e2159239152e782c2dd1af845229a740"
+  },
+  {
+    "id": "b01-gk-vivian",
+    "source": "menu-3.webp",
+    "box": [
+      12,
+      718,
+      380,
+      959
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-vivian.webp",
+    "sha256": "e4c4bfa549626eb2344493404042fb718019dede51a1e7db5f30ab6720b48ea8"
+  },
+  {
+    "id": "b01-gk-hugo",
+    "source": "menu-3.webp",
+    "box": [
+      411,
+      718,
+      780,
+      959
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-hugo.webp",
+    "sha256": "74a64040b498f7686675cb679e68b881c66df81fa71a5213249069ae8727e683"
+  },
+  {
+    "id": "b01-gk-rosca-orange",
+    "source": "menu-3.webp",
+    "box": [
+      14,
+      1035,
+      340,
+      1250
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-rosca-orange.webp",
+    "sha256": "04b27fe16a7121369a4f2a2c3ac34979b842f445801dd1cb80d74c6fff10fa96"
+  },
+  {
+    "id": "b01-gk-remielle",
+    "source": "menu-3.webp",
+    "box": [
+      378,
+      1035,
+      710,
+      1250
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-remielle.webp",
+    "sha256": "c4f41cf12530949a2779acc4017ee6fdaf58a77aec2723d6766ef3fdfd3d0551"
+  },
+  {
+    "id": "b01-gk-wanzhou",
+    "source": "menu-2.webp",
+    "box": [
+      39,
+      223,
+      1066,
+      1196
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-wanzhou.webp",
+    "sha256": "9e0fbaf02385783f8304b8bdf267b8bc4a79530d241fcef29869c544c8066305"
+  },
+  {
+    "id": "b01-gk-phaethon",
+    "source": "menu-3.webp",
+    "box": [
+      14,
+      1271,
+      342,
+      1491
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-phaethon.webp",
+    "sha256": "ea3a904c6bf7d0590dc8751e504adad3799a09ebe6c3d0c2f2f6c5b9801d1ead"
+  },
+  {
+    "id": "b01-gk-rosca-silver",
+    "source": "menu-3.webp",
+    "box": [
+      376,
+      1272,
+      713,
+      1494
+    ],
+    "file": "assets/b01-goukong/products/b01-gk-rosca-silver.webp",
+    "sha256": "1395f27a9590b8214c88787f0e48919ec65832bfdecf24a09a93429b13b8f610"
+  }
+]

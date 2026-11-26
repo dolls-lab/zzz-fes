@@ -1,0 +1,498 @@
+{
+  "boothFacts": {
+    "number": "D02",
+    "zone": "D",
+    "name": "那个S什么N的",
+    "event": "绝区零 2026 FES",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "attendance": "正式菜单正文确认27-29本人都在",
+    "creator": {
+      "name": "SuperAppleMan",
+      "xhsId": "9771593076",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b",
+      "verifiedAt": "2026-11-25"
+    },
+    "collaborators": [
+      {
+        "name": "Seseren",
+        "xhsId": "",
+        "note": "预告正文明确合摊，本批未核实其小红书号"
+      }
+    ],
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+    "sourceImageCount": 3,
+    "additionalSourceUrls": [
+      "https://www.xiaohongshu.com/search_result/6afb0f5c000000001902634e?xsec_token=AB7NFljQ9BQ98RqgiSUSdSkKWQYrpVcjm0Gp72doT9uuw=&xsec_source="
+    ],
+    "note": "摊位号、正式摊名及合摊关系来自先前官宣正文；本批商品以当前正式菜单为准，不将预告重复建商品。日期按2026 FES活动及11月菜单语境对应，正文明确27-29日本人都在。"
+  },
+  "products": [
+    {
+      "id": "d02-apple-soft-charm-1",
+      "name": "软胶挂件·图示款1",
+      "category": "挂件",
+      "price": 25,
+      "characters": [],
+      "unit": "个",
+      "note": "5×5cm；原帖此处未标文字角色名，按左至右编号，不猜填角色。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-soft-charm-1.webp",
+        "alt": "软胶挂件·图示款1（原帖局部）",
+        "sourceWidth": 253,
+        "sourceHeight": 301,
+        "sourcePoster": "assets/d02-superapple-menu/menu-1.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-soft-charm-1"
+      }
+    },
+    {
+      "id": "d02-apple-soft-charm-2",
+      "name": "软胶挂件·图示款2",
+      "category": "挂件",
+      "price": 25,
+      "characters": [],
+      "unit": "个",
+      "note": "5×5cm；原帖此处未标文字角色名，按左至右编号，不猜填角色。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-soft-charm-2.webp",
+        "alt": "软胶挂件·图示款2（原帖局部）",
+        "sourceWidth": 283,
+        "sourceHeight": 310,
+        "sourcePoster": "assets/d02-superapple-menu/menu-1.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-soft-charm-2"
+      }
+    },
+    {
+      "id": "d02-apple-soft-charm-3",
+      "name": "软胶挂件·图示款3",
+      "category": "挂件",
+      "price": 25,
+      "characters": [],
+      "unit": "个",
+      "note": "5×5cm；原帖此处未标文字角色名，按左至右编号，不猜填角色。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-soft-charm-3.webp",
+        "alt": "软胶挂件·图示款3（原帖局部）",
+        "sourceWidth": 254,
+        "sourceHeight": 316,
+        "sourcePoster": "assets/d02-superapple-menu/menu-1.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-soft-charm-3"
+      }
+    },
+    {
+      "id": "d02-apple-magnetic-pair-1",
+      "name": "磁吸对挂·图示第1组",
+      "category": "挂件",
+      "price": null,
+      "characters": [
+        "哲",
+        "丽娜"
+      ],
+      "unit": "",
+      "note": "5×5cm。原图每组画出两个人物，却标30一个；30是单只还是整对价格未说明，未推定两件合售或拆售。原数值保留，不计入确定预算。此处也未标角色名。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "rawPrice": 30,
+      "priceLabel": "30/个（原帖；单只或整对待确认）",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-magnetic-pair-1.webp",
+        "alt": "磁吸对挂·图示第1组（原帖局部）",
+        "sourceWidth": 458,
+        "sourceHeight": 297,
+        "sourcePoster": "assets/d02-superapple-menu/menu-1.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-magnetic-pair-1"
+      }
+    },
+    {
+      "id": "d02-apple-magnetic-pair-2",
+      "name": "磁吸对挂·图示第2组",
+      "category": "挂件",
+      "price": null,
+      "characters": [
+        "波可娜",
+        "柏妮思"
+      ],
+      "unit": "",
+      "note": "5×5cm。原图每组画出两个人物，却标30一个；30是单只还是整对价格未说明，未推定两件合售或拆售。原数值保留，不计入确定预算。此处也未标角色名。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "rawPrice": 30,
+      "priceLabel": "30/个（原帖；单只或整对待确认）",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-magnetic-pair-2.webp",
+        "alt": "磁吸对挂·图示第2组（原帖局部）",
+        "sourceWidth": 465,
+        "sourceHeight": 277,
+        "sourcePoster": "assets/d02-superapple-menu/menu-1.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-magnetic-pair-2"
+      }
+    },
+    {
+      "id": "d02-apple-plush-10cm",
+      "name": "毛绒娃娃·10cm图示款",
+      "category": "毛绒",
+      "price": 60,
+      "characters": [
+        "柏妮思"
+      ],
+      "unit": "个",
+      "note": "10cm；该娃娃处未写角色名，保留原图款式与尺寸。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-plush-10cm.webp",
+        "alt": "毛绒娃娃·10cm图示款（原帖局部）",
+        "sourceWidth": 266,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/d02-superapple-menu/menu-2.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-plush-10cm"
+      }
+    },
+    {
+      "id": "d02-apple-plush-15cm",
+      "name": "毛绒娃娃·15cm图示熊耳款",
+      "category": "毛绒",
+      "price": 90,
+      "characters": [
+        "橘福福"
+      ],
+      "unit": "个",
+      "note": "15cm；该娃娃处未写角色名，保留原图款式与尺寸。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-plush-15cm.webp",
+        "alt": "毛绒娃娃·15cm图示熊耳款（原帖局部）",
+        "sourceWidth": 289,
+        "sourceHeight": 267,
+        "sourcePoster": "assets/d02-superapple-menu/menu-2.webp"
+      }
+    },
+    {
+      "id": "d02-apple-acrylic-burnice",
+      "name": "压克力挂件·柏妮思款",
+      "category": "挂件",
+      "price": 30,
+      "characters": [
+        "柏妮思"
+      ],
+      "unit": "个",
+      "note": "5×5cm；角色名按原图文字。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-acrylic-burnice.webp",
+        "alt": "压克力挂件·柏妮思款（原帖局部）",
+        "sourceWidth": 234,
+        "sourceHeight": 215,
+        "sourcePoster": "assets/d02-superapple-menu/menu-2.webp"
+      }
+    },
+    {
+      "id": "d02-apple-acrylic-zhao",
+      "name": "压克力挂件·照款",
+      "category": "挂件",
+      "price": 30,
+      "characters": [
+        "照"
+      ],
+      "unit": "个",
+      "note": "5×5cm；原帖名字写作照，未补全其他名字。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-acrylic-zhao.webp",
+        "alt": "压克力挂件·照款（原帖局部）",
+        "sourceWidth": 195,
+        "sourceHeight": 229,
+        "sourcePoster": "assets/d02-superapple-menu/menu-2.webp"
+      }
+    },
+    {
+      "id": "d02-apple-soft-miyabi",
+      "name": "软胶挂件·雅款",
+      "category": "挂件",
+      "price": 25,
+      "characters": [
+        "星见雅"
+      ],
+      "unit": "个",
+      "note": "5×8cm；原帖角色文字为雅。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-soft-miyabi.webp",
+        "alt": "软胶挂件·雅款（原帖局部）",
+        "sourceWidth": 186,
+        "sourceHeight": 332,
+        "sourcePoster": "assets/d02-superapple-menu/menu-2.webp"
+      }
+    },
+    {
+      "id": "d02-apple-sunbringer-card-pack",
+      "name": "印压小卡·大中小挽昼",
+      "category": "卡片",
+      "price": 10,
+      "characters": [
+        "挽昼"
+      ],
+      "unit": "包",
+      "note": "6cm；原帖按包标价并展示三种图案，未逐张标价，也未明确一包的张数及配比。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-sunbringer-card-pack.webp",
+        "alt": "印压小卡·大中小挽昼（原帖局部）",
+        "sourceWidth": 579,
+        "sourceHeight": 222,
+        "sourcePoster": "assets/d02-superapple-menu/menu-2.webp"
+      }
+    },
+    {
+      "id": "d02-apple-lenticular-fiona",
+      "name": "光栅吧唧·菲欧妮款",
+      "category": "徽章",
+      "price": 15,
+      "characters": [
+        "菲欧妮"
+      ],
+      "unit": "个",
+      "note": "6×6cm；图示带多层轮廓，为原帖光栅效果展示，未拆成不同图案。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-lenticular-fiona.webp",
+        "alt": "光栅吧唧·菲欧妮款（原帖局部）",
+        "sourceWidth": 354,
+        "sourceHeight": 353,
+        "sourcePoster": "assets/d02-superapple-menu/menu-3.webp"
+      }
+    },
+    {
+      "id": "d02-apple-acrylic-remiel",
+      "name": "压克力挂件·蕾米埃尔款",
+      "category": "挂件",
+      "price": 25,
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "unit": "个",
+      "note": "6×6cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-acrylic-remiel.webp",
+        "alt": "压克力挂件·蕾米埃尔款（原帖局部）",
+        "sourceWidth": 316,
+        "sourceHeight": 279,
+        "sourcePoster": "assets/d02-superapple-menu/menu-3.webp"
+      }
+    },
+    {
+      "id": "d02-apple-angels-brick",
+      "name": "压克力砖·妄想天使",
+      "category": "摆件",
+      "price": 35,
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "unit": "个",
+      "note": "5×10cm；三人图案是一件亚克力砖，不拆成三件。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-angels-brick.webp",
+        "alt": "压克力砖·妄想天使（原帖局部）",
+        "sourceWidth": 475,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/d02-superapple-menu/menu-3.webp"
+      }
+    },
+    {
+      "id": "d02-apple-memo-addon",
+      "name": "便条·加购",
+      "category": "纸品",
+      "price": 5,
+      "characters": [],
+      "unit": "",
+      "note": "原图在100满赠区旁写加购便条5¥；此条目记录加购方式。便条尺寸、张数及具体加购前提未写。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "purchaseCondition": "加购",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-memo-addon.webp",
+        "alt": "便条·加购（原帖局部）",
+        "sourceWidth": 280,
+        "sourceHeight": 285,
+        "sourcePoster": "assets/d02-superapple-menu/menu-3.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-memo-addon"
+      }
+    },
+    {
+      "id": "d02-apple-bag-addon",
+      "name": "袋子·加购",
+      "category": "生活用品",
+      "price": 1,
+      "characters": [],
+      "unit": "",
+      "note": "原图在100满赠区旁写袋子1¥；此条目记录该单独价格。袋子尺寸、材质及购买前提未写。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "purchaseCondition": "加购/购买前提待核",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-bag-addon.webp",
+        "alt": "袋子·加购（原帖局部）",
+        "sourceWidth": 244,
+        "sourceHeight": 328,
+        "sourcePoster": "assets/d02-superapple-menu/menu-3.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-bag-addon"
+      }
+    },
+    {
+      "id": "d02-apple-gift-100",
+      "name": "100满赠·领取规则待核",
+      "category": "活动",
+      "price": null,
+      "characters": [],
+      "unit": "",
+      "note": "原图圈出100满赠，旁边展示便条和袋子，并另写加购便条5¥、袋子1¥。未说明满100同时赠两样还是择一，也没写能否累计；只记录已公布的档位和相关示意，不保证某种赠品组合。100是满赠门槛，不是商品售价。",
+      "acquisition": "gift",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/d02-superapple-menu/products/d02-apple-gift-100.webp",
+        "alt": "100满赠·领取规则待核（原帖局部）",
+        "sourceWidth": 591,
+        "sourceHeight": 328,
+        "sourcePoster": "assets/d02-superapple-menu/menu-3.webp"
+      },
+      "sourceKey": "d02-superapple-menu",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+      "creatorName": "SuperAppleMan",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "d02-apple-gift-100"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "sourceImage": 1,
+      "field": "磁吸对挂计价单位",
+      "note": "图示成对，但原帖写30一个，单只/整对价格不明确；price为空、priceLabel保留原文。"
+    },
+    {
+      "sourceImage": 1,
+      "field": "软胶/磁吸款角色",
+      "note": "未标文字角色名，形象简化，保留图示编号。"
+    },
+    {
+      "sourceImage": 2,
+      "field": "毛绒娃娃角色名",
+      "note": "娃娃处未标名字；保留尺寸与图示区分，不由外观猜填。"
+    },
+    {
+      "sourceImage": 2,
+      "field": "印压小卡包内数量",
+      "note": "只标10一包、6cm，未给张数和图案配比。"
+    },
+    {
+      "sourceImage": 3,
+      "field": "100满赠规则",
+      "note": "未说明便条与袋子是同时赠还是择一，以及是否叠加；只保留活动档位与图示。"
+    }
+  ],
+  "counts": {
+    "originalImages": 3,
+    "products": 17,
+    "saleProducts": 16,
+    "giftProducts": 1,
+    "priceUnitUnconfirmed": 2
+  },
+  "extractionNote": "所有商品图片均为保存原帖的真实裁图。未识别的角色、包装数量与满赠条件不猜填。对挂的原始计价单位不明确，因此未计入确定预算。",
+  "checkedAt": "2026-11-25"
+}

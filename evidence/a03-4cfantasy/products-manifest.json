@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "a03-4c-badge-1",
+    "source": "menu-2.webp",
+    "box": [
+      330,
+      121,
+      472,
+      264
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-1.webp",
+    "sha256": "02cb068b94c70a6ebc2574b688ba5047aae9fadef9ac9c3d622b4e38caf5852b"
+  },
+  {
+    "id": "a03-4c-badge-2",
+    "source": "menu-2.webp",
+    "box": [
+      475,
+      121,
+      620,
+      264
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-2.webp",
+    "sha256": "047a9643cd557d7ed69ec69bd5fbb0c3c2387675c04024e6d72c16c3e1dec091"
+  },
+  {
+    "id": "a03-4c-badge-3",
+    "source": "menu-2.webp",
+    "box": [
+      262,
+      233,
+      410,
+      378
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-3.webp",
+    "sha256": "db5bc66e1653182d0baef95666c795eb938c44dba6ca69b4b6c6bb69a016f95a"
+  },
+  {
+    "id": "a03-4c-badge-4",
+    "source": "menu-2.webp",
+    "box": [
+      407,
+      233,
+      552,
+      378
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-4.webp",
+    "sha256": "7db9b58af5c17bf538fd01503a2c01426740c4c35e9626b18f71642fb571ff40"
+  },
+  {
+    "id": "a03-4c-badge-5",
+    "source": "menu-2.webp",
+    "box": [
+      551,
+      233,
+      700,
+      378
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-5.webp",
+    "sha256": "a75b68e26c42a0baf6ae8908c5bec536e9f3728ca3a5323cd27705f1dc9b80b2"
+  },
+  {
+    "id": "a03-4c-badge-6",
+    "source": "menu-2.webp",
+    "box": [
+      116,
+      398,
+      264,
+      546
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-6.webp",
+    "sha256": "0d8c0dcd17dc8befdb2c6d605a46348c02082d1b0e79d6f3084a045a678de530"
+  },
+  {
+    "id": "a03-4c-badge-7",
+    "source": "menu-2.webp",
+    "box": [
+      263,
+      398,
+      411,
+      546
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-7.webp",
+    "sha256": "0426d493612603202987449f0546bf7c85b95802cddfde013816fe5c7f22e61f"
+  },
+  {
+    "id": "a03-4c-badge-8",
+    "source": "menu-2.webp",
+    "box": [
+      49,
+      507,
+      198,
+      653
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-8.webp",
+    "sha256": "50c7226558ae8292579a9fda993702c3af0dc2934e613e7b3b062c204323a192"
+  },
+  {
+    "id": "a03-4c-badge-9",
+    "source": "menu-2.webp",
+    "box": [
+      196,
+      507,
+      346,
+      653
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-9.webp",
+    "sha256": "a9a055ec5e32fdf37aa5bb283158b43e83dc6727fbf71ca62b4e7e4f2c449f4d"
+  },
+  {
+    "id": "a03-4c-badge-10",
+    "source": "menu-2.webp",
+    "box": [
+      345,
+      507,
+      493,
+      653
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-10.webp",
+    "sha256": "300b2f946e2428e9c7e600fc4a2a0896bcfd16dd930188fba92359b0c7924c7f"
+  },
+  {
+    "id": "a03-4c-badge-11",
+    "source": "menu-2.webp",
+    "box": [
+      330,
+      666,
+      472,
+      809
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-11.webp",
+    "sha256": "646d32eda9398dab666c31fcc88eb6b7ba1ddd62507dbfd893a1004c97c895c1"
+  },
+  {
+    "id": "a03-4c-badge-12",
+    "source": "menu-2.webp",
+    "box": [
+      475,
+      666,
+      620,
+      809
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-12.webp",
+    "sha256": "c8bb0cd2881904f2d8c526957060b175e1ace33d20d0ce03a8451c32a87a2728"
+  },
+  {
+    "id": "a03-4c-badge-13",
+    "source": "menu-2.webp",
+    "box": [
+      262,
+      778,
+      410,
+      923
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-13.webp",
+    "sha256": "6a0e53843720811ffe74665eeb84ae547043b88f809707001d168dc3df86e7e6"
+  },
+  {
+    "id": "a03-4c-badge-14",
+    "source": "menu-2.webp",
+    "box": [
+      407,
+      778,
+      552,
+      923
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-14.webp",
+    "sha256": "5b59184e4a2c30fdbd680e94b35db0c93fad155ce4ce28b96197b0079f0a97c5"
+  },
+  {
+    "id": "a03-4c-badge-15",
+    "source": "menu-2.webp",
+    "box": [
+      551,
+      778,
+      700,
+      923
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-15.webp",
+    "sha256": "9342c87f662519d40c386f31380a7f4a8b9e92c54462a5591838491b79c19d14"
+  },
+  {
+    "id": "a03-4c-badge-16",
+    "source": "menu-2.webp",
+    "box": [
+      116,
+      943,
+      266,
+      1090
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-16.webp",
+    "sha256": "062427f907b7031ee11096a5ec918cabad3b2a98a6ca7b5e5765464a11b73417"
+  },
+  {
+    "id": "a03-4c-badge-17",
+    "source": "menu-2.webp",
+    "box": [
+      263,
+      943,
+      412,
+      1090
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-17.webp",
+    "sha256": "ecb7bdfbaca0a4c1e5d41097fc7ecbc912160826ca74b5f16722241035237c26"
+  },
+  {
+    "id": "a03-4c-badge-18",
+    "source": "menu-2.webp",
+    "box": [
+      49,
+      1048,
+      198,
+      1194
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-18.webp",
+    "sha256": "9c55a630a96111a108b5d2e537629cd82a8bf073cdc8983782b214312d15c911"
+  },
+  {
+    "id": "a03-4c-badge-19",
+    "source": "menu-2.webp",
+    "box": [
+      195,
+      1048,
+      345,
+      1194
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-19.webp",
+    "sha256": "a8c9aded3d73c6d1c87462e13c5ed42ce6897b422ae6fe5cbb4c877e0dcbca1f"
+  },
+  {
+    "id": "a03-4c-badge-20",
+    "source": "menu-2.webp",
+    "box": [
+      343,
+      1048,
+      493,
+      1194
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-20.webp",
+    "sha256": "c9a55670ff6d146cf3750682fa8aeab24e40ca3a99d9456c56423dd63d16d0cb"
+  },
+  {
+    "id": "a03-4c-badge-21",
+    "source": "menu-2.webp",
+    "box": [
+      321,
+      1211,
+      467,
+      1360
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-21.webp",
+    "sha256": "676848041bedb9e634599eec42b2f4103150230efda9647040ec8fc5f8d39604"
+  },
+  {
+    "id": "a03-4c-badge-22",
+    "source": "menu-2.webp",
+    "box": [
+      468,
+      1211,
+      618,
+      1360
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-22.webp",
+    "sha256": "41934d3b5c13522637a841b576b485e66a2d1329bae29f7ffaef27afebfb6254"
+  },
+  {
+    "id": "a03-4c-badge-23",
+    "source": "menu-2.webp",
+    "box": [
+      399,
+      1318,
+      546,
+      1468
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-23.webp",
+    "sha256": "011664339034c2342150fc8e0c53d518045fb1bdb3d4bc59abd01461660c94d9"
+  },
+  {
+    "id": "a03-4c-badge-24",
+    "source": "menu-2.webp",
+    "box": [
+      543,
+      1318,
+      695,
+      1468
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-24.webp",
+    "sha256": "ce3889c6dcc15681b16177ccfc865f6f261ac7f48d2d0544f3db1a47657444c9"
+  },
+  {
+    "id": "a03-4c-badge-25",
+    "source": "menu-2.webp",
+    "box": [
+      733,
+      117,
+      878,
+      262
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-25.webp",
+    "sha256": "81eaffaaa55d5dea2ad487b834cac87b2642a62a71b0ebf9d53b9daf3389071e"
+  },
+  {
+    "id": "a03-4c-badge-26",
+    "source": "menu-2.webp",
+    "box": [
+      877,
+      117,
+      1022,
+      262
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-26.webp",
+    "sha256": "8839f57295a23a9c31a4428885c2a402c1ad7e67ccac7ced66f9976b729e63e7"
+  },
+  {
+    "id": "a03-4c-badge-27",
+    "source": "menu-2.webp",
+    "box": [
+      733,
+      267,
+      880,
+      412
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-27.webp",
+    "sha256": "e381fa1209452f12bb22cdfefb3fab79ce71be9a316b35b27c30feedce21a4f3"
+  },
+  {
+    "id": "a03-4c-badge-28",
+    "source": "menu-2.webp",
+    "box": [
+      876,
+      267,
+      1026,
+      414
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-28.webp",
+    "sha256": "6404c9f854716fd6f328d804b355da53ef85fa86b525eec9dd9194bfd586b02d"
+  },
+  {
+    "id": "a03-4c-badge-29",
+    "source": "menu-2.webp",
+    "box": [
+      805,
+      399,
+      952,
+      541
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-29.webp",
+    "sha256": "6394ec7e028fdc77eddb8873e9f5b0b5001ca502feefef3805b8dba42256ccec"
+  },
+  {
+    "id": "a03-4c-badge-30",
+    "source": "menu-2.webp",
+    "box": [
+      733,
+      526,
+      880,
+      671
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-30.webp",
+    "sha256": "48d44c10214fb8886c62c960f1cb92ca9c11a90d5640f8077a164c711bafa535"
+  },
+  {
+    "id": "a03-4c-badge-31",
+    "source": "menu-2.webp",
+    "box": [
+      876,
+      526,
+      1026,
+      671
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-31.webp",
+    "sha256": "c4308319aee4746a8bbed1deb844175e047e6dcfeee953dafc0f348dd06492d8"
+  },
+  {
+    "id": "a03-4c-badge-32",
+    "source": "menu-2.webp",
+    "box": [
+      805,
+      662,
+      955,
+      804
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-32.webp",
+    "sha256": "c973cb3b3d386020049956e8a67cc4e9297d9e5616be4f3b3794042510b5e915"
+  },
+  {
+    "id": "a03-4c-badge-33",
+    "source": "menu-2.webp",
+    "box": [
+      733,
+      789,
+      880,
+      934
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-33.webp",
+    "sha256": "15f02c76da450c559d6cd7d89744e4b935957502d6892d1daefd5ee6433385d1"
+  },
+  {
+    "id": "a03-4c-badge-34",
+    "source": "menu-2.webp",
+    "box": [
+      877,
+      789,
+      1026,
+      934
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-34.webp",
+    "sha256": "805ece42d08422beca441bece01159a5a4abf593ab4c4cb2b4e994da49193470"
+  },
+  {
+    "id": "a03-4c-badge-35",
+    "source": "menu-2.webp",
+    "box": [
+      786,
+      933,
+      971,
+      1107
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-35.webp",
+    "sha256": "5e856ce058717a7c751c3ecf51fa8e095178b28be73858b825f2b90358daecf6"
+  },
+  {
+    "id": "a03-4c-badge-36",
+    "source": "menu-2.webp",
+    "box": [
+      734,
+      1095,
+      882,
+      1239
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-36.webp",
+    "sha256": "d4b99342ab4d04bcdf74403a129a970749b78d432d8446754cfd1dd731653f03"
+  },
+  {
+    "id": "a03-4c-badge-37",
+    "source": "menu-2.webp",
+    "box": [
+      877,
+      1095,
+      1028,
+      1240
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-37.webp",
+    "sha256": "8f1173ae5055b39941d93718767bbf6020ef0f90fc6f61a3540933fe1596cae8"
+  },
+  {
+    "id": "a03-4c-badge-38",
+    "source": "menu-2.webp",
+    "box": [
+      806,
+      1221,
+      956,
+      1368
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-38.webp",
+    "sha256": "185144e438db3dd6c647b2b3941be4db36e34e73bf5a886ab0f73db7461b0509"
+  },
+  {
+    "id": "a03-4c-badge-39",
+    "source": "menu-2.webp",
+    "box": [
+      733,
+      1352,
+      880,
+      1501
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-39.webp",
+    "sha256": "7476e90ee978c898776d02c455535090ddaf9960e5b070cb6a36729d8af903fb"
+  },
+  {
+    "id": "a03-4c-badge-40",
+    "source": "menu-2.webp",
+    "box": [
+      878,
+      1352,
+      1029,
+      1501
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-40.webp",
+    "sha256": "ede52eaaf542563807143f7f789008ec5d53ba3e443d3654212bcf906f54f9fb"
+  },
+  {
+    "id": "a03-4c-badge-set-ellen",
+    "source": "menu-2.webp",
+    "box": [
+      48,
+      120,
+      700,
+      383
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-set-ellen.webp",
+    "sha256": "f49aa7fdbcb19617980e6087f4faa91d0b48d6a02e1140d64984685785ebebb3"
+  },
+  {
+    "id": "a03-4c-badge-set-jane",
+    "source": "menu-2.webp",
+    "box": [
+      48,
+      396,
+      700,
+      654
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-set-jane.webp",
+    "sha256": "85033f5a9ca01dd04091a42f843122245343fb3e74a8ca36136ab2fc2143ceec"
+  },
+  {
+    "id": "a03-4c-badge-set-yixuan",
+    "source": "menu-2.webp",
+    "box": [
+      49,
+      669,
+      700,
+      932
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-set-yixuan.webp",
+    "sha256": "addc8f4402c78f1dacadaf3ebcb28d1ceab86abb4a79b63d08aec3ce9760bd13"
+  },
+  {
+    "id": "a03-4c-badge-set-summer",
+    "source": "menu-2.webp",
+    "box": [
+      49,
+      941,
+      700,
+      1200
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-set-summer.webp",
+    "sha256": "d4ead472c8ca86be9925d218974a5558e715795314d3fd89dad5270c744a6952"
+  },
+  {
+    "id": "a03-4c-badge-set-hos6",
+    "source": "menu-2.webp",
+    "box": [
+      49,
+      1213,
+      700,
+      1489
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-badge-set-hos6.webp",
+    "sha256": "acd801d5a0a7d7228ddaa69d4af8de29574076567c58967ff72d4224b3985903"
+  },
+  {
+    "id": "a03-4c-postcard-1",
+    "source": "menu-3.webp",
+    "box": [
+      39,
+      389,
+      258,
+      539
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-1.webp",
+    "sha256": "0ffc81e63e5057241e2ec301dacf49730794de60fb270e5f98a2c5ed591f954a"
+  },
+  {
+    "id": "a03-4c-postcard-2",
+    "source": "menu-3.webp",
+    "box": [
+      39,
+      600,
+      258,
+      751
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-2.webp",
+    "sha256": "42fab4d2f927332ed7349cf92c34b6906d9b4b1426a7b0512f2810b85dab11f3"
+  },
+  {
+    "id": "a03-4c-postcard-3",
+    "source": "menu-3.webp",
+    "box": [
+      274,
+      322,
+      419,
+      539
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-3.webp",
+    "sha256": "3b7a76862ac5c8e208f926f7ccca5bc024ff143a31a74a8f46c032aa414229de"
+  },
+  {
+    "id": "a03-4c-postcard-4",
+    "source": "menu-3.webp",
+    "box": [
+      428,
+      322,
+      573,
+      539
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-4.webp",
+    "sha256": "eba26932482c25f93cf19956b74e5966a9c7e77ec9d8fcff32b521cb0720cd34"
+  },
+  {
+    "id": "a03-4c-postcard-5",
+    "source": "menu-3.webp",
+    "box": [
+      582,
+      322,
+      727,
+      539
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-5.webp",
+    "sha256": "b92c48ec84cbc546fa22a0e0de1b51a3830de216b095b285ede6acdd70848fdf"
+  },
+  {
+    "id": "a03-4c-postcard-6",
+    "source": "menu-3.webp",
+    "box": [
+      736,
+      322,
+      881,
+      539
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-6.webp",
+    "sha256": "729ebe15001470272d952d95ce775267afeb434fae48b83eaecaefc16dbbffa8"
+  },
+  {
+    "id": "a03-4c-postcard-7",
+    "source": "menu-3.webp",
+    "box": [
+      890,
+      322,
+      1035,
+      539
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-7.webp",
+    "sha256": "04bf0c43c278a50dfc115b38b054327f3843d351aa016bc17ec350be73bc56c9"
+  },
+  {
+    "id": "a03-4c-postcard-8",
+    "source": "menu-3.webp",
+    "box": [
+      274,
+      599,
+      419,
+      814
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-8.webp",
+    "sha256": "a38e2d43cfcc44bea60b5f736fc47c332a80b466a2b6d36b853ed845d377da24"
+  },
+  {
+    "id": "a03-4c-postcard-9",
+    "source": "menu-3.webp",
+    "box": [
+      428,
+      599,
+      573,
+      814
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-9.webp",
+    "sha256": "aeb26dae0f9d801b53eff010f3335833ead6957f854d13588b691e18f1002f9c"
+  },
+  {
+    "id": "a03-4c-postcard-10",
+    "source": "menu-3.webp",
+    "box": [
+      582,
+      599,
+      727,
+      814
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-10.webp",
+    "sha256": "c6249f08e2768e3e436c6835ddf6a6e6eb69e1afedb66d8b510410ef105bb2fb"
+  },
+  {
+    "id": "a03-4c-postcard-11",
+    "source": "menu-3.webp",
+    "box": [
+      736,
+      599,
+      881,
+      814
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-11.webp",
+    "sha256": "7b0ef7a7e7f7d55f9dbea510a62aa19b3d22b9a4321613db184466b8f7024cc6"
+  },
+  {
+    "id": "a03-4c-postcard-12",
+    "source": "menu-3.webp",
+    "box": [
+      890,
+      599,
+      1035,
+      814
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-12.webp",
+    "sha256": "4628853f8289d210fa1c5956a1e85754134c8381a93e078e9bc3cc0a6072b7cd"
+  },
+  {
+    "id": "a03-4c-postcard-set",
+    "source": "menu-3.webp",
+    "box": [
+      274,
+      321,
+      1035,
+      815
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-postcard-set.webp",
+    "sha256": "70d40ccd4e4da299f00e93d355f951a1cd370099848f0eb8170d50b569eff1bb"
+  },
+  {
+    "id": "a03-4c-polaroid-1",
+    "source": "menu-3.webp",
+    "box": [
+      40,
+      1024,
+      159,
+      1217
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-1.webp",
+    "sha256": "b0091d921955563bfcdab82d2d3cfb4d23fcb6afe8f7804188a388de4c9cf651"
+  },
+  {
+    "id": "a03-4c-polaroid-2",
+    "source": "menu-3.webp",
+    "box": [
+      165,
+      1024,
+      284,
+      1217
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-2.webp",
+    "sha256": "626209c854b4c86ba016f340a4c6a1ae7fab993015e765a94f890d59e25e2555"
+  },
+  {
+    "id": "a03-4c-polaroid-3",
+    "source": "menu-3.webp",
+    "box": [
+      290,
+      1024,
+      409,
+      1217
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-3.webp",
+    "sha256": "0e1318cce22b1a41f30fb753f2c999853756ce108cacf05769be2186a5d6e9a6"
+  },
+  {
+    "id": "a03-4c-polaroid-4",
+    "source": "menu-3.webp",
+    "box": [
+      415,
+      1024,
+      534,
+      1217
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-4.webp",
+    "sha256": "2e71718a4a6a9779f571149add47a9e7ef4cc95cb6534b063253b32d66916b08"
+  },
+  {
+    "id": "a03-4c-polaroid-5",
+    "source": "menu-3.webp",
+    "box": [
+      540,
+      1024,
+      659,
+      1217
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-5.webp",
+    "sha256": "107fcd83b5d6a38d58071016ad22221842ea2138938bb6502a75ad8e3acb6508"
+  },
+  {
+    "id": "a03-4c-polaroid-6",
+    "source": "menu-3.webp",
+    "box": [
+      665,
+      1024,
+      784,
+      1217
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-6.webp",
+    "sha256": "55f11c40777ea898e42b092eed2cbd71bf026297c8f055df0e39b7d4410d1def"
+  },
+  {
+    "id": "a03-4c-polaroid-7",
+    "source": "menu-3.webp",
+    "box": [
+      790,
+      1024,
+      909,
+      1217
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-7.webp",
+    "sha256": "9409ba64cfea4b82b2ee0cb99cf7d22437673515ed2c8c9d44ae4cac582ba7d9"
+  },
+  {
+    "id": "a03-4c-polaroid-8",
+    "source": "menu-3.webp",
+    "box": [
+      915,
+      1024,
+      1034,
+      1217
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-8.webp",
+    "sha256": "496e812c277d0daf01d53c27cb4a4a58f61275e5924fbe1a5768f4441b24908d"
+  },
+  {
+    "id": "a03-4c-polaroid-9",
+    "source": "menu-3.webp",
+    "box": [
+      40,
+      1264,
+      159,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-9.webp",
+    "sha256": "6f4811f844e889e20f01efda78b770dc3f05ad54ed2b7c89bf5e52a5ab46b6e3"
+  },
+  {
+    "id": "a03-4c-polaroid-10",
+    "source": "menu-3.webp",
+    "box": [
+      185,
+      1264,
+      304,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-10.webp",
+    "sha256": "b6e8a9c95790deb96545c18c655dd6b29d10e23b0eb69d88d04f63d793830366"
+  },
+  {
+    "id": "a03-4c-polaroid-11",
+    "source": "menu-3.webp",
+    "box": [
+      330,
+      1264,
+      449,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-11.webp",
+    "sha256": "4588321287de8f51efdc1b1c745a640b210e1b407bf2ac10f7d1a8bdae1bcf9f"
+  },
+  {
+    "id": "a03-4c-polaroid-12",
+    "source": "menu-3.webp",
+    "box": [
+      475,
+      1264,
+      594,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-12.webp",
+    "sha256": "a73783a68a90f94afbc8e15f72340ee1948f89c5bc7bab23fa46a2f300ca5984"
+  },
+  {
+    "id": "a03-4c-polaroid-13",
+    "source": "menu-3.webp",
+    "box": [
+      620,
+      1264,
+      739,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-13.webp",
+    "sha256": "fdf588e375f00127f4f243dceeb7aa5deeca625e38cb16eef46722a3248e8938"
+  },
+  {
+    "id": "a03-4c-polaroid-14",
+    "source": "menu-3.webp",
+    "box": [
+      765,
+      1264,
+      884,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-14.webp",
+    "sha256": "24d2595eca6b689508b4aab2177b97951b0159c1d775f51526750095573bbc6c"
+  },
+  {
+    "id": "a03-4c-polaroid-15",
+    "source": "menu-3.webp",
+    "box": [
+      910,
+      1264,
+      1029,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-15.webp",
+    "sha256": "e3bc64f54f92478ad9699368041b11f6f14f73f22c825e2debbe6624c9fb6996"
+  },
+  {
+    "id": "a03-4c-polaroid-set",
+    "source": "menu-3.webp",
+    "box": [
+      39,
+      1023,
+      1036,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-polaroid-set.webp",
+    "sha256": "c801dea2019f104cdbd6c9922772db9166d400bdc04bd24984d8fbe4faf5241b"
+  },
+  {
+    "id": "a03-4c-pendant-1",
+    "source": "menu-4.webp",
+    "box": [
+      45,
+      164,
+      180,
+      356
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-1.webp",
+    "sha256": "9e30d3755d7805f5d2076485a2748434ab38e97b5b3e64f5e566118369c6de05"
+  },
+  {
+    "id": "a03-4c-pendant-2",
+    "source": "menu-4.webp",
+    "box": [
+      187,
+      164,
+      322,
+      356
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-2.webp",
+    "sha256": "0c612f7889ad11773bb6f1a12a202c0138184ba96cb019c4f3c934bf12c495a0"
+  },
+  {
+    "id": "a03-4c-pendant-3",
+    "source": "menu-4.webp",
+    "box": [
+      45,
+      410,
+      180,
+      601
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-3.webp",
+    "sha256": "617796053973688b9a1524242c2b890573f1e81bfeb09a8cfa75b2aa19038afd"
+  },
+  {
+    "id": "a03-4c-pendant-4",
+    "source": "menu-4.webp",
+    "box": [
+      187,
+      410,
+      322,
+      601
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-4.webp",
+    "sha256": "3ce26fc2350e04ce15dfdc87652f46908d4d9c3a543d1167d7f89a1948faa22d"
+  },
+  {
+    "id": "a03-4c-pendant-5",
+    "source": "menu-4.webp",
+    "box": [
+      470,
+      164,
+      604,
+      356
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-5.webp",
+    "sha256": "893a182d618946d2bda7b1e812f8b086df940071691765147a1abe7083f53e9f"
+  },
+  {
+    "id": "a03-4c-pendant-6",
+    "source": "menu-4.webp",
+    "box": [
+      612,
+      164,
+      746,
+      356
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-6.webp",
+    "sha256": "6628c12809a3b6e60f019de425d69693e32203bb1f6d6f050d94f7a3d7f321a8"
+  },
+  {
+    "id": "a03-4c-pendant-7",
+    "source": "menu-4.webp",
+    "box": [
+      754,
+      164,
+      888,
+      356
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-7.webp",
+    "sha256": "071d6f9be307fcaf39f9ce3467a236d0aae3852200fbafb2900890a917aef54f"
+  },
+  {
+    "id": "a03-4c-pendant-8",
+    "source": "menu-4.webp",
+    "box": [
+      896,
+      164,
+      1030,
+      356
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-8.webp",
+    "sha256": "ddc701f030791d98377bc5aebc8067e287c032e61da258330d7df62ff49d1714"
+  },
+  {
+    "id": "a03-4c-pendant-9",
+    "source": "menu-4.webp",
+    "box": [
+      470,
+      410,
+      604,
+      601
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-9.webp",
+    "sha256": "dc7bcc04dadf1bb207766ad0c0bff54287e804061314da147674042ca23e85f4"
+  },
+  {
+    "id": "a03-4c-pendant-10",
+    "source": "menu-4.webp",
+    "box": [
+      612,
+      410,
+      746,
+      601
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-10.webp",
+    "sha256": "8b337929c77404204f9e210b62564b51d94ead41e2e919b2a852c5918a2ce796"
+  },
+  {
+    "id": "a03-4c-pendant-11",
+    "source": "menu-4.webp",
+    "box": [
+      754,
+      410,
+      888,
+      601
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-11.webp",
+    "sha256": "aac39a597952cc681a5020af43828ca70be20977d71601b3bfa9da1273ff615d"
+  },
+  {
+    "id": "a03-4c-pendant-12",
+    "source": "menu-4.webp",
+    "box": [
+      896,
+      410,
+      1030,
+      601
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-12.webp",
+    "sha256": "9a134896023e7a2cd330c6f06716e8ba92b4354c36c7be14d9f3b99d6ad612de"
+  },
+  {
+    "id": "a03-4c-pendant-13",
+    "source": "menu-4.webp",
+    "box": [
+      45,
+      658,
+      180,
+      850
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-13.webp",
+    "sha256": "25b8a0ae8a0eeb869ae88eead65a3a0d6cb84323edb840a6ca7eb06835de3bb3"
+  },
+  {
+    "id": "a03-4c-pendant-14",
+    "source": "menu-4.webp",
+    "box": [
+      187,
+      658,
+      322,
+      850
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-14.webp",
+    "sha256": "a6c7d580e96de4d96174244572dbb421acf7070f92aa1ba72458378b93d70c91"
+  },
+  {
+    "id": "a03-4c-pendant-15",
+    "source": "menu-4.webp",
+    "box": [
+      329,
+      658,
+      464,
+      850
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-15.webp",
+    "sha256": "8272820aebadeda211e3f90590dab8eeb4b89c0a10b6998637a124a898594990"
+  },
+  {
+    "id": "a03-4c-pendant-16",
+    "source": "menu-4.webp",
+    "box": [
+      471,
+      658,
+      606,
+      850
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-16.webp",
+    "sha256": "8d24b5b45a74c9656aa92e5331c9dd98763db6c0fff8f83ebc878777e18805b6"
+  },
+  {
+    "id": "a03-4c-pendant-17",
+    "source": "menu-4.webp",
+    "box": [
+      613,
+      658,
+      748,
+      850
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-17.webp",
+    "sha256": "2ed6e1436d777d338288a58a656f4e22dd3a82d08f840d2f88a8ef88e5709c4b"
+  },
+  {
+    "id": "a03-4c-pendant-18",
+    "source": "menu-4.webp",
+    "box": [
+      755,
+      658,
+      890,
+      850
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-18.webp",
+    "sha256": "ec6e364fbab723c3f9de1e2aaa668f871a01b9429c63ed44f457c5f8978c5e88"
+  },
+  {
+    "id": "a03-4c-pendant-19",
+    "source": "menu-4.webp",
+    "box": [
+      897,
+      658,
+      1032,
+      850
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-19.webp",
+    "sha256": "d40af6b39b652aa24ea8cfe147dec6233b8a0a81e02005d57964cad662ba51dc"
+  },
+  {
+    "id": "a03-4c-pendant-20",
+    "source": "menu-4.webp",
+    "box": [
+      45,
+      902,
+      180,
+      1096
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-20.webp",
+    "sha256": "bc726f25f541a50428a39c1b7493c10dabbf09da8b3b99c55c2a8a2cab88d2c4"
+  },
+  {
+    "id": "a03-4c-pendant-21",
+    "source": "menu-4.webp",
+    "box": [
+      187,
+      902,
+      322,
+      1096
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-21.webp",
+    "sha256": "ad3e6013546bf0b24579ab33168a3897ed3b6abdcd97caf94f5d1b8fbba693f0"
+  },
+  {
+    "id": "a03-4c-pendant-22",
+    "source": "menu-4.webp",
+    "box": [
+      329,
+      902,
+      464,
+      1096
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-22.webp",
+    "sha256": "11c9c046b76489dddfc95887e345da60cbc7686e1e5ab3c449f93d61eb16e0d7"
+  },
+  {
+    "id": "a03-4c-pendant-23",
+    "source": "menu-4.webp",
+    "box": [
+      471,
+      902,
+      606,
+      1096
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-23.webp",
+    "sha256": "7e47665fcbe7f2c0f73513a3bc640a2163ed0e7d6cd4d9dad371fcc82f592060"
+  },
+  {
+    "id": "a03-4c-pendant-24",
+    "source": "menu-4.webp",
+    "box": [
+      613,
+      902,
+      748,
+      1096
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-24.webp",
+    "sha256": "0ec4070dd857456360ae8d08529045af8afbc3008411f8a66ea12df5e9107899"
+  },
+  {
+    "id": "a03-4c-pendant-25",
+    "source": "menu-4.webp",
+    "box": [
+      755,
+      902,
+      890,
+      1096
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-25.webp",
+    "sha256": "efcb438d0b203faa9a847c4354d0236490ba29df1831aad04e95b9b8eab8566a"
+  },
+  {
+    "id": "a03-4c-pendant-26",
+    "source": "menu-4.webp",
+    "box": [
+      897,
+      902,
+      1032,
+      1096
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-pendant-26.webp",
+    "sha256": "0c16dc4ce58704a84dcfbb12eb7bc5c1099bbb94123aeb0837be7d112513717a"
+  },
+  {
+    "id": "a03-4c-deskmat-1",
+    "source": "menu-4.webp",
+    "box": [
+      40,
+      1297,
+      370,
+      1465
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-deskmat-1.webp",
+    "sha256": "acec49cf407638ead4e0371b942cd05ec805c989fe5c53fcaa3cee0073e2d8eb"
+  },
+  {
+    "id": "a03-4c-deskmat-2",
+    "source": "menu-4.webp",
+    "box": [
+      373,
+      1297,
+      701,
+      1465
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-deskmat-2.webp",
+    "sha256": "33148b74f63e0aa3863c5084aecadf61449e42168aa0a68345668991847bd478"
+  },
+  {
+    "id": "a03-4c-deskmat-3",
+    "source": "menu-4.webp",
+    "box": [
+      706,
+      1297,
+      1033,
+      1465
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-deskmat-3.webp",
+    "sha256": "33887796874b3906e69053c568ba26543c7ed5a83cc217a7c20d625adb256bcf"
+  },
+  {
+    "id": "a03-4c-mousepad-1",
+    "source": "menu-5.webp",
+    "box": [
+      44,
+      151,
+      200,
+      339
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-1.webp",
+    "sha256": "907a1c17383970beec3309aaee54a20aaefbe2f0b4536225d59165bca426c7c3"
+  },
+  {
+    "id": "a03-4c-mousepad-2",
+    "source": "menu-5.webp",
+    "box": [
+      203,
+      151,
+      359,
+      339
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-2.webp",
+    "sha256": "eca780700c6487703f052f699754f7dc8d0a0bdde6635a58fcea4a41461558da"
+  },
+  {
+    "id": "a03-4c-mousepad-3",
+    "source": "menu-5.webp",
+    "box": [
+      362,
+      151,
+      518,
+      339
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-3.webp",
+    "sha256": "b31cd350d0f3145772af7d65404a1e4c08608f31e13a37971682892740b55a95"
+  },
+  {
+    "id": "a03-4c-mousepad-4",
+    "source": "menu-5.webp",
+    "box": [
+      521,
+      151,
+      677,
+      339
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-4.webp",
+    "sha256": "dc9bd943e6d1a4dbce9bb5c3aefbc9ab8303f32d9544185710d6460551616aa7"
+  },
+  {
+    "id": "a03-4c-mousepad-5",
+    "source": "menu-5.webp",
+    "box": [
+      680,
+      151,
+      836,
+      339
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-5.webp",
+    "sha256": "8f62cbdc6da9b2c0589dcc13f91132000674c6b647f2d485c8dc575c21b96e99"
+  },
+  {
+    "id": "a03-4c-mousepad-6",
+    "source": "menu-5.webp",
+    "box": [
+      44,
+      371,
+      200,
+      559
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-6.webp",
+    "sha256": "4c1a05226f994960ae03a078ef212da93d2ac1ae1a02d6485238fe42d98ac3d2"
+  },
+  {
+    "id": "a03-4c-mousepad-7",
+    "source": "menu-5.webp",
+    "box": [
+      203,
+      371,
+      359,
+      559
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-7.webp",
+    "sha256": "e818f98d974f7e5c2a8d57b6a367d4ad7dcdb67e27a510b3fab3825229bddea6"
+  },
+  {
+    "id": "a03-4c-mousepad-8",
+    "source": "menu-5.webp",
+    "box": [
+      362,
+      371,
+      518,
+      559
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-8.webp",
+    "sha256": "178c51b88018c46f89b550588a0fa49a33dc489647177699b5187f0ffca457f9"
+  },
+  {
+    "id": "a03-4c-mousepad-9",
+    "source": "menu-5.webp",
+    "box": [
+      521,
+      371,
+      677,
+      559
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-9.webp",
+    "sha256": "c46240be0231f62a5bdd10908d7f512a8f58fa4b6dcaee903eff7a28040aaddc"
+  },
+  {
+    "id": "a03-4c-mousepad-10",
+    "source": "menu-5.webp",
+    "box": [
+      680,
+      371,
+      836,
+      559
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-10.webp",
+    "sha256": "86c55af30a5b208e8e7997a5aa543518fdd6c9683f46ffb3562f4c91c600a9f0"
+  },
+  {
+    "id": "a03-4c-mousepad-11",
+    "source": "menu-5.webp",
+    "box": [
+      839,
+      181,
+      1028,
+      341
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-11.webp",
+    "sha256": "617270f16daba9fa0fdc2facd81c249cf53df129b6f2e47740b6f0e60aad3985"
+  },
+  {
+    "id": "a03-4c-mousepad-12",
+    "source": "menu-5.webp",
+    "box": [
+      839,
+      402,
+      1028,
+      561
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-mousepad-12.webp",
+    "sha256": "987ab9acd827d39c1611b89eb041cf78daebaa7069898b9b10b2314206575f7c"
+  },
+  {
+    "id": "a03-4c-stand-1",
+    "source": "menu-5.webp",
+    "box": [
+      34,
+      710,
+      337,
+      1047
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-stand-1.webp",
+    "sha256": "3d3dfafc38e7fd04d5b9d00f504439746dfb6e211581329123189f1384839d6c"
+  },
+  {
+    "id": "a03-4c-stand-2",
+    "source": "menu-5.webp",
+    "box": [
+      349,
+      728,
+      550,
+      1047
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-stand-2.webp",
+    "sha256": "b63f698182bfbf6c63ae4838f46a60904e684ffa534c54bef4f91bab37d061b7"
+  },
+  {
+    "id": "a03-4c-stand-3",
+    "source": "menu-5.webp",
+    "box": [
+      568,
+      710,
+      789,
+      1045
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-stand-3.webp",
+    "sha256": "3c84cbf226272616d793cf2b50c27d484199b5cdfaaacccd2744d4b2f94a4cb8"
+  },
+  {
+    "id": "a03-4c-stand-4",
+    "source": "menu-5.webp",
+    "box": [
+      800,
+      769,
+      1025,
+      1047
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-stand-4.webp",
+    "sha256": "88a405e097fc080a00ce670f5ce684c74ee350078f11476e27f2d0596f5d7107"
+  },
+  {
+    "id": "a03-4c-stand-5",
+    "source": "menu-5.webp",
+    "box": [
+      34,
+      1110,
+      267,
+      1446
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-stand-5.webp",
+    "sha256": "9b69eb15c12f42a5497e7db6e59886f9b49f3e8a64a9d3df2a15e539814e4d29"
+  },
+  {
+    "id": "a03-4c-stand-6",
+    "source": "menu-5.webp",
+    "box": [
+      290,
+      1105,
+      488,
+      1446
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-stand-6.webp",
+    "sha256": "24a6091822daa6c2e38f823e5744eabf39f613e7abfb82567902ec86b869d8a9"
+  },
+  {
+    "id": "a03-4c-stand-7",
+    "source": "menu-5.webp",
+    "box": [
+      501,
+      1190,
+      758,
+      1446
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-stand-7.webp",
+    "sha256": "2e46d38ba9e27371a8dce3b3d218f9b94b0efc7fc3ca261562a13dbe2c7d4275"
+  },
+  {
+    "id": "a03-4c-stand-8",
+    "source": "menu-5.webp",
+    "box": [
+      773,
+      1140,
+      1019,
+      1446
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-stand-8.webp",
+    "sha256": "a4e744004bfcc31151582d60c914ccd4e6a3c2c71cdd159a1df73f3701f60e61"
+  },
+  {
+    "id": "a03-4c-poster-set-1",
+    "source": "menu-6.webp",
+    "box": [
+      45,
+      228,
+      530,
+      453
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-poster-set-1.webp",
+    "sha256": "16ced3c72a7d997490ba43e4fd5b36fc76ec93c49af9a915b1dff26c9fc3fa4c"
+  },
+  {
+    "id": "a03-4c-poster-set-2",
+    "source": "menu-6.webp",
+    "box": [
+      45,
+      530,
+      531,
+      753
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-poster-set-2.webp",
+    "sha256": "0b14633a873a8e9604c75c52fe1e8dec5d07bb37a08176acf1d919f27d76a836"
+  },
+  {
+    "id": "a03-4c-poster-set-3",
+    "source": "menu-6.webp",
+    "box": [
+      544,
+      130,
+      1032,
+      353
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-poster-set-3.webp",
+    "sha256": "aef65e445c32aad4d81cd28ecc1b754e31f87c194afc050d8661ab356e40aba1"
+  },
+  {
+    "id": "a03-4c-poster-set-4",
+    "source": "menu-6.webp",
+    "box": [
+      544,
+      381,
+      1032,
+      602
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-poster-set-4.webp",
+    "sha256": "c4ebccabb6c45b6b454d320fb35e67d89dd3b1d9cbeeacbd385b836921bfa48e"
+  },
+  {
+    "id": "a03-4c-poster-set-5",
+    "source": "menu-6.webp",
+    "box": [
+      544,
+      629,
+      1032,
+      849
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-poster-set-5.webp",
+    "sha256": "cd2627bac1c3986a8997f0c073379144606523a28767549f3353f7c192a93e9c"
+  },
+  {
+    "id": "a03-4c-scroll-1",
+    "source": "menu-6.webp",
+    "box": [
+      141,
+      995,
+      311,
+      1245
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-1.webp",
+    "sha256": "da30c10e4a9ac2a24e36eab1856a261af6cb277ff51ba889c9b1d97e682b8ee6"
+  },
+  {
+    "id": "a03-4c-scroll-2",
+    "source": "menu-6.webp",
+    "box": [
+      343,
+      995,
+      514,
+      1245
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-2.webp",
+    "sha256": "c0759a9eff8a74d589489ffdf3c96523ce722aca4b63752fa7c5ed8e7e8b2fe7"
+  },
+  {
+    "id": "a03-4c-scroll-3",
+    "source": "menu-6.webp",
+    "box": [
+      549,
+      995,
+      722,
+      1245
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-3.webp",
+    "sha256": "e752786f8654455c78bc5366f9ae4a548d9d526f57b5c47fe60ab990ecbe3731"
+  },
+  {
+    "id": "a03-4c-scroll-4",
+    "source": "menu-6.webp",
+    "box": [
+      752,
+      995,
+      927,
+      1245
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-4.webp",
+    "sha256": "e5c244fced3c9f80365a126bafd4f72fe5dc1a691c5c75784e09d2921493eabb"
+  },
+  {
+    "id": "a03-4c-scroll-5",
+    "source": "menu-6.webp",
+    "box": [
+      49,
+      1224,
+      232,
+      1504
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-5.webp",
+    "sha256": "30aa06e367062c8e86f195c0f5c0cf843ed733249b4a133e5e524717ad80bc48"
+  },
+  {
+    "id": "a03-4c-scroll-6",
+    "source": "menu-6.webp",
+    "box": [
+      246,
+      1226,
+      428,
+      1504
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-6.webp",
+    "sha256": "85b729f9a145cd77768ca943151f1c5a054ce30787cf41b234f61625970adba9"
+  },
+  {
+    "id": "a03-4c-scroll-7",
+    "source": "menu-6.webp",
+    "box": [
+      432,
+      1244,
+      615,
+      1505
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-7.webp",
+    "sha256": "5f8f4eee79e786750bdd9f05ee76f1af0b7278b597293ab57f76620c54699c93"
+  },
+  {
+    "id": "a03-4c-scroll-8",
+    "source": "menu-6.webp",
+    "box": [
+      628,
+      1249,
+      811,
+      1504
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-8.webp",
+    "sha256": "c0e84ddcb086e80d4f1413c56db53e99d91ecaca26ccc4b91572b7f08cfba48c"
+  },
+  {
+    "id": "a03-4c-scroll-9",
+    "source": "menu-6.webp",
+    "box": [
+      827,
+      1249,
+      1010,
+      1504
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-scroll-9.webp",
+    "sha256": "591187b73cdd2f4e3d79e961fea5cf66f2b6eb1fe6d4c44192244618641503b2"
+  },
+  {
+    "id": "a03-4c-gift-120",
+    "source": "menu-3.webp",
+    "box": [
+      274,
+      321,
+      1035,
+      815
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-gift-120.webp",
+    "sha256": "70d40ccd4e4da299f00e93d355f951a1cd370099848f0eb8170d50b569eff1bb"
+  },
+  {
+    "id": "a03-4c-gift-240",
+    "source": "menu-3.webp",
+    "box": [
+      39,
+      1023,
+      1036,
+      1455
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-gift-240.webp",
+    "sha256": "c801dea2019f104cdbd6c9922772db9166d400bdc04bd24984d8fbe4faf5241b"
+  },
+  {
+    "id": "a03-4c-gift-360",
+    "source": "menu-6.webp",
+    "box": [
+      827,
+      1249,
+      1010,
+      1504
+    ],
+    "file": "assets/a03-4cfantasy/products/a03-4c-gift-360.webp",
+    "sha256": "591187b73cdd2f4e3d79e961fea5cf66f2b6eb1fe6d4c44192244618641503b2"
+  }
+]

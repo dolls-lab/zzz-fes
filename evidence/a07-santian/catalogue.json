@@ -1,0 +1,1156 @@
+{
+  "boothFacts": {
+    "number": "A07",
+    "zone": "A",
+    "name": "三分甜麦麦薯饼",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "三甜",
+      "xhsId": "1169381319",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf",
+      "verifiedAt": "2026-11-26"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+    "additionalSourceUrls": [
+      "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user"
+    ],
+    "sourceImageCount": 3,
+    "note": "正式总菜单黄色标题为三甜作品；本目录合并本人丽都一瞬细节图及黄色总菜单，未重复录入相同款。三作者满赠分别累计。"
+  },
+  "checkedAt": "2026-11-26",
+  "unreadable": [
+    {
+      "field": "满赠叠加规则",
+      "note": "门槛30/50/80/100明确；未明确跨档能否同时领取。"
+    }
+  ],
+  "products": [
+    {
+      "id": "a07-santian-lidu-photo-1",
+      "name": "丽都一瞬·琉音·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "琉音"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-1.webp",
+        "alt": "丽都一瞬·琉音·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 273,
+        "sourceHeight": 370,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-2",
+      "name": "丽都一瞬·照·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-2.webp",
+        "alt": "丽都一瞬·照·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 362,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-3",
+      "name": "丽都一瞬·普罗米娅·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-3.webp",
+        "alt": "丽都一瞬·普罗米娅·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 283,
+        "sourceHeight": 366,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-4",
+      "name": "丽都一瞬·莱卡恩·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-4.webp",
+        "alt": "丽都一瞬·莱卡恩·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 364,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-5",
+      "name": "丽都一瞬·艾莲·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-5.webp",
+        "alt": "丽都一瞬·艾莲·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 278,
+        "sourceHeight": 368,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-6",
+      "name": "丽都一瞬·雨果·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-6.webp",
+        "alt": "丽都一瞬·雨果·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 366,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-7",
+      "name": "丽都一瞬·露西·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "露西"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-7.webp",
+        "alt": "丽都一瞬·露西·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 281,
+        "sourceHeight": 368,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-8",
+      "name": "丽都一瞬·橘福福·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "派派"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-8.webp",
+        "alt": "丽都一瞬·橘福福·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 271,
+        "sourceHeight": 372,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-9",
+      "name": "丽都一瞬·仪玄·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-9.webp",
+        "alt": "丽都一瞬·仪玄·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 371,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-photo-10",
+      "name": "丽都一瞬·维琳娜·双烫拍立得",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "价格取A07正式总菜单该系列均价6元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-photo-10.webp",
+        "alt": "丽都一瞬·维琳娜·双烫拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 366,
+        "sourcePoster": "assets/a07-santian/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-1",
+      "name": "丽都一瞬·橘福福·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "橘福福"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-1.webp",
+        "alt": "丽都一瞬·橘福福·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 272,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-2",
+      "name": "丽都一瞬·仪玄·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-2.webp",
+        "alt": "丽都一瞬·仪玄·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 271,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-3",
+      "name": "丽都一瞬·照·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "照"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-3.webp",
+        "alt": "丽都一瞬·照·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 277,
+        "sourceHeight": 241,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-4",
+      "name": "丽都一瞬·露西·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "露西"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-4.webp",
+        "alt": "丽都一瞬·露西·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 242,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-5",
+      "name": "丽都一瞬·普罗米娅·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "普罗米娅"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-5.webp",
+        "alt": "丽都一瞬·普罗米娅·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 270,
+        "sourceHeight": 243,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-6",
+      "name": "丽都一瞬·琉音·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "琉音"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-6.webp",
+        "alt": "丽都一瞬·琉音·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 245,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-7",
+      "name": "丽都一瞬·莱卡恩·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-7.webp",
+        "alt": "丽都一瞬·莱卡恩·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 276,
+        "sourceHeight": 246,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-8",
+      "name": "丽都一瞬·艾莲·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-8.webp",
+        "alt": "丽都一瞬·艾莲·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 270,
+        "sourceHeight": 248,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-9",
+      "name": "丽都一瞬·维琳娜·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-9.webp",
+        "alt": "丽都一瞬·维琳娜·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 277,
+        "sourceHeight": 245,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-lidu-heart-10",
+      "name": "丽都一瞬·雨果·爱心双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "雨果"
+      ],
+      "note": "价格取A07正式总菜单该系列均价16元；本作者细节图补全露西款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "priceSourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "priceSourcePoster": "assets/a07-santian/common-menu-4.webp",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6052d41300000000010026cf/6af9c5d2000000002a02fd9b?xsec_token=ABGJI10gSL8UrQJuH3w-aTqjy-g7HZo3SwBdh2yByZqIg=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-lidu-heart-10.webp",
+        "alt": "丽都一瞬·雨果·爱心双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 270,
+        "sourceHeight": 248,
+        "sourcePoster": "assets/a07-santian/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-badge-1",
+      "name": "加班威龙·浅羽悠真·长条徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-badge-1.webp",
+        "alt": "加班威龙·浅羽悠真·长条徽章 · 原摊宣独立裁图",
+        "sourceWidth": 46,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-card-1",
+      "name": "加班威龙·浅羽悠真·双闪小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-card-1.webp",
+        "alt": "加班威龙·浅羽悠真·双闪小卡 · 原摊宣独立裁图",
+        "sourceWidth": 88,
+        "sourceHeight": 161,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-stand-1",
+      "name": "加班威龙·浅羽悠真·双插立牌",
+      "category": "摆件",
+      "price": 29,
+      "unit": "",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-stand-1.webp",
+        "alt": "加班威龙·浅羽悠真·双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 92,
+        "sourceHeight": 182,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-badge-2",
+      "name": "加班威龙·月城柳·长条徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-badge-2.webp",
+        "alt": "加班威龙·月城柳·长条徽章 · 原摊宣独立裁图",
+        "sourceWidth": 45,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-card-2",
+      "name": "加班威龙·月城柳·双闪小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-card-2.webp",
+        "alt": "加班威龙·月城柳·双闪小卡 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 161,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-stand-2",
+      "name": "加班威龙·月城柳·双插立牌",
+      "category": "摆件",
+      "price": 29,
+      "unit": "",
+      "characters": [
+        "月城柳"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-stand-2.webp",
+        "alt": "加班威龙·月城柳·双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 107,
+        "sourceHeight": 183,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-badge-3",
+      "name": "加班威龙·星见雅·长条徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-badge-3.webp",
+        "alt": "加班威龙·星见雅·长条徽章 · 原摊宣独立裁图",
+        "sourceWidth": 49,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-card-3",
+      "name": "加班威龙·星见雅·双闪小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-card-3.webp",
+        "alt": "加班威龙·星见雅·双闪小卡 · 原摊宣独立裁图",
+        "sourceWidth": 90,
+        "sourceHeight": 163,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-work-stand-3",
+      "name": "加班威龙·星见雅·双插立牌",
+      "category": "摆件",
+      "price": 29,
+      "unit": "",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "三甜作品，金额不与合摊作者累计。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-work-stand-3.webp",
+        "alt": "加班威龙·星见雅·双插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 101,
+        "sourceHeight": 185,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-remiel-heart-1",
+      "name": "月与雨之夜·蕾米埃尔（黑）·心形立牌",
+      "category": "摆件",
+      "price": 35,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-remiel-heart-1.webp",
+        "alt": "月与雨之夜·蕾米埃尔（黑）·心形立牌 · 原摊宣独立裁图",
+        "sourceWidth": 176,
+        "sourceHeight": 142,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-remiel-cloth-1",
+      "name": "月与雨之夜·蕾米埃尔（黑）·布料团子",
+      "category": "生活用品",
+      "price": 20,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-remiel-cloth-1.webp",
+        "alt": "月与雨之夜·蕾米埃尔（黑）·布料团子 · 原摊宣独立裁图",
+        "sourceWidth": 133,
+        "sourceHeight": 123,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-remiel-heart-2",
+      "name": "月与雨之夜·蕾米埃尔（白）·心形立牌",
+      "category": "摆件",
+      "price": 35,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-remiel-heart-2.webp",
+        "alt": "月与雨之夜·蕾米埃尔（白）·心形立牌 · 原摊宣独立裁图",
+        "sourceWidth": 173,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-remiel-cloth-2",
+      "name": "月与雨之夜·蕾米埃尔（白）·布料团子",
+      "category": "生活用品",
+      "price": 20,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-remiel-cloth-2.webp",
+        "alt": "月与雨之夜·蕾米埃尔（白）·布料团子 · 原摊宣独立裁图",
+        "sourceWidth": 127,
+        "sourceHeight": 121,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-remiel-bookmarks",
+      "name": "月与雨之夜·蕾米埃尔书签套组",
+      "category": "卡片",
+      "price": 16,
+      "unit": "组",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "黑白双款为一组。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-remiel-bookmarks.webp",
+        "alt": "月与雨之夜·蕾米埃尔书签套组 · 原摊宣独立裁图",
+        "sourceWidth": 122,
+        "sourceHeight": 166,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-anby-badge-set",
+      "name": "安比·毛绒汉堡徽章套组",
+      "category": "徽章",
+      "price": 18,
+      "unit": "组",
+      "characters": [
+        "安比"
+      ],
+      "note": "原帖按组售卖，双面/两枚共同展示。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-anby-badge-set.webp",
+        "alt": "安比·毛绒汉堡徽章套组 · 原摊宣独立裁图",
+        "sourceWidth": 217,
+        "sourceHeight": 124,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-patch-peloyis",
+      "name": "录像店的好朋友·佩洛伊斯·魔术贴",
+      "category": "生活用品",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "佩洛伊斯"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-patch-peloyis.webp",
+        "alt": "录像店的好朋友·佩洛伊斯·魔术贴 · 原摊宣独立裁图",
+        "sourceWidth": 152,
+        "sourceHeight": 139,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-patch-wise-belle",
+      "name": "录像店的好朋友·哲铃和猫·魔术贴",
+      "category": "生活用品",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-patch-wise-belle.webp",
+        "alt": "录像店的好朋友·哲铃和猫·魔术贴 · 原摊宣独立裁图",
+        "sourceWidth": 162,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-patch-eous",
+      "name": "录像店的好朋友·伊埃斯·魔术贴",
+      "category": "生活用品",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "伊埃斯"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-patch-eous.webp",
+        "alt": "录像店的好朋友·伊埃斯·魔术贴 · 原摊宣独立裁图",
+        "sourceWidth": 154,
+        "sourceHeight": 72,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-patch-fairy",
+      "name": "录像店的好朋友·FAIRY·魔术贴",
+      "category": "生活用品",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "Fairy"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-patch-fairy.webp",
+        "alt": "录像店的好朋友·FAIRY·魔术贴 · 原摊宣独立裁图",
+        "sourceWidth": 87,
+        "sourceHeight": 85,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-angels-strap-1",
+      "name": "天使加载中·南宫羽·手机绳",
+      "category": "生活用品",
+      "price": 9,
+      "unit": "根",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-angels-strap-1.webp",
+        "alt": "天使加载中·南宫羽·手机绳 · 原摊宣独立裁图",
+        "sourceWidth": 38,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-angels-strap-2",
+      "name": "天使加载中·千夏·手机绳",
+      "category": "生活用品",
+      "price": 9,
+      "unit": "根",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-angels-strap-2.webp",
+        "alt": "天使加载中·千夏·手机绳 · 原摊宣独立裁图",
+        "sourceWidth": 40,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-angels-strap-3",
+      "name": "天使加载中·爱芮·手机绳",
+      "category": "生活用品",
+      "price": 9,
+      "unit": "根",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-angels-strap-3.webp",
+        "alt": "天使加载中·爱芮·手机绳 · 原摊宣独立裁图",
+        "sourceWidth": 41,
+        "sourceHeight": 171,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-angels-sticky",
+      "name": "天使加载中·四联便利贴",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "套",
+      "characters": [
+        "南宫羽",
+        "千夏",
+        "爱芮"
+      ],
+      "note": "四联为一套。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-angels-sticky.webp",
+        "alt": "天使加载中·四联便利贴 · 原摊宣独立裁图",
+        "sourceWidth": 111,
+        "sourceHeight": 179,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-angels-tissue",
+      "name": "天使加载中·抽纸盒",
+      "category": "生活用品",
+      "price": 30,
+      "unit": "",
+      "characters": [
+        "南宫羽",
+        "千夏",
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-angels-tissue.webp",
+        "alt": "天使加载中·抽纸盒 · 原摊宣独立裁图",
+        "sourceWidth": 213,
+        "sourceHeight": 196,
+        "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-santian-gift-velina-stamp",
+      "name": "三甜满30赠·维琳娜邮票",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "维琳娜"
+      ],
+      "note": "仅三甜制品满30元；其他作者金额不合并。原图未说明跨档是否叠加。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "giftCondition": {
+        "creatorName": "三甜",
+        "minimumSpend": 30,
+        "stacking": "unspecified"
+      },
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-gift-velina-stamp.webp",
+        "alt": "三甜满30赠·维琳娜邮票 · 原摊宣独立裁图",
+        "sourceWidth": 72,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-gift-remiel-bag",
+      "name": "三甜满50赠·蕾米纸袋",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "仅三甜制品满50元；其他作者金额不合并。原图未说明跨档是否叠加。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "giftCondition": {
+        "creatorName": "三甜",
+        "minimumSpend": 50,
+        "stacking": "unspecified"
+      },
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-gift-remiel-bag.webp",
+        "alt": "三甜满50赠·蕾米纸袋 · 原摊宣独立裁图",
+        "sourceWidth": 114,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-gift-remiel-badge",
+      "name": "三甜满80赠·蕾米徽章",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "仅三甜制品满80元；其他作者金额不合并。原图未说明跨档是否叠加。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "giftCondition": {
+        "creatorName": "三甜",
+        "minimumSpend": 80,
+        "stacking": "unspecified"
+      },
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-gift-remiel-badge.webp",
+        "alt": "三甜满80赠·蕾米徽章 · 原摊宣独立裁图",
+        "sourceWidth": 76,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-santian-gift-phaethon-bag",
+      "name": "三甜满100赠·哲铃便携购物袋",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "仅三甜制品满100元；其他作者金额不合并。原图未说明跨档是否叠加。",
+      "acquisition": "gift",
+      "sourceImage": 1,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "giftCondition": {
+        "creatorName": "三甜",
+        "minimumSpend": 100,
+        "stacking": "unspecified"
+      },
+      "creatorName": "三甜",
+      "image": {
+        "src": "assets/a07-santian/products/a07-santian-gift-phaethon-bag.webp",
+        "alt": "三甜满100赠·哲铃便携购物袋 · 原摊宣独立裁图",
+        "sourceWidth": 118,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a07-santian/common-menu-5.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 48,
+    "independentProductImages": 48
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

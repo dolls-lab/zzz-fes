@@ -1,0 +1,343 @@
+{
+  "checkedAt": "2026-11-25",
+  "merged": [
+    {
+      "number": "A01",
+      "source": "a01",
+      "products": 263,
+      "images": 262
+    },
+    {
+      "number": "A03",
+      "source": "a03-4cfantasy",
+      "products": 140,
+      "images": 140
+    },
+    {
+      "number": "A03",
+      "source": "a03-cuihuoshe",
+      "products": 48,
+      "images": 45
+    },
+    {
+      "number": "A04",
+      "source": "a04-fangperson",
+      "products": 156,
+      "images": 156
+    },
+    {
+      "number": "A05",
+      "source": "a05-yuya",
+      "products": 34,
+      "images": 34
+    },
+    {
+      "number": "A06",
+      "source": "a06-maomaotou",
+      "products": 400,
+      "images": 399
+    },
+    {
+      "number": "A07",
+      "source": "a07-hamburger-part2",
+      "products": 49,
+      "images": 49
+    },
+    {
+      "number": "A07",
+      "source": "a07-santian",
+      "products": 48,
+      "images": 48
+    },
+    {
+      "number": "A07",
+      "source": "a07-youmaobing",
+      "products": 170,
+      "images": 170
+    },
+    {
+      "number": "A08",
+      "source": "a08-mokabeibei",
+      "products": 56,
+      "images": 56
+    },
+    {
+      "number": "A09",
+      "source": "a09-h2o",
+      "products": 18,
+      "images": 18
+    },
+    {
+      "number": "A09",
+      "source": "a09-shangxue",
+      "products": 7,
+      "images": 7
+    },
+    {
+      "number": "A09",
+      "source": "a09-xinmai",
+      "products": 45,
+      "images": 42
+    },
+    {
+      "number": "A09",
+      "source": "a09-yeli",
+      "products": 39,
+      "images": 39
+    },
+    {
+      "number": "B01",
+      "source": "b01-goukong",
+      "products": 18,
+      "images": 18
+    },
+    {
+      "number": "B01",
+      "source": "b01-qiyueshu",
+      "products": 30,
+      "images": 30
+    },
+    {
+      "number": "B02",
+      "source": "b02-anyu",
+      "products": 18,
+      "images": 18
+    },
+    {
+      "number": "B03",
+      "source": "b03-lingshan",
+      "products": 93,
+      "images": 93
+    },
+    {
+      "number": "B03",
+      "source": "b03-shijie",
+      "products": 0,
+      "images": 0
+    },
+    {
+      "number": "B04",
+      "source": "b04-catcenter",
+      "products": 154,
+      "images": 153
+    },
+    {
+      "number": "B04",
+      "source": "b04-corgi",
+      "products": 0,
+      "images": 0
+    },
+    {
+      "number": "B05",
+      "source": "b05-tongrennv",
+      "products": 92,
+      "images": 91
+    },
+    {
+      "number": "B05",
+      "source": "b05-wuwanwu",
+      "products": 67,
+      "images": 67
+    },
+    {
+      "number": "B06",
+      "source": "b06-ranshi",
+      "products": 36,
+      "images": 36
+    },
+    {
+      "number": "B07",
+      "source": "b07-lvtu-part1",
+      "products": 46,
+      "images": 46
+    },
+    {
+      "number": "B07",
+      "source": "b07-lvtu-part2",
+      "products": 78,
+      "images": 78
+    },
+    {
+      "number": "B07",
+      "source": "b07-lvtu-part3",
+      "products": 42,
+      "images": 42
+    },
+    {
+      "number": "B07",
+      "source": "b07-lvtu-part4",
+      "products": 45,
+      "images": 45
+    },
+    {
+      "number": "B08",
+      "source": "b08-lvtu-part1",
+      "products": 48,
+      "images": 48
+    },
+    {
+      "number": "B08",
+      "source": "b08-lvtu-part2",
+      "products": 17,
+      "images": 17
+    },
+    {
+      "number": "B08",
+      "source": "b08-lvtu-part3",
+      "products": 24,
+      "images": 24
+    },
+    {
+      "number": "B09",
+      "source": "b09-xumengmeng",
+      "products": 271,
+      "images": 270
+    },
+    {
+      "number": "C01",
+      "source": "c01-yuba",
+      "products": 11,
+      "images": 11
+    },
+    {
+      "number": "C02",
+      "source": "c02-kawaii",
+      "products": 155,
+      "images": 155
+    },
+    {
+      "number": "C02",
+      "source": "c02-kawaii-activities",
+      "products": 15,
+      "images": 15
+    },
+    {
+      "number": "C02",
+      "source": "c02-thoyadoggy",
+      "products": 199,
+      "images": 199
+    },
+    {
+      "number": "C03",
+      "source": "c03-caisena",
+      "products": 46,
+      "images": 46
+    },
+    {
+      "number": "C04",
+      "source": "c04-blackcat",
+      "products": 27,
+      "images": 27
+    },
+    {
+      "number": "C05",
+      "source": "c05-wawacai",
+      "products": 281,
+      "images": 281
+    },
+    {
+      "number": "C06",
+      "source": "c06",
+      "products": 99,
+      "images": 99
+    },
+    {
+      "number": "C06",
+      "source": "c06-electronic",
+      "products": 97,
+      "images": 97
+    },
+    {
+      "number": "C07",
+      "source": "c07-via",
+      "products": 39,
+      "images": 39
+    },
+    {
+      "number": "C08",
+      "source": "c08-huajiu",
+      "products": 41,
+      "images": 38
+    },
+    {
+      "number": "C09",
+      "source": "c09-noon",
+      "products": 304,
+      "images": 304
+    },
+    {
+      "number": "D01",
+      "source": "d01-yunmiao",
+      "products": 28,
+      "images": 28
+    },
+    {
+      "number": "D02",
+      "source": "d02-seseren",
+      "products": 26,
+      "images": 26
+    },
+    {
+      "number": "D02",
+      "source": "d02-superapple-menu",
+      "products": 17,
+      "images": 17
+    },
+    {
+      "number": "D03",
+      "source": "d03-haitang",
+      "products": 0,
+      "images": 0
+    },
+    {
+      "number": "D03",
+      "source": "d03-leek",
+      "products": 0,
+      "images": 0
+    },
+    {
+      "number": "D04",
+      "source": "d04-sevenhz-dream",
+      "products": 11,
+      "images": 11
+    },
+    {
+      "number": "D04",
+      "source": "d04-sevenhz-school",
+      "products": 13,
+      "images": 13
+    },
+    {
+      "number": "D05",
+      "source": "d05-noah",
+      "products": 134,
+      "images": 134
+    },
+    {
+      "number": "D06",
+      "source": "d06-onana",
+      "products": 0,
+      "images": 0
+    },
+    {
+      "number": "D07",
+      "source": "d07-xigua",
+      "products": 52,
+      "images": 52
+    },
+    {
+      "number": "D08",
+      "source": "d08-hamelin",
+      "products": 0,
+      "images": 0
+    },
+    {
+      "number": "D09",
+      "source": "d09-kkomda",
+      "products": 22,
+      "images": 22
+    }
+  ],
+  "verifiedBooths": 35,
+  "products": 4217
+}

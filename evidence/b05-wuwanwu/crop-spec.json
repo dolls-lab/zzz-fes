@@ -1,0 +1,1330 @@
+{
+  "boothFacts": {
+    "number": "B05",
+    "name": "大狗嚼嚼嚼"
+  },
+  "products": [
+    {
+      "id": "b05-55-wing-badge",
+      "name": "空羽之诗·触感吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        287,
+        43,
+        357,
+        145
+      ],
+      "price": 16,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-wing-card",
+      "name": "空羽之诗·天鹅羽毛透卡",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        379,
+        92,
+        454,
+        241
+      ],
+      "price": 14,
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-wing-pc",
+      "name": "空羽之诗·触感明信片",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        229,
+        154,
+        311,
+        266
+      ],
+      "price": 10,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-wing-bag",
+      "name": "空羽之诗·全涤帆布袋",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        265,
+        270,
+        437,
+        414
+      ],
+      "price": 29,
+      "category": "帆布袋",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-cotton-0-0",
+      "name": "掌心棉花糖·浅金发款·吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        278,
+        458,
+        351,
+        530
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-cotton-0-1",
+      "name": "掌心棉花糖·浅金发款·拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        348,
+        528,
+        412,
+        624
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-cotton-0-2",
+      "name": "掌心棉花糖·浅金发款·色纸",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        252,
+        617,
+        331,
+        694
+      ],
+      "price": 22,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-cotton-1-0",
+      "name": "掌心棉花糖·绿发眼镜款·吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        358,
+        458,
+        432,
+        526
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-cotton-1-1",
+      "name": "掌心棉花糖·绿发眼镜款·拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        422,
+        561,
+        486,
+        655
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-cotton-1-2",
+      "name": "掌心棉花糖·绿发眼镜款·色纸",
+      "sourceImage": 1,
+      "sourceFile": "frame-03.webp",
+      "box": [
+        340,
+        630,
+        421,
+        709
+      ],
+      "price": 22,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-badge0",
+      "name": "EFFERVESCENT·南宫羽·吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        295,
+        29,
+        347,
+        81
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-badge1",
+      "name": "EFFERVESCENT·爱芮·吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        344,
+        29,
+        395,
+        81
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-badge2",
+      "name": "EFFERVESCENT·千夏·吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        394,
+        29,
+        447,
+        82
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-coaster0",
+      "name": "EFFERVESCENT·南宫羽·杯垫",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        258,
+        86,
+        321,
+        136
+      ],
+      "price": 20,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-coaster1",
+      "name": "EFFERVESCENT·爱芮·杯垫",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        300,
+        128,
+        365,
+        177
+      ],
+      "price": 20,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-coaster2",
+      "name": "EFFERVESCENT·千夏·杯垫",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        338,
+        86,
+        404,
+        134
+      ],
+      "price": 20,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-photo0",
+      "name": "EFFERVESCENT·南宫羽·拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        310,
+        180,
+        362,
+        255
+      ],
+      "price": 6,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-photo1",
+      "name": "EFFERVESCENT·爱芮·拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        365,
+        165,
+        414,
+        240
+      ],
+      "price": 6,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-photo2",
+      "name": "EFFERVESCENT·千夏·拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        415,
+        154,
+        466,
+        230
+      ],
+      "price": 6,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-stand0",
+      "name": "EFFERVESCENT·南宫羽·立牌",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        254,
+        253,
+        330,
+        347
+      ],
+      "price": 36,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "note": "部分立牌在菜单上重叠，保留可见部分。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-stand1",
+      "name": "EFFERVESCENT·爱芮·立牌",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        300,
+        281,
+        381,
+        370
+      ],
+      "price": 36,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "note": "部分立牌在菜单上重叠，保留可见部分。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-stand2",
+      "name": "EFFERVESCENT·千夏·立牌",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        341,
+        246,
+        421,
+        330
+      ],
+      "price": 36,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "note": "部分立牌在菜单上重叠，保留可见部分。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-shikishi",
+      "name": "EFFERVESCENT·贝壳光亚克力色纸",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        336,
+        380,
+        462,
+        456
+      ],
+      "price": 35,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-card0",
+      "name": "EFFERVESCENT·对裱小卡·千夏",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        274,
+        459,
+        316,
+        521
+      ],
+      "price": 5,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-card1",
+      "name": "EFFERVESCENT·对裱小卡·爱芮",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        323,
+        459,
+        365,
+        521
+      ],
+      "price": 5,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-card2",
+      "name": "EFFERVESCENT·对裱小卡·南宫羽",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        369,
+        459,
+        413,
+        521
+      ],
+      "price": 5,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-eff-checkin",
+      "name": "EFFERVESCENT·亚克力打卡棒",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        388,
+        533,
+        457,
+        589
+      ],
+      "price": 15,
+      "category": "打卡棒",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-delusion0",
+      "name": "妄想时刻·彩窗透卡·千夏",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        293,
+        634,
+        347,
+        711
+      ],
+      "price": 12,
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-delusion1",
+      "name": "妄想时刻·彩窗透卡·爱芮",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        351,
+        634,
+        406,
+        711
+      ],
+      "price": 12,
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-delusion2",
+      "name": "妄想时刻·彩窗透卡·南宫羽",
+      "sourceImage": 1,
+      "sourceFile": "frame-05.webp",
+      "box": [
+        409,
+        634,
+        466,
+        711
+      ],
+      "price": 12,
+      "category": "透卡",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-spark-badge",
+      "name": "一瞬焰落·双闪吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        271,
+        44,
+        359,
+        131
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-spark-heart",
+      "name": "一瞬焰落·爱心宝石切亚克力",
+      "sourceImage": 1,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        367,
+        115,
+        447,
+        188
+      ],
+      "price": 22,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-spark-photo",
+      "name": "一瞬焰落·逆向拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        211,
+        151,
+        300,
+        284
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-spark-shikishi",
+      "name": "一瞬焰落·RGB色纸",
+      "sourceImage": 1,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        400,
+        206,
+        487,
+        337
+      ],
+      "price": 16,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-spark-album",
+      "name": "一瞬焰落·A4皮质卡册",
+      "sourceImage": 1,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        240,
+        344,
+        389,
+        514
+      ],
+      "price": 54,
+      "category": "卡册",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-mission-badge",
+      "name": "任务档案·双闪吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        271,
+        557,
+        362,
+        651
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-mission-card",
+      "name": "任务档案·对裱小卡",
+      "sourceImage": 1,
+      "sourceFile": "frame-07.webp",
+      "box": [
+        367,
+        593,
+        452,
+        714
+      ],
+      "price": 5,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-lumina-badge",
+      "name": "LUMINA·双闪吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-09.webp",
+      "box": [
+        278,
+        30,
+        361,
+        114
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-lumina-phone",
+      "name": "LUMINA·仿手机挂件",
+      "sourceImage": 1,
+      "sourceFile": "frame-09.webp",
+      "box": [
+        365,
+        92,
+        460,
+        251
+      ],
+      "price": 24,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-lumina-photo",
+      "name": "LUMINA·烫色拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-09.webp",
+      "box": [
+        221,
+        131,
+        303,
+        255
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-lumina-album",
+      "name": "LUMINA·一宫格卡包",
+      "sourceImage": 1,
+      "sourceFile": "frame-09.webp",
+      "box": [
+        251,
+        258,
+        423,
+        391
+      ],
+      "price": 27,
+      "category": "卡包",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-white-badge",
+      "name": "白巧·双闪吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-09.webp",
+      "box": [
+        283,
+        443,
+        360,
+        520
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-white-coaster",
+      "name": "白巧·亚克力杯垫",
+      "sourceImage": 1,
+      "sourceFile": "frame-09.webp",
+      "box": [
+        376,
+        499,
+        476,
+        600
+      ],
+      "price": 20,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-white-photo",
+      "name": "白巧·触感拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-09.webp",
+      "box": [
+        221,
+        536,
+        306,
+        660
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-white-key",
+      "name": "白巧·巧克力挂件",
+      "sourceImage": 1,
+      "sourceFile": "frame-09.webp",
+      "box": [
+        389,
+        614,
+        501,
+        708
+      ],
+      "price": 25,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-sunny-badge",
+      "name": "赠你一片晴·双闪吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        271,
+        34,
+        367,
+        132
+      ],
+      "price": 14,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-sunny-shikishi",
+      "name": "赠你一片晴·亚克力色纸",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        387,
+        101,
+        474,
+        226
+      ],
+      "price": 25,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-sunny-ticket",
+      "name": "赠你一片晴·特殊板票根",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        249,
+        137,
+        308,
+        249
+      ],
+      "price": 28,
+      "category": "票根",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-twinkle-badge",
+      "name": "TWINKLE·双闪吧唧",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        272,
+        284,
+        364,
+        380
+      ],
+      "price": 14,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-twinkle-shikishi",
+      "name": "TWINKLE·亚克力色纸",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        387,
+        351,
+        471,
+        477
+      ],
+      "price": 25,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-twinkle-photo",
+      "name": "TWINKLE·触感拍立得",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        218,
+        391,
+        305,
+        517
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-twinkle-fold",
+      "name": "TWINKLE·邀请函折页",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        412,
+        469,
+        483,
+        576
+      ],
+      "price": 8,
+      "category": "折页",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-click0",
+      "name": "CLICK!!逆向拍立得·A",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        284,
+        625,
+        338,
+        708
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-click1",
+      "name": "CLICK!!逆向拍立得·B",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        339,
+        625,
+        393,
+        708
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-click2",
+      "name": "CLICK!!逆向拍立得·C",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        394,
+        625,
+        448,
+        708
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-click3",
+      "name": "CLICK!!逆向拍立得·D",
+      "sourceImage": 1,
+      "sourceFile": "frame-11.webp",
+      "box": [
+        449,
+        625,
+        503,
+        708
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": " 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-gift66-0",
+      "name": "满66赠蕾丝明信片·妄想天使",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        120,
+        211,
+        256,
+        317
+      ],
+      "price": null,
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "unit": "个",
+      "note": "实付满66元；角色任选，单人限2。两位作者满赠分开计算。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-gift66-1",
+      "name": "满66赠蕾丝明信片·浅羽悠真",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        260,
+        199,
+        352,
+        329
+      ],
+      "price": null,
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "unit": "个",
+      "note": "实付满66元；角色任选，单人限2。两位作者满赠分开计算。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-gift88",
+      "name": "满88赠横板白卡纸袋",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        364,
+        225,
+        605,
+        359
+      ],
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "unit": "个",
+      "note": "实付满88元，单人限1；36×28×8。正反面为同一款纸袋。两作者分开计算。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-gift99-0",
+      "name": "满99随机角色哑膜色纸·1款",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        122,
+        378,
+        216,
+        476
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "gift",
+      "characters": [],
+      "unit": "个",
+      "note": "实付满99元，可叠加，随机角色，不保证指定款。两作者分开计算。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-gift99-1",
+      "name": "满99随机角色哑膜色纸·2款",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        220,
+        378,
+        314,
+        476
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "gift",
+      "characters": [],
+      "unit": "个",
+      "note": "实付满99元，可叠加，随机角色，不保证指定款。两作者分开计算。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-gift99-2",
+      "name": "满99随机角色哑膜色纸·3款",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        122,
+        477,
+        216,
+        574
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "gift",
+      "characters": [],
+      "unit": "个",
+      "note": "实付满99元，可叠加，随机角色，不保证指定款。两作者分开计算。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-gift99-3",
+      "name": "满99随机角色哑膜色纸·4款",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        220,
+        477,
+        314,
+        574
+      ],
+      "price": null,
+      "category": "色纸",
+      "acquisition": "gift",
+      "characters": [],
+      "unit": "个",
+      "note": "实付满99元，可叠加，随机角色，不保证指定款。两作者分开计算。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-free-polaroid-0",
+      "name": "到摊无料珠光仿拍立得·1款",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        341,
+        410,
+        421,
+        515
+      ],
+      "price": null,
+      "category": "拍立得",
+      "acquisition": "free",
+      "characters": [],
+      "unit": "个",
+      "note": "到摊可领取任意一款；购入任意制品可再领任意一款。数量有限。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-free-polaroid-1",
+      "name": "到摊无料珠光仿拍立得·2款",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        423,
+        410,
+        500,
+        515
+      ],
+      "price": null,
+      "category": "拍立得",
+      "acquisition": "free",
+      "characters": [],
+      "unit": "个",
+      "note": "到摊可领取任意一款；购入任意制品可再领任意一款。数量有限。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-activity-card-0",
+      "name": "关注与收藏礼·触感膜对裱小卡·1款",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        440,
+        588,
+        517,
+        708
+      ],
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [],
+      "unit": "个",
+      "note": "小红书或抖音关注五万五，并点赞收藏摊宣，可领取一对触感膜对裱小卡；两款合发。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    },
+    {
+      "id": "b05-55-activity-card-1",
+      "name": "关注与收藏礼·触感膜对裱小卡·2款",
+      "sourceImage": 1,
+      "sourceFile": "frame-13.webp",
+      "box": [
+        523,
+        588,
+        601,
+        708
+      ],
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [],
+      "unit": "个",
+      "note": "小红书或抖音关注五万五，并点赞收藏摊宣，可领取一对触感膜对裱小卡；两款合发。 图片取自作者公开菜单视频原始帧，清晰度受原视频限制。"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "resolution",
+      "reason": "原视频720×720，纵向菜单占中部约240–300px；细小尺寸及不确定角色名未猜测。"
+    },
+    {
+      "field": "unnamed_freebie",
+      "reason": "作者另称搜打撤小无料，末页称COSER可获神秘小惊喜，未公开具体图像和款式。"
+    }
+  ]
+}

@@ -1,0 +1,2302 @@
+{
+  "boothFacts": {
+    "number": "C06",
+    "zone": "C",
+    "name": "AA贝果专业空洞拾遗",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "电子罐头",
+      "xhsId": "18052986786",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6",
+      "verifiedAt": "2026-11-25"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+    "sourceImageCount": 7,
+    "note": "电子罐头独立来源；与-saske-合摊，两个作者的作品和满赠条件分别保存。"
+  },
+  "products": [
+    {
+      "id": "c06-electronic-p1-bagel-gacha-1",
+      "name": "贝果计划·实色板挂件扭蛋·图示款1",
+      "category": "挂件",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "6元/抽，随机扭蛋；图示款可用于心愿标记，不代表可单独指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "priceLabel": "6元/抽（随机款）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-1.webp",
+        "alt": "贝果计划·实色板挂件扭蛋·图示款1（原帖局部）",
+        "sourceWidth": 160,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      },
+      "sourceKey": "c06-electronic",
+      "creatorName": "电子罐头",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-electronic-p1-bagel-gacha-1"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-2",
+      "name": "贝果计划·实色板挂件扭蛋·图示款2",
+      "category": "挂件",
+      "price": null,
+      "unit": "抽",
+      "characters": [
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "note": "6元/抽，随机扭蛋；图示款可用于心愿标记，不代表可单独指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "priceLabel": "6元/抽（随机款）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-2.webp",
+        "alt": "贝果计划·实色板挂件扭蛋·图示款2（原帖局部）",
+        "sourceWidth": 155,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-3",
+      "name": "贝果计划·实色板挂件扭蛋·图示款3",
+      "category": "挂件",
+      "price": null,
+      "unit": "抽",
+      "characters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "note": "6元/抽，随机扭蛋；图示款可用于心愿标记，不代表可单独指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "priceLabel": "6元/抽（随机款）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-3.webp",
+        "alt": "贝果计划·实色板挂件扭蛋·图示款3（原帖局部）",
+        "sourceWidth": 160,
+        "sourceHeight": 132,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-4",
+      "name": "贝果计划·实色板挂件扭蛋·图示款4",
+      "category": "挂件",
+      "price": null,
+      "unit": "抽",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "6元/抽，随机扭蛋；图示款可用于心愿标记，不代表可单独指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "priceLabel": "6元/抽（随机款）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-4.webp",
+        "alt": "贝果计划·实色板挂件扭蛋·图示款4（原帖局部）",
+        "sourceWidth": 166,
+        "sourceHeight": 115,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-5",
+      "name": "贝果计划·实色板挂件扭蛋·图示款5",
+      "category": "挂件",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "6元/抽，随机扭蛋；图示款可用于心愿标记，不代表可单独指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "priceLabel": "6元/抽（随机款）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-5.webp",
+        "alt": "贝果计划·实色板挂件扭蛋·图示款5（原帖局部）",
+        "sourceWidth": 162,
+        "sourceHeight": 122,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      },
+      "sourceKey": "c06-electronic",
+      "creatorName": "电子罐头",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-electronic-p1-bagel-gacha-5"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-6",
+      "name": "贝果计划·实色板挂件扭蛋·图示款6",
+      "category": "挂件",
+      "price": null,
+      "unit": "抽",
+      "characters": [],
+      "note": "6元/抽，随机扭蛋；图示款可用于心愿标记，不代表可单独指定购买。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "priceLabel": "6元/抽（随机款）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-6.webp",
+        "alt": "贝果计划·实色板挂件扭蛋·图示款6（原帖局部）",
+        "sourceWidth": 163,
+        "sourceHeight": 131,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      },
+      "sourceKey": "c06-electronic",
+      "creatorName": "电子罐头",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-electronic-p1-bagel-gacha-6"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-tissue-box",
+      "name": "贝果计划·皮质抽纸盒",
+      "category": "生活用品",
+      "price": 29,
+      "unit": "个",
+      "characters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "挽昼"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-tissue-box.webp",
+        "alt": "贝果计划·皮质抽纸盒（原帖局部）",
+        "sourceWidth": 260,
+        "sourceHeight": 178,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      },
+      "sourceKey": "c06-electronic",
+      "creatorName": "电子罐头",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-electronic-p1-tissue-box"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-zero-board",
+      "name": "新艾利都刑侦档案·反光色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [],
+      "note": "群像作品；图中未逐一列角色。",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-zero-board.webp",
+        "alt": "新艾利都刑侦档案·反光色纸（原帖局部）",
+        "sourceWidth": 202,
+        "sourceHeight": 295,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      },
+      "sourceKey": "c06-electronic",
+      "creatorName": "电子罐头",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-electronic-p1-zero-board"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-monsoon-badge",
+      "name": "季候风·双闪吧唧",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-monsoon-badge.webp",
+        "alt": "季候风·双闪吧唧（原帖局部）",
+        "sourceWidth": 147,
+        "sourceHeight": 148,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-monsoon-board",
+      "name": "季候风·亚克力色纸",
+      "category": "色纸",
+      "price": 24,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-monsoon-board.webp",
+        "alt": "季候风·亚克力色纸（原帖局部）",
+        "sourceWidth": 199,
+        "sourceHeight": 136,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-coffee-postcard",
+      "name": "JUST A COFFEE APART·明信片",
+      "category": "明信片",
+      "price": 6,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-coffee-postcard.webp",
+        "alt": "JUST A COFFEE APART·明信片（原帖局部）",
+        "sourceWidth": 155,
+        "sourceHeight": 228,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-coffee-card",
+      "name": "JUST A COFFEE APART·小卡",
+      "category": "卡片",
+      "price": 3,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-coffee-card.webp",
+        "alt": "JUST A COFFEE APART·小卡（原帖局部）",
+        "sourceWidth": 125,
+        "sourceHeight": 191,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-coffee-board",
+      "name": "JUST A COFFEE APART·无边色纸",
+      "category": "色纸",
+      "price": 22,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-coffee-board.webp",
+        "alt": "JUST A COFFEE APART·无边色纸（原帖局部）",
+        "sourceWidth": 154,
+        "sourceHeight": 230,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p1-coffee-clear",
+      "name": "JUST A COFFEE APART·亚克力透卡",
+      "category": "卡片",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 1,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p1-coffee-clear.webp",
+        "alt": "JUST A COFFEE APART·亚克力透卡（原帖局部）",
+        "sourceWidth": 156,
+        "sourceHeight": 229,
+        "sourcePoster": "assets/c06-electronic/menu-1.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-sunna-bag",
+      "name": "SUNNA·杜邦袋",
+      "category": "生活用品",
+      "price": 36,
+      "unit": "个",
+      "characters": [
+        "千夏"
+      ],
+      "note": "32×40；左右图为同款正反展示，未另标两款。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-sunna-bag.webp",
+        "alt": "SUNNA·杜邦袋（原帖局部）",
+        "sourceWidth": 252,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-sunna-stamps",
+      "name": "SUNNA·四联印章",
+      "category": "生活用品",
+      "price": 25,
+      "unit": "套",
+      "characters": [
+        "千夏"
+      ],
+      "note": "四联为一套，不拆单枚。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-sunna-stamps.webp",
+        "alt": "SUNNA·四联印章（原帖局部）",
+        "sourceWidth": 178,
+        "sourceHeight": 176,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-sunna-felt",
+      "name": "SUNNA·毛毡垫",
+      "category": "生活用品",
+      "price": 18,
+      "unit": "套",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原帖按套定价、展示四款，未拆单件。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-sunna-felt.webp",
+        "alt": "SUNNA·毛毡垫（原帖局部）",
+        "sourceWidth": 161,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-vampire-animals",
+      "name": "血僵组小动物·厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "note": "两只小动物同框，原帖只给一个12元/个价格；未明确能否各自单买，不擅自拆成两份。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-vampire-animals.webp",
+        "alt": "血僵组小动物·厚立（原帖局部）",
+        "sourceWidth": 152,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-divine-board-1",
+      "name": "DIVINE DESCENT·亚克力色纸·艾莲",
+      "category": "色纸",
+      "price": 22,
+      "unit": "张",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-divine-board-1.webp",
+        "alt": "DIVINE DESCENT·亚克力色纸·艾莲（原帖局部）",
+        "sourceWidth": 126,
+        "sourceHeight": 124,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-divine-coaster-1",
+      "name": "DIVINE DESCENT·镭射杯垫·艾莲",
+      "category": "生活用品",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-divine-coaster-1.webp",
+        "alt": "DIVINE DESCENT·镭射杯垫·艾莲（原帖局部）",
+        "sourceWidth": 112,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-divine-board-2",
+      "name": "DIVINE DESCENT·亚克力色纸·星见雅",
+      "category": "色纸",
+      "price": 22,
+      "unit": "张",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-divine-board-2.webp",
+        "alt": "DIVINE DESCENT·亚克力色纸·星见雅（原帖局部）",
+        "sourceWidth": 125,
+        "sourceHeight": 125,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-divine-coaster-2",
+      "name": "DIVINE DESCENT·镭射杯垫·星见雅",
+      "category": "生活用品",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-divine-coaster-2.webp",
+        "alt": "DIVINE DESCENT·镭射杯垫·星见雅（原帖局部）",
+        "sourceWidth": 116,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-phaethon-file",
+      "name": "法厄同·风琴夹",
+      "category": "生活用品",
+      "price": 28,
+      "unit": "个",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-phaethon-file.webp",
+        "alt": "法厄同·风琴夹（原帖局部）",
+        "sourceWidth": 252,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-badge-1",
+      "name": "西装派对·双闪徽章·图示款1",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "未可靠识别角色的图示款保留空角色，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-badge-1.webp",
+        "alt": "西装派对·双闪徽章·图示款1（原帖局部）",
+        "sourceWidth": 116,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-badge-2",
+      "name": "西装派对·双闪徽章·图示款2",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-badge-2.webp",
+        "alt": "西装派对·双闪徽章·图示款2（原帖局部）",
+        "sourceWidth": 118,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-badge-3",
+      "name": "西装派对·双闪徽章·图示款3",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "未可靠识别角色的图示款保留空角色，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-badge-3.webp",
+        "alt": "西装派对·双闪徽章·图示款3（原帖局部）",
+        "sourceWidth": 120,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-badge-4",
+      "name": "西装派对·双闪徽章·图示款4",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "未可靠识别角色的图示款保留空角色，不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-badge-4.webp",
+        "alt": "西装派对·双闪徽章·图示款4（原帖局部）",
+        "sourceWidth": 120,
+        "sourceHeight": 121,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-badge-5",
+      "name": "西装派对·双闪徽章·图示款5",
+      "category": "徽章",
+      "price": 16,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-badge-5.webp",
+        "alt": "西装派对·双闪徽章·图示款5（原帖局部）",
+        "sourceWidth": 120,
+        "sourceHeight": 120,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-card-1",
+      "name": "西装派对·逆向方卡·图示款1",
+      "category": "卡片",
+      "price": 5,
+      "unit": "张",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-card-1.webp",
+        "alt": "西装派对·逆向方卡·图示款1（原帖局部）",
+        "sourceWidth": 112,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-card-2",
+      "name": "西装派对·逆向方卡·图示款2",
+      "category": "卡片",
+      "price": 5,
+      "unit": "张",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-card-2.webp",
+        "alt": "西装派对·逆向方卡·图示款2（原帖局部）",
+        "sourceWidth": 112,
+        "sourceHeight": 110,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-charm-1",
+      "name": "西装派对·彩窗挂件·图示款1",
+      "category": "挂件",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-charm-1.webp",
+        "alt": "西装派对·彩窗挂件·图示款1（原帖局部）",
+        "sourceWidth": 136,
+        "sourceHeight": 180,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-charm-2",
+      "name": "西装派对·彩窗挂件·图示款2",
+      "category": "挂件",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-charm-2.webp",
+        "alt": "西装派对·彩窗挂件·图示款2（原帖局部）",
+        "sourceWidth": 132,
+        "sourceHeight": 185,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p2-suit-charm-3",
+      "name": "西装派对·彩窗挂件·图示款3",
+      "category": "挂件",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "简·杜"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p2-suit-charm-3.webp",
+        "alt": "西装派对·彩窗挂件·图示款3（原帖局部）",
+        "sourceWidth": 144,
+        "sourceHeight": 175,
+        "sourcePoster": "assets/c06-electronic/menu-2.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-lyra-animals",
+      "name": "天琴组小动物·厚立",
+      "category": "摆件",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "图示双人动物同框，未强行拆成两件。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-lyra-animals.webp",
+        "alt": "天琴组小动物·厚立（原帖局部）",
+        "sourceWidth": 150,
+        "sourceHeight": 118,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-redemption-badge",
+      "name": "THE REDEMPTION·双闪徽章",
+      "category": "徽章",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-redemption-badge.webp",
+        "alt": "THE REDEMPTION·双闪徽章（原帖局部）",
+        "sourceWidth": 143,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-redemption-postcard",
+      "name": "THE REDEMPTION·触感银明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "图示正反/效果为同一张。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-redemption-postcard.webp",
+        "alt": "THE REDEMPTION·触感银明信片（原帖局部）",
+        "sourceWidth": 186,
+        "sourceHeight": 183,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-redemption-board",
+      "name": "THE REDEMPTION·色纸",
+      "category": "色纸",
+      "price": 16,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-redemption-board.webp",
+        "alt": "THE REDEMPTION·色纸（原帖局部）",
+        "sourceWidth": 177,
+        "sourceHeight": 178,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-redemption-gem",
+      "name": "THE REDEMPTION·宝石亚克力",
+      "category": "挂件",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-redemption-gem.webp",
+        "alt": "THE REDEMPTION·宝石亚克力（原帖局部）",
+        "sourceWidth": 130,
+        "sourceHeight": 186,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-id-photo-set",
+      "name": "天琴组证件照·证件照套组",
+      "category": "卡片",
+      "price": 15,
+      "unit": "套",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "整套15元，图中四条证件照归为同套，不单拆。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-id-photo-set.webp",
+        "alt": "天琴组证件照·证件照套组（原帖局部）",
+        "sourceWidth": 195,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-work-pass-pair",
+      "name": "天琴组证件照·工牌",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "对",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖按对定价，双角色一对。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-work-pass-pair.webp",
+        "alt": "天琴组证件照·工牌（原帖局部）",
+        "sourceWidth": 88,
+        "sourceHeight": 293,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-bw-badge-pair",
+      "name": "天琴组黑白·触感膜烫色徽章",
+      "category": "徽章",
+      "price": 30,
+      "unit": "对",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖30元/对，不拆单枚。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-bw-badge-pair.webp",
+        "alt": "天琴组黑白·触感膜烫色徽章（原帖局部）",
+        "sourceWidth": 341,
+        "sourceHeight": 166,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-bw-card-pair",
+      "name": "天琴组黑白·PVC透卡",
+      "category": "卡片",
+      "price": 10,
+      "unit": "对",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖10元/对。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-bw-card-pair.webp",
+        "alt": "天琴组黑白·PVC透卡（原帖局部）",
+        "sourceWidth": 358,
+        "sourceHeight": 126,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-chill-stand",
+      "name": "CHILL DAY·立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "双人同底座一件。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-chill-stand.webp",
+        "alt": "CHILL DAY·立牌（原帖局部）",
+        "sourceWidth": 209,
+        "sourceHeight": 258,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-chill-card-pair",
+      "name": "CHILL DAY·小卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "对",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "双角色一对。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-chill-card-pair.webp",
+        "alt": "CHILL DAY·小卡（原帖局部）",
+        "sourceWidth": 81,
+        "sourceHeight": 243,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p3-chill-postcard-pair",
+      "name": "CHILL DAY·明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "对",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原图四个画面为双角色明信片正反展示，按一对，不拆四款。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p3-chill-postcard-pair.webp",
+        "alt": "CHILL DAY·明信片（原帖局部）",
+        "sourceWidth": 191,
+        "sourceHeight": 278,
+        "sourcePoster": "assets/c06-electronic/menu-3.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p4-band-postcard",
+      "name": "乐队PA四挽昼·触感银明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "note": "与毛毯共用原图主视觉；原帖按张定价。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p4-band-postcard.webp",
+        "alt": "乐队PA四挽昼·触感银明信片（原帖局部）",
+        "sourceWidth": 296,
+        "sourceHeight": 420,
+        "sourcePoster": "assets/c06-electronic/menu-4.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p4-band-blanket",
+      "name": "乐队PA四挽昼·单层法兰绒毛毯",
+      "category": "生活用品",
+      "price": 37,
+      "unit": "个",
+      "characters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "note": "与明信片共用原图主视觉；原图未写毯子尺寸。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p4-band-blanket.webp",
+        "alt": "乐队PA四挽昼·单层法兰绒毛毯（原帖局部）",
+        "sourceWidth": 296,
+        "sourceHeight": 420,
+        "sourcePoster": "assets/c06-electronic/menu-4.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p4-band-cd",
+      "name": "乐队PA四挽昼·亚克力CD",
+      "category": "摆件",
+      "price": 26,
+      "unit": "个",
+      "characters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p4-band-cd.webp",
+        "alt": "乐队PA四挽昼·亚克力CD（原帖局部）",
+        "sourceWidth": 292,
+        "sourceHeight": 292,
+        "sourcePoster": "assets/c06-electronic/menu-4.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-summer-postcard",
+      "name": "CHILL SUMMER·触感银明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖用RED DESIGN COLORWAY色块占位，具体图案待补；此图不是已公开商品实物。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "placeholder",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-summer-postcard.webp",
+        "alt": "CHILL SUMMER·触感银明信片（原帖局部）",
+        "sourceWidth": 153,
+        "sourceHeight": 223,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-summer-board",
+      "name": "CHILL SUMMER·亚克力色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖用RED DESIGN COLORWAY色块占位，具体图案待补；此图不是已公开商品实物。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "placeholder",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-summer-board.webp",
+        "alt": "CHILL SUMMER·亚克力色纸（原帖局部）",
+        "sourceWidth": 153,
+        "sourceHeight": 223,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-summer-hanging",
+      "name": "CHILL SUMMER·挂画",
+      "category": "海报",
+      "price": 45,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖用RED DESIGN COLORWAY色块占位，具体图案待补；此图不是已公开商品实物。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "placeholder",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-summer-hanging.webp",
+        "alt": "CHILL SUMMER·挂画（原帖局部）",
+        "sourceWidth": 153,
+        "sourceHeight": 223,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-summer-lenticular",
+      "name": "CHILL SUMMER·光栅卡",
+      "category": "卡片",
+      "price": 8,
+      "unit": "张",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-summer-lenticular.webp",
+        "alt": "CHILL SUMMER·光栅卡（原帖局部）",
+        "sourceWidth": 132,
+        "sourceHeight": 183,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-school-nameclips",
+      "name": "AFTER SCHOOL·名片夹",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "对",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖按对定价，少量余量。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-school-nameclips.webp",
+        "alt": "AFTER SCHOOL·名片夹（原帖局部）",
+        "sourceWidth": 155,
+        "sourceHeight": 164,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-school-cards",
+      "name": "AFTER SCHOOL·小卡",
+      "category": "卡片",
+      "price": 5,
+      "unit": "对",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖按对定价。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-school-cards.webp",
+        "alt": "AFTER SCHOOL·小卡（原帖局部）",
+        "sourceWidth": 160,
+        "sourceHeight": 121,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-school-postcards",
+      "name": "AFTER SCHOOL·明信片",
+      "category": "明信片",
+      "price": 10,
+      "unit": "对",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原帖按对定价。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-school-postcards.webp",
+        "alt": "AFTER SCHOOL·明信片（原帖局部）",
+        "sourceWidth": 246,
+        "sourceHeight": 174,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-fridge-1",
+      "name": "ANOTHER YEAR·木制冰箱贴·图示款1",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量；按图示左至右、上至下编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-fridge-1.webp",
+        "alt": "ANOTHER YEAR·木制冰箱贴·图示款1（原帖局部）",
+        "sourceWidth": 89,
+        "sourceHeight": 85,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-fridge-2",
+      "name": "ANOTHER YEAR·木制冰箱贴·图示款2",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量；按图示左至右、上至下编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-fridge-2.webp",
+        "alt": "ANOTHER YEAR·木制冰箱贴·图示款2（原帖局部）",
+        "sourceWidth": 83,
+        "sourceHeight": 87,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-fridge-3",
+      "name": "ANOTHER YEAR·木制冰箱贴·图示款3",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量；按图示左至右、上至下编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-fridge-3.webp",
+        "alt": "ANOTHER YEAR·木制冰箱贴·图示款3（原帖局部）",
+        "sourceWidth": 78,
+        "sourceHeight": 88,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-fridge-4",
+      "name": "ANOTHER YEAR·木制冰箱贴·图示款4",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量；按图示左至右、上至下编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-fridge-4.webp",
+        "alt": "ANOTHER YEAR·木制冰箱贴·图示款4（原帖局部）",
+        "sourceWidth": 92,
+        "sourceHeight": 85,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-fridge-5",
+      "name": "ANOTHER YEAR·木制冰箱贴·图示款5",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量；按图示左至右、上至下编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-fridge-5.webp",
+        "alt": "ANOTHER YEAR·木制冰箱贴·图示款5（原帖局部）",
+        "sourceWidth": 90,
+        "sourceHeight": 88,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-fridge-6",
+      "name": "ANOTHER YEAR·木制冰箱贴·图示款6",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量；按图示左至右、上至下编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-fridge-6.webp",
+        "alt": "ANOTHER YEAR·木制冰箱贴·图示款6（原帖局部）",
+        "sourceWidth": 84,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-fridge-7",
+      "name": "ANOTHER YEAR·木制冰箱贴·图示款7",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量；按图示左至右、上至下编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-fridge-7.webp",
+        "alt": "ANOTHER YEAR·木制冰箱贴·图示款7（原帖局部）",
+        "sourceWidth": 83,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-fridge-8",
+      "name": "ANOTHER YEAR·木制冰箱贴·图示款8",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量；按图示左至右、上至下编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-fridge-8.webp",
+        "alt": "ANOTHER YEAR·木制冰箱贴·图示款8（原帖局部）",
+        "sourceWidth": 89,
+        "sourceHeight": 88,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-wave",
+      "name": "ANOTHER YEAR·水波纹亚克力",
+      "category": "摆件",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-wave.webp",
+        "alt": "ANOTHER YEAR·水波纹亚克力（原帖局部）",
+        "sourceWidth": 134,
+        "sourceHeight": 129,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-year-halloween",
+      "name": "ANOTHER YEAR·万圣立牌",
+      "category": "摆件",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "少量余量。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-year-halloween.webp",
+        "alt": "ANOTHER YEAR·万圣立牌（原帖局部）",
+        "sourceWidth": 129,
+        "sourceHeight": 146,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-spotlight-clear",
+      "name": "SPOTLIGHT MOMENT·烫色PVC透卡",
+      "category": "卡片",
+      "price": 8,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-spotlight-clear.webp",
+        "alt": "SPOTLIGHT MOMENT·烫色PVC透卡（原帖局部）",
+        "sourceWidth": 194,
+        "sourceHeight": 131,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-spotlight-board",
+      "name": "SPOTLIGHT MOMENT·亚克力色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-spotlight-board.webp",
+        "alt": "SPOTLIGHT MOMENT·亚克力色纸（原帖局部）",
+        "sourceWidth": 282,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-spotlight-brick",
+      "name": "SPOTLIGHT MOMENT·亚克力砖",
+      "category": "摆件",
+      "price": 35,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "同款正反展示，不拆开。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-spotlight-brick.webp",
+        "alt": "SPOTLIGHT MOMENT·亚克力砖（原帖局部）",
+        "sourceWidth": 278,
+        "sourceHeight": 134,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p5-spotlight-postcard",
+      "name": "SPOTLIGHT MOMENT·逆向明信片",
+      "category": "明信片",
+      "price": 8,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p5-spotlight-postcard.webp",
+        "alt": "SPOTLIGHT MOMENT·逆向明信片（原帖局部）",
+        "sourceWidth": 202,
+        "sourceHeight": 137,
+        "sourcePoster": "assets/c06-electronic/menu-5.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p6-gift-stickers",
+      "name": "消费满52赠·贴纸套",
+      "category": "贴纸",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "消费满52赠，整套贴纸；原图未明确是否与其他档叠加。",
+      "acquisition": "gift",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p6-gift-stickers.webp",
+        "alt": "消费满52赠·贴纸套（原帖局部）",
+        "sourceWidth": 787,
+        "sourceHeight": 129,
+        "sourcePoster": "assets/c06-electronic/menu-6.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p6-gift-random-card-1",
+      "name": "消费满88赠·衍射卡·图示款1",
+      "category": "卡片",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "哲"
+      ],
+      "note": "满88随机一款；仅可标记偏好，不保证指定图案。",
+      "acquisition": "gift",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p6-gift-random-card-1.webp",
+        "alt": "消费满88赠·衍射卡·图示款1（原帖局部）",
+        "sourceWidth": 195,
+        "sourceHeight": 204,
+        "sourcePoster": "assets/c06-electronic/menu-6.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p6-gift-random-card-2",
+      "name": "消费满88赠·衍射卡·图示款2",
+      "category": "卡片",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "铃"
+      ],
+      "note": "满88随机一款；仅可标记偏好，不保证指定图案。",
+      "acquisition": "gift",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p6-gift-random-card-2.webp",
+        "alt": "消费满88赠·衍射卡·图示款2（原帖局部）",
+        "sourceWidth": 193,
+        "sourceHeight": 200,
+        "sourcePoster": "assets/c06-electronic/menu-6.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p6-gift-bag",
+      "name": "消费满98赠·手提袋",
+      "category": "生活用品",
+      "price": null,
+      "unit": "个",
+      "characters": [
+        "耀嘉音",
+        "伊芙琳"
+      ],
+      "note": "原图消费满98档展示此袋，未写叠加规则。",
+      "acquisition": "gift",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p6-gift-bag.webp",
+        "alt": "消费满98赠·手提袋（原帖局部）",
+        "sourceWidth": 334,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/c06-electronic/menu-6.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p6-gift-card-pair",
+      "name": "消费满168赠·衍射卡一对",
+      "category": "卡片",
+      "price": null,
+      "unit": "对",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "消费满168赠一对，与满88随机一款为不同领取档。",
+      "acquisition": "gift",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p6-gift-card-pair.webp",
+        "alt": "消费满168赠·衍射卡一对（原帖局部）",
+        "sourceWidth": 340,
+        "sourceHeight": 179,
+        "sourcePoster": "assets/c06-electronic/menu-6.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p6-gift-sketch",
+      "name": "消费满360赠·签绘",
+      "category": "活动",
+      "price": null,
+      "unit": "个",
+      "characters": [],
+      "note": "原图仅签绘二字占位；具体签绘样式未公开。",
+      "acquisition": "gift",
+      "sourceImage": 6,
+      "imageStatus": "placeholder",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p6-gift-sketch.webp",
+        "alt": "消费满360赠·签绘（原帖局部）",
+        "sourceWidth": 281,
+        "sourceHeight": 144,
+        "sourcePoster": "assets/c06-electronic/menu-6.webp"
+      },
+      "sourceKey": "c06-electronic",
+      "creatorName": "电子罐头",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c06-electronic-p6-gift-sketch"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-postcard",
+      "name": "ANGELS!·明信片",
+      "category": "明信片",
+      "price": 6,
+      "unit": "个",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-postcard.webp",
+        "alt": "ANGELS!·明信片（原帖局部）",
+        "sourceWidth": 135,
+        "sourceHeight": 200,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-card",
+      "name": "ANGELS!·小卡",
+      "category": "卡片",
+      "price": 3,
+      "unit": "个",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-card.webp",
+        "alt": "ANGELS!·小卡（原帖局部）",
+        "sourceWidth": 114,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-coaster",
+      "name": "ANGELS!·亚克力杯垫",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-coaster.webp",
+        "alt": "ANGELS!·亚克力杯垫（原帖局部）",
+        "sourceWidth": 188,
+        "sourceHeight": 188,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-board",
+      "name": "ANGELS!·色纸",
+      "category": "色纸",
+      "price": 18,
+      "unit": "个",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-board.webp",
+        "alt": "ANGELS!·色纸（原帖局部）",
+        "sourceWidth": 136,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-sticker-set",
+      "name": "ANGELS～·贴纸+转印贴套组",
+      "category": "贴纸",
+      "price": 15,
+      "unit": "套",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "原帖按套标15元；展示三位角色图，不明确每套具体张数/角色选择，保留为一个套组购买项，不猜拆成三套。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-sticker-set.webp",
+        "alt": "ANGELS～·贴纸+转印贴套组（原帖局部）",
+        "sourceWidth": 224,
+        "sourceHeight": 430,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      },
+      "sourceKey": "c06-electronic",
+      "creatorName": "电子罐头",
+      "saleUnit": "set",
+      "componentIds": [
+        "c06-p11-sticker-transfer-1",
+        "c06-p11-sticker-transfer-2",
+        "c06-p11-sticker-transfer-3"
+      ],
+      "saleUnitEvidence": {
+        "file": "evidence/set-sales-rereview-20261126.json",
+        "groupId": "c06-angels-stickers"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-fridge-1",
+      "name": "ANGELS～·冰箱贴·图示款1",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-fridge-1.webp",
+        "alt": "ANGELS～·冰箱贴·图示款1（原帖局部）",
+        "sourceWidth": 104,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-fridge-2",
+      "name": "ANGELS～·冰箱贴·图示款2",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-fridge-2.webp",
+        "alt": "ANGELS～·冰箱贴·图示款2（原帖局部）",
+        "sourceWidth": 111,
+        "sourceHeight": 103,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-fridge-3",
+      "name": "ANGELS～·冰箱贴·图示款3",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-fridge-3.webp",
+        "alt": "ANGELS～·冰箱贴·图示款3（原帖局部）",
+        "sourceWidth": 114,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-fridge-4",
+      "name": "ANGELS～·冰箱贴·图示款4",
+      "category": "生活用品",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-fridge-4.webp",
+        "alt": "ANGELS～·冰箱贴·图示款4（原帖局部）",
+        "sourceWidth": 111,
+        "sourceHeight": 93,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-charm",
+      "name": "ANGELS～·挂件",
+      "category": "挂件",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-charm.webp",
+        "alt": "ANGELS～·挂件（原帖局部）",
+        "sourceWidth": 171,
+        "sourceHeight": 190,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-thick-1",
+      "name": "ANGELS～·厚立·图示款1",
+      "category": "摆件",
+      "price": 10,
+      "unit": "个",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-thick-1.webp",
+        "alt": "ANGELS～·厚立·图示款1（原帖局部）",
+        "sourceWidth": 101,
+        "sourceHeight": 113,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-thick-2",
+      "name": "ANGELS～·厚立·图示款2",
+      "category": "摆件",
+      "price": 10,
+      "unit": "个",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-thick-2.webp",
+        "alt": "ANGELS～·厚立·图示款2（原帖局部）",
+        "sourceWidth": 112,
+        "sourceHeight": 101,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-fan-1",
+      "name": "ANGELS%·爱心小王扇·南宫羽",
+      "category": "生活用品",
+      "price": 8,
+      "unit": "把",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-fan-1.webp",
+        "alt": "ANGELS%·爱心小王扇·南宫羽（原帖局部）",
+        "sourceWidth": 133,
+        "sourceHeight": 227,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-fan-2",
+      "name": "ANGELS%·爱心小王扇·千夏",
+      "category": "生活用品",
+      "price": 8,
+      "unit": "把",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-fan-2.webp",
+        "alt": "ANGELS%·爱心小王扇·千夏（原帖局部）",
+        "sourceWidth": 123,
+        "sourceHeight": 228,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-fan-3",
+      "name": "ANGELS%·爱心小王扇·爱芮",
+      "category": "生活用品",
+      "price": 8,
+      "unit": "把",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-fan-3.webp",
+        "alt": "ANGELS%·爱心小王扇·爱芮（原帖局部）",
+        "sourceWidth": 130,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-towel-set",
+      "name": "ANGELS%·小毛巾套组",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "套",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "原帖10元/套（各一条），三款共同作为一套，不拆条。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-towel-set.webp",
+        "alt": "ANGELS%·小毛巾套组（原帖局部）",
+        "sourceWidth": 349,
+        "sourceHeight": 113,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-ceramic-1",
+      "name": "ANGELS%·陶瓷杯垫·南宫羽",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "个",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "图案区与小毛巾共用原图展示，陶瓷杯垫另按个定价。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-ceramic-1.webp",
+        "alt": "ANGELS%·陶瓷杯垫·南宫羽（原帖局部）",
+        "sourceWidth": 110,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-ceramic-2",
+      "name": "ANGELS%·陶瓷杯垫·千夏",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "个",
+      "characters": [
+        "千夏"
+      ],
+      "note": "图案区与小毛巾共用原图展示，陶瓷杯垫另按个定价。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-ceramic-2.webp",
+        "alt": "ANGELS%·陶瓷杯垫·千夏（原帖局部）",
+        "sourceWidth": 110,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-ceramic-3",
+      "name": "ANGELS%·陶瓷杯垫·爱芮",
+      "category": "生活用品",
+      "price": 10,
+      "unit": "个",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "图案区与小毛巾共用原图展示，陶瓷杯垫另按个定价。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-ceramic-3.webp",
+        "alt": "ANGELS%·陶瓷杯垫·爱芮（原帖局部）",
+        "sourceWidth": 110,
+        "sourceHeight": 109,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-purse-1",
+      "name": "ANGELS%·挂脖零钱包·南宫羽",
+      "category": "生活用品",
+      "price": 22,
+      "unit": "个",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "13.5×11；绳长46cm可调节。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-purse-1.webp",
+        "alt": "ANGELS%·挂脖零钱包·南宫羽（原帖局部）",
+        "sourceWidth": 234,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-purse-2",
+      "name": "ANGELS%·挂脖零钱包·爱芮",
+      "category": "生活用品",
+      "price": 22,
+      "unit": "个",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "13.5×11；绳长46cm可调节。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-purse-2.webp",
+        "alt": "ANGELS%·挂脖零钱包·爱芮（原帖局部）",
+        "sourceWidth": 234,
+        "sourceHeight": 96,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    },
+    {
+      "id": "c06-electronic-p7-angels-purse-3",
+      "name": "ANGELS%·挂脖零钱包·千夏",
+      "category": "生活用品",
+      "price": 22,
+      "unit": "个",
+      "characters": [
+        "千夏"
+      ],
+      "note": "13.5×11；绳长46cm可调节。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/66044a01000000000600eeb6/6b02b4df000000001c031b86?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3OjC5obhZWaESSid9qOzw4=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/c06-electronic/products/c06-electronic-p7-angels-purse-3.webp",
+        "alt": "ANGELS%·挂脖零钱包·千夏（原帖局部）",
+        "sourceWidth": 234,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/c06-electronic/menu-7.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "满赠叠加",
+      "note": "各档门槛明确，但未明确各档可否累加，不自动承诺同时领取。"
+    },
+    {
+      "field": "CHILL SUMMER左侧商品图",
+      "note": "色块占位图已标placeholder；不可当成实际商品图。"
+    },
+    {
+      "field": "部分套组具体组成",
+      "note": "未明确每套张数或角色选择时保留原帖购买单位，不猜拆售。"
+    }
+  ],
+  "counts": {
+    "originalImages": 7,
+    "products": 97,
+    "saleProducts": 91,
+    "giftProducts": 6,
+    "placeholderProducts": 4
+  },
+  "checkedAt": "2026-11-25",
+  "extractionNote": "全部七张原图保留，正反面及按对/套购买商品不错误拆售。"
+}

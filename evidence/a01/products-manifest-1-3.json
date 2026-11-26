@@ -1,0 +1,1852 @@
+{
+  "records": [
+    {
+      "productId": "a01-p1-badge-astra",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 49,
+        "y": 224,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-astra.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "ce4996d1350c773caf149d56f5733db0afe5e07a7d77cd5d24bf198a7a50595b",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-astra",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 584,
+        "y": 219,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-astra.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "671e80f346c3d47b7eea6256125e42b1ad1c8ff087c568f9bda55431d5b80d30",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-astra",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 414,
+        "y": 680,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-astra.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "40ddd0f2888960f6076690a6dfcc48bd14fab978114a54129bb39a9a837d0fa2",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-yeshunguang",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 175,
+        "y": 224,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-yeshunguang.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "1bdde649b09312f0a7af14bbff17e7f24b107ad9dbcb298ed1bcbdad710f875a",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-yeshunguang",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 697,
+        "y": 219,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-yeshunguang.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "666395fcd43e0b50fee0f26f04b3a777e7082fd871caa24df63ba0c14bbfd252",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-yeshunguang",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 569,
+        "y": 680,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-yeshunguang.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "6e853ce08ee135bf93b5a0b7db4cf33657b5df2409a01c94f4455584d793891f",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-yuzuha",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 301,
+        "y": 224,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-yuzuha.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "e1da4861b41717963131b1ae3d85245ed7374ddb0facc53842687d310c0faaa0",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-yuzuha",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 810,
+        "y": 219,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-yuzuha.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "f682d3b8ff54b02c5fe4c355b47ddebcdf9cad7c5f8d8f75d3a8d22a0444c07d",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-yuzuha",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 724,
+        "y": 680,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-yuzuha.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "dc7f6e6c89ac3528630673c2e7e364dc9748fb4958d014f45c881c53f2d48e73",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-yanagi",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 427,
+        "y": 224,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-yanagi.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "ba5fbedca7f2ba93e6d34cafc4c27d1f5a93282a715b06d075e1feb41bc1162e",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-yanagi",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 923,
+        "y": 219,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-yanagi.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "fb925906fb42dd9782a125c4c8e70b697b80ede2e3c0cec0a5352faf0ca3d429",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-yanagi",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 880,
+        "y": 680,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-yanagi.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "f5a352f432d4eaed9b86c6137c26fd0d089e21e097958b8127a7e95a0c9ddc66",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-yixuan",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 49,
+        "y": 350,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-yixuan.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "5c5136446da7e818012ba6a35c12f8b0ba246f40478920b8f04217356106e1e6",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-yixuan",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 584,
+        "y": 346,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-yixuan.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "09206428189d0115d58343830f96b820016e2fb2313b296c96d1318a39b59498",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-yixuan",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 414,
+        "y": 785,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-yixuan.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "d845edfacaa9c1895f0b71c24a52ad156346a7bbd34b5a7ded96fb0bcd63b9a1",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-alice",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 175,
+        "y": 350,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-alice.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "3b052a93f90bdf79dbdb0297f5b855df1d6133f13667c2b6378bb0f6adeeb726",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-alice",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 697,
+        "y": 346,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-alice.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "3b36c2e29805a34e53acbe238eb8271c21036833ea733c4b583c52a7e4b33610",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-alice",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 569,
+        "y": 785,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-alice.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "6c04fb4ea8c8a4921143752882e6222bfb4549693988200b4e5961bcf8eb143e",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-evelyn",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 301,
+        "y": 350,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-evelyn.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "f38b9e5b36a84d9f5081c93fbdbd16a8a02f474b5fde08e7a3645e530a09419e",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-evelyn",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 810,
+        "y": 346,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-evelyn.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "0f34bd5188b9ee8882ea6860ca792ae18b7ea2e54b343d191404b692e2501282",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-evelyn",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 724,
+        "y": 785,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-evelyn.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "5585cf2c73a969f475e754c798d017cf2ddcfd2c02a5d5ce5b7971a989c7955e",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-harumasa",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 427,
+        "y": 350,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-harumasa.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "cdccede96db437fc1c0eb2b2f8b5531b64eb37c66805f5a241ae2c73f433ea3f",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-harumasa",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 923,
+        "y": 346,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-harumasa.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "aa37a87a7c0560fe685bfbd8559de7f0a9c3c4782cf30d86cdcb4e2aba11e779",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-harumasa",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 880,
+        "y": 785,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-harumasa.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "e922a0c02822298f02996ca1df4347aad7bac46b07d30e69dc50d28f761ab462",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-miyabi",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 49,
+        "y": 477,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-miyabi.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "95edfd43b4fcb3b467a51062da716bbdbd65dde5510dc6e5fbf865acd3b07de6",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-miyabi",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 584,
+        "y": 474,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-miyabi.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "36b0e0c9dec9654283711f39974b0b8c1e2aff5269ba4b9bea21c8c845ab6ed3",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-miyabi",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 414,
+        "y": 891,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-miyabi.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "25a1ccf77c7645f8bff823fd83c01a17177f06895e4ec2e289279901820ea220",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-jane",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 175,
+        "y": 477,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-jane.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "ac9579600c33bd7845fefd5e2d62d5d61b10a06183c028a8ae96bebdf4252551",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-jane",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 697,
+        "y": 474,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-jane.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "82b8c358dc6d6cfc171295895bb234084d3a6d170a4202dc35add721df7ce5c3",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-jane",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 569,
+        "y": 891,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-jane.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "5335206e46ac26da68d82624827e7c5353e9b92431506df0a1ab9982a83e5586",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-hugo",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 301,
+        "y": 477,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-hugo.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "be981833bedb722a72266ec26b9b76dae81f540a695a1910726109e7e4408113",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-hugo",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 810,
+        "y": 474,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-hugo.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "afdde4047b31cd8f8114daf59c1a249850ffa39658a7612a495c2e7a0815da7c",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-hugo",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 724,
+        "y": 891,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-hugo.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "96cacaa95e97560f8b682a5cc7241a485acbffc845eca5d7ed45041de10f26f2",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-badge-vivian",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 427,
+        "y": 477,
+        "width": 123,
+        "height": 123
+      },
+      "output": "dist/assets/a01/products/a01-p1-badge-vivian.webp",
+      "outputSize": [
+        123,
+        123
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "a6c57c4b5778d61852c2f4c900341ba3165216890dfcef0138e2222143a8b6e9",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-vivian",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 923,
+        "y": 474,
+        "width": 72,
+        "height": 114
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-vivian.webp",
+      "outputSize": [
+        72,
+        114
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "ba7a7d788d829253aae9c4625a779bf14e71bbab58d04e9b00e61d0e7fec6e49",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-shikishi-vivian",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 880,
+        "y": 891,
+        "width": 149,
+        "height": 97
+      },
+      "output": "dist/assets/a01/products/a01-p1-shikishi-vivian.webp",
+      "outputSize": [
+        149,
+        97
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "00cb91cdce29d4f89c328cbf9805e7342ee9f7a21f2b10ddc718d0b9a63852ab",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-astra",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 50,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-astra.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "eaaec42bebce2082fb305dbaf0d1e60cddcc6f89389518439ddbced3f1c9536f",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-yuzuha",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 132,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-yuzuha.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "96a313fd2df4c33fe3b7f30e3f40ef4a7e8e154f061305d82097ed9001eda58d",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-yanagi",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 214,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-yanagi.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "7f58f4b4ae1b74b4bb057d89a36cdecf9a03d638dd45a099f980b391d0871f2f",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-yeshunguang",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 296,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-yeshunguang.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "a2a181b524d72eb25c5fcba16b4e9b830d25d61a3a6a7c17779cbc9cf1f7f023",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-yixuan",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 378,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-yixuan.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "a916522cf72db749807677d0975286fb0267ce461f8bfa11db88f23966ebaed5",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-alice",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 460,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-alice.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "51d683999eb22d91637dfe6c0c91a3fe5b414aff2d295f1feae8d7ee03934a4b",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-evelyn",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 542,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-evelyn.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "20ee4616bbec1cf9dbf51cc1f045639a12e5dc5ceb6b3c25c53d062503d011b9",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-miyabi",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 624,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-miyabi.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "8c788ea60cafd3137b9c79c3204f2fd68b218a26101a3ef6a6bc8795265f04bb",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-jane",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 706,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-jane.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "aef2bdda11182615db83b0a5b5b193482538e8e548a8ee0902c4614a4b5b63a0",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-harumasa",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 788,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-harumasa.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "554701fcb8e3ed8967da0223f2eb53ca06db29bbfd0c698525a14af163f6b806",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-hugo",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 870,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-hugo.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "99ef038853422981775e16fa0400c093abe5a309f9626463feeac16deb10d9fc",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-vivian",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 952,
+        "y": 1066,
+        "width": 74,
+        "height": 322
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-vivian.webp",
+      "outputSize": [
+        74,
+        322
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "fbc6a3a6777aacd0ce951fb4a02e81d92e34f2063bb405ef55cbd32578632674",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-instax-set",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 582,
+        "y": 217,
+        "width": 450,
+        "height": 400
+      },
+      "output": "dist/assets/a01/products/a01-p1-instax-set.webp",
+      "outputSize": [
+        450,
+        400
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "3d78f32a013afd01dfc04ea93aec534157ba08ddb42b29aff4c4d2da3dd06b4d",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p1-quote-charm-set",
+      "source": "evidence/a01/menu-1.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 49,
+        "y": 1065,
+        "width": 977,
+        "height": 326
+      },
+      "output": "dist/assets/a01/products/a01-p1-quote-charm-set.webp",
+      "outputSize": [
+        977,
+        326
+      ],
+      "sourceSha256": "7a714139cdf4aaeddb08ab30ad88d60d5888e1e869d6d526d7ee8004f0d01d32",
+      "outputSha256": "05726a65fa95fab4d7397b1b7be22060e9c7645bdeb39dc08fe314ce48a3319a",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p2-matte-card",
+      "source": "evidence/a01/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 74,
+        "y": 585,
+        "width": 237,
+        "height": 145
+      },
+      "output": "dist/assets/a01/products/a01-p2-matte-card.webp",
+      "outputSize": [
+        237,
+        145
+      ],
+      "sourceSha256": "3271f969b81c73fa789767cad014d0cf581692a9115a746d64054e8b3d366ee9",
+      "outputSha256": "14a006a191f72cdca3123f3e3cf7fd4db2c09afb912aca9baba5311c2db0a5f0",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p2-instax-red",
+      "source": "evidence/a01/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 346,
+        "y": 589,
+        "width": 211,
+        "height": 141
+      },
+      "output": "dist/assets/a01/products/a01-p2-instax-red.webp",
+      "outputSize": [
+        211,
+        141
+      ],
+      "sourceSha256": "3271f969b81c73fa789767cad014d0cf581692a9115a746d64054e8b3d366ee9",
+      "outputSha256": "20097fc1d74c6248eec07234eecd8e74918e4c75f80e28f0e6c80e9c3983a1d9",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p2-instax-gold-a",
+      "source": "evidence/a01/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 571,
+        "y": 592,
+        "width": 208,
+        "height": 138
+      },
+      "output": "dist/assets/a01/products/a01-p2-instax-gold-a.webp",
+      "outputSize": [
+        208,
+        138
+      ],
+      "sourceSha256": "3271f969b81c73fa789767cad014d0cf581692a9115a746d64054e8b3d366ee9",
+      "outputSha256": "3051c32f6134cf649a9f2491d54898565bf07afdcc313d75f4983df12e71a7f5",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p2-instax-gold-b",
+      "source": "evidence/a01/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 792,
+        "y": 591,
+        "width": 209,
+        "height": 139
+      },
+      "output": "dist/assets/a01/products/a01-p2-instax-gold-b.webp",
+      "outputSize": [
+        209,
+        139
+      ],
+      "sourceSha256": "3271f969b81c73fa789767cad014d0cf581692a9115a746d64054e8b3d366ee9",
+      "outputSha256": "c816ccc394fe587b2e83ee57a10e5cad8a529cd8433f321e48376fa855ed0fec",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p2-bag-winter",
+      "source": "evidence/a01/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 76,
+        "y": 843,
+        "width": 255,
+        "height": 225
+      },
+      "output": "dist/assets/a01/products/a01-p2-bag-winter.webp",
+      "outputSize": [
+        255,
+        225
+      ],
+      "sourceSha256": "3271f969b81c73fa789767cad014d0cf581692a9115a746d64054e8b3d366ee9",
+      "outputSha256": "b8cd89ec828e2c42654cc8d570472e10f932fceffd12947de5c81b915d79dfc3",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p2-bag-negative",
+      "source": "evidence/a01/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 358,
+        "y": 842,
+        "width": 299,
+        "height": 222
+      },
+      "output": "dist/assets/a01/products/a01-p2-bag-negative.webp",
+      "outputSize": [
+        299,
+        222
+      ],
+      "sourceSha256": "3271f969b81c73fa789767cad014d0cf581692a9115a746d64054e8b3d366ee9",
+      "outputSha256": "b0009e6cdca161942b9994e6b9258818c8c97b46886c056abdb960043cf0e59e",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p2-mini-squishy",
+      "source": "evidence/a01/menu-2.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 555,
+        "y": 272,
+        "width": 459,
+        "height": 187
+      },
+      "output": "dist/assets/a01/products/a01-p2-mini-squishy.webp",
+      "outputSize": [
+        459,
+        187
+      ],
+      "sourceSha256": "3271f969b81c73fa789767cad014d0cf581692a9115a746d64054e8b3d366ee9",
+      "outputSha256": "1b82144a13e49081d6243adebf2dbaa8179f68f72f081917485b1dbb6b4ca788",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-badge-aria",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 48,
+        "y": 216,
+        "width": 154,
+        "height": 155
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-badge-aria.webp",
+      "outputSize": [
+        154,
+        155
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "aa864b9b8de30207ad7e64abcc2c607c095d797e1ed241b4a899d95675d5ad8c",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-instax-aria",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 50,
+        "y": 460,
+        "width": 113,
+        "height": 177
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-instax-aria.webp",
+      "outputSize": [
+        113,
+        177
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "05b7fbf78e7aaf6193a9759801f199872d4f27a5384990dd0b70ae27cf45821d",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-clear-charm-aria",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 50,
+        "y": 751,
+        "width": 164,
+        "height": 280
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-clear-charm-aria.webp",
+      "outputSize": [
+        164,
+        280
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "4f675a92bc6be652c2d001048d9c6efd1058dbda7beab63242b76d02f36b9f8c",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-stand-aria",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 47,
+        "y": 1115,
+        "width": 143,
+        "height": 278
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-stand-aria.webp",
+      "outputSize": [
+        143,
+        278
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "85d8a8bacafeb34b861ccdcf2bfc2e6d0181c2b054214673cbbac232b2af584b",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-badge-nangong",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 211,
+        "y": 216,
+        "width": 154,
+        "height": 155
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-badge-nangong.webp",
+      "outputSize": [
+        154,
+        155
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "7aa5d2e74b6d721ddce1adf186679ce84347f5d4681087490c6d9cc48d5eee0c",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-instax-nangong",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 213,
+        "y": 460,
+        "width": 113,
+        "height": 177
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-instax-nangong.webp",
+      "outputSize": [
+        113,
+        177
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "2231ec2d3893c2772ada77de95effc09999a4d3a81768688fc84be9cec3455de",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-clear-charm-nangong",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 216,
+        "y": 751,
+        "width": 154,
+        "height": 280
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-clear-charm-nangong.webp",
+      "outputSize": [
+        154,
+        280
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "0ba3077f17743b7da3fd3e190daee9d6bf6250569cd27ef0c575bf66923916fc",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-stand-nangong",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 191,
+        "y": 1115,
+        "width": 131,
+        "height": 278
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-stand-nangong.webp",
+      "outputSize": [
+        131,
+        278
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "0ed3cf76527bb888f863afeabcb3c49342c42ce53a970c5e385614d3fc56311e",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-badge-sunna",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 375,
+        "y": 216,
+        "width": 154,
+        "height": 155
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-badge-sunna.webp",
+      "outputSize": [
+        154,
+        155
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "0b0cc105a4f294ed8821c7d14aabbef48863b9e460953d849d4c5eb4fb62ae46",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-instax-sunna",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 377,
+        "y": 460,
+        "width": 113,
+        "height": 177
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-instax-sunna.webp",
+      "outputSize": [
+        113,
+        177
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "3667fb8455a843c64a9f471b616443d740a3a187abe898f7a9aa68877ae5f50c",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-clear-charm-sunna",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 377,
+        "y": 751,
+        "width": 163,
+        "height": 280
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-clear-charm-sunna.webp",
+      "outputSize": [
+        163,
+        280
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "2e98ac31b88d4cf0b6575f3cbf2ef62eb35db6930d01899ffa4f179eb344eefe",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-stand-sunna",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 328,
+        "y": 1115,
+        "width": 109,
+        "height": 278
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-stand-sunna.webp",
+      "outputSize": [
+        109,
+        278
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "361977fef69c9514ad02567992814f5c7e4e3df71211635d85ae81ed7e6c3475",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-puppet-dark-blue-yellow",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 550,
+        "y": 211,
+        "width": 76,
+        "height": 249
+      },
+      "output": "dist/assets/a01/products/a01-p3-puppet-dark-blue-yellow.webp",
+      "outputSize": [
+        76,
+        249
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "2bd34b0a85cdaf522ddef5ad8dc69a93f507e31987b1653776969dec532d660a",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-magnet-dark-blue-yellow",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 542,
+        "y": 567,
+        "width": 103,
+        "height": 82
+      },
+      "output": "dist/assets/a01/products/a01-p3-magnet-dark-blue-yellow.webp",
+      "outputSize": [
+        103,
+        82
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "e3c50244281fbd9dddbbeccbd0103ef093849e3119fb667d194bdbd533890083",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-puppet-blue-green",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 624,
+        "y": 211,
+        "width": 74,
+        "height": 249
+      },
+      "output": "dist/assets/a01/products/a01-p3-puppet-blue-green.webp",
+      "outputSize": [
+        74,
+        249
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "05c5eaebff12a432ba870223fe1b3a66c719946ee1c529a0bc667e63065185e7",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-magnet-blue-green",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 649,
+        "y": 567,
+        "width": 105,
+        "height": 84
+      },
+      "output": "dist/assets/a01/products/a01-p3-magnet-blue-green.webp",
+      "outputSize": [
+        105,
+        84
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "9c654ac94842ad6c735ba6cfb1944e7cc4478f3e5b04eedb3b41b2bbfa319d93",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-puppet-white-wolf",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 698,
+        "y": 211,
+        "width": 71,
+        "height": 249
+      },
+      "output": "dist/assets/a01/products/a01-p3-puppet-white-wolf.webp",
+      "outputSize": [
+        71,
+        249
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "61c3eb3496930a20eb9ef8865ebedf3bfcc8fc24e61cd60b5f2d888037fe2e84",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-magnet-white-wolf",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 755,
+        "y": 562,
+        "width": 109,
+        "height": 117
+      },
+      "output": "dist/assets/a01/products/a01-p3-magnet-white-wolf.webp",
+      "outputSize": [
+        109,
+        117
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "975fdca4558b098c9001bf010b85094aba99d53faf7eda05c6dd3440a4c8dadb",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-puppet-green-gold",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 769,
+        "y": 211,
+        "width": 76,
+        "height": 249
+      },
+      "output": "dist/assets/a01/products/a01-p3-puppet-green-gold.webp",
+      "outputSize": [
+        76,
+        249
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "63d17e385b21da876d14e81a685cb87dd7bd5f3a99959c600833f9b435e4cdc3",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-magnet-green-gold",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 563,
+        "y": 651,
+        "width": 78,
+        "height": 138
+      },
+      "output": "dist/assets/a01/products/a01-p3-magnet-green-gold.webp",
+      "outputSize": [
+        78,
+        138
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "5a0a95f8812a721ed8aee91b6a0e872de4ea40b8a0b69c9c3db081d668ed6ec8",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-puppet-red-robot",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 845,
+        "y": 211,
+        "width": 74,
+        "height": 249
+      },
+      "output": "dist/assets/a01/products/a01-p3-puppet-red-robot.webp",
+      "outputSize": [
+        74,
+        249
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "aa485434bcf48cd7203ffe983c218d04c57059da125827c2a6b9089f41968ce1",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-magnet-red-robot",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 756,
+        "y": 681,
+        "width": 110,
+        "height": 110
+      },
+      "output": "dist/assets/a01/products/a01-p3-magnet-red-robot.webp",
+      "outputSize": [
+        110,
+        110
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "16cf06f518731a176878048d02dc2f4db38e1c3e855ec9d8d53d88054f0825f1",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-puppet-blond-heterochromia",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 919,
+        "y": 211,
+        "width": 78,
+        "height": 249
+      },
+      "output": "dist/assets/a01/products/a01-p3-puppet-blond-heterochromia.webp",
+      "outputSize": [
+        78,
+        249
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "66269bd663e5c4e9ee3db1a9b1a9bb9ab85e3f1dc08c25a93db9a5333be47a23",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-magnet-blond-heterochromia",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 643,
+        "y": 651,
+        "width": 111,
+        "height": 139
+      },
+      "output": "dist/assets/a01/products/a01-p3-magnet-blond-heterochromia.webp",
+      "outputSize": [
+        111,
+        139
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "30a14655e73f0b0b8451c5983aa7c84938a9d5f45fa59de080363235e4ce8907",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-felt-board-dark-blue-yellow",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 557,
+        "y": 856,
+        "width": 223,
+        "height": 157
+      },
+      "output": "dist/assets/a01/products/a01-p3-felt-board-dark-blue-yellow.webp",
+      "outputSize": [
+        223,
+        157
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "ab1f4cba14ea25ec224b87492c308fa6f10d5478e450d74c6f69298e0caa9bde",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-felt-board-blue-green",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 809,
+        "y": 854,
+        "width": 223,
+        "height": 160
+      },
+      "output": "dist/assets/a01/products/a01-p3-felt-board-blue-green.webp",
+      "outputSize": [
+        223,
+        160
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "2c0732c778cd2aad8542675fce263343af21376e8ef56195d6512704017a3a97",
+      "pixelMatch": true
+    },
+    {
+      "productId": "a01-p3-winter-a3-poster",
+      "source": "evidence/a01/menu-3.webp",
+      "sourceSize": [
+        1080,
+        1440
+      ],
+      "crop": {
+        "x": 651,
+        "y": 1040,
+        "width": 382,
+        "height": 278
+      },
+      "output": "dist/assets/a01/products/a01-p3-winter-a3-poster.webp",
+      "outputSize": [
+        382,
+        278
+      ],
+      "sourceSha256": "3130ac3f10116b2cef5db966d3642cf8b28f658b7f1b71a416740cb55868fe4e",
+      "outputSha256": "b3c680d4eadb0f29fcbce8870e1b470f94dbf4db83e7b9cd8351f9b4fc500ada",
+      "pixelMatch": true
+    }
+  ]
+}

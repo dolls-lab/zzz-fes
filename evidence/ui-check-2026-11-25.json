@@ -1,0 +1,13 @@
+{
+  "browser": "Codex内置浏览器",
+  "url": "http://127.0.0.1:4173/",
+  "checks": {
+    "searchAdditionalCreatorXhsId": "pass:42207877907匹配D09",
+    "multiCreatorDetail": "pass:KKOMDA及小红书号显示",
+    "independentProductImage": "pass:freeze-frame-postcards.webp 312×244",
+    "sourcePoster": "pass:切换到assets/d09/menu-2.webp并加载",
+    "wishPersistence": "pass:刷新后我的清单1，重新打开按钮pressed=true",
+    "cleanup": "测试前0，取消测试标记后我的清单0"
+  },
+  "scope": "当前987条目录的指定交互冒烟检查，非所有商品逐图人工检查。"
+}

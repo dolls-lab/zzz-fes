@@ -1,0 +1,1212 @@
+{
+  "boothFacts": {
+    "number": "A07",
+    "zone": "A",
+    "name": "三分甜麦麦薯饼",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "麦O劳美味大汉堡",
+      "xhsId": "639531994",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82",
+      "verifiedAt": "2026-11-26"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+    "sourceImageCount": 8,
+    "note": "完整总菜单中蓝色标题为麦麦；第二弹细节图优先于旧总菜单，排除了其他作者重复作品。两款一日店长小卡另标寄售作者，不自动计入麦麦满赠。"
+  },
+  "checkedAt": "2026-11-26",
+  "unreadable": [
+    {
+      "field": "部分角色与卡套名",
+      "note": "两处角色、卡套原名未可靠辨清，明确保留待核，不填猜测。"
+    },
+    {
+      "field": "签绘实际图案",
+      "note": "作者仅提供问号示意；已标placeholder。"
+    },
+    {
+      "field": "满赠叠加规则",
+      "note": "50档可叠加；100/129与其他档能否同时领取未明确。"
+    }
+  ],
+  "products": [
+    {
+      "id": "a07-hamburger-angels-badge",
+      "name": "妄想天使·双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-badge.webp",
+        "alt": "妄想天使·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 101,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-wallcloth",
+      "name": "妄想天使·挂布",
+      "category": "海报",
+      "price": 24,
+      "unit": "",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-wallcloth.webp",
+        "alt": "妄想天使·挂布 · 原摊宣独立裁图",
+        "sourceWidth": 277,
+        "sourceHeight": 133,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-sticker-pack",
+      "name": "妄想天使·闪砂贴纸包",
+      "category": "贴纸",
+      "price": 12,
+      "unit": "包",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "按整包售卖，不拆开图中角色。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-sticker-pack.webp",
+        "alt": "妄想天使·闪砂贴纸包 · 原摊宣独立裁图",
+        "sourceWidth": 153,
+        "sourceHeight": 131,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-stand-1",
+      "name": "妄想天使·爱芮·变色龙亚克力立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-stand-1.webp",
+        "alt": "妄想天使·爱芮·变色龙亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 93,
+        "sourceHeight": 137,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-magnet-1",
+      "name": "妄想天使·爱芮·磨砂板亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 19,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-magnet-1.webp",
+        "alt": "妄想天使·爱芮·磨砂板亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 98,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-stand-2",
+      "name": "妄想天使·千夏·变色龙亚克力立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-stand-2.webp",
+        "alt": "妄想天使·千夏·变色龙亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 97,
+        "sourceHeight": 138,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-magnet-2",
+      "name": "妄想天使·千夏·磨砂板亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 19,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-magnet-2.webp",
+        "alt": "妄想天使·千夏·磨砂板亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 100,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-stand-3",
+      "name": "妄想天使·南宫羽·变色龙亚克力立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-stand-3.webp",
+        "alt": "妄想天使·南宫羽·变色龙亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 100,
+        "sourceHeight": 140,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-magnet-3",
+      "name": "妄想天使·南宫羽·磨砂板亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 19,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-magnet-3.webp",
+        "alt": "妄想天使·南宫羽·磨砂板亚克力冰箱贴 · 原摊宣独立裁图",
+        "sourceWidth": 100,
+        "sourceHeight": 102,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-transfer",
+      "name": "妄想天使·转印贴＋半切闪砂贴纸",
+      "category": "贴纸",
+      "price": 12,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "原帖按套售卖。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-transfer.webp",
+        "alt": "妄想天使·转印贴＋半切闪砂贴纸 · 原摊宣独立裁图",
+        "sourceWidth": 148,
+        "sourceHeight": 184,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-porcelain-cards",
+      "name": "妄想天使·白瓷小卡组合装",
+      "category": "卡片",
+      "price": 16,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "正反图共同展示，整套16元，不拆单卡。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-porcelain-cards.webp",
+        "alt": "妄想天使·白瓷小卡组合装 · 原摊宣独立裁图",
+        "sourceWidth": 242,
+        "sourceHeight": 175,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-angels-egg-badges",
+      "name": "妄想天使·双闪蛋形徽章套组",
+      "category": "徽章",
+      "price": 28,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "三枚一套。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-angels-egg-badges.webp",
+        "alt": "妄想天使·双闪蛋形徽章套组 · 原摊宣独立裁图",
+        "sourceWidth": 208,
+        "sourceHeight": 114,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-trio-hot-card",
+      "name": "挽挽挽昼·烫色小卡",
+      "category": "卡片",
+      "price": 6,
+      "unit": "张",
+      "characters": [
+        "挽昼"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-trio-hot-card.webp",
+        "alt": "挽挽挽昼·烫色小卡 · 原摊宣独立裁图",
+        "sourceWidth": 96,
+        "sourceHeight": 135,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-trio-stick-1",
+      "name": "挽挽挽昼·艾尔妲·木制打卡棒",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-trio-stick-1.webp",
+        "alt": "挽挽挽昼·艾尔妲·木制打卡棒 · 原摊宣独立裁图",
+        "sourceWidth": 111,
+        "sourceHeight": 108,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-trio-stick-2",
+      "name": "挽挽挽昼·林德薇恩·木制打卡棒",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-trio-stick-2.webp",
+        "alt": "挽挽挽昼·林德薇恩·木制打卡棒 · 原摊宣独立裁图",
+        "sourceWidth": 101,
+        "sourceHeight": 121,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-trio-stick-3",
+      "name": "挽挽挽昼·德蕾琪娜·木制打卡棒",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-trio-stick-3.webp",
+        "alt": "挽挽挽昼·德蕾琪娜·木制打卡棒 · 原摊宣独立裁图",
+        "sourceWidth": 159,
+        "sourceHeight": 77,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-milk-coaster-1",
+      "name": "奶茶时间·蕾米埃尔·杯垫",
+      "category": "生活用品",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-milk-coaster-1.webp",
+        "alt": "奶茶时间·蕾米埃尔·杯垫 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-milk-stand-1",
+      "name": "奶茶时间·蕾米埃尔·彩窗厚立",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-milk-stand-1.webp",
+        "alt": "奶茶时间·蕾米埃尔·彩窗厚立 · 原摊宣独立裁图",
+        "sourceWidth": 88,
+        "sourceHeight": 69,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-milk-coaster-2",
+      "name": "奶茶时间·可可·杯垫",
+      "category": "生活用品",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "可可"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-milk-coaster-2.webp",
+        "alt": "奶茶时间·可可·杯垫 · 原摊宣独立裁图",
+        "sourceWidth": 91,
+        "sourceHeight": 79,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-milk-stand-2",
+      "name": "奶茶时间·可可·彩窗厚立",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "可可"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-milk-stand-2.webp",
+        "alt": "奶茶时间·可可·彩窗厚立 · 原摊宣独立裁图",
+        "sourceWidth": 80,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-milk-stamp-set",
+      "name": "奶茶时间·双烫邮票组",
+      "category": "卡片",
+      "price": 8,
+      "unit": "套",
+      "characters": [
+        "蕾米埃尔",
+        "可可"
+      ],
+      "note": "两张一套。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-milk-stamp-set.webp",
+        "alt": "奶茶时间·双烫邮票组 · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 103,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-vampire-cd-card",
+      "name": "克拉蕾＆洛克茜·双烫CD明信片",
+      "category": "明信片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "note": "原图同一件卡片的双面/外包装展示。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-vampire-cd-card.webp",
+        "alt": "克拉蕾＆洛克茜·双烫CD明信片 · 原摊宣独立裁图",
+        "sourceWidth": 154,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-card-holder",
+      "name": "布梦卡套（原款名待核）",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [],
+      "note": "款名字体小；15元与卡套类型清楚，前后为同一件。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-card-holder.webp",
+        "alt": "布梦卡套（原款名待核） · 原摊宣独立裁图",
+        "sourceWidth": 136,
+        "sourceHeight": 129,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      },
+      "sourceKey": "a07-hamburger-part2",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a07-hamburger-card-holder"
+      }
+    },
+    {
+      "id": "a07-hamburger-manager-card-1",
+      "name": "一日店长·雨果·触感膜小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "张",
+      "characters": [
+        "雨果"
+      ],
+      "note": "寄售：黄发带温水手洗红围巾；5.4×8.5cm，双面对裱触感膜。原帖声明以宣图/现场实物为准，不能按旧总菜单设计稿认货。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "creatorName": "黄发带温水手洗红围巾（寄售）",
+      "promotionExclusion": "麦麦满赠仅限本人制品；寄售商品不擅自计入。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-manager-card-1.webp",
+        "alt": "一日店长·雨果·触感膜小卡 · 原摊宣独立裁图",
+        "sourceWidth": 327,
+        "sourceHeight": 421,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-manager-card-2",
+      "name": "一日店长·薇薇安·触感膜小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "张",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "寄售：黄发带温水手洗红围巾；5.4×8.5cm，双面对裱触感膜。原帖声明以宣图/现场实物为准，不能按旧总菜单设计稿认货。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "creatorName": "黄发带温水手洗红围巾（寄售）",
+      "promotionExclusion": "麦麦满赠仅限本人制品；寄售商品不擅自计入。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-manager-card-2.webp",
+        "alt": "一日店长·薇薇安·触感膜小卡 · 原摊宣独立裁图",
+        "sourceWidth": 327,
+        "sourceHeight": 421,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-calydon-cards",
+      "name": "卡吕冬之子·异形双烫明信片套组",
+      "category": "明信片",
+      "price": 8,
+      "unit": "组",
+      "characters": [
+        "凯撒",
+        "露西",
+        "派派",
+        "莱特",
+        "柏妮思",
+        "波可娜"
+      ],
+      "note": "唱片形9.8×9.8cm一张，拨片形3.2×2.6cm两张，三张为一组。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-calydon-cards.webp",
+        "alt": "卡吕冬之子·异形双烫明信片套组 · 原摊宣独立裁图",
+        "sourceWidth": 974,
+        "sourceHeight": 573,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-green-mini-badge",
+      "name": "绿色角色图示款·双闪迷你徽章",
+      "category": "徽章",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "可琳"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-green-mini-badge.webp",
+        "alt": "绿色角色图示款·双闪迷你徽章 · 原摊宣独立裁图",
+        "sourceWidth": 98,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-piper-badge",
+      "name": "派派·双闪长方徽章",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "派派"
+      ],
+      "note": "4.4×7cm，红铜拉丝闪底；少量余量。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-piper-badge.webp",
+        "alt": "派派·双闪长方徽章 · 原摊宣独立裁图",
+        "sourceWidth": 259,
+        "sourceHeight": 379,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-piper-card",
+      "name": "派派·哑膜小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "派派"
+      ],
+      "note": "5.4×8.5cm，哑膜对裱小卡；正反为同一张。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-piper-card.webp",
+        "alt": "派派·哑膜小卡 · 原摊宣独立裁图",
+        "sourceWidth": 600,
+        "sourceHeight": 543,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-phaethon-thick-1",
+      "name": "法厄同·彩窗厚亚克力立牌·图示款1",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "9×7cm；两种双人图案分别售卖。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-thick-1.webp",
+        "alt": "法厄同·彩窗厚亚克力立牌·图示款1 · 原摊宣独立裁图",
+        "sourceWidth": 349,
+        "sourceHeight": 286,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-phaethon-thick-2",
+      "name": "法厄同·彩窗厚亚克力立牌·图示款2",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "9×7cm；两种双人图案分别售卖。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-thick-2.webp",
+        "alt": "法厄同·彩窗厚亚克力立牌·图示款2 · 原摊宣独立裁图",
+        "sourceWidth": 340,
+        "sourceHeight": 268,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-phaethon-stickers",
+      "name": "法厄同·闪砂全切贴纸包",
+      "category": "贴纸",
+      "price": 8,
+      "unit": "包",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "6×8cm，一套两张。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-stickers.webp",
+        "alt": "法厄同·闪砂全切贴纸包 · 原摊宣独立裁图",
+        "sourceWidth": 528,
+        "sourceHeight": 409,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-phaethon-fan",
+      "name": "法厄同·彩窗透扇",
+      "category": "生活用品",
+      "price": 8,
+      "unit": "把",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "17.5×17.5cm，少量余量。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-fan.webp",
+        "alt": "法厄同·彩窗透扇 · 原摊宣独立裁图",
+        "sourceWidth": 483,
+        "sourceHeight": 705,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-phaethon-cd",
+      "name": "法厄同·仿CD亚克力套组",
+      "category": "摆件",
+      "price": 28,
+      "unit": "组",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "13.8×11.8cm亚克力CD盒、11×11cm仿CD彩窗亚克力、棉彩纸明信片，整组28元。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-phaethon-cd.webp",
+        "alt": "法厄同·仿CD亚克力套组 · 原摊宣独立裁图",
+        "sourceWidth": 851,
+        "sourceHeight": 342,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-concert-stand",
+      "name": "演奏时间！·彩窗满版三插立牌",
+      "category": "摆件",
+      "price": 38,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃",
+        "伊埃斯"
+      ],
+      "note": "14×21cm；使用第二弹明确最终宣图，不重复录入旧总菜单设计稿。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-concert-stand.webp",
+        "alt": "演奏时间！·彩窗满版三插立牌 · 原摊宣独立裁图",
+        "sourceWidth": 527,
+        "sourceHeight": 314,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-concert-stamps",
+      "name": "演奏时间！·双烫邮票组",
+      "category": "卡片",
+      "price": 8,
+      "unit": "套",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "4.5×6.5cm，一套两张。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-concert-stamps.webp",
+        "alt": "演奏时间！·双烫邮票组 · 原摊宣独立裁图",
+        "sourceWidth": 453,
+        "sourceHeight": 315,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-fione-badge",
+      "name": "菲欧妮·大椭圆徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-fione-badge.webp",
+        "alt": "菲欧妮·大椭圆徽章 · 原摊宣独立裁图",
+        "sourceWidth": 99,
+        "sourceHeight": 150,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-8.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-fione-tag",
+      "name": "菲欧妮·花边标签",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-fione-tag.webp",
+        "alt": "菲欧妮·花边标签 · 原摊宣独立裁图",
+        "sourceWidth": 77,
+        "sourceHeight": 124,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-8.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-fione-syringe",
+      "name": "菲欧妮·针筒邮票套组",
+      "category": "卡片",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "针筒/药丸两种图案按套组，不拆成单张或单枚。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-fione-syringe.webp",
+        "alt": "菲欧妮·针筒邮票套组 · 原摊宣独立裁图",
+        "sourceWidth": 114,
+        "sourceHeight": 147,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-8.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-fione-capsule",
+      "name": "菲欧妮·药丸徽章套组",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "针筒/药丸两种图案按套组，不拆成单张或单枚。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-fione-capsule.webp",
+        "alt": "菲欧妮·药丸徽章套组 · 原摊宣独立裁图",
+        "sourceWidth": 129,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-8.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-follow-card",
+      "name": "关注麦麦小红书赠·哲铃明信片",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "关注麦O劳美味大汉堡小红书领取1张；原图两面不拆开。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "type": "follow-account"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-follow-card.webp",
+        "alt": "关注麦麦小红书赠·哲铃明信片 · 原摊宣独立裁图",
+        "sourceWidth": 105,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cupsleeve-1",
+      "name": "麦麦随单附赠·蕾米埃尔杯套",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "随单附赠；原图写蕾米、可可杯套各×1。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "type": "with-order"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cupsleeve-1.webp",
+        "alt": "麦麦随单附赠·蕾米埃尔杯套 · 原摊宣独立裁图",
+        "sourceWidth": 137,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cupsleeve-2",
+      "name": "麦麦随单附赠·可可杯套",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "可可"
+      ],
+      "note": "随单附赠；原图写蕾米、可可杯套各×1。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "type": "with-order"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cupsleeve-2.webp",
+        "alt": "麦麦随单附赠·可可杯套 · 原摊宣独立裁图",
+        "sourceWidth": 139,
+        "sourceHeight": 62,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cards-1",
+      "name": "麦麦满50赠·方卡套组·妄想天使",
+      "category": "满赠",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "仅麦麦本人制品满50元；方卡三套选一，可叠加，并赠白卡纸袋一个。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 50,
+        "repeatable": true,
+        "chooseOneGroup": "a07-hamburger-cards"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cards-1.webp",
+        "alt": "麦麦满50赠·方卡套组·妄想天使 · 原摊宣独立裁图",
+        "sourceWidth": 199,
+        "sourceHeight": 71,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cards-2",
+      "name": "麦麦满50赠·方卡套组·法厄同",
+      "category": "满赠",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "仅麦麦本人制品满50元；方卡三套选一，可叠加，并赠白卡纸袋一个。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 50,
+        "repeatable": true,
+        "chooseOneGroup": "a07-hamburger-cards"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cards-2.webp",
+        "alt": "麦麦满50赠·方卡套组·法厄同 · 原摊宣独立裁图",
+        "sourceWidth": 204,
+        "sourceHeight": 76,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cards-3",
+      "name": "麦麦满50赠·方卡套组·三挽昼",
+      "category": "满赠",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "林德薇恩",
+        "艾尔妲",
+        "德蕾琪娜"
+      ],
+      "note": "仅麦麦本人制品满50元；方卡三套选一，可叠加，并赠白卡纸袋一个。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 50,
+        "repeatable": true,
+        "chooseOneGroup": "a07-hamburger-cards"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cards-3.webp",
+        "alt": "麦麦满50赠·方卡套组·三挽昼 · 原摊宣独立裁图",
+        "sourceWidth": 196,
+        "sourceHeight": 70,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-bag",
+      "name": "麦麦满50赠·白卡纸袋",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "蕾米埃尔"
+      ],
+      "note": "仅麦麦本人制品满50元；与三选一方卡同时赠送，原图正反面合为一个。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 50,
+        "repeatable": true
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-bag.webp",
+        "alt": "麦麦满50赠·白卡纸袋 · 原摊宣独立裁图",
+        "sourceWidth": 207,
+        "sourceHeight": 196,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-stamps",
+      "name": "麦麦满100赠·烫色邮票套组",
+      "category": "满赠",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "仅麦麦本人制品满100元；未说明100档与50档是否叠加。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 100,
+        "stacking": "unspecified"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-stamps.webp",
+        "alt": "麦麦满100赠·烫色邮票套组 · 原摊宣独立裁图",
+        "sourceWidth": 131,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-sketch",
+      "name": "麦麦满129赠·随机签绘卡",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [],
+      "note": "仅麦麦本人制品满129元，每日15份，随机签绘；原图只有问号占位示意，不是实际签绘图案。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "imageStatus": "placeholder",
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 129,
+        "dailyLimit": 15,
+        "selection": "random"
+      },
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+      "creatorName": "麦O劳美味大汉堡",
+      "image": {
+        "src": "assets/a07-hamburger-part2/products/a07-hamburger-gift-sketch.webp",
+        "alt": "麦麦满129赠·随机签绘卡 · 原摊宣独立裁图",
+        "sourceWidth": 132,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      },
+      "sourceKey": "a07-hamburger-part2",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a07-hamburger-gift-sketch"
+      }
+    }
+  ],
+  "counts": {
+    "products": 49,
+    "independentProductImages": 49
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

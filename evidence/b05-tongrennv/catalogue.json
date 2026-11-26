@@ -1,0 +1,2177 @@
+{
+  "boothFacts": {
+    "number": "B05",
+    "name": "大狗嚼嚼嚼"
+  },
+  "unreadable": [
+    {
+      "field": "random_coaster_characters",
+      "reason": "21款随机杯垫未逐款印角色名；用原图序号供选图，避免猜角色。"
+    },
+    {
+      "field": "hidden_cards",
+      "reason": "菜单中随机杯垫图下方额外两张标满赠，与35元满赠卡图一致；未当作第22/23款杯垫出售。"
+    }
+  ],
+  "products": [
+    {
+      "id": "b05-tn-secret-1",
+      "name": "TOP SECRET FILE随机杯垫·1号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-1.webp",
+        "alt": "TOP SECRET FILE随机杯垫·1号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-1"
+      }
+    },
+    {
+      "id": "b05-tn-secret-2",
+      "name": "TOP SECRET FILE随机杯垫·2号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-2.webp",
+        "alt": "TOP SECRET FILE随机杯垫·2号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-2"
+      }
+    },
+    {
+      "id": "b05-tn-secret-3",
+      "name": "TOP SECRET FILE随机杯垫·3号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-3.webp",
+        "alt": "TOP SECRET FILE随机杯垫·3号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-3"
+      }
+    },
+    {
+      "id": "b05-tn-secret-4",
+      "name": "TOP SECRET FILE随机杯垫·4号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-4.webp",
+        "alt": "TOP SECRET FILE随机杯垫·4号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-4"
+      }
+    },
+    {
+      "id": "b05-tn-secret-5",
+      "name": "TOP SECRET FILE随机杯垫·5号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-5.webp",
+        "alt": "TOP SECRET FILE随机杯垫·5号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-5"
+      }
+    },
+    {
+      "id": "b05-tn-secret-6",
+      "name": "TOP SECRET FILE随机杯垫·6号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-6.webp",
+        "alt": "TOP SECRET FILE随机杯垫·6号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-6"
+      }
+    },
+    {
+      "id": "b05-tn-secret-7",
+      "name": "TOP SECRET FILE随机杯垫·7号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-7.webp",
+        "alt": "TOP SECRET FILE随机杯垫·7号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-7"
+      }
+    },
+    {
+      "id": "b05-tn-secret-8",
+      "name": "TOP SECRET FILE随机杯垫·8号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-8.webp",
+        "alt": "TOP SECRET FILE随机杯垫·8号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-8"
+      }
+    },
+    {
+      "id": "b05-tn-secret-9",
+      "name": "TOP SECRET FILE随机杯垫·9号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-9.webp",
+        "alt": "TOP SECRET FILE随机杯垫·9号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-9"
+      }
+    },
+    {
+      "id": "b05-tn-secret-10",
+      "name": "TOP SECRET FILE随机杯垫·10号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-10.webp",
+        "alt": "TOP SECRET FILE随机杯垫·10号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-secret-11",
+      "name": "TOP SECRET FILE随机杯垫·11号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-11.webp",
+        "alt": "TOP SECRET FILE随机杯垫·11号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-secret-12",
+      "name": "TOP SECRET FILE随机杯垫·12号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-12.webp",
+        "alt": "TOP SECRET FILE随机杯垫·12号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-secret-13",
+      "name": "TOP SECRET FILE随机杯垫·13号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-13.webp",
+        "alt": "TOP SECRET FILE随机杯垫·13号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-13"
+      }
+    },
+    {
+      "id": "b05-tn-secret-14",
+      "name": "TOP SECRET FILE随机杯垫·14号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-14.webp",
+        "alt": "TOP SECRET FILE随机杯垫·14号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-14"
+      }
+    },
+    {
+      "id": "b05-tn-secret-15",
+      "name": "TOP SECRET FILE随机杯垫·15号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-15.webp",
+        "alt": "TOP SECRET FILE随机杯垫·15号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-15"
+      }
+    },
+    {
+      "id": "b05-tn-secret-16",
+      "name": "TOP SECRET FILE随机杯垫·16号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-16.webp",
+        "alt": "TOP SECRET FILE随机杯垫·16号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-16"
+      }
+    },
+    {
+      "id": "b05-tn-secret-17",
+      "name": "TOP SECRET FILE随机杯垫·17号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-17.webp",
+        "alt": "TOP SECRET FILE随机杯垫·17号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-17"
+      }
+    },
+    {
+      "id": "b05-tn-secret-18",
+      "name": "TOP SECRET FILE随机杯垫·18号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-18.webp",
+        "alt": "TOP SECRET FILE随机杯垫·18号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-18"
+      }
+    },
+    {
+      "id": "b05-tn-secret-19",
+      "name": "TOP SECRET FILE随机杯垫·19号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-19.webp",
+        "alt": "TOP SECRET FILE随机杯垫·19号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-secret-20",
+      "name": "TOP SECRET FILE随机杯垫·20号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-20.webp",
+        "alt": "TOP SECRET FILE随机杯垫·20号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-secret-21",
+      "name": "TOP SECRET FILE随机杯垫·21号",
+      "sourceImage": 1,
+      "price": null,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
+      "unit": "个",
+      "priceLabel": "10元/袋（3张随机）",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-21.webp",
+        "alt": "TOP SECRET FILE随机杯垫·21号 · 原摊宣独立裁图",
+        "sourceWidth": 70,
+        "sourceHeight": 65,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-secret-set",
+      "name": "TOP SECRET FILE杯垫21款全套",
+      "sourceImage": 1,
+      "price": 70,
+      "category": "杯垫",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "浅羽悠真",
+        "莱卡恩",
+        "铃",
+        "哲",
+        "南宫羽",
+        "千夏",
+        "爱芮",
+        "薇薇安",
+        "仪玄",
+        "叶瞬光"
+      ],
+      "note": "21款全套70元，赠海报一张。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-secret-set.webp",
+        "alt": "TOP SECRET FILE杯垫21款全套 · 原摊宣独立裁图",
+        "sourceWidth": 216,
+        "sourceHeight": 484,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-set"
+      }
+    },
+    {
+      "id": "b05-tn-secret-poster-gift",
+      "name": "杯垫全套附赠海报",
+      "sourceImage": 1,
+      "price": null,
+      "category": "海报",
+      "acquisition": "gift",
+      "characters": [],
+      "note": "购入全套SET赠海报一张；菜单未单独展示海报图案。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "not-shown",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-secret-poster-gift"
+      }
+    },
+    {
+      "id": "b05-tn-shoota-photo0",
+      "name": "SHOOTA LOVE四宫格相纸·南宫羽",
+      "sourceImage": 1,
+      "price": 6,
+      "category": "相纸",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "四宫格为一张相纸。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-shoota-photo0.webp",
+        "alt": "SHOOTA LOVE四宫格相纸·南宫羽 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-shoota-stand0",
+      "name": "SHOOTA LOVE满版亚克力立牌·南宫羽",
+      "sourceImage": 1,
+      "price": 45,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-shoota-stand0.webp",
+        "alt": "SHOOTA LOVE满版亚克力立牌·南宫羽 · 原摊宣独立裁图",
+        "sourceWidth": 79,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-shoota-photo1",
+      "name": "SHOOTA LOVE四宫格相纸·爱芮",
+      "sourceImage": 1,
+      "price": 6,
+      "category": "相纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "四宫格为一张相纸。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-shoota-photo1.webp",
+        "alt": "SHOOTA LOVE四宫格相纸·爱芮 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-shoota-stand1",
+      "name": "SHOOTA LOVE满版亚克力立牌·爱芮",
+      "sourceImage": 1,
+      "price": 45,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-shoota-stand1.webp",
+        "alt": "SHOOTA LOVE满版亚克力立牌·爱芮 · 原摊宣独立裁图",
+        "sourceWidth": 79,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-shoota-photo2",
+      "name": "SHOOTA LOVE四宫格相纸·千夏",
+      "sourceImage": 1,
+      "price": 6,
+      "category": "相纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "四宫格为一张相纸。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-shoota-photo2.webp",
+        "alt": "SHOOTA LOVE四宫格相纸·千夏 · 原摊宣独立裁图",
+        "sourceWidth": 74,
+        "sourceHeight": 92,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-shoota-stand2",
+      "name": "SHOOTA LOVE满版亚克力立牌·千夏",
+      "sourceImage": 1,
+      "price": 45,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-shoota-stand2.webp",
+        "alt": "SHOOTA LOVE满版亚克力立牌·千夏 · 原摊宣独立裁图",
+        "sourceWidth": 79,
+        "sourceHeight": 100,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-shoota-pc-set",
+      "name": "SHOOTA LOVE明信片三张套组",
+      "sourceImage": 1,
+      "price": 10,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-shoota-pc-set.webp",
+        "alt": "SHOOTA LOVE明信片三张套组 · 原摊宣独立裁图",
+        "sourceWidth": 253,
+        "sourceHeight": 106,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-half-badge",
+      "name": "半醒悠时·双闪吧唧",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-half-badge.webp",
+        "alt": "半醒悠时·双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 95,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-half-card",
+      "name": "半醒悠时·双面小卡",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-half-card.webp",
+        "alt": "半醒悠时·双面小卡 · 原摊宣独立裁图",
+        "sourceWidth": 122,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-half-photo",
+      "name": "半醒悠时·烫色拍立得",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-half-photo.webp",
+        "alt": "半醒悠时·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 96,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-half-mahjong",
+      "name": "半醒悠时·亚克力麻将",
+      "sourceImage": 1,
+      "price": 35,
+      "category": "麻将",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-half-mahjong.webp",
+        "alt": "半醒悠时·亚克力麻将 · 原摊宣独立裁图",
+        "sourceWidth": 133,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-cat-badge",
+      "name": "HIS CAT·双闪吧唧",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-cat-badge.webp",
+        "alt": "HIS CAT·双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 98,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-cat-card",
+      "name": "HIS CAT·双面小卡",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-cat-card.webp",
+        "alt": "HIS CAT·双面小卡 · 原摊宣独立裁图",
+        "sourceWidth": 133,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-cat-photo",
+      "name": "HIS CAT·烫色拍立得",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-cat-photo.webp",
+        "alt": "HIS CAT·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 99,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-cat-heart",
+      "name": "HIS CAT·亚克力心砖",
+      "sourceImage": 1,
+      "price": 45,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-cat-heart.webp",
+        "alt": "HIS CAT·亚克力心砖 · 原摊宣独立裁图",
+        "sourceWidth": 134,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-melody-badge",
+      "name": "MELODY STAGE·双闪吧唧",
+      "sourceImage": 1,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-melody-badge.webp",
+        "alt": "MELODY STAGE·双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 97,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-melody-card",
+      "name": "MELODY STAGE·双面小卡",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-melody-card.webp",
+        "alt": "MELODY STAGE·双面小卡 · 原摊宣独立裁图",
+        "sourceWidth": 132,
+        "sourceHeight": 99,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-melody-stick",
+      "name": "MELODY STAGE·爱心打卡棒",
+      "sourceImage": 1,
+      "price": 5,
+      "category": "打卡棒",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-melody-stick.webp",
+        "alt": "MELODY STAGE·爱心打卡棒 · 原摊宣独立裁图",
+        "sourceWidth": 98,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-melody-phone",
+      "name": "MELODY STAGE·亚克力仿手机挂件",
+      "sourceImage": 1,
+      "price": 35,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-melody-phone.webp",
+        "alt": "MELODY STAGE·亚克力仿手机挂件 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-bed-badge0",
+      "name": "睡前故事·吧唧·A款",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-bed-badge0.webp",
+        "alt": "睡前故事·吧唧·A款 · 原摊宣独立裁图",
+        "sourceWidth": 99,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-bed-badge1",
+      "name": "睡前故事·吧唧·B款",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-bed-badge1.webp",
+        "alt": "睡前故事·吧唧·B款 · 原摊宣独立裁图",
+        "sourceWidth": 103,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-bed-card0",
+      "name": "睡前故事·卡片·A款",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-bed-card0.webp",
+        "alt": "睡前故事·卡片·A款 · 原摊宣独立裁图",
+        "sourceWidth": 120,
+        "sourceHeight": 90,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-bed-card1",
+      "name": "睡前故事·卡片·B款",
+      "sourceImage": 1,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-bed-card1.webp",
+        "alt": "睡前故事·卡片·B款 · 原摊宣独立裁图",
+        "sourceWidth": 133,
+        "sourceHeight": 90,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-bed-mahjong0",
+      "name": "睡前故事·麻将·A款",
+      "sourceImage": 1,
+      "price": 35,
+      "category": "麻将",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-bed-mahjong0.webp",
+        "alt": "睡前故事·麻将·A款 · 原摊宣独立裁图",
+        "sourceWidth": 128,
+        "sourceHeight": 83,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-bed-mahjong1",
+      "name": "睡前故事·麻将·B款",
+      "sourceImage": 1,
+      "price": 35,
+      "category": "麻将",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-bed-mahjong1.webp",
+        "alt": "睡前故事·麻将·B款 · 原摊宣独立裁图",
+        "sourceWidth": 132,
+        "sourceHeight": 83,
+        "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
+      }
+    },
+    {
+      "id": "b05-tn-summer-card",
+      "name": "夏日特调·双面小卡",
+      "sourceImage": 2,
+      "price": 3,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-summer-card.webp",
+        "alt": "夏日特调·双面小卡 · 原摊宣独立裁图",
+        "sourceWidth": 96,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-summer-pc",
+      "name": "夏日特调·加购明信片",
+      "sourceImage": 2,
+      "price": 3,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-summer-pc.webp",
+        "alt": "夏日特调·加购明信片 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-summer-brick",
+      "name": "夏日特调·亚克力砖",
+      "sourceImage": 2,
+      "price": 50,
+      "category": "亚克力砖",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-summer-brick.webp",
+        "alt": "夏日特调·亚克力砖 · 原摊宣独立裁图",
+        "sourceWidth": 96,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-summer-stand",
+      "name": "夏日特调·亚克力立牌",
+      "sourceImage": 2,
+      "price": 35,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-summer-stand.webp",
+        "alt": "夏日特调·亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 98,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-manager-badge",
+      "name": "一日店长·双闪吧唧",
+      "sourceImage": 2,
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-manager-badge.webp",
+        "alt": "一日店长·双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 96,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-manager-plaque",
+      "name": "一日店长·亚克力挂牌",
+      "sourceImage": 2,
+      "price": 35,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "旧款余量；以现场库存为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-manager-plaque.webp",
+        "alt": "一日店长·亚克力挂牌 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 97,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-aria0",
+      "name": "小动物厚切亚克力立牌·爱芮·1款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-aria0.webp",
+        "alt": "小动物厚切亚克力立牌·爱芮·1款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-aria1",
+      "name": "小动物厚切亚克力立牌·爱芮·2款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-aria1.webp",
+        "alt": "小动物厚切亚克力立牌·爱芮·2款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-aria2",
+      "name": "小动物厚切亚克力立牌·爱芮·3款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-aria2.webp",
+        "alt": "小动物厚切亚克力立牌·爱芮·3款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-aria3",
+      "name": "小动物厚切亚克力立牌·爱芮·4款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-aria3.webp",
+        "alt": "小动物厚切亚克力立牌·爱芮·4款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-aria4",
+      "name": "小动物厚切亚克力立牌·爱芮·5款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-aria4.webp",
+        "alt": "小动物厚切亚克力立牌·爱芮·5款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-aria5",
+      "name": "小动物厚切亚克力立牌·爱芮·6款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-aria5.webp",
+        "alt": "小动物厚切亚克力立牌·爱芮·6款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-aria6",
+      "name": "小动物厚切亚克力立牌·爱芮·7款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-aria6.webp",
+        "alt": "小动物厚切亚克力立牌·爱芮·7款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-aria7",
+      "name": "小动物厚切亚克力立牌·爱芮·8款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-aria7.webp",
+        "alt": "小动物厚切亚克力立牌·爱芮·8款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-nangong0",
+      "name": "小动物厚切亚克力立牌·南宫羽·1款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-nangong0.webp",
+        "alt": "小动物厚切亚克力立牌·南宫羽·1款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-nangong1",
+      "name": "小动物厚切亚克力立牌·南宫羽·2款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-nangong1.webp",
+        "alt": "小动物厚切亚克力立牌·南宫羽·2款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-nangong2",
+      "name": "小动物厚切亚克力立牌·南宫羽·3款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-nangong2.webp",
+        "alt": "小动物厚切亚克力立牌·南宫羽·3款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-nangong3",
+      "name": "小动物厚切亚克力立牌·南宫羽·4款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-nangong3.webp",
+        "alt": "小动物厚切亚克力立牌·南宫羽·4款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-nangong4",
+      "name": "小动物厚切亚克力立牌·南宫羽·5款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-nangong4.webp",
+        "alt": "小动物厚切亚克力立牌·南宫羽·5款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-nangong5",
+      "name": "小动物厚切亚克力立牌·南宫羽·6款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-nangong5.webp",
+        "alt": "小动物厚切亚克力立牌·南宫羽·6款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-nangong6",
+      "name": "小动物厚切亚克力立牌·南宫羽·7款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-nangong6.webp",
+        "alt": "小动物厚切亚克力立牌·南宫羽·7款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-sunna0",
+      "name": "小动物厚切亚克力立牌·千夏·1款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-sunna0.webp",
+        "alt": "小动物厚切亚克力立牌·千夏·1款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-sunna1",
+      "name": "小动物厚切亚克力立牌·千夏·2款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-sunna1.webp",
+        "alt": "小动物厚切亚克力立牌·千夏·2款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-sunna2",
+      "name": "小动物厚切亚克力立牌·千夏·3款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-sunna2.webp",
+        "alt": "小动物厚切亚克力立牌·千夏·3款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-sunna3",
+      "name": "小动物厚切亚克力立牌·千夏·4款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-sunna3.webp",
+        "alt": "小动物厚切亚克力立牌·千夏·4款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-sunna4",
+      "name": "小动物厚切亚克力立牌·千夏·5款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-sunna4.webp",
+        "alt": "小动物厚切亚克力立牌·千夏·5款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-sunna5",
+      "name": "小动物厚切亚克力立牌·千夏·6款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-sunna5.webp",
+        "alt": "小动物厚切亚克力立牌·千夏·6款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-haru0",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·1款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-haru0.webp",
+        "alt": "小动物厚切亚克力立牌·浅羽悠真·1款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-haru1",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·2款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-haru1.webp",
+        "alt": "小动物厚切亚克力立牌·浅羽悠真·2款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-haru2",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·3款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-haru2.webp",
+        "alt": "小动物厚切亚克力立牌·浅羽悠真·3款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-haru3",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·4款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-haru3.webp",
+        "alt": "小动物厚切亚克力立牌·浅羽悠真·4款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-haru4",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·5款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-haru4.webp",
+        "alt": "小动物厚切亚克力立牌·浅羽悠真·5款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-animal-haru5",
+      "name": "小动物厚切亚克力立牌·浅羽悠真·6款",
+      "sourceImage": 2,
+      "price": 7,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "原菜单逐款图较小；7元/个，具体表情/余量以现场为准。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-animal-haru5.webp",
+        "alt": "小动物厚切亚克力立牌·浅羽悠真·6款 · 原摊宣独立裁图",
+        "sourceWidth": 25,
+        "sourceHeight": 25,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-stickers",
+      "name": "小动物转印贴套组",
+      "sourceImage": 2,
+      "price": 25,
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-stickers.webp",
+        "alt": "小动物转印贴套组 · 原摊宣独立裁图",
+        "sourceWidth": 263,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-pvc-heart",
+      "name": "爱心镂空PVC卡套",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "卡套",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "限定款。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-pvc-heart.webp",
+        "alt": "爱心镂空PVC卡套 · 原摊宣独立裁图",
+        "sourceWidth": 121,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-pvc-threeinch",
+      "name": "3寸PVC卡套",
+      "sourceImage": 2,
+      "price": 15,
+      "category": "卡套",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽",
+        "千夏",
+        "爱芮"
+      ],
+      "note": "限定款。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-pvc-threeinch.webp",
+        "alt": "3寸PVC卡套 · 原摊宣独立裁图",
+        "sourceWidth": 121,
+        "sourceHeight": 95,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-pvc-threeinch"
+      }
+    },
+    {
+      "id": "b05-tn-gift-any",
+      "name": "任意消费赠虚狩明信片",
+      "sourceImage": 2,
+      "price": null,
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [
+        "星见雅",
+        "仪玄",
+        "叶瞬光"
+      ],
+      "note": "仅一般路过的同人女个人消费参与，与五万五分开计算。送完即止。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-gift-any.webp",
+        "alt": "任意消费赠虚狩明信片 · 原摊宣独立裁图",
+        "sourceWidth": 164,
+        "sourceHeight": 94,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      },
+      "sourceKey": "b05-tongrennv",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b05-tn-gift-any"
+      }
+    },
+    {
+      "id": "b05-tn-gift35-0",
+      "name": "满35赠小卡·浅羽悠真",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "个人消费满35元，两款任选一张；两作者分开计算，送完即止。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-gift35-0.webp",
+        "alt": "满35赠小卡·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 93,
+        "sourceHeight": 93,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-gift35-1",
+      "name": "满35赠小卡·艾莲",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "gift",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "个人消费满35元，两款任选一张；两作者分开计算，送完即止。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-gift35-1.webp",
+        "alt": "满35赠小卡·艾莲 · 原摊宣独立裁图",
+        "sourceWidth": 91,
+        "sourceHeight": 93,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-gift88-0",
+      "name": "满88赠纸袋·浅羽悠真",
+      "sourceImage": 2,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [],
+      "note": "个人消费满88元，两款任选一款；两作者分开计算，送完即止。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-gift88-0.webp",
+        "alt": "满88赠纸袋·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-gift88-1",
+      "name": "满88赠纸袋·妄想天使",
+      "sourceImage": 2,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "gift",
+      "characters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "note": "个人消费满88元，两款任选一款；两作者分开计算，送完即止。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-gift88-1.webp",
+        "alt": "满88赠纸袋·妄想天使 · 原摊宣独立裁图",
+        "sourceWidth": 92,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-gift150",
+      "name": "满150赠幽灵亚克力三款套组",
+      "sourceImage": 2,
+      "price": null,
+      "category": "亚克力砖",
+      "acquisition": "gift",
+      "characters": [
+        "千夏",
+        "爱芮",
+        "南宫羽"
+      ],
+      "note": "个人消费满150元，赠一套共3个；两作者分开计算，送完即止。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-gift150.webp",
+        "alt": "满150赠幽灵亚克力三款套组 · 原摊宣独立裁图",
+        "sourceWidth": 195,
+        "sourceHeight": 91,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-free-card-0",
+      "name": "关注或赞藏无料卡·浅羽悠真",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "note": "关注小红书一般路过的同人女，或收藏并点赞摊宣，满足任意一条即可，数量有限。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-free-card-0.webp",
+        "alt": "关注或赞藏无料卡·浅羽悠真 · 原摊宣独立裁图",
+        "sourceWidth": 89,
+        "sourceHeight": 105,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    },
+    {
+      "id": "b05-tn-free-card-1",
+      "name": "关注或赞藏无料卡·赛维里安",
+      "sourceImage": 2,
+      "price": null,
+      "category": "卡片",
+      "acquisition": "free",
+      "characters": [
+        "赛维里安"
+      ],
+      "note": "关注小红书一般路过的同人女，或收藏并点赞摊宣，满足任意一条即可，数量有限。",
+      "unit": "个",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/6502dd370000000002013c15/6afc310f000000001b01f4f9?xsec_token=AB6aJef607yjwYSAEHFF8pdFJX6aS-8IuEGRVjdomi6XA=&xsec_source=pc_user",
+      "creatorName": "一般路过的同人女",
+      "image": {
+        "src": "assets/b05-tongrennv/products/b05-tn-free-card-1.webp",
+        "alt": "关注或赞藏无料卡·赛维里安 · 原摊宣独立裁图",
+        "sourceWidth": 93,
+        "sourceHeight": 105,
+        "sourcePoster": "assets/b05-tongrennv/menu-2.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 92,
+    "independentProductImages": 91
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

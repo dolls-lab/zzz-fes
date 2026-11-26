@@ -1,0 +1,971 @@
+{
+  "boothFacts": {
+    "number": "B08",
+    "name": "反应过来已是豪饮"
+  },
+  "products": [
+    {
+      "id": "b08-yuyi-gem-badge-0",
+      "name": "宝石系列第二弹·Eldreda·烫色水滴双闪徽章·左款",
+      "sourceImage": 1,
+      "box": [
+        251,
+        213,
+        521,
+        656
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "note": "角色名依原图英文；上下两排分别是徽章与钥匙扣，按原图标签录入。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-gem-badge-1",
+      "name": "宝石系列第二弹·Eldreda·烫色水滴双闪徽章·右款",
+      "sourceImage": 1,
+      "box": [
+        553,
+        213,
+        832,
+        656
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "note": "角色名依原图英文；上下两排分别是徽章与钥匙扣，按原图标签录入。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-gem-charm-0",
+      "name": "宝石系列第二弹·Eldreda·亚克力钥匙扣·左款",
+      "sourceImage": 1,
+      "box": [
+        247,
+        659,
+        530,
+        1023
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "note": "7cm；角色名依原图英文。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-gem-charm-1",
+      "name": "宝石系列第二弹·Eldreda·亚克力钥匙扣·右款",
+      "sourceImage": 1,
+      "box": [
+        552,
+        659,
+        836,
+        1023
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "note": "7cm；角色名依原图英文。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-gift-postcard",
+      "name": "珠光明信片（满30元赠）",
+      "sourceImage": 2,
+      "box": [
+        230,
+        522,
+        479,
+        690
+      ],
+      "price": null,
+      "category": "明信片",
+      "acquisition": "gift",
+      "characters": [],
+      "note": "满30元送珠光明信片1张，共500张。",
+      "unit": "张",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-gift-poster",
+      "name": "20×30cm小挂画（满150元赠）",
+      "sourceImage": 2,
+      "box": [
+        659,
+        493,
+        925,
+        705
+      ],
+      "price": null,
+      "category": "挂画",
+      "acquisition": "gift",
+      "characters": [],
+      "note": "满150元送20×30cm小挂画，共100幅。",
+      "unit": "幅",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-badge-0",
+      "name": "海报系列·艾莲·烫色双闪徽章",
+      "sourceImage": 3,
+      "box": [
+        77,
+        228,
+        229,
+        474
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-badge-1",
+      "name": "海报系列·星见雅·烫色双闪徽章",
+      "sourceImage": 3,
+      "box": [
+        259,
+        228,
+        412,
+        474
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-badge-2",
+      "name": "海报系列·简·烫色双闪徽章",
+      "sourceImage": 3,
+      "box": [
+        439,
+        228,
+        595,
+        474
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-badge-3",
+      "name": "海报系列·可琳·烫色双闪徽章",
+      "sourceImage": 3,
+      "box": [
+        619,
+        221,
+        784,
+        476
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-badge-4",
+      "name": "海报系列·朱鸢·烫色双闪徽章",
+      "sourceImage": 3,
+      "box": [
+        810,
+        220,
+        971,
+        476
+      ],
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "朱鸢"
+      ],
+      "note": "",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-polaroid-0",
+      "name": "海报系列·艾莲·烫色拍立得",
+      "sourceImage": 3,
+      "box": [
+        73,
+        507,
+        220,
+        724
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "6.5×10cm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-polaroid-1",
+      "name": "海报系列·星见雅·烫色拍立得",
+      "sourceImage": 3,
+      "box": [
+        226,
+        507,
+        370,
+        724
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "6.5×10cm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-polaroid-2",
+      "name": "海报系列·丽娜·烫色拍立得",
+      "sourceImage": 3,
+      "box": [
+        378,
+        507,
+        524,
+        724
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "note": "6.5×10cm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-polaroid-3",
+      "name": "海报系列·可琳·烫色拍立得",
+      "sourceImage": 3,
+      "box": [
+        529,
+        507,
+        676,
+        724
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "note": "6.5×10cm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-polaroid-4",
+      "name": "海报系列·朱鸢·烫色拍立得",
+      "sourceImage": 3,
+      "box": [
+        681,
+        507,
+        827,
+        724
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "朱鸢"
+      ],
+      "note": "6.5×10cm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-polaroid-5",
+      "name": "海报系列·简·烫色拍立得",
+      "sourceImage": 3,
+      "box": [
+        834,
+        507,
+        980,
+        724
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "6.5×10cm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-charm-0",
+      "name": "海报系列·艾莲·亚克力钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        150,
+        772,
+        301,
+        1027
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "7cm；以独立主体裁图，金属扣在原菜单中跨越其它商品不重复截入。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-charm-1",
+      "name": "海报系列·简·亚克力钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        352,
+        773,
+        501,
+        1027
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "7cm；以独立主体裁图，金属扣在原菜单中跨越其它商品不重复截入。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-charm-2",
+      "name": "海报系列·星见雅·亚克力钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        555,
+        772,
+        706,
+        1027
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "7cm；以独立主体裁图，金属扣在原菜单中跨越其它商品不重复截入。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-poster-charm-3",
+      "name": "海报系列·可琳·亚克力钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        758,
+        772,
+        908,
+        1027
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "note": "7cm；以独立主体裁图，金属扣在原菜单中跨越其它商品不重复截入。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-badge-0",
+      "name": "战斗系列·简·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        44,
+        253,
+        165,
+        378
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "58mm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-badge-1",
+      "name": "战斗系列·星见雅·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        162,
+        253,
+        284,
+        378
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "58mm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-badge-2",
+      "name": "战斗系列·伊芙琳·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        283,
+        253,
+        404,
+        378
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "58mm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-badge-3",
+      "name": "战斗系列·薇薇安·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        402,
+        253,
+        522,
+        378
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "58mm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-badge-4",
+      "name": "战斗系列·丽娜·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        521,
+        253,
+        642,
+        378
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "note": "58mm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-badge-5",
+      "name": "战斗系列·仪玄·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        641,
+        253,
+        763,
+        378
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "58mm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-badge-6",
+      "name": "战斗系列·可琳·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        761,
+        253,
+        881,
+        378
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "note": "58mm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-badge-7",
+      "name": "战斗系列·露西·双闪徽章",
+      "sourceImage": 4,
+      "box": [
+        879,
+        253,
+        1002,
+        378
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "露西"
+      ],
+      "note": "58mm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-0",
+      "name": "战斗系列·伊芙琳·烫色拍立得",
+      "sourceImage": 4,
+      "box": [
+        59,
+        443,
+        214,
+        551
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "6.5×10cm；原图卡片互有遮挡，保留实际可见内容。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-1",
+      "name": "战斗系列·艾莲·烫色拍立得",
+      "sourceImage": 4,
+      "box": [
+        154,
+        480,
+        312,
+        582
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "6.5×10cm；原图卡片互有遮挡，保留实际可见内容。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-2",
+      "name": "战斗系列·丽娜·烫色拍立得",
+      "sourceImage": 4,
+      "box": [
+        299,
+        443,
+        454,
+        551
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "note": "6.5×10cm；原图卡片互有遮挡，保留实际可见内容。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-3",
+      "name": "战斗系列·露西·烫色拍立得",
+      "sourceImage": 4,
+      "box": [
+        393,
+        480,
+        551,
+        582
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "露西"
+      ],
+      "note": "6.5×10cm；原图卡片互有遮挡，保留实际可见内容。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-4",
+      "name": "战斗系列·薇薇安·烫色拍立得",
+      "sourceImage": 4,
+      "box": [
+        530,
+        443,
+        690,
+        551
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "6.5×10cm；原图卡片互有遮挡，保留实际可见内容。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-5",
+      "name": "战斗系列·星见雅·烫色拍立得",
+      "sourceImage": 4,
+      "box": [
+        630,
+        480,
+        789,
+        582
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "6.5×10cm；原图卡片互有遮挡，保留实际可见内容。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-6",
+      "name": "战斗系列·仪玄·烫色拍立得",
+      "sourceImage": 4,
+      "box": [
+        766,
+        443,
+        924,
+        551
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "6.5×10cm；原图卡片互有遮挡，保留实际可见内容。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-7",
+      "name": "战斗系列·简·烫色拍立得",
+      "sourceImage": 4,
+      "box": [
+        868,
+        480,
+        1026,
+        582
+      ],
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "note": "6.5×10cm；原图卡片互有遮挡，保留实际可见内容。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-shikishi-0",
+      "name": "战斗系列·薇薇安·亚克力色纸",
+      "sourceImage": 4,
+      "box": [
+        70,
+        652,
+        328,
+        827
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "14×21cm；原图色纸互有遮挡。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-shikishi-1",
+      "name": "战斗系列·星见雅·亚克力色纸",
+      "sourceImage": 4,
+      "box": [
+        289,
+        667,
+        551,
+        843
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "14×21cm；原图色纸互有遮挡。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-shikishi-2",
+      "name": "战斗系列·伊芙琳·亚克力色纸",
+      "sourceImage": 4,
+      "box": [
+        518,
+        646,
+        779,
+        827
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "note": "14×21cm；原图色纸互有遮挡。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-shikishi-3",
+      "name": "战斗系列·仪玄·亚克力色纸",
+      "sourceImage": 4,
+      "box": [
+        751,
+        668,
+        1014,
+        846
+      ],
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "14×21cm；原图色纸互有遮挡。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-vinyl-0",
+      "name": "战斗系列·仪玄·仿黑胶唱片",
+      "sourceImage": 4,
+      "box": [
+        184,
+        892,
+        548,
+        1080
+      ],
+      "price": 35,
+      "category": "唱片",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "note": "15cm；NFC；左右画面是同一角色唱片正反面与封套，合并为一项。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-battle-vinyl-1",
+      "name": "战斗系列·薇薇安·仿黑胶唱片",
+      "sourceImage": 4,
+      "box": [
+        550,
+        888,
+        914,
+        1076
+      ],
+      "price": 35,
+      "category": "唱片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "15cm；NFC；左右画面是同一角色唱片正反面与封套，合并为一项。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-theatre-badge-0",
+      "name": "赤焰剧场·Rosemary·烫色双闪徽章",
+      "sourceImage": 5,
+      "box": [
+        50,
+        342,
+        293,
+        585
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Rosemary"
+      ],
+      "note": "原图英文角色名，中文待确认。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-theatre-badge-1",
+      "name": "赤焰剧场·Claret·烫色双闪徽章",
+      "sourceImage": 5,
+      "box": [
+        295,
+        342,
+        539,
+        585
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Claret"
+      ],
+      "note": "原图英文角色名，中文待确认。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-theatre-charm-0",
+      "name": "赤焰剧场·Rosemary·亚克力钥匙扣",
+      "sourceImage": 5,
+      "box": [
+        584,
+        230,
+        790,
+        571
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "Rosemary"
+      ],
+      "note": "7cm；原图英文角色名，中文待确认。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-theatre-charm-1",
+      "name": "赤焰剧场·Claret·亚克力钥匙扣",
+      "sourceImage": 5,
+      "box": [
+        812,
+        230,
+        1007,
+        571
+      ],
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "Claret"
+      ],
+      "note": "7cm；原图英文角色名，中文待确认。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    },
+    {
+      "id": "b08-yuyi-theatre-shikishi",
+      "name": "赤焰剧场·Rosemary&Claret·亚克力色纸",
+      "sourceImage": 5,
+      "box": [
+        236,
+        697,
+        886,
+        1021
+      ],
+      "price": 32,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "Rosemary",
+        "Claret"
+      ],
+      "note": "12×21cm。",
+      "unit": "个",
+      "creatorName": "yuyiosang厂妹杰衣酱"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "部分角色中文名",
+      "reason": "Eldreda、Rosemary、Claret 使用菜单原图可见英文名，中文映射待核验。"
+    }
+  ]
+}

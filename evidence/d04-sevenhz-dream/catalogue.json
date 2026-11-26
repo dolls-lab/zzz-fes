@@ -1,0 +1,275 @@
+{
+  "boothFacts": {
+    "number": "D04",
+    "name": "心跳第七次",
+    "nameEvidence": "c09-noon/menu-2.webp：官方同人区摊位详情"
+  },
+  "unreadable": [
+    {
+      "field": "部分角色中文名",
+      "reason": "原菜单标注 Dracaene、Lindverne、Eldreda 英文名，暂按原图保留，待中文映射核验。"
+    },
+    {
+      "field": "满赠去重",
+      "reason": "两企划合计满50元赠服设与拼豆图纸，统一列入虹彩甜品来源，不在本篇重复。"
+    }
+  ],
+  "products": [
+    {
+      "id": "d04-dream-badge-0",
+      "name": "循旧时梦·蕾米埃尔·圆形双闪吧唧",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "拉丝镭射，58mm。",
+      "unit": "枚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-badge-0.webp",
+        "alt": "循旧时梦·蕾米埃尔·圆形双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 275,
+        "sourceHeight": 270,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-5.webp"
+      }
+    },
+    {
+      "id": "d04-dream-badge-1",
+      "name": "循旧时梦·Dracaene·圆形双闪吧唧",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Dracaene"
+      ],
+      "note": "拉丝镭射，58mm。",
+      "unit": "枚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-badge-1.webp",
+        "alt": "循旧时梦·Dracaene·圆形双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 276,
+        "sourceHeight": 274,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-5.webp"
+      }
+    },
+    {
+      "id": "d04-dream-badge-2",
+      "name": "循旧时梦·Eldreda·圆形双闪吧唧",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "note": "拉丝镭射，58mm。",
+      "unit": "枚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-badge-2.webp",
+        "alt": "循旧时梦·Eldreda·圆形双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 273,
+        "sourceHeight": 276,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-5.webp"
+      }
+    },
+    {
+      "id": "d04-dream-badge-3",
+      "name": "循旧时梦·Lindverne·圆形双闪吧唧",
+      "sourceImage": 5,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Lindverne"
+      ],
+      "note": "拉丝镭射，58mm。",
+      "unit": "枚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-badge-3.webp",
+        "alt": "循旧时梦·Lindverne·圆形双闪吧唧 · 原摊宣独立裁图",
+        "sourceWidth": 273,
+        "sourceHeight": 276,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-5.webp"
+      }
+    },
+    {
+      "id": "d04-dream-postcard",
+      "name": "循旧时梦·双面触感银明信片",
+      "sourceImage": 6,
+      "price": 8,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔",
+        "Dracaene",
+        "Eldreda",
+        "Lindverne"
+      ],
+      "note": "双面触感银，14×21cm；上下为同款正反面，不重复计数。",
+      "unit": "张",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-postcard.webp",
+        "alt": "循旧时梦·双面触感银明信片 · 原摊宣独立裁图",
+        "sourceWidth": 603,
+        "sourceHeight": 654,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-6.webp"
+      }
+    },
+    {
+      "id": "d04-dream-lenticular",
+      "name": "循旧时梦·裸眼3D光栅卡",
+      "sourceImage": 7,
+      "price": 15,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔",
+        "Dracaene",
+        "Eldreda",
+        "Lindverne"
+      ],
+      "note": "3D多帧立体光栅，19×10cm。",
+      "unit": "张",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-lenticular.webp",
+        "alt": "循旧时梦·裸眼3D光栅卡 · 原摊宣独立裁图",
+        "sourceWidth": 373,
+        "sourceHeight": 656,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-7.webp"
+      }
+    },
+    {
+      "id": "d04-dream-gem-0",
+      "name": "循旧时梦·蕾米埃尔·亚克力宝石",
+      "sourceImage": 8,
+      "price": 25,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "彩窗亚克力，碎玻璃底，6×9cm。",
+      "unit": "枚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-gem-0.webp",
+        "alt": "循旧时梦·蕾米埃尔·亚克力宝石 · 原摊宣独立裁图",
+        "sourceWidth": 205,
+        "sourceHeight": 316,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-8.webp"
+      }
+    },
+    {
+      "id": "d04-dream-gem-1",
+      "name": "循旧时梦·Dracaene·亚克力宝石",
+      "sourceImage": 8,
+      "price": 25,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "Dracaene"
+      ],
+      "note": "彩窗亚克力，碎玻璃底，6×9cm。",
+      "unit": "枚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-gem-1.webp",
+        "alt": "循旧时梦·Dracaene·亚克力宝石 · 原摊宣独立裁图",
+        "sourceWidth": 203,
+        "sourceHeight": 318,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-8.webp"
+      }
+    },
+    {
+      "id": "d04-dream-gem-2",
+      "name": "循旧时梦·Eldreda·亚克力宝石",
+      "sourceImage": 8,
+      "price": 25,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "note": "彩窗亚克力，碎玻璃底，6×9cm。",
+      "unit": "枚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-gem-2.webp",
+        "alt": "循旧时梦·Eldreda·亚克力宝石 · 原摊宣独立裁图",
+        "sourceWidth": 204,
+        "sourceHeight": 317,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-8.webp"
+      }
+    },
+    {
+      "id": "d04-dream-gem-3",
+      "name": "循旧时梦·Lindverne·亚克力宝石",
+      "sourceImage": 8,
+      "price": 25,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "Lindverne"
+      ],
+      "note": "彩窗亚克力，碎玻璃底，6×9cm。",
+      "unit": "枚",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-gem-3.webp",
+        "alt": "循旧时梦·Lindverne·亚克力宝石 · 原摊宣独立裁图",
+        "sourceWidth": 211,
+        "sourceHeight": 311,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-8.webp"
+      }
+    },
+    {
+      "id": "d04-dream-shikishi",
+      "name": "循旧时梦·亚克力双闪色纸",
+      "sourceImage": 9,
+      "price": 25,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔",
+        "Dracaene",
+        "Eldreda",
+        "Lindverne"
+      ],
+      "note": "新幻彩珠光，25×14cm。",
+      "unit": "张",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+      "creatorName": "七赫兹_SevenHz",
+      "image": {
+        "src": "assets/d04-sevenhz-dream/products/d04-dream-shikishi.webp",
+        "alt": "循旧时梦·亚克力双闪色纸 · 原摊宣独立裁图",
+        "sourceWidth": 397,
+        "sourceHeight": 718,
+        "sourcePoster": "assets/d04-sevenhz-dream/menu-9.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 11,
+    "independentProductImages": 11
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

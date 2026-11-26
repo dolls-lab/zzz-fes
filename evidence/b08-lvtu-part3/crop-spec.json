@@ -1,0 +1,504 @@
+{
+  "boothFacts": {
+    "number": "B08",
+    "name": "反应过来已是豪饮"
+  },
+  "products": [
+    {
+      "id": "b08-kkr-lumi-badge-1",
+      "name": "绘梦映像·蕾米埃尔·LUMI 01双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        163,
+        224,
+        402,
+        463
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；白瓷闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-badge-2",
+      "name": "绘梦映像·蕾米埃尔·LUMI 02双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        419,
+        225,
+        659,
+        463
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；银葱闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-badge-3",
+      "name": "绘梦映像·蕾米埃尔·LUMI 03双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        673,
+        224,
+        914,
+        463
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；白瓷闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-badge-4",
+      "name": "绘梦映像·蕾米埃尔·LUMI 04双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        164,
+        506,
+        404,
+        748
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；白素闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-badge-5",
+      "name": "绘梦映像·蕾米埃尔·LUMI 05双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        420,
+        506,
+        660,
+        748
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；银色云纹。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-badge-6",
+      "name": "绘梦映像·蕾米埃尔·LUMI 06双闪徽章",
+      "sourceImage": 1,
+      "box": [
+        674,
+        506,
+        915,
+        748
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm；白瓷闪底。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-1",
+      "name": "绘梦映像·蕾米埃尔·LUMI 01明信片（套组内单张）",
+      "sourceImage": 1,
+      "box": [
+        111,
+        872,
+        260,
+        1092
+      ],
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "priceLabel": "23元/六张套组"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-2",
+      "name": "绘梦映像·蕾米埃尔·LUMI 02明信片（套组内单张）",
+      "sourceImage": 1,
+      "box": [
+        263,
+        872,
+        413,
+        1092
+      ],
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "priceLabel": "23元/六张套组"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-3",
+      "name": "绘梦映像·蕾米埃尔·LUMI 03明信片（套组内单张）",
+      "sourceImage": 1,
+      "box": [
+        416,
+        872,
+        565,
+        1092
+      ],
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "priceLabel": "23元/六张套组"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-4",
+      "name": "绘梦映像·蕾米埃尔·LUMI 04明信片（套组内单张）",
+      "sourceImage": 1,
+      "box": [
+        569,
+        872,
+        715,
+        1092
+      ],
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "priceLabel": "23元/六张套组"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-5",
+      "name": "绘梦映像·蕾米埃尔·LUMI 05明信片（套组内单张）",
+      "sourceImage": 1,
+      "box": [
+        718,
+        872,
+        866,
+        1092
+      ],
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "priceLabel": "23元/六张套组"
+    },
+    {
+      "id": "b08-kkr-lumi-postcard-6",
+      "name": "绘梦映像·蕾米埃尔·LUMI 06明信片（套组内单张）",
+      "sourceImage": 1,
+      "box": [
+        868,
+        872,
+        1016,
+        1092
+      ],
+      "price": null,
+      "category": "明信片",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "10×15cm；原图为6款明信片套组23元，单张仅作图鉴目标，未标可单卖；边角被原摊宣装饰遮挡者保持原图。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画",
+      "priceLabel": "23元/六张套组"
+    },
+    {
+      "id": "b08-kkr-maid-badge-0",
+      "name": "女仆系列·爱芮·双闪徽章",
+      "sourceImage": 2,
+      "box": [
+        38,
+        289,
+        333,
+        591
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "58mm；白素闪底。该页下方单价12元，页头另标SET48元；套组内容与单价关系未解释，套组价格待核对。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-maid-badge-1",
+      "name": "女仆系列·千夏·双闪徽章",
+      "sourceImage": 2,
+      "box": [
+        375,
+        289,
+        668,
+        592
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "千夏"
+      ],
+      "note": "58mm；白素闪底。该页下方单价12元，页头另标SET48元；套组内容与单价关系未解释，套组价格待核对。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-maid-badge-2",
+      "name": "女仆系列·南宫羽·双闪徽章",
+      "sourceImage": 2,
+      "box": [
+        710,
+        289,
+        1003,
+        591
+      ],
+      "price": 12,
+      "category": "吧唧",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "58mm；白素闪底。该页下方单价12元，页头另标SET48元；套组内容与单价关系未解释，套组价格待核对。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-charm-0",
+      "name": "绘梦映像·蕾米埃尔·LUMI 04/02亚克力钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        121,
+        286,
+        363,
+        1012
+      ],
+      "price": 18,
+      "category": "挂件",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "70mm；每列上下两图及连接环作为同组展示，按一件钥匙扣收录，避免将正反或连挂组件重复算件。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-charm-1",
+      "name": "绘梦映像·蕾米埃尔·LUMI 05/03亚克力钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        414,
+        292,
+        653,
+        1012
+      ],
+      "price": 18,
+      "category": "挂件",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "70mm；每列上下两图及连接环作为同组展示，按一件钥匙扣收录，避免将正反或连挂组件重复算件。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-charm-2",
+      "name": "绘梦映像·蕾米埃尔·LUMI 06/01亚克力钥匙扣",
+      "sourceImage": 3,
+      "box": [
+        705,
+        288,
+        945,
+        1012
+      ],
+      "price": 18,
+      "category": "挂件",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "70mm；每列上下两图及连接环作为同组展示，按一件钥匙扣收录，避免将正反或连挂组件重复算件。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-stand-6",
+      "name": "绘梦映像·蕾米埃尔·LUMI 06亚克力立牌",
+      "sourceImage": 4,
+      "box": [
+        98,
+        290,
+        384,
+        610
+      ],
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-stand-2",
+      "name": "绘梦映像·蕾米埃尔·LUMI 02亚克力立牌",
+      "sourceImage": 4,
+      "box": [
+        405,
+        304,
+        685,
+        613
+      ],
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-stand-3",
+      "name": "绘梦映像·蕾米埃尔·LUMI 03亚克力立牌",
+      "sourceImage": 4,
+      "box": [
+        700,
+        303,
+        992,
+        615
+      ],
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-stand-4",
+      "name": "绘梦映像·蕾米埃尔·LUMI 04亚克力立牌",
+      "sourceImage": 4,
+      "box": [
+        106,
+        660,
+        385,
+        1001
+      ],
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-stand-1",
+      "name": "绘梦映像·蕾米埃尔·LUMI 01亚克力立牌",
+      "sourceImage": 4,
+      "box": [
+        405,
+        682,
+        677,
+        1001
+      ],
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    },
+    {
+      "id": "b08-kkr-lumi-stand-5",
+      "name": "绘梦映像·蕾米埃尔·LUMI 05亚克力立牌",
+      "sourceImage": 4,
+      "box": [
+        696,
+        668,
+        975,
+        1001
+      ],
+      "price": 38,
+      "category": "立牌",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "160mm。",
+      "acquisition": "sale",
+      "unit": "个",
+      "creatorName": "カケルKKR不会画画"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "女仆系列套组",
+      "reason": "原菜单同时标SET48元、单个58mm12元，仅展示3款；单款按明确12元录入，未推测套组所含内容。"
+    },
+    {
+      "field": "钥匙扣正反/连挂结构",
+      "reason": "原图每列展示两张面板与连接环，按3列3件收录；若后续实物确认可独立购买再拆分。"
+    }
+  ]
+}

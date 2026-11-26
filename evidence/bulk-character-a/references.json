@@ -1,0 +1,228 @@
+[
+  {
+    "c": "莱卡恩",
+    "id": "a01-p6-victoria-glitter-lycaon",
+    "name": "维多利亚家政·双闪吧唧 · 莱卡恩",
+    "category": "徽章",
+    "acquisition": "sale",
+    "characters": [
+      "莱卡恩"
+    ],
+    "price": 12,
+    "unit": "枚",
+    "note": "58mm，银葱底；大图与小圆为同款工艺示意，不是两枚套装。此企划作者：霓虹列车。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+    "sourceImage": 6,
+    "groupId": "a01-p6-victoria-glitter",
+    "image": {
+      "src": "assets/a01/products/a01-p6-victoria-glitter-lycaon.webp",
+      "alt": "维多利亚家政·双闪吧唧 · 莱卡恩 · 原摊宣切图",
+      "sourceWidth": 118,
+      "sourceHeight": 117,
+      "sourcePoster": "assets/a01/menu-6.webp"
+    },
+    "sourceKey": "a01",
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+    "creatorName": "万谷丰登"
+  },
+  {
+    "c": "雨果",
+    "id": "a01-p1-badge-hugo",
+    "name": "零号底片·双闪吧唧·雨果款",
+    "category": "徽章",
+    "acquisition": "sale",
+    "characters": [
+      "雨果"
+    ],
+    "price": 12,
+    "unit": "枚",
+    "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+    "sourceImage": 1,
+    "image": {
+      "src": "assets/a01/products/a01-p1-badge-hugo.webp",
+      "alt": "零号底片·双闪吧唧·雨果款 · 原摊宣独立裁图",
+      "sourceWidth": 123,
+      "sourceHeight": 123,
+      "sourcePoster": "assets/a01/menu-1.webp"
+    },
+    "sourceKey": "a01",
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+    "creatorName": "万谷丰登"
+  },
+  {
+    "c": "薇薇安",
+    "id": "a01-p1-badge-vivian",
+    "name": "零号底片·双闪吧唧·薇薇安款",
+    "category": "徽章",
+    "acquisition": "sale",
+    "characters": [
+      "薇薇安"
+    ],
+    "price": 12,
+    "unit": "枚",
+    "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+    "sourceImage": 1,
+    "image": {
+      "src": "assets/a01/products/a01-p1-badge-vivian.webp",
+      "alt": "零号底片·双闪吧唧·薇薇安款 · 原摊宣独立裁图",
+      "sourceWidth": 123,
+      "sourceHeight": 123,
+      "sourcePoster": "assets/a01/menu-1.webp"
+    },
+    "sourceKey": "a01",
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+    "creatorName": "万谷丰登"
+  },
+  {
+    "c": "赛斯",
+    "id": "a06-maomaotou-p6-all-18-stand",
+    "name": "全员盲抽系列·赛斯（图示18）·拼图立牌（指定）",
+    "category": "摆件",
+    "price": 8,
+    "unit": "",
+    "characters": [
+      "赛斯"
+    ],
+    "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+    "acquisition": "sale",
+    "sourceImage": 1,
+    "sourceFrame": 6,
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/662dc63e000000001c014a52/6b0553b9000000002b026aeb?xsec_token=ABilI8RkEyDYET4YyD4-TuWV-bwWgiBbZ8Gp_Ik5vsgAQ=&xsec_source=pc_user",
+    "creatorName": "猫猫头工作室",
+    "image": {
+      "src": "assets/a06-maomaotou/products/a06-maomaotou-p6-all-18-stand.webp",
+      "alt": "全员盲抽系列·赛斯（图示18）·拼图立牌（指定） · 原摊宣独立裁图",
+      "sourceWidth": 71,
+      "sourceHeight": 82,
+      "sourcePoster": "assets/a06-maomaotou/frame-06.webp"
+    },
+    "sourceKey": "a06-maomaotou"
+  },
+  {
+    "c": "叶瞬光",
+    "id": "a01-p1-badge-yeshunguang",
+    "name": "零号底片·双闪吧唧·叶瞬光款",
+    "category": "徽章",
+    "acquisition": "sale",
+    "characters": [
+      "叶瞬光"
+    ],
+    "price": 12,
+    "unit": "枚",
+    "note": "58mm；银白葱底，赠背卡。图示单款12元/枚。",
+    "sourceImage": 1,
+    "image": {
+      "src": "assets/a01/products/a01-p1-badge-yeshunguang.webp",
+      "alt": "零号底片·双闪吧唧·叶瞬光款 · 原摊宣独立裁图",
+      "sourceWidth": 123,
+      "sourceHeight": 123,
+      "sourcePoster": "assets/a01/menu-1.webp"
+    },
+    "sourceKey": "a01",
+    "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+    "creatorName": "万谷丰登"
+  },
+  {
+    "c": "叶释渊",
+    "id": "b09-xmm-soft14",
+    "name": "5cm人造革PU皮软徽章·叶释渊",
+    "sourceImage": 2,
+    "price": 8,
+    "category": "吧唧",
+    "acquisition": "sale",
+    "characters": [
+      "叶释渊"
+    ],
+    "unit": "个",
+    "creatorName": "徐萌萌",
+    "note": "8元/个，15元/对；部分柄图绘制中，以最终实物为准。最新补货帖称全员持续补货中。 角色名暂待核实，以原图位置识别。 角色名由正式摊宣第3图同柄明信片文字“叶释渊”核定。",
+    "bundlePricing": {
+      "group": "b09-soft",
+      "quantity": 2,
+      "price": 15,
+      "requiresConfirmation": true
+    },
+    "additionalSourceUrl": "https://www.xiaohongshu.com/user/profile/604ad6e6000000000100b6a3/6af98db0000000002501e895?xsec_token=ABGJI10gSL8UrQJuH3w-aTqtpP7GLDL-X0Mi16CDJhwAU=&xsec_source=pc_user",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/604ad6e6000000000100b6a3/6afed977000000002a0295c7?xsec_token=ABHykVsuqMbR7nC9d_sa_aVRFKCw3lPS0vaAHpzCo0lkI=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/b09-xumengmeng/products/b09-xmm-soft14.webp",
+      "alt": "5cm人造革PU皮软徽章·叶释渊 · 原摊宣独立裁图",
+      "sourceWidth": 61,
+      "sourceHeight": 62,
+      "sourcePoster": "assets/b09-xumengmeng/menu-2.webp"
+    },
+    "sourceKey": "b09-xumengmeng"
+  },
+  {
+    "c": "蕾米埃尔",
+    "id": "a03-ch-dreamcatcher",
+    "name": "蕾米埃尔捕梦网",
+    "sourceImage": 1,
+    "price": 45,
+    "category": "挂件",
+    "acquisition": "sale",
+    "characters": [
+      "蕾米埃尔"
+    ],
+    "note": "",
+    "unit": "个",
+    "image": {
+      "src": "assets/a03-cuihuoshe/products/a03-ch-dreamcatcher.webp",
+      "alt": "蕾米埃尔捕梦网 · 原摊宣独立裁图",
+      "sourceWidth": 395,
+      "sourceHeight": 891,
+      "sourcePoster": "assets/a03-cuihuoshe/menu-1.webp"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/681cb15e000000000d008c2d/6b01cf89000000002b01f3f0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TP3pcTPC9-U1KPdKC7FP1VI=&xsec_source=pc_user",
+    "creatorName": "淬火社同人周边",
+    "sourceKey": "a03-cuihuoshe"
+  },
+  {
+    "c": "维琳娜",
+    "id": "a03-4c-badge-29",
+    "name": "徽章 I-29 · 维琳娜",
+    "sourceImage": 2,
+    "price": 10,
+    "category": "吧唧",
+    "acquisition": "sale",
+    "characters": [
+      "维琳娜"
+    ],
+    "note": "上半区标58mm、下半区标75mm；高亮相纸/马口铁。",
+    "unit": "枚",
+    "image": {
+      "src": "assets/a03-4cfantasy/products/a03-4c-badge-29.webp",
+      "alt": "徽章 I-29 · 维琳娜 · 原摊宣独立裁图",
+      "sourceWidth": 147,
+      "sourceHeight": 142,
+      "sourcePoster": "assets/a03-4cfantasy/menu-2.webp"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/648ecf59000000000f0061db/6b05bbb30000000026027e95?xsec_token=ABilI8RkEyDYET4YyD4-TuWa59SZNaxL2ROne4-n2muJg=&xsec_source=pc_user",
+    "creatorName": "4C-Fantasy（四色绮想）",
+    "sourceKey": "a03-4cfantasy"
+  },
+  {
+    "c": "诺姆",
+    "id": "a06-maomaotou-p7-all-58-stand",
+    "name": "全员盲抽系列·诺姆（图示58）·拼图立牌（指定）",
+    "category": "摆件",
+    "price": 8,
+    "unit": "",
+    "characters": [
+      "诺姆"
+    ],
+    "note": "全员72款无隐藏；原图列明随机价和指定价。此项按指定款8元计算；随机另为20元3抽。",
+    "acquisition": "sale",
+    "sourceImage": 1,
+    "sourceFrame": 7,
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/662dc63e000000001c014a52/6b0553b9000000002b026aeb?xsec_token=ABilI8RkEyDYET4YyD4-TuWV-bwWgiBbZ8Gp_Ik5vsgAQ=&xsec_source=pc_user",
+    "creatorName": "猫猫头工作室",
+    "image": {
+      "src": "assets/a06-maomaotou/products/a06-maomaotou-p7-all-58-stand.webp",
+      "alt": "全员盲抽系列·诺姆（图示58）·拼图立牌（指定） · 原摊宣独立裁图",
+      "sourceWidth": 71,
+      "sourceHeight": 79,
+      "sourcePoster": "assets/a06-maomaotou/frame-07.webp"
+    },
+    "sourceKey": "a06-maomaotou"
+  }
+]

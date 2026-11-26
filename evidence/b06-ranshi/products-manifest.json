@@ -1,0 +1,1036 @@
+{
+  "records": [
+    {
+      "id": "b06-rs-gift-coaster-aria",
+      "productId": "b06-rs-gift-coaster-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-2.webp",
+      "sourceSize": [
+        1080,
+        2009
+      ],
+      "crop": {
+        "x": 602,
+        "y": 221,
+        "width": 260,
+        "height": 254
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-gift-coaster-aria.webp",
+      "outputSize": [
+        260,
+        254
+      ],
+      "sourceSha256": "16cc013af1f9a470e72b781528e35a508135bf998d2a081c0535fe875fa2c5c5",
+      "outputSha256": "232d4b1d0665c10b2d77afd5bfcba988c70a80484fc5b3024a3b92bfd334c2ad",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-gift-coaster-nangong",
+      "productId": "b06-rs-gift-coaster-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-2.webp",
+      "sourceSize": [
+        1080,
+        2009
+      ],
+      "crop": {
+        "x": 466,
+        "y": 486,
+        "width": 256,
+        "height": 252
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-gift-coaster-nangong.webp",
+      "outputSize": [
+        256,
+        252
+      ],
+      "sourceSha256": "16cc013af1f9a470e72b781528e35a508135bf998d2a081c0535fe875fa2c5c5",
+      "outputSha256": "b8ed63ab831ec507d8867bdd88b4bb1a83821e704a8260e5a35978b785972eab",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-gift-coaster-sunna",
+      "productId": "b06-rs-gift-coaster-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-2.webp",
+      "sourceSize": [
+        1080,
+        2009
+      ],
+      "crop": {
+        "x": 757,
+        "y": 485,
+        "width": 257,
+        "height": 253
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-gift-coaster-sunna.webp",
+      "outputSize": [
+        257,
+        253
+      ],
+      "sourceSha256": "16cc013af1f9a470e72b781528e35a508135bf998d2a081c0535fe875fa2c5c5",
+      "outputSha256": "a8f9a805f5689ab183072912045eac2d86774a61e830f8b778ba672528abd9f9",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-gift-bangboo-postcard",
+      "productId": "b06-rs-gift-bangboo-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-2.webp",
+      "sourceSize": [
+        1080,
+        2009
+      ],
+      "crop": {
+        "x": 435,
+        "y": 1152,
+        "width": 614,
+        "height": 450
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-gift-bangboo-postcard.webp",
+      "outputSize": [
+        614,
+        450
+      ],
+      "sourceSha256": "16cc013af1f9a470e72b781528e35a508135bf998d2a081c0535fe875fa2c5c5",
+      "outputSha256": "c4d6aa0e029ddaee057067bede32064bfbe5f7de82e73252ddde371ca4d4bb7f",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-gift-pvc-card",
+      "productId": "b06-rs-gift-pvc-card",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-8.webp",
+      "sourceSize": [
+        1080,
+        1797
+      ],
+      "crop": {
+        "x": 566,
+        "y": 132,
+        "width": 446,
+        "height": 563
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-gift-pvc-card.webp",
+      "outputSize": [
+        446,
+        563
+      ],
+      "sourceSha256": "9a178b7532d7a848efbd0410169a2e8b8b56ec0250c2dd269688c9377b1c1f3d",
+      "outputSha256": "faff95ee95d8bdabf5b73bd96a9bdd8ef5735f2ead3ab44b403be2611b5456eb",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-gift-paper-bag",
+      "productId": "b06-rs-gift-paper-bag",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-8.webp",
+      "sourceSize": [
+        1080,
+        1797
+      ],
+      "crop": {
+        "x": 413,
+        "y": 1125,
+        "width": 612,
+        "height": 391
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-gift-paper-bag.webp",
+      "outputSize": [
+        612,
+        391
+      ],
+      "sourceSha256": "9a178b7532d7a848efbd0410169a2e8b8b56ec0250c2dd269688c9377b1c1f3d",
+      "outputSha256": "c573ff7605957d7ecad4363962976b020a4e2a91f7b2685e77d90931b000c9c4",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-heart-badge-aria",
+      "productId": "b06-rs-heart-badge-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-3.webp",
+      "sourceSize": [
+        1080,
+        2161
+      ],
+      "crop": {
+        "x": 400,
+        "y": 417,
+        "width": 272,
+        "height": 271
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-heart-badge-aria.webp",
+      "outputSize": [
+        272,
+        271
+      ],
+      "sourceSha256": "83951b1caf70781247657ca4d7451dba66200130971da46f59371b40d5da2101",
+      "outputSha256": "6ebb4fd9360bc126303eeac2a48a4f2a07ad86009ffa075008ba5355ad165169",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-heart-badge-nangong",
+      "productId": "b06-rs-heart-badge-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-3.webp",
+      "sourceSize": [
+        1080,
+        2161
+      ],
+      "crop": {
+        "x": 400,
+        "y": 743,
+        "width": 273,
+        "height": 273
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-heart-badge-nangong.webp",
+      "outputSize": [
+        273,
+        273
+      ],
+      "sourceSha256": "83951b1caf70781247657ca4d7451dba66200130971da46f59371b40d5da2101",
+      "outputSha256": "6b8f75b063796e6d18854305d4534e9afdc2ba8f10dbcdbb0e573bd6daedeec5",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-heart-badge-sunna",
+      "productId": "b06-rs-heart-badge-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-3.webp",
+      "sourceSize": [
+        1080,
+        2161
+      ],
+      "crop": {
+        "x": 731,
+        "y": 747,
+        "width": 272,
+        "height": 272
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-heart-badge-sunna.webp",
+      "outputSize": [
+        272,
+        272
+      ],
+      "sourceSha256": "83951b1caf70781247657ca4d7451dba66200130971da46f59371b40d5da2101",
+      "outputSha256": "ae40d799de6d148149eeb153b163905df033074cd4055707c1b7513b7dcae068",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-instax-aria",
+      "productId": "b06-rs-instax-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-3.webp",
+      "sourceSize": [
+        1080,
+        2161
+      ],
+      "crop": {
+        "x": 380,
+        "y": 1385,
+        "width": 307,
+        "height": 272
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-instax-aria.webp",
+      "outputSize": [
+        307,
+        272
+      ],
+      "sourceSha256": "83951b1caf70781247657ca4d7451dba66200130971da46f59371b40d5da2101",
+      "outputSha256": "af4f698893f28dc9cca2225af23c07a07482da13f384e91af9e1c3553dfed93d",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-instax-nangong",
+      "productId": "b06-rs-instax-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-3.webp",
+      "sourceSize": [
+        1080,
+        2161
+      ],
+      "crop": {
+        "x": 400,
+        "y": 1710,
+        "width": 306,
+        "height": 273
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-instax-nangong.webp",
+      "outputSize": [
+        306,
+        273
+      ],
+      "sourceSha256": "83951b1caf70781247657ca4d7451dba66200130971da46f59371b40d5da2101",
+      "outputSha256": "a8d53ec99cfb538012b63f02d08b130d75d4b7d21052b1a5567b1cc982285724",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-instax-sunna",
+      "productId": "b06-rs-instax-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-3.webp",
+      "sourceSize": [
+        1080,
+        2161
+      ],
+      "crop": {
+        "x": 704,
+        "y": 1710,
+        "width": 305,
+        "height": 277
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-instax-sunna.webp",
+      "outputSize": [
+        305,
+        277
+      ],
+      "sourceSha256": "83951b1caf70781247657ca4d7451dba66200130971da46f59371b40d5da2101",
+      "outputSha256": "c99d290f360a115540358c23a753cb5296000f28e8cba523f7b2f75515d4e939",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-ticket-aria",
+      "productId": "b06-rs-ticket-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-4.webp",
+      "sourceSize": [
+        1080,
+        2075
+      ],
+      "crop": {
+        "x": 374,
+        "y": 339,
+        "width": 324,
+        "height": 231
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-ticket-aria.webp",
+      "outputSize": [
+        324,
+        231
+      ],
+      "sourceSha256": "033b2476acca0e572c3ac2f205497dc4b3cf17a4edb31134748b8f1e3d22678f",
+      "outputSha256": "85304b53576dc355b5b96e12184fa0405453a6986489bd7d66dba407ad30d511",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-ticket-nangong",
+      "productId": "b06-rs-ticket-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-4.webp",
+      "sourceSize": [
+        1080,
+        2075
+      ],
+      "crop": {
+        "x": 376,
+        "y": 662,
+        "width": 324,
+        "height": 232
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-ticket-nangong.webp",
+      "outputSize": [
+        324,
+        232
+      ],
+      "sourceSha256": "033b2476acca0e572c3ac2f205497dc4b3cf17a4edb31134748b8f1e3d22678f",
+      "outputSha256": "a8793848b1aed14b2820d292a061d6c4045784349e7398613fe83956cab989cc",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-ticket-sunna",
+      "productId": "b06-rs-ticket-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-4.webp",
+      "sourceSize": [
+        1080,
+        2075
+      ],
+      "crop": {
+        "x": 704,
+        "y": 664,
+        "width": 320,
+        "height": 229
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-ticket-sunna.webp",
+      "outputSize": [
+        320,
+        229
+      ],
+      "sourceSha256": "033b2476acca0e572c3ac2f205497dc4b3cf17a4edb31134748b8f1e3d22678f",
+      "outputSha256": "71c6f831474463c00563adf50c6011eba29fb48a67fdf12b598eee92ab5ee137",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-lenticular-postcard-aria",
+      "productId": "b06-rs-lenticular-postcard-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-4.webp",
+      "sourceSize": [
+        1080,
+        2075
+      ],
+      "crop": {
+        "x": 361,
+        "y": 1342,
+        "width": 347,
+        "height": 234
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-lenticular-postcard-aria.webp",
+      "outputSize": [
+        347,
+        234
+      ],
+      "sourceSha256": "033b2476acca0e572c3ac2f205497dc4b3cf17a4edb31134748b8f1e3d22678f",
+      "outputSha256": "6485deab8607d48d63ee9bbc13576274141bc046453cb3dbc263ff97d05444d9",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-lenticular-postcard-nangong",
+      "productId": "b06-rs-lenticular-postcard-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-4.webp",
+      "sourceSize": [
+        1080,
+        2075
+      ],
+      "crop": {
+        "x": 370,
+        "y": 1655,
+        "width": 342,
+        "height": 252
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-lenticular-postcard-nangong.webp",
+      "outputSize": [
+        342,
+        252
+      ],
+      "sourceSha256": "033b2476acca0e572c3ac2f205497dc4b3cf17a4edb31134748b8f1e3d22678f",
+      "outputSha256": "d6f2d1115933b500dd8bb029b811521f5e7ab75af92956a5073adf8307fd19c7",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-lenticular-postcard-sunna",
+      "productId": "b06-rs-lenticular-postcard-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-4.webp",
+      "sourceSize": [
+        1080,
+        2075
+      ],
+      "crop": {
+        "x": 707,
+        "y": 1664,
+        "width": 334,
+        "height": 249
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-lenticular-postcard-sunna.webp",
+      "outputSize": [
+        334,
+        249
+      ],
+      "sourceSha256": "033b2476acca0e572c3ac2f205497dc4b3cf17a4edb31134748b8f1e3d22678f",
+      "outputSha256": "7324190353ce59c5970397a0922bd1aa142b8e2d6fb7addd1fb9269616a7ac48",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-framed-print-aria",
+      "productId": "b06-rs-framed-print-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-5.webp",
+      "sourceSize": [
+        1080,
+        2054
+      ],
+      "crop": {
+        "x": 377,
+        "y": 321,
+        "width": 337,
+        "height": 269
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-framed-print-aria.webp",
+      "outputSize": [
+        337,
+        269
+      ],
+      "sourceSha256": "24b036f8ab66e89220866bb72e2286f956286f196ae3c9d4cb3809ad8318b252",
+      "outputSha256": "3ce44ee9e0faf1038238533fc0273d35311da95ea7c39b9d0bb265b3b5893f0b",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-framed-print-nangong",
+      "productId": "b06-rs-framed-print-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-5.webp",
+      "sourceSize": [
+        1080,
+        2054
+      ],
+      "crop": {
+        "x": 374,
+        "y": 631,
+        "width": 340,
+        "height": 271
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-framed-print-nangong.webp",
+      "outputSize": [
+        340,
+        271
+      ],
+      "sourceSha256": "24b036f8ab66e89220866bb72e2286f956286f196ae3c9d4cb3809ad8318b252",
+      "outputSha256": "a62afad674e52370b7932337af68a1292503d53351ca9a660ed5dc982b5364ec",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-framed-print-sunna",
+      "productId": "b06-rs-framed-print-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-5.webp",
+      "sourceSize": [
+        1080,
+        2054
+      ],
+      "crop": {
+        "x": 714,
+        "y": 640,
+        "width": 337,
+        "height": 274
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-framed-print-sunna.webp",
+      "outputSize": [
+        337,
+        274
+      ],
+      "sourceSha256": "24b036f8ab66e89220866bb72e2286f956286f196ae3c9d4cb3809ad8318b252",
+      "outputSha256": "3cc71e8788ae9e31fdacb38433d9525c059894ca6964f60706f35eb156de0bda",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-acrylic-block-aria",
+      "productId": "b06-rs-acrylic-block-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-5.webp",
+      "sourceSize": [
+        1080,
+        2054
+      ],
+      "crop": {
+        "x": 365,
+        "y": 1310,
+        "width": 361,
+        "height": 266
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-acrylic-block-aria.webp",
+      "outputSize": [
+        361,
+        266
+      ],
+      "sourceSha256": "24b036f8ab66e89220866bb72e2286f956286f196ae3c9d4cb3809ad8318b252",
+      "outputSha256": "0696a7949960f0705a686e4d9b3b7a720b250cfbefeb23c5e588d6ef799219f4",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-acrylic-block-nangong",
+      "productId": "b06-rs-acrylic-block-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-5.webp",
+      "sourceSize": [
+        1080,
+        2054
+      ],
+      "crop": {
+        "x": 355,
+        "y": 1602,
+        "width": 361,
+        "height": 266
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-acrylic-block-nangong.webp",
+      "outputSize": [
+        361,
+        266
+      ],
+      "sourceSha256": "24b036f8ab66e89220866bb72e2286f956286f196ae3c9d4cb3809ad8318b252",
+      "outputSha256": "83d09700f2333d4ecbdeb84fffbe24ae931208eb52732ca59d1c875346f59a26",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-acrylic-block-sunna",
+      "productId": "b06-rs-acrylic-block-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-5.webp",
+      "sourceSize": [
+        1080,
+        2054
+      ],
+      "crop": {
+        "x": 705,
+        "y": 1619,
+        "width": 347,
+        "height": 261
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-acrylic-block-sunna.webp",
+      "outputSize": [
+        347,
+        261
+      ],
+      "sourceSha256": "24b036f8ab66e89220866bb72e2286f956286f196ae3c9d4cb3809ad8318b252",
+      "outputSha256": "5ab707ebf1fceb4275d7f9ca16bd312c9e4a672a50a9ffa165a186870bf65e3e",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-stamp-card-aria",
+      "productId": "b06-rs-stamp-card-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "sourceSize": [
+        1080,
+        2437
+      ],
+      "crop": {
+        "x": 517,
+        "y": 303,
+        "width": 211,
+        "height": 292
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-stamp-card-aria.webp",
+      "outputSize": [
+        211,
+        292
+      ],
+      "sourceSha256": "f434aa82bc27625310bbee0b470283c15f6ce1f4bb155cebdd198517ddd61c55",
+      "outputSha256": "e3175f30434fb58d1aed2a398a99bf14a9910cd4eb4eb5378931f7b4f5b98d06",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-stamp-card-nangong",
+      "productId": "b06-rs-stamp-card-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "sourceSize": [
+        1080,
+        2437
+      ],
+      "crop": {
+        "x": 525,
+        "y": 633,
+        "width": 208,
+        "height": 294
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-stamp-card-nangong.webp",
+      "outputSize": [
+        208,
+        294
+      ],
+      "sourceSha256": "f434aa82bc27625310bbee0b470283c15f6ce1f4bb155cebdd198517ddd61c55",
+      "outputSha256": "47865756610275376c3119e4518d7d9a647948edfe65c3f02d9faa96fb181615",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-stamp-card-sunna",
+      "productId": "b06-rs-stamp-card-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "sourceSize": [
+        1080,
+        2437
+      ],
+      "crop": {
+        "x": 804,
+        "y": 634,
+        "width": 207,
+        "height": 292
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-stamp-card-sunna.webp",
+      "outputSize": [
+        207,
+        292
+      ],
+      "sourceSha256": "f434aa82bc27625310bbee0b470283c15f6ce1f4bb155cebdd198517ddd61c55",
+      "outputSha256": "c0eb15f646f7b57d4a084696c62d54c33ac4a40e20057a51d98cc6bb3fbe57ab",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-thick-acrylic-stand-aria",
+      "productId": "b06-rs-thick-acrylic-stand-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "sourceSize": [
+        1080,
+        2437
+      ],
+      "crop": {
+        "x": 615,
+        "y": 1288,
+        "width": 171,
+        "height": 279
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-aria.webp",
+      "outputSize": [
+        171,
+        279
+      ],
+      "sourceSha256": "f434aa82bc27625310bbee0b470283c15f6ce1f4bb155cebdd198517ddd61c55",
+      "outputSha256": "00736e293115ddbc634dca90a9c7314ccab2ac96acd3f2e0590844a122c911dc",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-thick-acrylic-stand-nangong",
+      "productId": "b06-rs-thick-acrylic-stand-nangong",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "sourceSize": [
+        1080,
+        2437
+      ],
+      "crop": {
+        "x": 610,
+        "y": 1614,
+        "width": 181,
+        "height": 276
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-nangong.webp",
+      "outputSize": [
+        181,
+        276
+      ],
+      "sourceSha256": "f434aa82bc27625310bbee0b470283c15f6ce1f4bb155cebdd198517ddd61c55",
+      "outputSha256": "894d9a6f67eb990de013b1de1c99c5ba50e2bf2e097c95c2a89bb820379b514a",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-thick-acrylic-stand-sunna",
+      "productId": "b06-rs-thick-acrylic-stand-sunna",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "sourceSize": [
+        1080,
+        2437
+      ],
+      "crop": {
+        "x": 869,
+        "y": 1615,
+        "width": 146,
+        "height": 277
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-sunna.webp",
+      "outputSize": [
+        146,
+        277
+      ],
+      "sourceSha256": "f434aa82bc27625310bbee0b470283c15f6ce1f4bb155cebdd198517ddd61c55",
+      "outputSha256": "69186e5d87283be455611e132acf7386711a62b16dfaab824eee4801b42a4f34",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-lenticular-postcard-starry",
+      "productId": "b06-rs-lenticular-postcard-starry",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-4.webp",
+      "sourceSize": [
+        1080,
+        2075
+      ],
+      "crop": {
+        "x": 710,
+        "y": 1344,
+        "width": 344,
+        "height": 246
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-lenticular-postcard-starry.webp",
+      "outputSize": [
+        344,
+        246
+      ],
+      "sourceSha256": "033b2476acca0e572c3ac2f205497dc4b3cf17a4edb31134748b8f1e3d22678f",
+      "outputSha256": "594d77b5066fd3850c8a93a6e3dc83c82da11096787ba332d071624e06984145",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-framed-print-starry",
+      "productId": "b06-rs-framed-print-starry",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-5.webp",
+      "sourceSize": [
+        1080,
+        2054
+      ],
+      "crop": {
+        "x": 710,
+        "y": 325,
+        "width": 340,
+        "height": 274
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-framed-print-starry.webp",
+      "outputSize": [
+        340,
+        274
+      ],
+      "sourceSha256": "24b036f8ab66e89220866bb72e2286f956286f196ae3c9d4cb3809ad8318b252",
+      "outputSha256": "da65ae5ea72bf8eea4277a4112f8dc5667d125ec84c289f2bb5412ce9e002ec3",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-ex-shikishi-aria",
+      "productId": "b06-rs-ex-shikishi-aria",
+      "kind": "exact_crop",
+      "source": "evidence/b06-ranshi/menu-7.webp",
+      "sourceSize": [
+        1080,
+        1191
+      ],
+      "crop": {
+        "x": 414,
+        "y": 299,
+        "width": 633,
+        "height": 632
+      },
+      "output": "dist/assets/b06-ranshi/products/b06-rs-ex-shikishi-aria.webp",
+      "outputSize": [
+        633,
+        632
+      ],
+      "sourceSha256": "56ca51c9d3828af140c46500a22c632edcf9779812e43da83240d68ca916ee4e",
+      "outputSha256": "3828c7045246a21ac03c1df7b98fb5d1c3c550242be192eb5406556fd8426ef1",
+      "pixelMatch": true
+    },
+    {
+      "id": "b06-rs-character-set-aria",
+      "productId": "b06-rs-character-set-aria",
+      "kind": "component_overview",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "components": [
+        {
+          "productId": "b06-rs-heart-badge-aria",
+          "source": "assets/b06-ranshi/products/b06-rs-heart-badge-aria.webp",
+          "x": 54,
+          "y": 14,
+          "width": 272,
+          "height": 271
+        },
+        {
+          "productId": "b06-rs-instax-aria",
+          "source": "assets/b06-ranshi/products/b06-rs-instax-aria.webp",
+          "x": 416,
+          "y": 14,
+          "width": 307,
+          "height": 272
+        },
+        {
+          "productId": "b06-rs-ticket-aria",
+          "source": "assets/b06-ranshi/products/b06-rs-ticket-aria.webp",
+          "x": 788,
+          "y": 34,
+          "width": 324,
+          "height": 231
+        },
+        {
+          "productId": "b06-rs-lenticular-postcard-aria",
+          "source": "assets/b06-ranshi/products/b06-rs-lenticular-postcard-aria.webp",
+          "x": 1156,
+          "y": 33,
+          "width": 347,
+          "height": 234
+        },
+        {
+          "productId": "b06-rs-framed-print-aria",
+          "source": "assets/b06-ranshi/products/b06-rs-framed-print-aria.webp",
+          "x": 21,
+          "y": 345,
+          "width": 337,
+          "height": 269
+        },
+        {
+          "productId": "b06-rs-acrylic-block-aria",
+          "source": "assets/b06-ranshi/products/b06-rs-acrylic-block-aria.webp",
+          "x": 389,
+          "y": 347,
+          "width": 361,
+          "height": 266
+        },
+        {
+          "productId": "b06-rs-stamp-card-aria",
+          "source": "assets/b06-ranshi/products/b06-rs-stamp-card-aria.webp",
+          "x": 844,
+          "y": 334,
+          "width": 211,
+          "height": 292
+        },
+        {
+          "productId": "b06-rs-thick-acrylic-stand-aria",
+          "source": "assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-aria.webp",
+          "x": 1244,
+          "y": 340,
+          "width": 171,
+          "height": 279
+        }
+      ],
+      "output": "dist/assets/b06-ranshi/products/b06-rs-character-set-aria.webp",
+      "outputSize": [
+        1520,
+        660
+      ],
+      "outputSha256": "bf2404731fea9351bd0e07703a9e140f5b4ce125c40192aa8093998c21082119",
+      "pixelMatch": true,
+      "description": "8张已核对的原始像素裁图直接排版，无缩放，无补画；每个组件逐像素核对。"
+    },
+    {
+      "id": "b06-rs-character-set-nangong",
+      "productId": "b06-rs-character-set-nangong",
+      "kind": "component_overview",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "components": [
+        {
+          "productId": "b06-rs-heart-badge-nangong",
+          "source": "assets/b06-ranshi/products/b06-rs-heart-badge-nangong.webp",
+          "x": 53,
+          "y": 13,
+          "width": 273,
+          "height": 273
+        },
+        {
+          "productId": "b06-rs-instax-nangong",
+          "source": "assets/b06-ranshi/products/b06-rs-instax-nangong.webp",
+          "x": 417,
+          "y": 13,
+          "width": 306,
+          "height": 273
+        },
+        {
+          "productId": "b06-rs-ticket-nangong",
+          "source": "assets/b06-ranshi/products/b06-rs-ticket-nangong.webp",
+          "x": 788,
+          "y": 34,
+          "width": 324,
+          "height": 232
+        },
+        {
+          "productId": "b06-rs-lenticular-postcard-nangong",
+          "source": "assets/b06-ranshi/products/b06-rs-lenticular-postcard-nangong.webp",
+          "x": 1159,
+          "y": 24,
+          "width": 342,
+          "height": 252
+        },
+        {
+          "productId": "b06-rs-framed-print-nangong",
+          "source": "assets/b06-ranshi/products/b06-rs-framed-print-nangong.webp",
+          "x": 20,
+          "y": 344,
+          "width": 340,
+          "height": 271
+        },
+        {
+          "productId": "b06-rs-acrylic-block-nangong",
+          "source": "assets/b06-ranshi/products/b06-rs-acrylic-block-nangong.webp",
+          "x": 389,
+          "y": 347,
+          "width": 361,
+          "height": 266
+        },
+        {
+          "productId": "b06-rs-stamp-card-nangong",
+          "source": "assets/b06-ranshi/products/b06-rs-stamp-card-nangong.webp",
+          "x": 846,
+          "y": 333,
+          "width": 208,
+          "height": 294
+        },
+        {
+          "productId": "b06-rs-thick-acrylic-stand-nangong",
+          "source": "assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-nangong.webp",
+          "x": 1239,
+          "y": 342,
+          "width": 181,
+          "height": 276
+        }
+      ],
+      "output": "dist/assets/b06-ranshi/products/b06-rs-character-set-nangong.webp",
+      "outputSize": [
+        1520,
+        660
+      ],
+      "outputSha256": "6b36f54a02ee0056b4313ceef71d97590adf42c6826c9bc0e481b11fb5f51a31",
+      "pixelMatch": true,
+      "description": "8张已核对的原始像素裁图直接排版，无缩放，无补画；每个组件逐像素核对。"
+    },
+    {
+      "id": "b06-rs-character-set-sunna",
+      "productId": "b06-rs-character-set-sunna",
+      "kind": "component_overview",
+      "source": "evidence/b06-ranshi/menu-6.webp",
+      "components": [
+        {
+          "productId": "b06-rs-heart-badge-sunna",
+          "source": "assets/b06-ranshi/products/b06-rs-heart-badge-sunna.webp",
+          "x": 54,
+          "y": 14,
+          "width": 272,
+          "height": 272
+        },
+        {
+          "productId": "b06-rs-instax-sunna",
+          "source": "assets/b06-ranshi/products/b06-rs-instax-sunna.webp",
+          "x": 417,
+          "y": 11,
+          "width": 305,
+          "height": 277
+        },
+        {
+          "productId": "b06-rs-ticket-sunna",
+          "source": "assets/b06-ranshi/products/b06-rs-ticket-sunna.webp",
+          "x": 790,
+          "y": 35,
+          "width": 320,
+          "height": 229
+        },
+        {
+          "productId": "b06-rs-lenticular-postcard-sunna",
+          "source": "assets/b06-ranshi/products/b06-rs-lenticular-postcard-sunna.webp",
+          "x": 1163,
+          "y": 25,
+          "width": 334,
+          "height": 249
+        },
+        {
+          "productId": "b06-rs-framed-print-sunna",
+          "source": "assets/b06-ranshi/products/b06-rs-framed-print-sunna.webp",
+          "x": 21,
+          "y": 343,
+          "width": 337,
+          "height": 274
+        },
+        {
+          "productId": "b06-rs-acrylic-block-sunna",
+          "source": "assets/b06-ranshi/products/b06-rs-acrylic-block-sunna.webp",
+          "x": 396,
+          "y": 349,
+          "width": 347,
+          "height": 261
+        },
+        {
+          "productId": "b06-rs-stamp-card-sunna",
+          "source": "assets/b06-ranshi/products/b06-rs-stamp-card-sunna.webp",
+          "x": 846,
+          "y": 334,
+          "width": 207,
+          "height": 292
+        },
+        {
+          "productId": "b06-rs-thick-acrylic-stand-sunna",
+          "source": "assets/b06-ranshi/products/b06-rs-thick-acrylic-stand-sunna.webp",
+          "x": 1257,
+          "y": 341,
+          "width": 146,
+          "height": 277
+        }
+      ],
+      "output": "dist/assets/b06-ranshi/products/b06-rs-character-set-sunna.webp",
+      "outputSize": [
+        1520,
+        660
+      ],
+      "outputSha256": "3281b6920b3a8de489118483d4a81210be1af502eb2233497773d9f2b2675a8e",
+      "pixelMatch": true,
+      "description": "8张已核对的原始像素裁图直接排版，无缩放，无补画；每个组件逐像素核对。"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "boothFacts": {
+    "number": "D04",
+    "name": "心跳第七次",
+    "nameEvidence": "c09-noon/menu-2.webp：官方同人区摊位详情"
+  },
+  "products": [
+    {
+      "id": "d04-dream-badge-0",
+      "name": "循旧时梦·蕾米埃尔·圆形双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        255,
+        80,
+        530,
+        350
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "拉丝镭射，58mm。",
+      "unit": "枚"
+    },
+    {
+      "id": "d04-dream-badge-1",
+      "name": "循旧时梦·Dracaene·圆形双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        543,
+        205,
+        819,
+        479
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Dracaene"
+      ],
+      "note": "拉丝镭射，58mm。",
+      "unit": "枚"
+    },
+    {
+      "id": "d04-dream-badge-2",
+      "name": "循旧时梦·Eldreda·圆形双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        257,
+        370,
+        530,
+        646
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "note": "拉丝镭射，58mm。",
+      "unit": "枚"
+    },
+    {
+      "id": "d04-dream-badge-3",
+      "name": "循旧时梦·Lindverne·圆形双闪吧唧",
+      "sourceImage": 5,
+      "box": [
+        545,
+        495,
+        818,
+        771
+      ],
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Lindverne"
+      ],
+      "note": "拉丝镭射，58mm。",
+      "unit": "枚"
+    },
+    {
+      "id": "d04-dream-postcard",
+      "name": "循旧时梦·双面触感银明信片",
+      "sourceImage": 6,
+      "box": [
+        250,
+        90,
+        853,
+        744
+      ],
+      "price": 8,
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔",
+        "Dracaene",
+        "Eldreda",
+        "Lindverne"
+      ],
+      "note": "双面触感银，14×21cm；上下为同款正反面，不重复计数。",
+      "unit": "张"
+    },
+    {
+      "id": "d04-dream-lenticular",
+      "name": "循旧时梦·裸眼3D光栅卡",
+      "sourceImage": 7,
+      "box": [
+        390,
+        71,
+        763,
+        727
+      ],
+      "price": 15,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔",
+        "Dracaene",
+        "Eldreda",
+        "Lindverne"
+      ],
+      "note": "3D多帧立体光栅，19×10cm。",
+      "unit": "张"
+    },
+    {
+      "id": "d04-dream-gem-0",
+      "name": "循旧时梦·蕾米埃尔·亚克力宝石",
+      "sourceImage": 8,
+      "box": [
+        290,
+        84,
+        495,
+        400
+      ],
+      "price": 25,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "彩窗亚克力，碎玻璃底，6×9cm。",
+      "unit": "枚"
+    },
+    {
+      "id": "d04-dream-gem-1",
+      "name": "循旧时梦·Dracaene·亚克力宝石",
+      "sourceImage": 8,
+      "box": [
+        549,
+        191,
+        752,
+        509
+      ],
+      "price": 25,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "Dracaene"
+      ],
+      "note": "彩窗亚克力，碎玻璃底，6×9cm。",
+      "unit": "枚"
+    },
+    {
+      "id": "d04-dream-gem-2",
+      "name": "循旧时梦·Eldreda·亚克力宝石",
+      "sourceImage": 8,
+      "box": [
+        365,
+        374,
+        569,
+        691
+      ],
+      "price": 25,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "note": "彩窗亚克力，碎玻璃底，6×9cm。",
+      "unit": "枚"
+    },
+    {
+      "id": "d04-dream-gem-3",
+      "name": "循旧时梦·Lindverne·亚克力宝石",
+      "sourceImage": 8,
+      "box": [
+        622,
+        486,
+        833,
+        797
+      ],
+      "price": 25,
+      "category": "亚克力摆件",
+      "acquisition": "sale",
+      "characters": [
+        "Lindverne"
+      ],
+      "note": "彩窗亚克力，碎玻璃底，6×9cm。",
+      "unit": "枚"
+    },
+    {
+      "id": "d04-dream-shikishi",
+      "name": "循旧时梦·亚克力双闪色纸",
+      "sourceImage": 9,
+      "box": [
+        342,
+        58,
+        739,
+        776
+      ],
+      "price": 25,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔",
+        "Dracaene",
+        "Eldreda",
+        "Lindverne"
+      ],
+      "note": "新幻彩珠光，25×14cm。",
+      "unit": "张"
+    }
+  ],
+  "unreadable": [
+    {
+      "field": "部分角色中文名",
+      "reason": "原菜单标注 Dracaene、Lindverne、Eldreda 英文名，暂按原图保留，待中文映射核验。"
+    },
+    {
+      "field": "满赠去重",
+      "reason": "两企划合计满50元赠服设与拼豆图纸，统一列入虹彩甜品来源，不在本篇重复。"
+    }
+  ]
+}

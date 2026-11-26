@@ -1,0 +1,1042 @@
+[
+  {
+    "productId": "d07-xigua-p2-silver-badge-harumasa",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 465,
+      "y": 1785,
+      "width": 314,
+      "height": 316
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-silver-badge-harumasa.webp",
+    "dimensions": {
+      "width": 314,
+      "height": 316
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-silver-badge-blue",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 219,
+      "y": 2050,
+      "width": 313,
+      "height": 316
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-silver-badge-blue.webp",
+    "dimensions": {
+      "width": 313,
+      "height": 316
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-silver-badge-glasses",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 711,
+      "y": 2050,
+      "width": 314,
+      "height": 316
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-silver-badge-glasses.webp",
+    "dimensions": {
+      "width": 314,
+      "height": 316
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-oval",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 669,
+      "y": 2609,
+      "width": 237,
+      "height": 329
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-oval.webp",
+    "dimensions": {
+      "width": 237,
+      "height": 329
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-scent",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 440,
+      "y": 3204,
+      "width": 313,
+      "height": 399
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-scent.webp",
+    "dimensions": {
+      "width": 313,
+      "height": 399
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-silver-board",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 328,
+      "y": 3861,
+      "width": 510,
+      "height": 340
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-silver-board.webp",
+    "dimensions": {
+      "width": 510,
+      "height": 340
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-1",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 237,
+      "y": 4558,
+      "width": 310,
+      "height": 213
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-1.webp",
+    "dimensions": {
+      "width": 310,
+      "height": 213
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-2",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 608,
+      "y": 4543,
+      "width": 311,
+      "height": 215
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-2.webp",
+    "dimensions": {
+      "width": 311,
+      "height": 215
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-3",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 266,
+      "y": 4777,
+      "width": 316,
+      "height": 225
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-3.webp",
+    "dimensions": {
+      "width": 316,
+      "height": 225
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-4",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 635,
+      "y": 4772,
+      "width": 312,
+      "height": 214
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-4.webp",
+    "dimensions": {
+      "width": 312,
+      "height": 214
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-5",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 298,
+      "y": 5011,
+      "width": 311,
+      "height": 218
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-5.webp",
+    "dimensions": {
+      "width": 311,
+      "height": 218
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-6",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 235,
+      "y": 5302,
+      "width": 312,
+      "height": 211
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-6.webp",
+    "dimensions": {
+      "width": 312,
+      "height": 211
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-7",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 607,
+      "y": 5288,
+      "width": 313,
+      "height": 213
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-7.webp",
+    "dimensions": {
+      "width": 313,
+      "height": 213
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-8",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 268,
+      "y": 5536,
+      "width": 311,
+      "height": 213
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-8.webp",
+    "dimensions": {
+      "width": 311,
+      "height": 213
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-9",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 634,
+      "y": 5517,
+      "width": 313,
+      "height": 214
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-9.webp",
+    "dimensions": {
+      "width": 313,
+      "height": 214
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-10",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 298,
+      "y": 5755,
+      "width": 312,
+      "height": 217
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-10.webp",
+    "dimensions": {
+      "width": 312,
+      "height": 217
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-11",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 236,
+      "y": 6047,
+      "width": 311,
+      "height": 217
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-11.webp",
+    "dimensions": {
+      "width": 311,
+      "height": 217
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-12",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 607,
+      "y": 6035,
+      "width": 312,
+      "height": 215
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-12.webp",
+    "dimensions": {
+      "width": 312,
+      "height": 215
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-13",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 268,
+      "y": 6280,
+      "width": 311,
+      "height": 218
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-13.webp",
+    "dimensions": {
+      "width": 311,
+      "height": 218
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-14",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 635,
+      "y": 6264,
+      "width": 311,
+      "height": 216
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-14.webp",
+    "dimensions": {
+      "width": 311,
+      "height": 216
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-15",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 298,
+      "y": 6505,
+      "width": 312,
+      "height": 213
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-15.webp",
+    "dimensions": {
+      "width": 312,
+      "height": 213
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-postcard-five",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 235,
+      "y": 4543,
+      "width": 713,
+      "height": 2175
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-postcard-five.webp",
+    "dimensions": {
+      "width": 713,
+      "height": 2175
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-gift-id",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 366,
+      "y": 7231,
+      "width": 510,
+      "height": 326
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-gift-id.webp",
+    "dimensions": {
+      "width": 510,
+      "height": 326
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-gift-card-1",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 455,
+      "y": 7873,
+      "width": 203,
+      "height": 205
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-gift-card-1.webp",
+    "dimensions": {
+      "width": 203,
+      "height": 205
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-gift-card-2",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 843,
+      "y": 7867,
+      "width": 199,
+      "height": 214
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-gift-card-2.webp",
+    "dimensions": {
+      "width": 199,
+      "height": 214
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-gift-card-3",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 329,
+      "y": 8159,
+      "width": 206,
+      "height": 214
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-gift-card-3.webp",
+    "dimensions": {
+      "width": 206,
+      "height": 214
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-gift-card-4",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 716,
+      "y": 8163,
+      "width": 199,
+      "height": 199
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-gift-card-4.webp",
+    "dimensions": {
+      "width": 199,
+      "height": 199
+    }
+  },
+  {
+    "productId": "d07-xigua-p2-gift-pill",
+    "source": "evidence/d07-xigua/menu-2.webp",
+    "sourcePoster": "assets/d07-xigua/menu-2.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 9889
+    },
+    "crop": {
+      "x": 262,
+      "y": 8788,
+      "width": 646,
+      "height": 577
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p2-gift-pill.webp",
+    "dimensions": {
+      "width": 646,
+      "height": 577
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-flash-badge-1",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 189,
+      "y": 1812,
+      "width": 427,
+      "height": 322
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-flash-badge-1.webp",
+    "dimensions": {
+      "width": 427,
+      "height": 322
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-flash-badge-2",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 636,
+      "y": 1802,
+      "width": 410,
+      "height": 355
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-flash-badge-2.webp",
+    "dimensions": {
+      "width": 410,
+      "height": 355
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-flash-badge-3",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 204,
+      "y": 2183,
+      "width": 389,
+      "height": 430
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-flash-badge-3.webp",
+    "dimensions": {
+      "width": 389,
+      "height": 430
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-flash-badge-4",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 637,
+      "y": 2200,
+      "width": 395,
+      "height": 377
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-flash-badge-4.webp",
+    "dimensions": {
+      "width": 395,
+      "height": 377
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-photo-1",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 211,
+      "y": 2877,
+      "width": 387,
+      "height": 325
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-photo-1.webp",
+    "dimensions": {
+      "width": 387,
+      "height": 325
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-photo-2",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 633,
+      "y": 2861,
+      "width": 387,
+      "height": 329
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-photo-2.webp",
+    "dimensions": {
+      "width": 387,
+      "height": 329
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-photo-3",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 231,
+      "y": 3239,
+      "width": 389,
+      "height": 331
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-photo-3.webp",
+    "dimensions": {
+      "width": 389,
+      "height": 331
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-photo-4",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 651,
+      "y": 3222,
+      "width": 390,
+      "height": 326
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-photo-4.webp",
+    "dimensions": {
+      "width": 390,
+      "height": 326
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-wood-fridge",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 431,
+      "y": 3801,
+      "width": 330,
+      "height": 351
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-wood-fridge.webp",
+    "dimensions": {
+      "width": 330,
+      "height": 351
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-depth-fridge",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 308,
+      "y": 4423,
+      "width": 539,
+      "height": 326
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-depth-fridge.webp",
+    "dimensions": {
+      "width": 539,
+      "height": 326
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-folded-set",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 207,
+      "y": 4994,
+      "width": 839,
+      "height": 1010
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-folded-set.webp",
+    "dimensions": {
+      "width": 839,
+      "height": 1010
+    }
+  },
+  {
+    "productId": "d07-xigua-p3-mica-charm",
+    "source": "evidence/d07-xigua/menu-3.webp",
+    "sourcePoster": "assets/d07-xigua/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 7146
+    },
+    "crop": {
+      "x": 549,
+      "y": 6273,
+      "width": 413,
+      "height": 312
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p3-mica-charm.webp",
+    "dimensions": {
+      "width": 413,
+      "height": 312
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-board-1",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 38,
+      "y": 1782,
+      "width": 485,
+      "height": 348
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-board-1.webp",
+    "dimensions": {
+      "width": 485,
+      "height": 348
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-board-2",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 526,
+      "y": 1781,
+      "width": 483,
+      "height": 348
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-board-2.webp",
+    "dimensions": {
+      "width": 483,
+      "height": 348
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-board-3",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 37,
+      "y": 2122,
+      "width": 486,
+      "height": 351
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-board-3.webp",
+    "dimensions": {
+      "width": 486,
+      "height": 351
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-board-4",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 533,
+      "y": 2122,
+      "width": 485,
+      "height": 350
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-board-4.webp",
+    "dimensions": {
+      "width": 485,
+      "height": 350
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-double-board",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 262,
+      "y": 2693,
+      "width": 608,
+      "height": 351
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-double-board.webp",
+    "dimensions": {
+      "width": 608,
+      "height": 351
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-desk-lie",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 47,
+      "y": 3278,
+      "width": 431,
+      "height": 243
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-desk-lie.webp",
+    "dimensions": {
+      "width": 431,
+      "height": 243
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-desk-bird",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 501,
+      "y": 3269,
+      "width": 516,
+      "height": 310
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-desk-bird.webp",
+    "dimensions": {
+      "width": 516,
+      "height": 310
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-single-summer",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 231,
+      "y": 3617,
+      "width": 177,
+      "height": 490
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-single-summer.webp",
+    "dimensions": {
+      "width": 177,
+      "height": 490
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-single-overalls",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 418,
+      "y": 3612,
+      "width": 207,
+      "height": 522
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-single-overalls.webp",
+    "dimensions": {
+      "width": 207,
+      "height": 522
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-single-coat",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 613,
+      "y": 3620,
+      "width": 239,
+      "height": 506
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-single-coat.webp",
+    "dimensions": {
+      "width": 239,
+      "height": 506
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-triple-set",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 247,
+      "y": 4437,
+      "width": 659,
+      "height": 436
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-triple-set.webp",
+    "dimensions": {
+      "width": 659,
+      "height": 436
+    }
+  },
+  {
+    "productId": "d07-xigua-p4-gift-thick",
+    "source": "evidence/d07-xigua/menu-4.webp",
+    "sourcePoster": "assets/d07-xigua/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 5537
+    },
+    "crop": {
+      "x": 387,
+      "y": 4916,
+      "width": 165,
+      "height": 135
+    },
+    "output": "dist/assets/d07-xigua/products/d07-xigua-p4-gift-thick.webp",
+    "dimensions": {
+      "width": 165,
+      "height": 135
+    }
+  }
+]

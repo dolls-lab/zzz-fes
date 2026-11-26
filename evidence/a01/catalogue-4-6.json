@@ -1,0 +1,4131 @@
+{
+  "boothFacts": {
+    "number": "A01",
+    "name": "万谷丰登",
+    "event": "绝区零FES2026",
+    "hall": "4号馆同人区",
+    "creatorXhsId": "6786535142",
+    "sourcePages": [
+      4,
+      5,
+      6
+    ]
+  },
+  "products": [
+    {
+      "id": "a01-p4-badge-01",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款01",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "妮可"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-01.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款01 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-02",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款02",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "零号·安比"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-02.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款02 · 原摊宣切图",
+        "sourceWidth": 55,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-03",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款03",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-03.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款03 · 原摊宣切图",
+        "sourceWidth": 57,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-04",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款04",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星徽·比利"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-04.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款04 · 原摊宣切图",
+        "sourceWidth": 56,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-05",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款05",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "比利"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-05.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款05 · 原摊宣切图",
+        "sourceWidth": 57,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-06",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款06",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "猫又"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-06.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款06 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-07",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款07",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-07.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款07 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-08",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款08",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-08.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款08 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-09",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款09",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-09.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款09 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-10",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款10",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-10.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款10 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-11",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款11",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "珂蕾妲"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-11.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款11 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-12",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款12",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "格莉丝"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-12.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款12 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-13",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款13",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "安东"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-13.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款13 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-14",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款14",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "本"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-14.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款14 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-15",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款15",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-15.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款15 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-16",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款16",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-16.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款16 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-17",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款17",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-17.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款17 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-18",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款18",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "苍角"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-18.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款18 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-19",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款19",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "朱鸢"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-19.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款19 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-20",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款20",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "青衣"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-20.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款20 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-21",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款21",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "赛斯"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-21.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款21 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-22",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款22",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-22.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款22 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-23",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款23",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-23.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款23 · 原摊宣切图",
+        "sourceWidth": 58,
+        "sourceHeight": 59,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-24",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款24",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "佩洛伊斯"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；角色名待逐款复核。；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-24.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款24 · 原摊宣切图",
+        "sourceWidth": 53,
+        "sourceHeight": 57,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      },
+      "sourceKey": "a01",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+      "creatorName": "万谷丰登",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a01-p4-badge-24"
+      }
+    },
+    {
+      "id": "a01-p4-badge-25",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款25",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-25.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款25 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-26",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款26",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-26.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款26 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-27",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款27",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-27.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款27 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-28",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款28",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "凯撒"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-28.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款28 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-29",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款29",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "派派"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-29.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款29 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-30",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款30",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "露西"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-30.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款30 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-31",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款31",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "柏妮思"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-31.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款31 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-32",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款32",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "波可娜"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-32.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款32 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-33",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款33",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-33.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款33 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-34",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款34",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-34.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款34 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-35",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款35",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-35.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款35 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-36",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款36",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "11号"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-36.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款36 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-37",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款37",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "奥菲丝"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-37.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款37 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-38",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款38",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "席德"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-38.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款38 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-39",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款39",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "扳机"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-39.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款39 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-40",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款40",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-40.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款40 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-41",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款41",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-41.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款41 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-42",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款42",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-42.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款42 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-43",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款43",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "潘引壶"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-43.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款43 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-44",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款44",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-44.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款44 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-45",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款45",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-45.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款45 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-46",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款46",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "卢西娅"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-46.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款46 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-47",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款47",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "伊德海莉"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-47.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款47 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-48",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款48",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "狛野真斗"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-48.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款48 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-49",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款49",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-49.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款49 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-50",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款50",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-50.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款50 · 原摊宣切图",
+        "sourceWidth": 54,
+        "sourceHeight": 54,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-51",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款51",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-51.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款51 · 原摊宣切图",
+        "sourceWidth": 54,
+        "sourceHeight": 54,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-52",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款52",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-52.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款52 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-53",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款53",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "照"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-53.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款53 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-54",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款54",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "琉音"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-54.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款54 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-55",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款55",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "般岳"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-55.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款55 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-56",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款56",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-56.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款56 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-57",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款57",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-57.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款57 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-58",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款58",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-58.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款58 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-59",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款59",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "诺姆"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-59.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款59 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-60",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款60",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "希格莉德"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-60.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款60 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-61",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款61",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-61.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款61 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-62",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款62",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "克拉蕾"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-62.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款62 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-63",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款63",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "洛克茜"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-63.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款63 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-64",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款64",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-64.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款64 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-65",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款65",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "林德薇恩"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-65.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款65 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-66",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款66",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-66.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款66 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-67",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款67",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-67.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款67 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-68",
+      "name": "迷你绝Q零·激推小吧唧 · 原图款68",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "希希芙"
+      ],
+      "price": 5,
+      "unit": "枚",
+      "note": "32mm，覆触感膜；此价格为自选单枚。款号按原图从上到下、从左到右，叠放处先上后下；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-68.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 原图款68 · 原摊宣切图",
+        "sourceWidth": 63,
+        "sourceHeight": 64,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-badge-random-pack",
+      "name": "迷你绝Q零·激推小吧唧 · 3枚盲抽包",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "妮可",
+        "零号·安比",
+        "安比",
+        "星徽·比利",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "浅羽悠真",
+        "星见雅",
+        "月城柳",
+        "苍角",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "哲",
+        "铃",
+        "雨果",
+        "薇薇安",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "波可娜",
+        "莱特",
+        "耀嘉音",
+        "伊芙琳",
+        "11号",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "维琳娜",
+        "诺姆",
+        "希格莉德",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "佩洛伊斯"
+      ],
+      "price": 10,
+      "unit": "包",
+      "note": "每包3枚盲抽，不能按图中的角色自选；与5元自选单枚是不同购买方式。；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-random-pack.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 3枚盲抽包 · 原摊宣切图",
+        "sourceWidth": 498,
+        "sourceHeight": 546,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      },
+      "sourceKey": "a01",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+      "creatorName": "万谷丰登",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a01-p4-badge-random-pack"
+      }
+    },
+    {
+      "id": "a01-p4-badge-full-set",
+      "name": "迷你绝Q零·激推小吧唧 · 68枚全套",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "妮可",
+        "零号·安比",
+        "安比",
+        "星徽·比利",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "浅羽悠真",
+        "星见雅",
+        "月城柳",
+        "苍角",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "哲",
+        "铃",
+        "雨果",
+        "薇薇安",
+        "凯撒",
+        "派派",
+        "露西",
+        "柏妮思",
+        "波可娜",
+        "莱特",
+        "耀嘉音",
+        "伊芙琳",
+        "11号",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "南宫羽",
+        "爱芮",
+        "千夏",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "维琳娜",
+        "诺姆",
+        "希格莉德",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "佩洛伊斯"
+      ],
+      "price": 226,
+      "unit": "套",
+      "note": "原图明确全套68枚，套价226元。；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mini-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p4-badge-full-set.webp",
+        "alt": "迷你绝Q零·激推小吧唧 · 68枚全套 · 原摊宣切图",
+        "sourceWidth": 498,
+        "sourceHeight": 546,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      },
+      "sourceKey": "a01",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+      "creatorName": "万谷丰登",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a01-p4-badge-full-set"
+      }
+    },
+    {
+      "id": "a01-p4-chip-01",
+      "name": "迷你绝Q零·筹码币 · 原图款01",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-01.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款01 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-02",
+      "name": "迷你绝Q零·筹码币 · 原图款02",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-02.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款02 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-03",
+      "name": "迷你绝Q零·筹码币 · 原图款03",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "月城柳"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-03.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款03 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-04",
+      "name": "迷你绝Q零·筹码币 · 原图款04",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "浅羽悠真"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-04.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款04 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-05",
+      "name": "迷你绝Q零·筹码币 · 原图款05",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-05.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款05 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-06",
+      "name": "迷你绝Q零·筹码币 · 原图款06",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-06.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款06 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-07",
+      "name": "迷你绝Q零·筹码币 · 原图款07",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-07.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款07 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-08",
+      "name": "迷你绝Q零·筹码币 · 原图款08",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-08.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款08 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-09",
+      "name": "迷你绝Q零·筹码币 · 原图款09",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-09.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款09 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-10",
+      "name": "迷你绝Q零·筹码币 · 原图款10",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "莱特"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-10.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款10 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-11",
+      "name": "迷你绝Q零·筹码币 · 原图款11",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-11.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款11 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-12",
+      "name": "迷你绝Q零·筹码币 · 原图款12",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-12.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款12 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-13",
+      "name": "迷你绝Q零·筹码币 · 原图款13",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "浮波柚叶"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-13.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款13 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-14",
+      "name": "迷你绝Q零·筹码币 · 原图款14",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-14.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款14 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-15",
+      "name": "迷你绝Q零·筹码币 · 原图款15",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "照"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-15.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款15 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-16",
+      "name": "迷你绝Q零·筹码币 · 原图款16",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-16.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款16 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-17",
+      "name": "迷你绝Q零·筹码币 · 原图款17",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-17.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款17 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-18",
+      "name": "迷你绝Q零·筹码币 · 原图款18",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-18.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款18 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-19",
+      "name": "迷你绝Q零·筹码币 · 原图款19",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-19.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款19 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-20",
+      "name": "迷你绝Q零·筹码币 · 原图款20",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-20.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款20 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-21",
+      "name": "迷你绝Q零·筹码币 · 原图款21",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "维琳娜"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-21.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款21 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-22",
+      "name": "迷你绝Q零·筹码币 · 原图款22",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "诺姆"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-22.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款22 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-23",
+      "name": "迷你绝Q零·筹码币 · 原图款23",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-23.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款23 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-24",
+      "name": "迷你绝Q零·筹码币 · 原图款24",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "克拉蕾"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-24.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款24 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-25",
+      "name": "迷你绝Q零·筹码币 · 原图款25",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "洛克茜"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-25.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款25 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-26",
+      "name": "迷你绝Q零·筹码币 · 原图款26",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "菲欧妮"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-26.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款26 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-27",
+      "name": "迷你绝Q零·筹码币 · 原图款27",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-27.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款27 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-28",
+      "name": "迷你绝Q零·筹码币 · 原图款28",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-28.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款28 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-29",
+      "name": "迷你绝Q零·筹码币 · 原图款29",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "林德薇恩"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-29.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款29 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-30",
+      "name": "迷你绝Q零·筹码币 · 原图款30",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "挽昼"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "43mm陶瓷，哑光，双面印刷过边，配保护壳；图示同款正反面。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-30.webp",
+        "alt": "迷你绝Q零·筹码币 · 原图款30 · 原摊宣切图",
+        "sourceWidth": 96,
+        "sourceHeight": 116,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-chip-full-set",
+      "name": "迷你绝Q零·筹码币 · 30枚全套",
+      "category": "筹码",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "简·杜",
+        "莱卡恩",
+        "艾莲",
+        "雨果",
+        "薇薇安",
+        "莱特",
+        "仪玄",
+        "叶瞬光",
+        "浮波柚叶",
+        "爱丽丝",
+        "照",
+        "耀嘉音",
+        "伊芙琳",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "维琳娜",
+        "诺姆",
+        "蕾米埃尔",
+        "克拉蕾",
+        "洛克茜",
+        "菲欧妮",
+        "赛维里安",
+        "德蕾琪娜",
+        "林德薇恩",
+        "挽昼"
+      ],
+      "price": 270,
+      "unit": "套",
+      "note": "原图明确全套30枚，套价270元。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-chips",
+      "image": {
+        "src": "assets/a01/products/a01-p4-chip-full-set.webp",
+        "alt": "迷你绝Q零·筹码币 · 30枚全套 · 原摊宣切图",
+        "sourceWidth": 474,
+        "sourceHeight": 682,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-transfer-single",
+      "name": "迷你绝Q零·转印贴贴纸包（单人）",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 5,
+      "unit": "包",
+      "note": "单枚约2.5–3.5cm，每包含同角色5枚，六色背卡随机配，附赠使用说明；原图示例角色不代表全部可选名单，具体角色需现场确认。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-transfer-stickers",
+      "image": {
+        "src": "assets/a01/products/a01-p4-transfer-single.webp",
+        "alt": "迷你绝Q零·转印贴贴纸包（单人） · 原摊宣切图",
+        "sourceWidth": 120,
+        "sourceHeight": 122,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-transfer-set-a",
+      "name": "迷你绝Q零·转印贴贴纸包 · A组",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲",
+        "零号·安比",
+        "妮可",
+        "安比",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "11号",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角",
+        "凯撒",
+        "派派",
+        "柏妮思",
+        "露西",
+        "莱特",
+        "波可娜",
+        "雨果",
+        "薇薇安"
+      ],
+      "price": 25,
+      "unit": "组",
+      "note": "单枚约2.5–3.5cm；原图说明A/B两组，每组含所示35个角色各1枚。A组名单见完整摊宣。据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-transfer-stickers",
+      "image": {
+        "src": "assets/a01/products/a01-p4-transfer-set-a.webp",
+        "alt": "迷你绝Q零·转印贴贴纸包 · A组 · 原摊宣切图",
+        "sourceWidth": 236,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      }
+    },
+    {
+      "id": "a01-p4-transfer-set-b",
+      "name": "迷你绝Q零·转印贴贴纸包 · B组",
+      "category": "贴纸",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲",
+        "星徽·比利",
+        "耀嘉音",
+        "伊芙琳",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "希格莉德",
+        "维琳娜",
+        "诺姆",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "蕾米埃尔",
+        "佩洛伊斯"
+      ],
+      "price": 25,
+      "unit": "组",
+      "note": "单枚约2.5–3.5cm；原图说明A/B两组，每组含所示35个角色各1枚。B组名单见完整摊宣。；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-transfer-stickers",
+      "image": {
+        "src": "assets/a01/products/a01-p4-transfer-set-b.webp",
+        "alt": "迷你绝Q零·转印贴贴纸包 · B组 · 原摊宣切图",
+        "sourceWidth": 235,
+        "sourceHeight": 250,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      },
+      "sourceKey": "a01",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+      "creatorName": "万谷丰登",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a01-p4-transfer-set-b"
+      }
+    },
+    {
+      "id": "a01-p4-mousepad-blue-orange",
+      "name": "迷你绝Q零·长款鼠标垫 · 蓝橙款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲",
+        "零号·安比",
+        "妮可",
+        "安比",
+        "比利",
+        "猫又",
+        "莱卡恩",
+        "丽娜",
+        "艾莲",
+        "可琳",
+        "珂蕾妲",
+        "格莉丝",
+        "安东",
+        "本",
+        "朱鸢",
+        "青衣",
+        "赛斯",
+        "简·杜",
+        "奥菲丝",
+        "席德",
+        "扳机",
+        "11号",
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角",
+        "凯撒",
+        "派派",
+        "柏妮思",
+        "露西",
+        "莱特",
+        "波可娜",
+        "雨果",
+        "薇薇安"
+      ],
+      "price": 40,
+      "unit": "张",
+      "note": "30×70cm橡胶，圆角锁边，独立抽绳束口袋包装。；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mousepads",
+      "image": {
+        "src": "assets/a01/products/a01-p4-mousepad-blue-orange.webp",
+        "alt": "迷你绝Q零·长款鼠标垫 · 蓝橙款 · 原摊宣切图",
+        "sourceWidth": 386,
+        "sourceHeight": 174,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      },
+      "sourceKey": "a01",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+      "creatorName": "万谷丰登",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a01-p4-mousepad-blue-orange"
+      }
+    },
+    {
+      "id": "a01-p4-mousepad-mint-pink",
+      "name": "迷你绝Q零·长款鼠标垫 · 青粉款",
+      "category": "生活用品",
+      "acquisition": "sale",
+      "characters": [
+        "铃",
+        "哲",
+        "耀嘉音",
+        "伊芙琳",
+        "照",
+        "琉音",
+        "般岳",
+        "普罗米娅",
+        "菲欧妮",
+        "浮波柚叶",
+        "爱丽丝",
+        "卢西娅",
+        "伊德海莉",
+        "狛野真斗",
+        "希格莉德",
+        "维琳娜",
+        "诺姆",
+        "仪玄",
+        "叶瞬光",
+        "橘福福",
+        "潘引壶",
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "克拉蕾",
+        "洛克茜",
+        "挽昼",
+        "林德薇恩",
+        "德蕾琪娜",
+        "赛维里安",
+        "希希芙",
+        "蕾米埃尔",
+        "佩洛伊斯"
+      ],
+      "price": 40,
+      "unit": "张",
+      "note": "30×70cm橡胶，圆角锁边，独立抽绳束口袋包装。；据正式摊宣图4标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 4,
+      "groupId": "a01-p4-mousepads",
+      "image": {
+        "src": "assets/a01/products/a01-p4-mousepad-mint-pink.webp",
+        "alt": "迷你绝Q零·长款鼠标垫 · 青粉款 · 原摊宣切图",
+        "sourceWidth": 390,
+        "sourceHeight": 172,
+        "sourcePoster": "assets/a01/menu-4.webp"
+      },
+      "sourceKey": "a01",
+      "sourceUrl": "https://www.xiaohongshu.com/search_result/6b019d2d000000002a01e5bc?xsec_token=AB5m_aEhvTX6ZL9rk9sUWyHn81cNVbWjDsfIdKkTHWSrw=&xsec_source=",
+      "creatorName": "万谷丰登",
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "a01-p4-mousepad-mint-pink"
+      }
+    },
+    {
+      "id": "a01-p5-eye-badge-01",
+      "name": "明暗目·眼睛长条吧唧 · 原图款01",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "3×8.5cm，双闪反光银底，赠背卡；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-eye-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p5-eye-badge-01.webp",
+        "alt": "明暗目·眼睛长条吧唧 · 原图款01 · 原摊宣切图",
+        "sourceWidth": 216,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-eye-badge-02",
+      "name": "明暗目·眼睛长条吧唧 · 原图款02",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "3×8.5cm，双闪反光银底，赠背卡；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-eye-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p5-eye-badge-02.webp",
+        "alt": "明暗目·眼睛长条吧唧 · 原图款02 · 原摊宣切图",
+        "sourceWidth": 216,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-eye-badge-03",
+      "name": "明暗目·眼睛长条吧唧 · 原图款03",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "3×8.5cm，双闪反光银底，赠背卡；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-eye-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p5-eye-badge-03.webp",
+        "alt": "明暗目·眼睛长条吧唧 · 原图款03 · 原摊宣切图",
+        "sourceWidth": 216,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-eye-badge-04",
+      "name": "明暗目·眼睛长条吧唧 · 原图款04",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "3×8.5cm，双闪反光银底，赠背卡；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-eye-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p5-eye-badge-04.webp",
+        "alt": "明暗目·眼睛长条吧唧 · 原图款04 · 原摊宣切图",
+        "sourceWidth": 216,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-eye-badge-05",
+      "name": "明暗目·眼睛长条吧唧 · 原图款05",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "3×8.5cm，双闪反光银底，赠背卡；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-eye-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p5-eye-badge-05.webp",
+        "alt": "明暗目·眼睛长条吧唧 · 原图款05 · 原摊宣切图",
+        "sourceWidth": 216,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-eye-badge-06",
+      "name": "明暗目·眼睛长条吧唧 · 原图款06",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "3×8.5cm，双闪反光银底，赠背卡；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-eye-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p5-eye-badge-06.webp",
+        "alt": "明暗目·眼睛长条吧唧 · 原图款06 · 原摊宣切图",
+        "sourceWidth": 216,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-17-01",
+      "name": "明暗目·三变光栅卡（7×17cm） · 原图款01",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-17",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-17-01.webp",
+        "alt": "明暗目·三变光栅卡（7×17cm） · 原图款01 · 原摊宣切图",
+        "sourceWidth": 157,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-17-02",
+      "name": "明暗目·三变光栅卡（7×17cm） · 原图款02",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-17",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-17-02.webp",
+        "alt": "明暗目·三变光栅卡（7×17cm） · 原图款02 · 原摊宣切图",
+        "sourceWidth": 157,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-17-03",
+      "name": "明暗目·三变光栅卡（7×17cm） · 原图款03",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-17",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-17-03.webp",
+        "alt": "明暗目·三变光栅卡（7×17cm） · 原图款03 · 原摊宣切图",
+        "sourceWidth": 157,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-17-04",
+      "name": "明暗目·三变光栅卡（7×17cm） · 原图款04",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-17",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-17-04.webp",
+        "alt": "明暗目·三变光栅卡（7×17cm） · 原图款04 · 原摊宣切图",
+        "sourceWidth": 157,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-17-05",
+      "name": "明暗目·三变光栅卡（7×17cm） · 原图款05",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-17",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-17-05.webp",
+        "alt": "明暗目·三变光栅卡（7×17cm） · 原图款05 · 原摊宣切图",
+        "sourceWidth": 157,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-17-06",
+      "name": "明暗目·三变光栅卡（7×17cm） · 原图款06",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-17",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-17-06.webp",
+        "alt": "明暗目·三变光栅卡（7×17cm） · 原图款06 · 原摊宣切图",
+        "sourceWidth": 157,
+        "sourceHeight": 194,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-tear-card-set-01",
+      "name": "明暗目·撕拉小卡套组 · 原图款01",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "54×88mm，双面高透光膜、单面可撕拉；每套同角色明暗款各1张。三排示意分别展示状态/正背面，不是6张；撕开不可逆。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-tear-card-sets",
+      "image": {
+        "src": "assets/a01/products/a01-p5-tear-card-set-01.webp",
+        "alt": "明暗目·撕拉小卡套组 · 原图款01 · 原摊宣切图",
+        "sourceWidth": 235,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-tear-card-set-02",
+      "name": "明暗目·撕拉小卡套组 · 原图款02",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "54×88mm，双面高透光膜、单面可撕拉；每套同角色明暗款各1张。三排示意分别展示状态/正背面，不是6张；撕开不可逆。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-tear-card-sets",
+      "image": {
+        "src": "assets/a01/products/a01-p5-tear-card-set-02.webp",
+        "alt": "明暗目·撕拉小卡套组 · 原图款02 · 原摊宣切图",
+        "sourceWidth": 235,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-tear-card-set-03",
+      "name": "明暗目·撕拉小卡套组 · 原图款03",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "54×88mm，双面高透光膜、单面可撕拉；每套同角色明暗款各1张。三排示意分别展示状态/正背面，不是6张；撕开不可逆。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-tear-card-sets",
+      "image": {
+        "src": "assets/a01/products/a01-p5-tear-card-set-03.webp",
+        "alt": "明暗目·撕拉小卡套组 · 原图款03 · 原摊宣切图",
+        "sourceWidth": 235,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-tear-card-set-04",
+      "name": "明暗目·撕拉小卡套组 · 原图款04",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "54×88mm，双面高透光膜、单面可撕拉；每套同角色明暗款各1张。三排示意分别展示状态/正背面，不是6张；撕开不可逆。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-tear-card-sets",
+      "image": {
+        "src": "assets/a01/products/a01-p5-tear-card-set-04.webp",
+        "alt": "明暗目·撕拉小卡套组 · 原图款04 · 原摊宣切图",
+        "sourceWidth": 235,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-tear-card-set-05",
+      "name": "明暗目·撕拉小卡套组 · 原图款05",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "雨果"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "54×88mm，双面高透光膜、单面可撕拉；每套同角色明暗款各1张。三排示意分别展示状态/正背面，不是6张；撕开不可逆。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-tear-card-sets",
+      "image": {
+        "src": "assets/a01/products/a01-p5-tear-card-set-05.webp",
+        "alt": "明暗目·撕拉小卡套组 · 原图款05 · 原摊宣切图",
+        "sourceWidth": 235,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-tear-card-set-06",
+      "name": "明暗目·撕拉小卡套组 · 原图款06",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "price": 8,
+      "unit": "套",
+      "note": "54×88mm，双面高透光膜、单面可撕拉；每套同角色明暗款各1张。三排示意分别展示状态/正背面，不是6张；撕开不可逆。据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-tear-card-sets",
+      "image": {
+        "src": "assets/a01/products/a01-p5-tear-card-set-06.webp",
+        "alt": "明暗目·撕拉小卡套组 · 原图款06 · 原摊宣切图",
+        "sourceWidth": 235,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-01",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款01",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-01.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款01 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-02",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款02",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-02.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款02 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-03",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款03",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "妮可"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-03.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款03 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-04",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款04",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "猫又"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-04.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款04 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-05",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款05",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "简·杜"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-05.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款05 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-06",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款06",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-06.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款06 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-07",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款07",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-07.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款07 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-08",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款08",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-08.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款08 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-09",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款09",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-09.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款09 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p5-lenticular-175-10",
+      "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款10",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "青衣"
+      ],
+      "price": 10,
+      "unit": "张",
+      "note": "三变工艺；图片展示同一卡片的三种变化，不是3张卡。此企划作者标为「霓虹列车」；据正式摊宣图5标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 5,
+      "groupId": "a01-p5-lenticular-175",
+      "image": {
+        "src": "assets/a01/products/a01-p5-lenticular-175-10.webp",
+        "alt": "明暗目·三变光栅卡（7×17.5cm） · 原图款10 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 158,
+        "sourcePoster": "assets/a01/menu-5.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-pu-nicole",
+      "name": "比心三连击·PU吧唧 · 妮可",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "妮可"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "58mm，加厚软PU。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-pu-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-pu-nicole.webp",
+        "alt": "比心三连击·PU吧唧 · 妮可 · 原摊宣切图",
+        "sourceWidth": 132,
+        "sourceHeight": 137,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-pu-nekomata",
+      "name": "比心三连击·PU吧唧 · 猫又",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "猫又"
+      ],
+      "price": 10,
+      "unit": "枚",
+      "note": "58mm，加厚软PU。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-pu-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-pu-nekomata.webp",
+        "alt": "比心三连击·PU吧唧 · 猫又 · 原摊宣切图",
+        "sourceWidth": 135,
+        "sourceHeight": 132,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-badge-nicole",
+      "name": "比心三连击·爱心吧唧 · 妮可",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "妮可"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "6×5cm，双闪银葱底。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-badge-nicole.webp",
+        "alt": "比心三连击·爱心吧唧 · 妮可 · 原摊宣切图",
+        "sourceWidth": 135,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-badge-anby",
+      "name": "比心三连击·爱心吧唧 · 安比",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "6×5cm，双闪银葱底。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-badge-anby.webp",
+        "alt": "比心三连击·爱心吧唧 · 安比 · 原摊宣切图",
+        "sourceWidth": 134,
+        "sourceHeight": 112,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-badge-nekomata",
+      "name": "比心三连击·爱心吧唧 · 猫又",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "猫又"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "6×5cm，双闪银葱底。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-badges",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-badge-nekomata.webp",
+        "alt": "比心三连击·爱心吧唧 · 猫又 · 原摊宣切图",
+        "sourceWidth": 145,
+        "sourceHeight": 111,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-polaroid-nicole",
+      "name": "比心三连击·拍立得 · 妮可",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "妮可"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm，超感纸，烫金/红/银。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-polaroids",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-polaroid-nicole.webp",
+        "alt": "比心三连击·拍立得 · 妮可 · 原摊宣切图",
+        "sourceWidth": 133,
+        "sourceHeight": 204,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-polaroid-nekomata",
+      "name": "比心三连击·拍立得 · 猫又",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "猫又"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm，超感纸，烫金/红/银。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-polaroids",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-polaroid-nekomata.webp",
+        "alt": "比心三连击·拍立得 · 猫又 · 原摊宣切图",
+        "sourceWidth": 133,
+        "sourceHeight": 204,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-polaroid-anby",
+      "name": "比心三连击·拍立得 · 安比",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm，超感纸，烫金/红/银。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-polaroids",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-polaroid-anby.webp",
+        "alt": "比心三连击·拍立得 · 安比 · 原摊宣切图",
+        "sourceWidth": 133,
+        "sourceHeight": 204,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-shikishi-nicole",
+      "name": "比心三连击·色纸 · 妮可",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "妮可"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "14×14cm，流沙黑/红/绿包边。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-shikishi",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-shikishi-nicole.webp",
+        "alt": "比心三连击·色纸 · 妮可 · 原摊宣切图",
+        "sourceWidth": 160,
+        "sourceHeight": 162,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-shikishi-nekomata",
+      "name": "比心三连击·色纸 · 猫又",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "猫又"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "14×14cm，流沙黑/红/绿包边。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-shikishi",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-shikishi-nekomata.webp",
+        "alt": "比心三连击·色纸 · 猫又 · 原摊宣切图",
+        "sourceWidth": 160,
+        "sourceHeight": 162,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-heart-shikishi-anby",
+      "name": "比心三连击·色纸 · 安比",
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "price": 15,
+      "unit": "张",
+      "note": "14×14cm，流沙黑/红/绿包边。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-heart-shikishi",
+      "image": {
+        "src": "assets/a01/products/a01-p6-heart-shikishi-anby.webp",
+        "alt": "比心三连击·色纸 · 安比 · 原摊宣切图",
+        "sourceWidth": 160,
+        "sourceHeight": 162,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-glitter-rina",
+      "name": "维多利亚家政·双闪吧唧 · 丽娜",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm，银葱底；大图与小圆为同款工艺示意，不是两枚套装。此企划作者：霓虹列车。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-glitter",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-glitter-rina.webp",
+        "alt": "维多利亚家政·双闪吧唧 · 丽娜 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-glitter-lycaon",
+      "name": "维多利亚家政·双闪吧唧 · 莱卡恩",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm，银葱底；大图与小圆为同款工艺示意，不是两枚套装。此企划作者：霓虹列车。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-glitter",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-glitter-lycaon.webp",
+        "alt": "维多利亚家政·双闪吧唧 · 莱卡恩 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-glitter-ellen",
+      "name": "维多利亚家政·双闪吧唧 · 艾莲",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm，银葱底；大图与小圆为同款工艺示意，不是两枚套装。此企划作者：霓虹列车。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-glitter",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-glitter-ellen.webp",
+        "alt": "维多利亚家政·双闪吧唧 · 艾莲 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-glitter-corin",
+      "name": "维多利亚家政·双闪吧唧 · 可琳",
+      "category": "徽章",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 12,
+      "unit": "枚",
+      "note": "58mm，银葱底；大图与小圆为同款工艺示意，不是两枚套装。此企划作者：霓虹列车。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-glitter",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-glitter-corin.webp",
+        "alt": "维多利亚家政·双闪吧唧 · 可琳 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 117,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-polaroid-gold-rina",
+      "name": "维多利亚家政·烫金拍立得 · 丽娜",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "7×10cm，双面印，单面烫金；图示正反面。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-polaroid-gold",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-polaroid-gold-rina.webp",
+        "alt": "维多利亚家政·烫金拍立得 · 丽娜 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-polaroid-gold-lycaon",
+      "name": "维多利亚家政·烫金拍立得 · 莱卡恩",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "7×10cm，双面印，单面烫金；图示正反面。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-polaroid-gold",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-polaroid-gold-lycaon.webp",
+        "alt": "维多利亚家政·烫金拍立得 · 莱卡恩 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-polaroid-gold-ellen",
+      "name": "维多利亚家政·烫金拍立得 · 艾莲",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "7×10cm，双面印，单面烫金；图示正反面。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-polaroid-gold",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-polaroid-gold-ellen.webp",
+        "alt": "维多利亚家政·烫金拍立得 · 艾莲 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-polaroid-gold-corin",
+      "name": "维多利亚家政·烫金拍立得 · 可琳",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 8,
+      "unit": "张",
+      "note": "7×10cm，双面印，单面烫金；图示正反面。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-polaroid-gold",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-polaroid-gold-corin.webp",
+        "alt": "维多利亚家政·烫金拍立得 · 可琳 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 155,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-postcard-rina",
+      "name": "维多利亚家政·明信片 · 丽娜",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "10×15cm，双面印，珠光纸。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-postcards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-postcard-rina.webp",
+        "alt": "维多利亚家政·明信片 · 丽娜 · 原摊宣切图",
+        "sourceWidth": 103,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-postcard-lycaon",
+      "name": "维多利亚家政·明信片 · 莱卡恩",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "10×15cm，双面印，珠光纸。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-postcards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-postcard-lycaon.webp",
+        "alt": "维多利亚家政·明信片 · 莱卡恩 · 原摊宣切图",
+        "sourceWidth": 103,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-postcard-ellen",
+      "name": "维多利亚家政·明信片 · 艾莲",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "10×15cm，双面印，珠光纸。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-postcards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-postcard-ellen.webp",
+        "alt": "维多利亚家政·明信片 · 艾莲 · 原摊宣切图",
+        "sourceWidth": 103,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-postcard-corin",
+      "name": "维多利亚家政·明信片 · 可琳",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 6,
+      "unit": "张",
+      "note": "10×15cm，双面印，珠光纸。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-postcards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-postcard-corin.webp",
+        "alt": "维多利亚家政·明信片 · 可琳 · 原摊宣切图",
+        "sourceWidth": 103,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-photo-stick-rina",
+      "name": "维多利亚家政·合影打卡棒 · 丽娜",
+      "category": "拍照道具",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "约10×12cm，亚克力。图中相邻款式叠放，小图保留原图可见部分。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-photo-sticks",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-photo-stick-rina.webp",
+        "alt": "维多利亚家政·合影打卡棒 · 丽娜 · 原摊宣切图",
+        "sourceWidth": 102,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-photo-stick-lycaon",
+      "name": "维多利亚家政·合影打卡棒 · 莱卡恩",
+      "category": "拍照道具",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "约10×12cm，亚克力。图中相邻款式叠放，小图保留原图可见部分。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-photo-sticks",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-photo-stick-lycaon.webp",
+        "alt": "维多利亚家政·合影打卡棒 · 莱卡恩 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-photo-stick-corin",
+      "name": "维多利亚家政·合影打卡棒 · 可琳",
+      "category": "拍照道具",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "约10×12cm，亚克力。图中相邻款式叠放，小图保留原图可见部分。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-photo-sticks",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-photo-stick-corin.webp",
+        "alt": "维多利亚家政·合影打卡棒 · 可琳 · 原摊宣切图",
+        "sourceWidth": 102,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-photo-stick-ellen",
+      "name": "维多利亚家政·合影打卡棒 · 艾莲",
+      "category": "拍照道具",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 20,
+      "unit": "个",
+      "note": "约10×12cm，亚克力。图中相邻款式叠放，小图保留原图可见部分。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-photo-sticks",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-photo-stick-ellen.webp",
+        "alt": "维多利亚家政·合影打卡棒 · 艾莲 · 原摊宣切图",
+        "sourceWidth": 117,
+        "sourceHeight": 73,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-full-stand-rina",
+      "name": "维多利亚家政·满版立牌 · 丽娜",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 32,
+      "unit": "个",
+      "note": "12×16.5cm，亚克力，双插。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-full-stands",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-full-stand-rina.webp",
+        "alt": "维多利亚家政·满版立牌 · 丽娜 · 原摊宣切图",
+        "sourceWidth": 111,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-full-stand-lycaon",
+      "name": "维多利亚家政·满版立牌 · 莱卡恩",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 32,
+      "unit": "个",
+      "note": "12×16.5cm，亚克力，双插。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-full-stands",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-full-stand-lycaon.webp",
+        "alt": "维多利亚家政·满版立牌 · 莱卡恩 · 原摊宣切图",
+        "sourceWidth": 112,
+        "sourceHeight": 84,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-full-stand-ellen",
+      "name": "维多利亚家政·满版立牌 · 艾莲",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 32,
+      "unit": "个",
+      "note": "12×16.5cm，亚克力，双插。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-full-stands",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-full-stand-ellen.webp",
+        "alt": "维多利亚家政·满版立牌 · 艾莲 · 原摊宣切图",
+        "sourceWidth": 111,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-full-stand-corin",
+      "name": "维多利亚家政·满版立牌 · 可琳",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 32,
+      "unit": "个",
+      "note": "12×16.5cm，亚克力，双插。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-full-stands",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-full-stand-corin.webp",
+        "alt": "维多利亚家政·满版立牌 · 可琳 · 原摊宣切图",
+        "sourceWidth": 112,
+        "sourceHeight": 81,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-chibi-stand-rina",
+      "name": "维多利亚家政·立牌 · 丽娜",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "高约6–7cm，亚克力，无边底座。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-chibi-stands",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-chibi-stand-rina.webp",
+        "alt": "维多利亚家政·立牌 · 丽娜 · 原摊宣切图",
+        "sourceWidth": 121,
+        "sourceHeight": 220,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-chibi-stand-ellen",
+      "name": "维多利亚家政·立牌 · 艾莲",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "高约6–7cm，亚克力，无边底座。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-chibi-stands",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-chibi-stand-ellen.webp",
+        "alt": "维多利亚家政·立牌 · 艾莲 · 原摊宣切图",
+        "sourceWidth": 117,
+        "sourceHeight": 197,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-chibi-stand-lycaon",
+      "name": "维多利亚家政·立牌 · 莱卡恩",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "高约6–7cm，亚克力，无边底座。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-chibi-stands",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-chibi-stand-lycaon.webp",
+        "alt": "维多利亚家政·立牌 · 莱卡恩 · 原摊宣切图",
+        "sourceWidth": 119,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-chibi-stand-corin",
+      "name": "维多利亚家政·立牌 · 可琳",
+      "category": "摆件",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 18,
+      "unit": "个",
+      "note": "高约6–7cm，亚克力，无边底座。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-chibi-stands",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-chibi-stand-corin.webp",
+        "alt": "维多利亚家政·立牌 · 可琳 · 原摊宣切图",
+        "sourceWidth": 116,
+        "sourceHeight": 199,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-polaroid-silver-rina",
+      "name": "维多利亚家政·烫哑银拍立得 · 丽娜",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm，超感纸，烫哑银。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-polaroid-silver",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-polaroid-silver-rina.webp",
+        "alt": "维多利亚家政·烫哑银拍立得 · 丽娜 · 原摊宣切图",
+        "sourceWidth": 120,
+        "sourceHeight": 186,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-polaroid-silver-lycaon",
+      "name": "维多利亚家政·烫哑银拍立得 · 莱卡恩",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm，超感纸，烫哑银。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-polaroid-silver",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-polaroid-silver-lycaon.webp",
+        "alt": "维多利亚家政·烫哑银拍立得 · 莱卡恩 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 186,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-polaroid-silver-ellen",
+      "name": "维多利亚家政·烫哑银拍立得 · 艾莲",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm，超感纸，烫哑银。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-polaroid-silver",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-polaroid-silver-ellen.webp",
+        "alt": "维多利亚家政·烫哑银拍立得 · 艾莲 · 原摊宣切图",
+        "sourceWidth": 120,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-polaroid-silver-corin",
+      "name": "维多利亚家政·烫哑银拍立得 · 可琳",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 5,
+      "unit": "张",
+      "note": "6.5×10cm，超感纸，烫哑银。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-polaroid-silver",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-polaroid-silver-corin.webp",
+        "alt": "维多利亚家政·烫哑银拍立得 · 可琳 · 原摊宣切图",
+        "sourceWidth": 118,
+        "sourceHeight": 177,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-card-rina",
+      "name": "维多利亚家政·小卡 · 丽娜",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "54×85mm，双面覆哑膜；图中上下为同一卡片正反面。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-cards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-card-rina.webp",
+        "alt": "维多利亚家政·小卡 · 丽娜 · 原摊宣切图",
+        "sourceWidth": 115,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-card-lycaon",
+      "name": "维多利亚家政·小卡 · 莱卡恩",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "54×85mm，双面覆哑膜；图中上下为同一卡片正反面。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-cards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-card-lycaon.webp",
+        "alt": "维多利亚家政·小卡 · 莱卡恩 · 原摊宣切图",
+        "sourceWidth": 115,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-card-ellen",
+      "name": "维多利亚家政·小卡 · 艾莲",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "54×85mm，双面覆哑膜；图中上下为同一卡片正反面。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-cards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-card-ellen.webp",
+        "alt": "维多利亚家政·小卡 · 艾莲 · 原摊宣切图",
+        "sourceWidth": 115,
+        "sourceHeight": 151,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-card-corin",
+      "name": "维多利亚家政·小卡 · 可琳",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "可琳"
+      ],
+      "price": 4,
+      "unit": "张",
+      "note": "54×85mm，双面覆哑膜；图中上下为同一卡片正反面。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-cards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-card-corin.webp",
+        "alt": "维多利亚家政·小卡 · 可琳 · 原摊宣切图",
+        "sourceWidth": 115,
+        "sourceHeight": 151,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    },
+    {
+      "id": "a01-p6-victoria-card-set",
+      "name": "维多利亚家政·小卡4款套组",
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "丽娜",
+        "莱卡恩",
+        "艾莲",
+        "可琳"
+      ],
+      "price": 12,
+      "unit": "套",
+      "note": "54×85mm，双面覆哑膜；原图同时标注4元/张与12元/套。套组按所示4款记录。；据正式摊宣图6标价，宣图示意仅供参考，制品请以实物为准。",
+      "sourceImage": 6,
+      "groupId": "a01-p6-victoria-cards",
+      "image": {
+        "src": "assets/a01/products/a01-p6-victoria-card-set.webp",
+        "alt": "维多利亚家政·小卡4款套组 · 原摊宣切图",
+        "sourceWidth": 232,
+        "sourceHeight": 300,
+        "sourcePoster": "assets/a01/menu-6.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "page": 4,
+      "field": "单款角色对应",
+      "groups": [
+        "激推小吧唧68款",
+        "筹码币30款"
+      ],
+      "status": "角色小字未能可靠逐一核实；以原图顺序款号保存，不把猜测角色写入characters。"
+    },
+    {
+      "page": 4,
+      "field": "单人转印贴可选角色",
+      "status": "文字只写同角色5枚，配图为一款示例；未据此推断所有角色均可单人购买。"
+    },
+    {
+      "page": 5,
+      "field": "28款眼睛类商品角色名",
+      "status": "该页未在每款旁标清角色中文名，已保留每款小图、商品类型和价格，角色待复核。"
+    }
+  ],
+  "counts": {
+    "total": 178,
+    "page4": 106,
+    "page5": 28,
+    "page6": 44
+  },
+  "reviewNotes": [
+    "原图款号是本地识别编号，不是摊主官方SKU。",
+    "所有图片均由对应原图直接切分，未重绘或放大。",
+    "盲抽包、全套、单枚均按原图明确价格分别记录，未将随机款描述为可选。"
+  ]
+}

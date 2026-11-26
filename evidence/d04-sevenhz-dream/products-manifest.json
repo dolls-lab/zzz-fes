@@ -1,0 +1,134 @@
+[
+  {
+    "id": "d04-dream-badge-0",
+    "source": "menu-5.webp",
+    "box": [
+      255,
+      80,
+      530,
+      350
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-badge-0.webp",
+    "sha256": "916a49dbf839bdcd0c7c2918344c8796de6f6f2aed5bad153da12bdcbe27ee87"
+  },
+  {
+    "id": "d04-dream-badge-1",
+    "source": "menu-5.webp",
+    "box": [
+      543,
+      205,
+      819,
+      479
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-badge-1.webp",
+    "sha256": "d87a79b10702612c03c169a21a04a8698cee712e031fac7693edbf8cb66dcf8c"
+  },
+  {
+    "id": "d04-dream-badge-2",
+    "source": "menu-5.webp",
+    "box": [
+      257,
+      370,
+      530,
+      646
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-badge-2.webp",
+    "sha256": "b3807cdc62e96a0d6034a5c582a335522859dd18b94ffbe0db24fafc60c80133"
+  },
+  {
+    "id": "d04-dream-badge-3",
+    "source": "menu-5.webp",
+    "box": [
+      545,
+      495,
+      818,
+      771
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-badge-3.webp",
+    "sha256": "a651c607ab98fcc687c309060df363930faddc4a7a024d5903068b3cb1c820d6"
+  },
+  {
+    "id": "d04-dream-postcard",
+    "source": "menu-6.webp",
+    "box": [
+      250,
+      90,
+      853,
+      744
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-postcard.webp",
+    "sha256": "c48e3754eeae44fe50610d1afd1a2b74f71a35ddd94fe339b6e8e7ac04dfa53d"
+  },
+  {
+    "id": "d04-dream-lenticular",
+    "source": "menu-7.webp",
+    "box": [
+      390,
+      71,
+      763,
+      727
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-lenticular.webp",
+    "sha256": "91f95ccece743b19d3faf5b37798d6a917472eb8b04d80c127670d82f3bb9eeb"
+  },
+  {
+    "id": "d04-dream-gem-0",
+    "source": "menu-8.webp",
+    "box": [
+      290,
+      84,
+      495,
+      400
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-gem-0.webp",
+    "sha256": "2514fdb4efc664c9e012d961a081adea9198f64b52aa4b9e827f35ef48dedcb8"
+  },
+  {
+    "id": "d04-dream-gem-1",
+    "source": "menu-8.webp",
+    "box": [
+      549,
+      191,
+      752,
+      509
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-gem-1.webp",
+    "sha256": "92ed5aaa5a3bcc37186d0fea8a58dcdaa3e320ac67702de3d0f68e400b535ee5"
+  },
+  {
+    "id": "d04-dream-gem-2",
+    "source": "menu-8.webp",
+    "box": [
+      365,
+      374,
+      569,
+      691
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-gem-2.webp",
+    "sha256": "41684af31e946c423ffe63f1de05843f7c31a90c45df6a5ee5f97986c83dc6ec"
+  },
+  {
+    "id": "d04-dream-gem-3",
+    "source": "menu-8.webp",
+    "box": [
+      622,
+      486,
+      833,
+      797
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-gem-3.webp",
+    "sha256": "c7fd67861b21bbc0888fe092dd53b83ecbca0b2e92d5e3985dc6d2f44c5f4f49"
+  },
+  {
+    "id": "d04-dream-shikishi",
+    "source": "menu-9.webp",
+    "box": [
+      342,
+      58,
+      739,
+      776
+    ],
+    "file": "assets/d04-sevenhz-dream/products/d04-dream-shikishi.webp",
+    "sha256": "933b4b6b58a8734f1bffb6a993e0e33091d517007feeda85ece6d82be65fdc40"
+  }
+]

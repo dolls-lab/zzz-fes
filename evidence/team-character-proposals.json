@@ -1,0 +1,663 @@
+{
+  "date": "2026-11-26",
+  "scope": "奥波勒斯小队、对空六课、妄想天使角色字段及C05六课猫咪手环；仅逐项图像核对后的角色提案，未修改数据。",
+  "officialIdentityReferences": [
+    {
+      "url": "https://zenless.hoyoverse.com/zh-cn/news/162519",
+      "supports": "妄想天使成员为千夏、爱芮、南宫羽；只用于确认角色名称，不以阵营自动填图。"
+    },
+    {
+      "url": "https://zenless.hoyoverse.com/zh-cn/character",
+      "supports": "官方角色名称及奥菲丝与鬼火、席德、扳机等角色参照。"
+    }
+  ],
+  "summary": {
+    "reviewed": 29,
+    "confirmed": 28,
+    "uncertain": 1
+  },
+  "proposals": [
+    {
+      "booth": "A05",
+      "id": "a05-yuya-p7-obol-sticker-set",
+      "name": "奥波勒斯小队 PVC 贴纸·10枚入",
+      "sourceKey": "a05-yuya",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/a05-yuya/products/a05-yuya-p7-obol-sticker-set.webp",
+        "dist/assets/a05-yuya/menu-7.webp"
+      ],
+      "reason": "原图五种人物贴纸：上方白发橙色目镜11号、左方黄发黑目镜扳机、中间橙发奥菲丝、右方蓝发席德、下方红黑枪形鬼火。每种两枚合计10枚。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-beat-stand",
+      "name": "妄想天使·心跳节奏·烫色满版立牌",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-beat-stand.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-beat-memo",
+      "name": "妄想天使·心跳节奏·异形便利贴",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使"
+      ],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-beat-memo.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "单品裁图仅55×62像素，以粉绿边框、蝴蝶结及字样为主；原菜单也无足够清晰个体。不能仅以妄想天使系列标题自动补全三位。建议清空团体角色标签、保留角色待确认。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-beat-stamp-set",
+      "name": "妄想天使·心跳节奏·烫色邮票组",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-beat-stamp-set.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-parfait-parfait-set",
+      "name": "妄想天使·梦想芭菲·双烫芭菲组",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-parfait-parfait-set.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-parfait-stand-set",
+      "name": "妄想天使·梦想芭菲·软糖厚立组",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-parfait-stand-set.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-sky-postcard-set",
+      "name": "妄想天使·Angels·明信片组",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-sky-postcard-set.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-sky-clearcard-01",
+      "name": "妄想天使·Angels·亚克力透卡·款01",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "千夏"
+      ],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-01.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-sky-clearcard-02",
+      "name": "妄想天使·Angels·亚克力透卡·款02",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "爱芮"
+      ],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-02.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-angels-sky-clearcard-03",
+      "name": "妄想天使·Angels·亚克力透卡·款03",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽"
+      ],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-angels-sky-clearcard-03.webp",
+        "dist/assets/b04-catcenter/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B04",
+      "id": "b04-cat-gift-angels",
+      "name": "购妄想天使·满天星方卡",
+      "sourceKey": "b04-catcenter",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b04-catcenter/products/b04-cat-gift-angels.webp",
+        "dist/assets/b04-catcenter/menu-2.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-angel-instax-set",
+      "name": "妄想天使拍立得套组",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-angel-instax-set.webp",
+        "dist/assets/b07-lvtu-part4/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-angel-scroll",
+      "name": "妄想天使影像级绢布挂画",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-angel-scroll.webp",
+        "dist/assets/b07-lvtu-part4/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-angel-shikishi",
+      "name": "妄想天使亚克力色纸",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-angel-shikishi.webp",
+        "dist/assets/b07-lvtu-part4/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-angel-lenticular",
+      "name": "妄想天使立体光栅卡",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-angel-lenticular.webp",
+        "dist/assets/b07-lvtu-part4/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-angel-bag",
+      "name": "妄想天使纸袋（规则待确认）",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-angel-bag.webp",
+        "dist/assets/b07-lvtu-part4/menu-1.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-obol-instax-set",
+      "name": "奥波勒斯小队拍立得套组",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "扳机",
+        "奥菲丝",
+        "席德"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-obol-instax-set.webp",
+        "dist/assets/b07-lvtu-part4/menu-4.webp"
+      ],
+      "reason": "套组原图为三张单人肖像取景，分别可见扳机、奥菲丝、席德；未将合照背景的11号或鬼火自动加入这三张裁切取景。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-obol-scroll",
+      "name": "奥波勒斯小队影像级绢布挂画",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-obol-scroll.webp",
+        "dist/assets/b07-lvtu-part4/menu-4.webp"
+      ],
+      "reason": "共同合照画面可见前景蓝发席德、左橙发奥菲丝、上方黄发黑目镜扳机及中部红黑枪形鬼火；左后方还可见白发橙色目镜11号，不能漏掉背景角色。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-obol-shikishi",
+      "name": "奥波勒斯小队亚克力色纸",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-obol-shikishi.webp",
+        "dist/assets/b07-lvtu-part4/menu-4.webp"
+      ],
+      "reason": "共同合照画面可见前景蓝发席德、左橙发奥菲丝、上方黄发黑目镜扳机及中部红黑枪形鬼火；左后方还可见白发橙色目镜11号，不能漏掉背景角色。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-obol-lenticular",
+      "name": "奥波勒斯小队立体光栅卡",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-obol-lenticular.webp",
+        "dist/assets/b07-lvtu-part4/menu-4.webp"
+      ],
+      "reason": "共同合照画面可见前景蓝发席德、左橙发奥菲丝、上方黄发黑目镜扳机及中部红黑枪形鬼火；左后方还可见白发橙色目镜11号，不能漏掉背景角色。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-obol-bag",
+      "name": "奥波勒斯小队纸袋（规则待确认）",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "奥波勒斯小队"
+      ],
+      "newCharacters": [
+        "11号",
+        "扳机",
+        "奥菲丝",
+        "席德",
+        "鬼火"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-obol-bag.webp",
+        "dist/assets/b07-lvtu-part4/menu-4.webp"
+      ],
+      "reason": "共同合照画面可见前景蓝发席德、左橙发奥菲丝、上方黄发黑目镜扳机及中部红黑枪形鬼火；左后方还可见白发橙色目镜11号，不能漏掉背景角色。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-section6-lenticular",
+      "name": "对空六课立体光栅卡",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "newCharacters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-section6-lenticular.webp",
+        "dist/assets/b07-lvtu-part4/menu-7.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-section6-scroll",
+      "name": "对空六课影像级绢布挂画",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "newCharacters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-section6-scroll.webp",
+        "dist/assets/b07-lvtu-part4/menu-7.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "B07",
+      "id": "b07-noah-section6-shikishi",
+      "name": "对空六课亚克力色纸",
+      "sourceKey": "b07-lvtu-part4",
+      "oldCharacters": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "newCharacters": [
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/b07-lvtu-part4/products/b07-noah-section6-shikishi.webp",
+        "dist/assets/b07-lvtu-part4/menu-7.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "C05",
+      "id": "c05-wwc-bracelet",
+      "name": "对空六课猫咪刺绣手环",
+      "sourceKey": "c05-wawacai",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真",
+        "苍角",
+        "月城柳",
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/c05-wawacai/products/c05-wwc-bracelet.webp",
+        "dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "同一整条刺绣手环的横置、竖置示意均可见四个角色猫形：白色悠真、蓝色苍角、粉色月城柳、黑色星见雅；不是四个独立制品。"
+    },
+    {
+      "booth": "D05",
+      "id": "d05-noah-archive-angels-folder",
+      "name": "妄想天使·文件夹",
+      "sourceKey": "d05-noah",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/d05-noah/products/d05-noah-archive-angels-folder.webp",
+        "dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "D05",
+      "id": "d05-noah-archive-angels-postcard",
+      "name": "妄想天使·逆向明信片",
+      "sourceKey": "d05-noah",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/d05-noah/products/d05-noah-archive-angels-postcard.webp",
+        "dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "D05",
+      "id": "d05-noah-archive-angels-poster",
+      "name": "妄想天使·艺术微喷海报",
+      "sourceKey": "d05-noah",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/d05-noah/products/d05-noah-archive-angels-poster.webp",
+        "dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    },
+    {
+      "booth": "D05",
+      "id": "d05-noah-archive-angels-acrylic",
+      "name": "妄想天使·亚克力色纸",
+      "sourceKey": "d05-noah",
+      "oldCharacters": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "newCharacters": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "dist/assets/d05-noah/products/d05-noah-archive-angels-acrylic.webp",
+        "dist/assets/d05-noah-part4/menu-3.webp"
+      ],
+      "reason": "原图所见个体与已有具体角色标签一致；去除团体作为单独角色标签，保留商品原名。"
+    }
+  ]
+}

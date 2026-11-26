@@ -1,0 +1,2615 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-25T16:17:00.835Z",
+  "mode": "read-only data audit; no data/catalogue/module mutations",
+  "inputHashes": {
+    "dist/data.js": "7e2904e8bfa0c6d6dda41e2eef8b2d97e1771e420a762765fad44227bb92dfe9",
+    "dist/characters.js": "3b671c53335021509caa14a96505e2cb25ef125f879ed1c1643263df284063ed",
+    "evidence/character-audit.json": "4a8845a7914b6d0d331fb558282b7ede4ee98f1d832e69d595dd7903f1bf5edd"
+  },
+  "summary": {
+    "productCount": 4217,
+    "uniqueProductIds": 4217,
+    "patchesChecked": 222,
+    "patchFailures": 0,
+    "multiCharacterPatchesChecked": 52,
+    "sourceCharactersPreserved": 222,
+    "nameCorrectionsChecked": 2
+  },
+  "status": "passed",
+  "failures": [],
+  "elevenChecks": {
+    "existingRoleProductIds": [
+      "a06-maomaotou-p6-all-29-stand",
+      "a06-maomaotou-p6-all-29-badge",
+      "a06-maomaotou-p6-all-29-card"
+    ],
+    "preserved": true,
+    "canonicalPreserved": true,
+    "numberedB05NotMisclassified": true
+  },
+  "ambiguityChecks": {
+    "remielNotGloballyMisnormalized": true,
+    "remielSpecificProductIsSunna": true,
+    "remielleIsCanonical": true
+  },
+  "multiCharacterChecks": [
+    {
+      "id": "b07-maguazuo-summer-allin",
+      "expected": [
+        "洛克茜",
+        "千夏",
+        "叶瞬光",
+        "维琳娜",
+        "伊芙琳",
+        "安比",
+        "艾莲",
+        "简·杜",
+        "仪玄",
+        "薇薇安"
+      ],
+      "actual": [
+        "洛克茜",
+        "千夏",
+        "叶瞬光",
+        "维琳娜",
+        "伊芙琳",
+        "安比",
+        "艾莲",
+        "简·杜",
+        "仪玄",
+        "薇薇安"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-maguazuo-gift-summer-bag",
+      "expected": [
+        "铃",
+        "蕾米埃尔"
+      ],
+      "actual": [
+        "铃",
+        "蕾米埃尔"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-maguazuo-splash-photo",
+      "expected": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "actual": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-maguazuo-splash-shikishi",
+      "expected": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "actual": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-maguazuo-splash-stand",
+      "expected": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "actual": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-lxae-crimson-stand",
+      "expected": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "actual": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-beach-instax-set",
+      "expected": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "actual": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-beach-scroll",
+      "expected": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "actual": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-beach-lenticular",
+      "expected": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "actual": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-beach-shikishi",
+      "expected": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "actual": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-beach-bag",
+      "expected": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "actual": [
+        "爱丽丝",
+        "浮波柚叶"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b08-yuyi-theatre-shikishi",
+      "expected": [
+        "Rosemary",
+        "克拉蕾"
+      ],
+      "actual": [
+        "Rosemary",
+        "克拉蕾"
+      ],
+      "passed": true
+    },
+    {
+      "id": "c03-caisena-p8-badge",
+      "expected": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "actual": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "passed": true
+    },
+    {
+      "id": "c03-caisena-p8-ticket",
+      "expected": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "actual": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "passed": true
+    },
+    {
+      "id": "c03-caisena-p8-shikishi",
+      "expected": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "actual": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "passed": true
+    },
+    {
+      "id": "c03-caisena-p8-pvc",
+      "expected": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "actual": [
+        "浮波柚叶",
+        "爱丽丝"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d02-seseren-magnetic-yuzuha-manato",
+      "expected": [
+        "浮波柚叶",
+        "狛野真斗"
+      ],
+      "actual": [
+        "浮波柚叶",
+        "狛野真斗"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d04-dream-postcard",
+      "expected": [
+        "蕾米埃尔",
+        "德蕾琪娜",
+        "艾尔妲",
+        "林德薇恩"
+      ],
+      "actual": [
+        "蕾米埃尔",
+        "德蕾琪娜",
+        "艾尔妲",
+        "林德薇恩"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d04-dream-lenticular",
+      "expected": [
+        "蕾米埃尔",
+        "德蕾琪娜",
+        "艾尔妲",
+        "林德薇恩"
+      ],
+      "actual": [
+        "蕾米埃尔",
+        "德蕾琪娜",
+        "艾尔妲",
+        "林德薇恩"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d04-dream-shikishi",
+      "expected": [
+        "蕾米埃尔",
+        "德蕾琪娜",
+        "艾尔妲",
+        "林德薇恩"
+      ],
+      "actual": [
+        "蕾米埃尔",
+        "德蕾琪娜",
+        "艾尔妲",
+        "林德薇恩"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-fes-group-postcard",
+      "expected": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "actual": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-fes-group-poster",
+      "expected": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "actual": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-fes-group-scroll",
+      "expected": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "actual": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-fes-group-micro",
+      "expected": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "actual": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-fes-group-acrylic",
+      "expected": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "actual": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-fes-bag",
+      "expected": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "actual": [
+        "雨果",
+        "维琳娜",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆"
+      ],
+      "passed": true
+    },
+    {
+      "id": "a03-4c-badge-set-summer",
+      "expected": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "actual": [
+        "浮波柚叶",
+        "爱丽丝",
+        "狛野真斗",
+        "铃",
+        "哲"
+      ],
+      "passed": true
+    },
+    {
+      "id": "a03-4c-badge-set-hos6",
+      "expected": [
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角"
+      ],
+      "actual": [
+        "星见雅",
+        "月城柳",
+        "浅羽悠真",
+        "苍角"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-angels-beat-stand",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-angels-beat-stamp-set",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-angels-parfait-parfait-set",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-angels-parfait-stand-set",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-angels-sky-postcard-set",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-gift-angels",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-01",
+      "expected": [
+        "妄想天使",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-02",
+      "expected": [
+        "妄想天使",
+        "爱芮"
+      ],
+      "actual": [
+        "妄想天使",
+        "爱芮"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-03",
+      "expected": [
+        "妄想天使",
+        "南宫羽"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-angel-instax-set",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-angel-scroll",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-angel-shikishi",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-angel-lenticular",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-angel-bag",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-section6-lenticular",
+      "expected": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "actual": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-section6-scroll",
+      "expected": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "actual": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "passed": true
+    },
+    {
+      "id": "b07-noah-section6-shikishi",
+      "expected": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "actual": [
+        "对空六课",
+        "星见雅",
+        "苍角",
+        "月城柳",
+        "浅羽悠真"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-archive-angels-folder",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-archive-angels-postcard",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-archive-angels-poster",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "d05-noah-archive-angels-acrylic",
+      "expected": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "妄想天使",
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angels-shikishi",
+      "expected": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "angels-badge-card-set",
+      "expected": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "actual": [
+        "南宫羽",
+        "爱芮",
+        "千夏"
+      ],
+      "passed": true
+    },
+    {
+      "id": "c07-via-gold-stamp-target-mockingbird",
+      "expected": [
+        "雨果",
+        "薇薇安"
+      ],
+      "actual": [
+        "雨果",
+        "薇薇安"
+      ],
+      "passed": true
+    }
+  ],
+  "patchChecks": [
+    {
+      "id": "a03-4c-badge-6",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-8",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-9",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-10",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-postcard-7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-polaroid-13",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-pendant-9",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-pendant-10",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-pendant-11",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-pendant-12",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-mousepad-6",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-stand-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-poster-set-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-scroll-7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-flint-tv",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a06-maomaotou-p6-all-17-stand",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a06-maomaotou-p6-all-17-badge",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a06-maomaotou-p6-all-17-card",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a07-youmaobing-animal-08-magnet",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a07-youmaobing-animal-08-thick",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a07-youmaobing-animal-30-magnet",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a07-youmaobing-animal-30-thick",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a07-youmaobing-gift-mat-14",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a07-youmaobing-addon-mat-14",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-gk-claret",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-harumasa-letter-postcard",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-harumasa-letter-stamp",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-harumasa-letter-polaroid",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-harumasa-pale-postcard-set",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-summer-badge0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-summer-key0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-summer-badge7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-summer-key7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-summer-stand0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-summer-stand7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-summer-allin",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-gift-summer-bag",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-edge-photo",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-edge-badge",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-edge-key",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-edge-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-splash-photo",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-splash-badge",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-splash-key0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-splash-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-splash-stand",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-badge58-0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-maguazuo-badge58-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-crimson-badge0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-crimson-badge1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-crimson-key0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-crimson-key1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-crimson-stand",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-q-key1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-q-key2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-q-stand1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-lxae-q-stand2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-beach-badge-alice",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-beach-badge-yuzuha",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-beach-alice-stand",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-beach-instax-set",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-beach-scroll",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-beach-lenticular",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-beach-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-beach-bag",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-gem-badge-0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-gem-badge-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-gem-charm-0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-gem-charm-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-poster-badge-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-poster-polaroid-5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-poster-charm-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-battle-badge-0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-battle-polaroid-7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-theatre-badge-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-theatre-charm-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b08-yuyi-theatre-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-stand24",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-badge5824",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-paper1024",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-plush5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-stamp8",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-soft15",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-soft18",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-paper145",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-clear5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-clear22",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-clear26",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-clear27",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b09-xmm-gift-sticker11",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c03-caisena-p8-badge",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c03-caisena-p8-ticket",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c03-caisena-p8-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c03-caisena-p8-pvc",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c05-az-lenticular-postcard-04",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c05-az-lenticular-badge-04",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-band-shikishi-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-band-badge-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-band-card-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-band-brick-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-bw-badge-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-bw-shikishi-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-date-brick-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-date-card-0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-date-stand-0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-date-smallcard-0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-keyboard-keycap-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-keyboard-deskmat-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-harumasa-cry",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-harumasa-smile",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-harumasa-stamp-gift",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-film-1-5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-film-1-6",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-free-badge-7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-free-badge-9",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-free-charm-7",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-free-charm-9",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c09-buygift-stand-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d02-seseren-magnetic-yuzuha-manato",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-badge-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-badge-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-badge-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-postcard",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-lenticular",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-gem-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-gem-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-gem-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d04-dream-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-claret-badge",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-claret-postcard",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-claret-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-claret-brick",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-claret-stand",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-group-postcard",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-group-poster",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-group-scroll",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-group-micro",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-group-acrylic",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-fes-bag",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d09-menu3-remi-mirror-badge-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d09-menu3-remi-mirror-badge-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-set-ellen",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-set-jane",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-set-yixuan",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-set-summer",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-set-hos6",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-stand-mini1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-stand-mini2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-stand-mini3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-key-mini1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-key-mini2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-key-mini3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-badge-mini1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-badge-mini2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-ch-angels-badge-mini3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-badge-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-badge-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-badge-5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-photo-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-photo-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-photo-5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-postcard-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-postcard-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-postcard-5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-stand-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-stand-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-net-stand-5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-top-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-top-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-top-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-top-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-top-5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-top-6",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-bottom-1",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-bottom-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-bottom-3",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-bottom-4",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b03-ls-mini-bottom-6",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-qs-tv-eous",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-qs-tv-butler",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-qs-tv-miyabi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-qs-tv-anby",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-qs-tv-perois",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-qs-tv-vivian",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-qs-tv-harumasa",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b01-qs-tv-vivian-fes",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b05-tn-gift88-0",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d02-seseren-dreqina-badge",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-angels-beat-stand",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-angels-beat-stamp-set",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-angels-parfait-parfait-set",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-angels-parfait-stand-set",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-angels-sky-postcard-set",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-gift-angels",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-01",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-02",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b04-cat-angels-sky-clearcard-03",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-angel-instax-set",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-angel-scroll",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-angel-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-angel-lenticular",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-angel-bag",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-angel-badge-sariel",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-angel-badge-johiel",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-angel-badge-remiel",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-section6-lenticular",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-section6-scroll",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "b07-noah-section6-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-archive-angels-folder",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-archive-angels-postcard",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-archive-angels-poster",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "d05-noah-archive-angels-acrylic",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "angels-shikishi",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "angels-badge-card-set",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "c07-via-gold-stamp-target-mockingbird",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a06-maomaotou-p2-angels-rug",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-postcard-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-deskmat-2",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-mousepad-12",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true
+    },
+    {
+      "id": "a03-4c-badge-18",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true,
+      "nameCorrected": true,
+      "sourceNamePreserved": true
+    },
+    {
+      "id": "b03-ls-mini-bottom-5",
+      "charactersMatch": true,
+      "sourceCharactersPreserved": true,
+      "evidenceAttached": true,
+      "duplicateFree": true,
+      "productIdentityStable": true,
+      "nameCorrected": true,
+      "sourceNamePreserved": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "second-import-complete",
+      "detail": "34组全局别名与KRAMPIS限定来源修正已二次导入；此前7条VELINA/Velina/Norma全部已存为规范中文。"
+    },
+    {
+      "kind": "nonblocking-copy",
+      "ids": [
+        "b07-noah-angel-badge-sariel",
+        "b07-noah-angel-badge-johiel",
+        "b07-noah-angel-badge-remiel"
+      ],
+      "detail": "旧note仍写“未推断中文名”，但characterReviewEvidence已按原图核到中文角色；可在后续展示文案清理时更新为“原英文保留，中文角色按原图核验”。"
+    }
+  ]
+}

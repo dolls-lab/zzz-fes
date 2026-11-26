@@ -1,0 +1,1046 @@
+{
+  "boothFacts": {
+    "number": "A07",
+    "zone": "A",
+    "name": "三分甜麦麦薯饼",
+    "event": "绝区零FES2026",
+    "creator": {
+      "name": "麦O劳美味大汉堡",
+      "xhsId": "639531994",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82",
+      "verifiedAt": "2026-11-26"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b41af04e8ac2b78ca442c82/6b029ebb000000002b01da5e?xsec_token=ABiARdW8TY_KwFxv4o6tmLg3mrBgnBJ5Jq_7tFbdIXx3w=&xsec_source=pc_user",
+    "sourceImageCount": 8,
+    "note": "完整总菜单中蓝色标题为麦麦；第二弹细节图优先于旧总菜单，排除了其他作者重复作品。两款一日店长小卡另标寄售作者，不自动计入麦麦满赠。"
+  },
+  "products": [
+    {
+      "id": "a07-hamburger-angels-badge",
+      "name": "妄想天使·双闪徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        102,
+        176,
+        203,
+        288
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-wallcloth",
+      "name": "妄想天使·挂布",
+      "category": "海报",
+      "price": 24,
+      "unit": "",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        207,
+        168,
+        484,
+        301
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-sticker-pack",
+      "name": "妄想天使·闪砂贴纸包",
+      "category": "贴纸",
+      "price": 12,
+      "unit": "包",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "按整包售卖，不拆开图中角色。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        509,
+        176,
+        662,
+        307
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-stand-1",
+      "name": "妄想天使·爱芮·变色龙亚克力立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        704,
+        168,
+        797,
+        305
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-magnet-1",
+      "name": "妄想天使·爱芮·磨砂板亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 19,
+      "unit": "",
+      "characters": [
+        "爱芮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        329,
+        356,
+        427,
+        453
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-stand-2",
+      "name": "妄想天使·千夏·变色龙亚克力立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        804,
+        167,
+        901,
+        305
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-magnet-2",
+      "name": "妄想天使·千夏·磨砂板亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 19,
+      "unit": "",
+      "characters": [
+        "千夏"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        285,
+        435,
+        385,
+        532
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-stand-3",
+      "name": "妄想天使·南宫羽·变色龙亚克力立牌",
+      "category": "摆件",
+      "price": 25,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        905,
+        167,
+        1005,
+        307
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-magnet-3",
+      "name": "妄想天使·南宫羽·磨砂板亚克力冰箱贴",
+      "category": "生活用品",
+      "price": 19,
+      "unit": "",
+      "characters": [
+        "南宫羽"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        387,
+        431,
+        487,
+        533
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-transfer",
+      "name": "妄想天使·转印贴＋半切闪砂贴纸",
+      "category": "贴纸",
+      "price": 12,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "原帖按套售卖。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        107,
+        351,
+        255,
+        535
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-porcelain-cards",
+      "name": "妄想天使·白瓷小卡组合装",
+      "category": "卡片",
+      "price": 16,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "正反图共同展示，整套16元，不拆单卡。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        515,
+        350,
+        757,
+        525
+      ]
+    },
+    {
+      "id": "a07-hamburger-angels-egg-badges",
+      "name": "妄想天使·双闪蛋形徽章套组",
+      "category": "徽章",
+      "price": 28,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "三枚一套。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        775,
+        381,
+        983,
+        495
+      ]
+    },
+    {
+      "id": "a07-hamburger-trio-hot-card",
+      "name": "挽挽挽昼·烫色小卡",
+      "category": "卡片",
+      "price": 6,
+      "unit": "张",
+      "characters": [],
+      "note": "小卡图示单角色尚未可靠对应姓名，暂不猜填。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        110,
+        583,
+        206,
+        718
+      ]
+    },
+    {
+      "id": "a07-hamburger-trio-stick-1",
+      "name": "挽挽挽昼·艾尔妲·木制打卡棒",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "艾尔妲"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        202,
+        610,
+        313,
+        718
+      ]
+    },
+    {
+      "id": "a07-hamburger-trio-stick-2",
+      "name": "挽挽挽昼·林德薇恩·木制打卡棒",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "林德薇恩"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        307,
+        592,
+        408,
+        713
+      ]
+    },
+    {
+      "id": "a07-hamburger-trio-stick-3",
+      "name": "挽挽挽昼·德蕾琪娜·木制打卡棒",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "德蕾琪娜"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        399,
+        571,
+        558,
+        648
+      ]
+    },
+    {
+      "id": "a07-hamburger-milk-coaster-1",
+      "name": "奶茶时间·蕾米埃尔·杯垫",
+      "category": "生活用品",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        575,
+        587,
+        664,
+        663
+      ]
+    },
+    {
+      "id": "a07-hamburger-milk-stand-1",
+      "name": "奶茶时间·蕾米埃尔·彩窗厚立",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        526,
+        660,
+        614,
+        729
+      ]
+    },
+    {
+      "id": "a07-hamburger-milk-coaster-2",
+      "name": "奶茶时间·可可·杯垫",
+      "category": "生活用品",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "可可"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        665,
+        586,
+        756,
+        665
+      ]
+    },
+    {
+      "id": "a07-hamburger-milk-stand-2",
+      "name": "奶茶时间·可可·彩窗厚立",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "可可"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        634,
+        660,
+        714,
+        730
+      ]
+    },
+    {
+      "id": "a07-hamburger-milk-stamp-set",
+      "name": "奶茶时间·双烫邮票组",
+      "category": "卡片",
+      "price": 8,
+      "unit": "套",
+      "characters": [
+        "蕾米埃尔",
+        "可可"
+      ],
+      "note": "两张一套。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        790,
+        590,
+        924,
+        693
+      ]
+    },
+    {
+      "id": "a07-hamburger-vampire-cd-card",
+      "name": "克拉蕾＆洛克茜·双烫CD明信片",
+      "category": "明信片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "克拉蕾",
+        "洛克茜"
+      ],
+      "note": "原图同一件卡片的双面/外包装展示。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        91,
+        797,
+        245,
+        913
+      ]
+    },
+    {
+      "id": "a07-hamburger-card-holder",
+      "name": "布梦卡套（原款名待核）",
+      "category": "生活用品",
+      "price": 15,
+      "unit": "",
+      "characters": [],
+      "note": "款名字体小；15元与卡套类型清楚，前后为同一件。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        283,
+        789,
+        419,
+        918
+      ]
+    },
+    {
+      "id": "a07-hamburger-manager-card-1",
+      "name": "一日店长·雨果·触感膜小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "张",
+      "characters": [
+        "雨果"
+      ],
+      "note": "寄售：黄发带温水手洗红围巾；5.4×8.5cm，双面对裱触感膜。原帖声明以宣图/现场实物为准，不能按旧总菜单设计稿认货。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "box": [
+        454,
+        1014,
+        781,
+        1435
+      ],
+      "creatorName": "黄发带温水手洗红围巾（寄售）",
+      "promotionExclusion": "麦麦满赠仅限本人制品；寄售商品不擅自计入。"
+    },
+    {
+      "id": "a07-hamburger-manager-card-2",
+      "name": "一日店长·薇薇安·触感膜小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "张",
+      "characters": [
+        "薇薇安"
+      ],
+      "note": "寄售：黄发带温水手洗红围巾；5.4×8.5cm，双面对裱触感膜。原帖声明以宣图/现场实物为准，不能按旧总菜单设计稿认货。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "box": [
+        741,
+        978,
+        1068,
+        1399
+      ],
+      "creatorName": "黄发带温水手洗红围巾（寄售）",
+      "promotionExclusion": "麦麦满赠仅限本人制品；寄售商品不擅自计入。"
+    },
+    {
+      "id": "a07-hamburger-calydon-cards",
+      "name": "卡吕冬之子·异形双烫明信片套组",
+      "category": "明信片",
+      "price": 8,
+      "unit": "组",
+      "characters": [
+        "凯撒",
+        "露西",
+        "派派",
+        "莱特",
+        "柏妮思",
+        "波可娜"
+      ],
+      "note": "唱片形9.8×9.8cm一张，拨片形3.2×2.6cm两张，三张为一组。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "box": [
+        21,
+        852,
+        995,
+        1425
+      ]
+    },
+    {
+      "id": "a07-hamburger-green-mini-badge",
+      "name": "绿色角色图示款·双闪迷你徽章",
+      "category": "徽章",
+      "price": 6,
+      "unit": "",
+      "characters": [],
+      "note": "角色名称小字尚未可靠辨清，保留原图待核。",
+      "acquisition": "sale",
+      "sourceImage": 2,
+      "box": [
+        834,
+        742,
+        932,
+        839
+      ]
+    },
+    {
+      "id": "a07-hamburger-piper-badge",
+      "name": "派派·双闪长方徽章",
+      "category": "徽章",
+      "price": 12,
+      "unit": "",
+      "characters": [
+        "派派"
+      ],
+      "note": "4.4×7cm，红铜拉丝闪底；少量余量。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "box": [
+        132,
+        67,
+        391,
+        446
+      ]
+    },
+    {
+      "id": "a07-hamburger-piper-card",
+      "name": "派派·哑膜小卡",
+      "category": "卡片",
+      "price": 4,
+      "unit": "",
+      "characters": [
+        "派派"
+      ],
+      "note": "5.4×8.5cm，哑膜对裱小卡；正反为同一张。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "box": [
+        480,
+        353,
+        1080,
+        896
+      ]
+    },
+    {
+      "id": "a07-hamburger-phaethon-thick-1",
+      "name": "法厄同·彩窗厚亚克力立牌·图示款1",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "9×7cm；两种双人图案分别售卖。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "box": [
+        30,
+        51,
+        379,
+        337
+      ]
+    },
+    {
+      "id": "a07-hamburger-phaethon-thick-2",
+      "name": "法厄同·彩窗厚亚克力立牌·图示款2",
+      "category": "摆件",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "9×7cm；两种双人图案分别售卖。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "box": [
+        397,
+        68,
+        737,
+        336
+      ]
+    },
+    {
+      "id": "a07-hamburger-phaethon-stickers",
+      "name": "法厄同·闪砂全切贴纸包",
+      "category": "贴纸",
+      "price": 8,
+      "unit": "包",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "6×8cm，一套两张。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "box": [
+        73,
+        522,
+        601,
+        931
+      ]
+    },
+    {
+      "id": "a07-hamburger-phaethon-fan",
+      "name": "法厄同·彩窗透扇",
+      "category": "生活用品",
+      "price": 8,
+      "unit": "把",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "17.5×17.5cm，少量余量。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "box": [
+        595,
+        309,
+        1078,
+        1014
+      ]
+    },
+    {
+      "id": "a07-hamburger-phaethon-cd",
+      "name": "法厄同·仿CD亚克力套组",
+      "category": "摆件",
+      "price": 28,
+      "unit": "组",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "13.8×11.8cm亚克力CD盒、11×11cm仿CD彩窗亚克力、棉彩纸明信片，整组28元。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "box": [
+        227,
+        1053,
+        1078,
+        1395
+      ]
+    },
+    {
+      "id": "a07-hamburger-concert-stand",
+      "name": "演奏时间！·彩窗满版三插立牌",
+      "category": "摆件",
+      "price": 38,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃",
+        "伊埃斯"
+      ],
+      "note": "14×21cm；使用第二弹明确最终宣图，不重复录入旧总菜单设计稿。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "box": [
+        551,
+        338,
+        1078,
+        652
+      ]
+    },
+    {
+      "id": "a07-hamburger-concert-stamps",
+      "name": "演奏时间！·双烫邮票组",
+      "category": "卡片",
+      "price": 8,
+      "unit": "套",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "4.5×6.5cm，一套两张。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "box": [
+        60,
+        679,
+        513,
+        994
+      ]
+    },
+    {
+      "id": "a07-hamburger-fione-badge",
+      "name": "菲欧妮·大椭圆徽章",
+      "category": "徽章",
+      "price": 16,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "box": [
+        558,
+        1183,
+        657,
+        1333
+      ]
+    },
+    {
+      "id": "a07-hamburger-fione-tag",
+      "name": "菲欧妮·花边标签",
+      "category": "卡片",
+      "price": 6,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "box": [
+        668,
+        1192,
+        745,
+        1316
+      ]
+    },
+    {
+      "id": "a07-hamburger-fione-syringe",
+      "name": "菲欧妮·针筒邮票套组",
+      "category": "卡片",
+      "price": 15,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "针筒/药丸两种图案按套组，不拆成单张或单枚。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "box": [
+        757,
+        1184,
+        871,
+        1331
+      ]
+    },
+    {
+      "id": "a07-hamburger-fione-capsule",
+      "name": "菲欧妮·药丸徽章套组",
+      "category": "徽章",
+      "price": 18,
+      "unit": "",
+      "characters": [
+        "菲欧妮"
+      ],
+      "note": "针筒/药丸两种图案按套组，不拆成单张或单枚。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "box": [
+        872,
+        1203,
+        1001,
+        1319
+      ]
+    },
+    {
+      "id": "a07-hamburger-gift-follow-card",
+      "name": "关注麦麦小红书赠·哲铃明信片",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "关注麦O劳美味大汉堡小红书领取1张；原图两面不拆开。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        101,
+        1132,
+        206,
+        1249
+      ],
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "type": "follow-account"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cupsleeve-1",
+      "name": "麦麦随单附赠·蕾米埃尔杯套",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "随单附赠；原图写蕾米、可可杯套各×1。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        213,
+        1132,
+        350,
+        1189
+      ],
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "type": "with-order"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cupsleeve-2",
+      "name": "麦麦随单附赠·可可杯套",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "可可"
+      ],
+      "note": "随单附赠；原图写蕾米、可可杯套各×1。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        211,
+        1193,
+        350,
+        1255
+      ],
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "type": "with-order"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cards-1",
+      "name": "麦麦满50赠·方卡套组·妄想天使",
+      "category": "满赠",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "仅麦麦本人制品满50元；方卡三套选一，可叠加，并赠白卡纸袋一个。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        379,
+        1106,
+        578,
+        1177
+      ],
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 50,
+        "repeatable": true,
+        "chooseOneGroup": "a07-hamburger-cards"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cards-2",
+      "name": "麦麦满50赠·方卡套组·法厄同",
+      "category": "满赠",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "哲",
+        "铃"
+      ],
+      "note": "仅麦麦本人制品满50元；方卡三套选一，可叠加，并赠白卡纸袋一个。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        404,
+        1171,
+        608,
+        1247
+      ],
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 50,
+        "repeatable": true,
+        "chooseOneGroup": "a07-hamburger-cards"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-cards-3",
+      "name": "麦麦满50赠·方卡套组·三挽昼",
+      "category": "满赠",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "林德薇恩",
+        "艾尔妲",
+        "德蕾琪娜"
+      ],
+      "note": "仅麦麦本人制品满50元；方卡三套选一，可叠加，并赠白卡纸袋一个。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        381,
+        1243,
+        577,
+        1313
+      ],
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 50,
+        "repeatable": true,
+        "chooseOneGroup": "a07-hamburger-cards"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-bag",
+      "name": "麦麦满50赠·白卡纸袋",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽",
+        "蕾米埃尔"
+      ],
+      "note": "仅麦麦本人制品满50元；与三选一方卡同时赠送，原图正反面合为一个。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        612,
+        1115,
+        819,
+        1311
+      ],
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 50,
+        "repeatable": true
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-stamps",
+      "name": "麦麦满100赠·烫色邮票套组",
+      "category": "满赠",
+      "price": null,
+      "unit": "套",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "note": "仅麦麦本人制品满100元；未说明100档与50档是否叠加。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        846,
+        1105,
+        977,
+        1189
+      ],
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 100,
+        "stacking": "unspecified"
+      }
+    },
+    {
+      "id": "a07-hamburger-gift-sketch",
+      "name": "麦麦满129赠·随机签绘卡",
+      "category": "满赠",
+      "price": null,
+      "unit": "",
+      "characters": [],
+      "note": "仅麦麦本人制品满129元，每日15份，随机签绘；原图只有问号占位示意，不是实际签绘图案。",
+      "acquisition": "gift",
+      "sourceImage": 2,
+      "box": [
+        847,
+        1217,
+        979,
+        1314
+      ],
+      "imageStatus": "placeholder",
+      "giftCondition": {
+        "creatorName": "麦O劳美味大汉堡",
+        "minimumSpend": 129,
+        "dailyLimit": 15,
+        "selection": "random"
+      }
+    }
+  ],
+  "checkedAt": "2026-11-26",
+  "unreadable": [
+    {
+      "field": "部分角色与卡套名",
+      "note": "两处角色、卡套原名未可靠辨清，明确保留待核，不填猜测。"
+    },
+    {
+      "field": "签绘实际图案",
+      "note": "作者仅提供问号示意；已标placeholder。"
+    },
+    {
+      "field": "满赠叠加规则",
+      "note": "50档可叠加；100/129与其他档能否同时领取未明确。"
+    }
+  ]
+}

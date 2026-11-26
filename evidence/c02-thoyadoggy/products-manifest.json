@@ -1,0 +1,3982 @@
+[
+  {
+    "productId": "c02-thoya-p00-free-card-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 62,
+      "y": 188,
+      "width": 51,
+      "height": 73
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-free-card-1.webp",
+    "dimensions": {
+      "width": 51,
+      "height": 73
+    }
+  },
+  {
+    "productId": "c02-thoya-p00-free-card-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 115,
+      "y": 188,
+      "width": 51,
+      "height": 73
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-free-card-2.webp",
+    "dimensions": {
+      "width": 51,
+      "height": 73
+    }
+  },
+  {
+    "productId": "c02-thoya-p00-free-card-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 168,
+      "y": 188,
+      "width": 51,
+      "height": 73
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-free-card-3.webp",
+    "dimensions": {
+      "width": 51,
+      "height": 73
+    }
+  },
+  {
+    "productId": "c02-thoya-p00-free-card-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 221,
+      "y": 188,
+      "width": 51,
+      "height": 73
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-free-card-4.webp",
+    "dimensions": {
+      "width": 51,
+      "height": 73
+    }
+  },
+  {
+    "productId": "c02-thoya-p00-free-card-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 274,
+      "y": 188,
+      "width": 51,
+      "height": 73
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-free-card-5.webp",
+    "dimensions": {
+      "width": 51,
+      "height": 73
+    }
+  },
+  {
+    "productId": "c02-thoya-p00-free-card-6",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 327,
+      "y": 188,
+      "width": 51,
+      "height": 73
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-free-card-6.webp",
+    "dimensions": {
+      "width": 51,
+      "height": 73
+    }
+  },
+  {
+    "productId": "c02-thoya-p00-kraft-bag",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 89,
+      "y": 301,
+      "width": 105,
+      "height": 91
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-kraft-bag.webp",
+    "dimensions": {
+      "width": 105,
+      "height": 91
+    }
+  },
+  {
+    "productId": "c02-thoya-p00-white-bag",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 224,
+      "y": 312,
+      "width": 147,
+      "height": 77
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-white-bag.webp",
+    "dimensions": {
+      "width": 147,
+      "height": 77
+    }
+  },
+  {
+    "productId": "c02-thoya-p00-random-paper",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 64,
+      "y": 441,
+      "width": 215,
+      "height": 20
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p00-random-paper.webp",
+    "dimensions": {
+      "width": 215,
+      "height": 20
+    }
+  },
+  {
+    "productId": "c02-thoya-p01-board",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 434,
+      "y": 189,
+      "width": 132,
+      "height": 92
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p01-board.webp",
+    "dimensions": {
+      "width": 132,
+      "height": 92
+    }
+  },
+  {
+    "productId": "c02-thoya-p01-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 612,
+      "y": 188,
+      "width": 90,
+      "height": 91
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p01-badge.webp",
+    "dimensions": {
+      "width": 90,
+      "height": 91
+    }
+  },
+  {
+    "productId": "c02-thoya-p01-stand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 436,
+      "y": 318,
+      "width": 111,
+      "height": 134
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p01-stand.webp",
+    "dimensions": {
+      "width": 111,
+      "height": 134
+    }
+  },
+  {
+    "productId": "c02-thoya-p01-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 409,
+      "y": 171,
+      "width": 326,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p01-set.webp",
+    "dimensions": {
+      "width": 326,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p02-clip-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 770,
+      "y": 184,
+      "width": 55,
+      "height": 56
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p02-clip-1.webp",
+    "dimensions": {
+      "width": 55,
+      "height": 56
+    }
+  },
+  {
+    "productId": "c02-thoya-p02-clip-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 825,
+      "y": 184,
+      "width": 55,
+      "height": 55
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p02-clip-2.webp",
+    "dimensions": {
+      "width": 55,
+      "height": 55
+    }
+  },
+  {
+    "productId": "c02-thoya-p02-clip-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 883,
+      "y": 186,
+      "width": 53,
+      "height": 56
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p02-clip-3.webp",
+    "dimensions": {
+      "width": 53,
+      "height": 56
+    }
+  },
+  {
+    "productId": "c02-thoya-p02-clip-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 770,
+      "y": 244,
+      "width": 55,
+      "height": 52
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p02-clip-4.webp",
+    "dimensions": {
+      "width": 55,
+      "height": 52
+    }
+  },
+  {
+    "productId": "c02-thoya-p02-clip-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 827,
+      "y": 244,
+      "width": 56,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p02-clip-5.webp",
+    "dimensions": {
+      "width": 56,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p02-clip-6",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 884,
+      "y": 245,
+      "width": 54,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p02-clip-6.webp",
+    "dimensions": {
+      "width": 54,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p02-clip-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 769,
+      "y": 184,
+      "width": 170,
+      "height": 113
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p02-clip-set.webp",
+    "dimensions": {
+      "width": 170,
+      "height": 113
+    }
+  },
+  {
+    "productId": "c02-thoya-p02-sticker",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 957,
+      "y": 178,
+      "width": 94,
+      "height": 123
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p02-sticker.webp",
+    "dimensions": {
+      "width": 94,
+      "height": 123
+    }
+  },
+  {
+    "productId": "c02-thoya-p03-coaster",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 777,
+      "y": 449,
+      "width": 105,
+      "height": 109
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p03-coaster.webp",
+    "dimensions": {
+      "width": 105,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c02-thoya-p03-badge-22",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 902,
+      "y": 481,
+      "width": 54,
+      "height": 55
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p03-badge-22.webp",
+    "dimensions": {
+      "width": 54,
+      "height": 55
+    }
+  },
+  {
+    "productId": "c02-thoya-p03-badge-23",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 960,
+      "y": 449,
+      "width": 51,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p03-badge-23.webp",
+    "dimensions": {
+      "width": 51,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p03-badge-24",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1016,
+      "y": 450,
+      "width": 53,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p03-badge-24.webp",
+    "dimensions": {
+      "width": 53,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p03-badge-25",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 960,
+      "y": 505,
+      "width": 52,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p03-badge-25.webp",
+    "dimensions": {
+      "width": 52,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p03-badge-26",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1016,
+      "y": 506,
+      "width": 54,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p03-badge-26.webp",
+    "dimensions": {
+      "width": 54,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p04-board",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 103,
+      "y": 605,
+      "width": 80,
+      "height": 122
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p04-board.webp",
+    "dimensions": {
+      "width": 80,
+      "height": 122
+    }
+  },
+  {
+    "productId": "c02-thoya-p04-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 98,
+      "y": 779,
+      "width": 87,
+      "height": 84
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p04-badge.webp",
+    "dimensions": {
+      "width": 87,
+      "height": 84
+    }
+  },
+  {
+    "productId": "c02-thoya-p04-postcard",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 243,
+      "y": 605,
+      "width": 112,
+      "height": 256
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p04-postcard.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 256
+    }
+  },
+  {
+    "productId": "c02-thoya-p05-stand-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 415,
+      "y": 607,
+      "width": 77,
+      "height": 108
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p05-stand-1.webp",
+    "dimensions": {
+      "width": 77,
+      "height": 108
+    }
+  },
+  {
+    "productId": "c02-thoya-p05-stand-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 491,
+      "y": 618,
+      "width": 81,
+      "height": 97
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p05-stand-2.webp",
+    "dimensions": {
+      "width": 81,
+      "height": 97
+    }
+  },
+  {
+    "productId": "c02-thoya-p05-card-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 578,
+      "y": 616,
+      "width": 137,
+      "height": 87
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p05-card-set.webp",
+    "dimensions": {
+      "width": 137,
+      "height": 87
+    }
+  },
+  {
+    "productId": "c02-thoya-p05-postcard-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 421,
+      "y": 759,
+      "width": 76,
+      "height": 109
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p05-postcard-1.webp",
+    "dimensions": {
+      "width": 76,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c02-thoya-p05-badge-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 583,
+      "y": 767,
+      "width": 60,
+      "height": 100
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p05-badge-1.webp",
+    "dimensions": {
+      "width": 60,
+      "height": 100
+    }
+  },
+  {
+    "productId": "c02-thoya-p05-postcard-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 493,
+      "y": 758,
+      "width": 76,
+      "height": 109
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p05-postcard-2.webp",
+    "dimensions": {
+      "width": 76,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c02-thoya-p05-badge-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 655,
+      "y": 769,
+      "width": 60,
+      "height": 99
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p05-badge-2.webp",
+    "dimensions": {
+      "width": 60,
+      "height": 99
+    }
+  },
+  {
+    "productId": "c02-thoya-p05-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 406,
+      "y": 600,
+      "width": 328,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p05-set.webp",
+    "dimensions": {
+      "width": 328,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p06-stand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 437,
+      "y": 1025,
+      "width": 102,
+      "height": 125
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p06-stand.webp",
+    "dimensions": {
+      "width": 102,
+      "height": 125
+    }
+  },
+  {
+    "productId": "c02-thoya-p06-holder",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 592,
+      "y": 1025,
+      "width": 120,
+      "height": 119
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p06-holder.webp",
+    "dimensions": {
+      "width": 120,
+      "height": 119
+    }
+  },
+  {
+    "productId": "c02-thoya-p06-board",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 443,
+      "y": 1189,
+      "width": 109,
+      "height": 108
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p06-board.webp",
+    "dimensions": {
+      "width": 109,
+      "height": 108
+    }
+  },
+  {
+    "productId": "c02-thoya-p06-gift-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 613,
+      "y": 1208,
+      "width": 86,
+      "height": 85
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p06-gift-badge.webp",
+    "dimensions": {
+      "width": 86,
+      "height": 85
+    }
+  },
+  {
+    "productId": "c02-thoya-p06-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 409,
+      "y": 1025,
+      "width": 327,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p06-set.webp",
+    "dimensions": {
+      "width": 327,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p07-keychain",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 818,
+      "y": 696,
+      "width": 57,
+      "height": 136
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p07-keychain.webp",
+    "dimensions": {
+      "width": 57,
+      "height": 136
+    }
+  },
+  {
+    "productId": "c02-thoya-p07-lace-card",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 950,
+      "y": 704,
+      "width": 82,
+      "height": 126
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p07-lace-card.webp",
+    "dimensions": {
+      "width": 82,
+      "height": 126
+    }
+  },
+  {
+    "productId": "c02-thoya-p08-stand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 799,
+      "y": 961,
+      "width": 79,
+      "height": 133
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p08-stand.webp",
+    "dimensions": {
+      "width": 79,
+      "height": 133
+    }
+  },
+  {
+    "productId": "c02-thoya-p08-transfer",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 946,
+      "y": 961,
+      "width": 90,
+      "height": 134
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p08-transfer.webp",
+    "dimensions": {
+      "width": 90,
+      "height": 134
+    }
+  },
+  {
+    "productId": "c02-thoya-p09-board",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 94,
+      "y": 1036,
+      "width": 101,
+      "height": 103
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p09-board.webp",
+    "dimensions": {
+      "width": 101,
+      "height": 103
+    }
+  },
+  {
+    "productId": "c02-thoya-p09-lace",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 254,
+      "y": 1028,
+      "width": 80,
+      "height": 119
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p09-lace.webp",
+    "dimensions": {
+      "width": 80,
+      "height": 119
+    }
+  },
+  {
+    "productId": "c02-thoya-p09-heart",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 79,
+      "y": 1194,
+      "width": 82,
+      "height": 76
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p09-heart.webp",
+    "dimensions": {
+      "width": 82,
+      "height": 76
+    }
+  },
+  {
+    "productId": "c02-thoya-p09-clear",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 176,
+      "y": 1206,
+      "width": 87,
+      "height": 62
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p09-clear.webp",
+    "dimensions": {
+      "width": 87,
+      "height": 62
+    }
+  },
+  {
+    "productId": "c02-thoya-p09-ticket",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 287,
+      "y": 1191,
+      "width": 68,
+      "height": 83
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p09-ticket.webp",
+    "dimensions": {
+      "width": 68,
+      "height": 83
+    }
+  },
+  {
+    "productId": "c02-thoya-p09-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 54,
+      "y": 1026,
+      "width": 326,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p09-set.webp",
+    "dimensions": {
+      "width": 326,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p10-badge-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 768,
+      "y": 1259,
+      "width": 73,
+      "height": 75
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p10-badge-1.webp",
+    "dimensions": {
+      "width": 73,
+      "height": 75
+    }
+  },
+  {
+    "productId": "c02-thoya-p10-badge-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 846,
+      "y": 1259,
+      "width": 72,
+      "height": 76
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p10-badge-2.webp",
+    "dimensions": {
+      "width": 72,
+      "height": 76
+    }
+  },
+  {
+    "productId": "c02-thoya-p10-badge-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 924,
+      "y": 1258,
+      "width": 73,
+      "height": 77
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p10-badge-3.webp",
+    "dimensions": {
+      "width": 73,
+      "height": 77
+    }
+  },
+  {
+    "productId": "c02-thoya-p10-badge-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1003,
+      "y": 1259,
+      "width": 74,
+      "height": 77
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p10-badge-4.webp",
+    "dimensions": {
+      "width": 74,
+      "height": 77
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-badge-set-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1163,
+      "y": 176,
+      "width": 94,
+      "height": 89
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-badge-set-1.webp",
+    "dimensions": {
+      "width": 94,
+      "height": 89
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-badge-set-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1297,
+      "y": 175,
+      "width": 94,
+      "height": 91
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-badge-set-2.webp",
+    "dimensions": {
+      "width": 94,
+      "height": 91
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-gift-book",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1130,
+      "y": 304,
+      "width": 163,
+      "height": 68
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-gift-book.webp",
+    "dimensions": {
+      "width": 163,
+      "height": 68
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-gift-eous",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1327,
+      "y": 314,
+      "width": 54,
+      "height": 55
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-gift-eous.webp",
+    "dimensions": {
+      "width": 54,
+      "height": 55
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1124,
+      "y": 416,
+      "width": 40,
+      "height": 63
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-1.webp",
+    "dimensions": {
+      "width": 40,
+      "height": 63
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1163,
+      "y": 415,
+      "width": 33,
+      "height": 66
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-2.webp",
+    "dimensions": {
+      "width": 33,
+      "height": 66
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1197,
+      "y": 415,
+      "width": 39,
+      "height": 67
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-3.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 67
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1235,
+      "y": 415,
+      "width": 39,
+      "height": 68
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-4.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 68
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1134,
+      "y": 468,
+      "width": 49,
+      "height": 67
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-5.webp",
+    "dimensions": {
+      "width": 49,
+      "height": 67
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-6",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1179,
+      "y": 464,
+      "width": 41,
+      "height": 76
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-6.webp",
+    "dimensions": {
+      "width": 41,
+      "height": 76
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-7",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1219,
+      "y": 468,
+      "width": 42,
+      "height": 72
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-7.webp",
+    "dimensions": {
+      "width": 42,
+      "height": 72
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-8",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1254,
+      "y": 469,
+      "width": 39,
+      "height": 72
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-8.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 72
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-9",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1119,
+      "y": 513,
+      "width": 44,
+      "height": 70
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-9.webp",
+    "dimensions": {
+      "width": 44,
+      "height": 70
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-10",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1157,
+      "y": 513,
+      "width": 43,
+      "height": 67
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-10.webp",
+    "dimensions": {
+      "width": 43,
+      "height": 67
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-11",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1196,
+      "y": 517,
+      "width": 45,
+      "height": 70
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-11.webp",
+    "dimensions": {
+      "width": 45,
+      "height": 70
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-12",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1236,
+      "y": 520,
+      "width": 42,
+      "height": 67
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-12.webp",
+    "dimensions": {
+      "width": 42,
+      "height": 67
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-13",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1122,
+      "y": 556,
+      "width": 49,
+      "height": 70
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-13.webp",
+    "dimensions": {
+      "width": 49,
+      "height": 70
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-14",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1172,
+      "y": 559,
+      "width": 46,
+      "height": 67
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-14.webp",
+    "dimensions": {
+      "width": 46,
+      "height": 67
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-stand-15",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1217,
+      "y": 557,
+      "width": 47,
+      "height": 69
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-15.webp",
+    "dimensions": {
+      "width": 47,
+      "height": 69
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1304,
+      "y": 420,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-1.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1343,
+      "y": 420,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-2.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1383,
+      "y": 420,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-3.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1304,
+      "y": 475,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-4.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1343,
+      "y": 475,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-5.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-6",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1383,
+      "y": 475,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-6.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-7",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1304,
+      "y": 529,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-7.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-8",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1343,
+      "y": 529,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-8.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-9",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1383,
+      "y": 529,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-9.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-10",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1304,
+      "y": 584,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-10.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-11",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1343,
+      "y": 584,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-11.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p11-clear-card-12",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1383,
+      "y": 584,
+      "width": 39,
+      "height": 53
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p11-clear-card-12.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 53
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-board",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1489,
+      "y": 184,
+      "width": 131,
+      "height": 93
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-board.webp",
+    "dimensions": {
+      "width": 131,
+      "height": 93
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-stand-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1643,
+      "y": 185,
+      "width": 47,
+      "height": 121
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-stand-1.webp",
+    "dimensions": {
+      "width": 47,
+      "height": 121
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-badge-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1486,
+      "y": 322,
+      "width": 38,
+      "height": 59
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-badge-1.webp",
+    "dimensions": {
+      "width": 38,
+      "height": 59
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-ticket-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1642,
+      "y": 440,
+      "width": 46,
+      "height": 85
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-ticket-1.webp",
+    "dimensions": {
+      "width": 46,
+      "height": 85
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-photo-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1484,
+      "y": 497,
+      "width": 43,
+      "height": 58
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-photo-1.webp",
+    "dimensions": {
+      "width": 43,
+      "height": 58
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-character-set-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1643,
+      "y": 185,
+      "width": 47,
+      "height": 121
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-character-set-1.webp",
+    "dimensions": {
+      "width": 47,
+      "height": 121
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-stand-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1686,
+      "y": 186,
+      "width": 52,
+      "height": 113
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-stand-2.webp",
+    "dimensions": {
+      "width": 52,
+      "height": 113
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-badge-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1525,
+      "y": 321,
+      "width": 39,
+      "height": 60
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-badge-2.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 60
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-ticket-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1687,
+      "y": 440,
+      "width": 46,
+      "height": 86
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-ticket-2.webp",
+    "dimensions": {
+      "width": 46,
+      "height": 86
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-photo-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1528,
+      "y": 496,
+      "width": 42,
+      "height": 58
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-photo-2.webp",
+    "dimensions": {
+      "width": 42,
+      "height": 58
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-character-set-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1686,
+      "y": 186,
+      "width": 52,
+      "height": 113
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-character-set-2.webp",
+    "dimensions": {
+      "width": 52,
+      "height": 113
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-stand-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1735,
+      "y": 175,
+      "width": 42,
+      "height": 120
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-stand-3.webp",
+    "dimensions": {
+      "width": 42,
+      "height": 120
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-badge-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1565,
+      "y": 321,
+      "width": 39,
+      "height": 60
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-badge-3.webp",
+    "dimensions": {
+      "width": 39,
+      "height": 60
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-ticket-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1733,
+      "y": 440,
+      "width": 46,
+      "height": 85
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-ticket-3.webp",
+    "dimensions": {
+      "width": 46,
+      "height": 85
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-photo-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1570,
+      "y": 497,
+      "width": 43,
+      "height": 58
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-photo-3.webp",
+    "dimensions": {
+      "width": 43,
+      "height": 58
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-character-set-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1735,
+      "y": 175,
+      "width": 42,
+      "height": 120
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-character-set-3.webp",
+    "dimensions": {
+      "width": 42,
+      "height": 120
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-stand-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1659,
+      "y": 253,
+      "width": 57,
+      "height": 119
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-stand-4.webp",
+    "dimensions": {
+      "width": 57,
+      "height": 119
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-badge-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1497,
+      "y": 381,
+      "width": 40,
+      "height": 58
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-badge-4.webp",
+    "dimensions": {
+      "width": 40,
+      "height": 58
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-ticket-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1652,
+      "y": 527,
+      "width": 46,
+      "height": 85
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-ticket-4.webp",
+    "dimensions": {
+      "width": 46,
+      "height": 85
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-photo-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1507,
+      "y": 557,
+      "width": 42,
+      "height": 57
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-photo-4.webp",
+    "dimensions": {
+      "width": 42,
+      "height": 57
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-character-set-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1659,
+      "y": 253,
+      "width": 57,
+      "height": 119
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-character-set-4.webp",
+    "dimensions": {
+      "width": 57,
+      "height": 119
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-stand-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1710,
+      "y": 251,
+      "width": 58,
+      "height": 123
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-stand-5.webp",
+    "dimensions": {
+      "width": 58,
+      "height": 123
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-badge-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1537,
+      "y": 381,
+      "width": 40,
+      "height": 59
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-badge-5.webp",
+    "dimensions": {
+      "width": 40,
+      "height": 59
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-ticket-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1699,
+      "y": 526,
+      "width": 46,
+      "height": 86
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-ticket-5.webp",
+    "dimensions": {
+      "width": 46,
+      "height": 86
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-photo-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1551,
+      "y": 556,
+      "width": 43,
+      "height": 58
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-photo-5.webp",
+    "dimensions": {
+      "width": 43,
+      "height": 58
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-character-set-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1710,
+      "y": 251,
+      "width": 58,
+      "height": 123
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-character-set-5.webp",
+    "dimensions": {
+      "width": 58,
+      "height": 123
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-stand-all",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1642,
+      "y": 174,
+      "width": 138,
+      "height": 202
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-stand-all.webp",
+    "dimensions": {
+      "width": 138,
+      "height": 202
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-badge-all",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1485,
+      "y": 320,
+      "width": 119,
+      "height": 120
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-badge-all.webp",
+    "dimensions": {
+      "width": 119,
+      "height": 120
+    }
+  },
+  {
+    "productId": "c02-thoya-p12-ticket-all",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1641,
+      "y": 439,
+      "width": 139,
+      "height": 174
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p12-ticket-all.webp",
+    "dimensions": {
+      "width": 139,
+      "height": 174
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-stand-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1833,
+      "y": 186,
+      "width": 42,
+      "height": 119
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-stand-1.webp",
+    "dimensions": {
+      "width": 42,
+      "height": 119
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-stand-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1874,
+      "y": 182,
+      "width": 56,
+      "height": 123
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-stand-2.webp",
+    "dimensions": {
+      "width": 56,
+      "height": 123
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-stand-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1932,
+      "y": 187,
+      "width": 46,
+      "height": 116
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-stand-3.webp",
+    "dimensions": {
+      "width": 46,
+      "height": 116
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-id-card-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1996,
+      "y": 192,
+      "width": 63,
+      "height": 56
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-id-card-1.webp",
+    "dimensions": {
+      "width": 63,
+      "height": 56
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-id-card-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2061,
+      "y": 191,
+      "width": 63,
+      "height": 56
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-id-card-2.webp",
+    "dimensions": {
+      "width": 63,
+      "height": 56
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-id-card-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2029,
+      "y": 250,
+      "width": 63,
+      "height": 54
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-id-card-3.webp",
+    "dimensions": {
+      "width": 63,
+      "height": 54
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-keychain-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1827,
+      "y": 366,
+      "width": 57,
+      "height": 105
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-keychain-1.webp",
+    "dimensions": {
+      "width": 57,
+      "height": 105
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-keychain-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1882,
+      "y": 365,
+      "width": 62,
+      "height": 106
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-keychain-2.webp",
+    "dimensions": {
+      "width": 62,
+      "height": 106
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-keychain-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1941,
+      "y": 366,
+      "width": 53,
+      "height": 106
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-keychain-3.webp",
+    "dimensions": {
+      "width": 53,
+      "height": 106
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-sticker-pack",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2000,
+      "y": 346,
+      "width": 129,
+      "height": 134
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-sticker-pack.webp",
+    "dimensions": {
+      "width": 129,
+      "height": 134
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-lenticular",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1843,
+      "y": 519,
+      "width": 120,
+      "height": 109
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-lenticular.webp",
+    "dimensions": {
+      "width": 120,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c02-thoya-p13-gift-postcard",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2003,
+      "y": 536,
+      "width": 115,
+      "height": 80
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p13-gift-postcard.webp",
+    "dimensions": {
+      "width": 115,
+      "height": 80
+    }
+  },
+  {
+    "productId": "c02-thoya-p14-hanging",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2198,
+      "y": 772,
+      "width": 134,
+      "height": 196
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p14-hanging.webp",
+    "dimensions": {
+      "width": 134,
+      "height": 196
+    }
+  },
+  {
+    "productId": "c02-thoya-p14-board",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2373,
+      "y": 773,
+      "width": 81,
+      "height": 119
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p14-board.webp",
+    "dimensions": {
+      "width": 81,
+      "height": 119
+    }
+  },
+  {
+    "productId": "c02-thoya-p14-pill-charm",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2347,
+      "y": 939,
+      "width": 112,
+      "height": 83
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p14-pill-charm.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 83
+    }
+  },
+  {
+    "productId": "c02-thoya-p14-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2173,
+      "y": 756,
+      "width": 325,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p14-set.webp",
+    "dimensions": {
+      "width": 325,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p15-keychain",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2205,
+      "y": 1215,
+      "width": 92,
+      "height": 138
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p15-keychain.webp",
+    "dimensions": {
+      "width": 92,
+      "height": 138
+    }
+  },
+  {
+    "productId": "c02-thoya-p15-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2369,
+      "y": 1244,
+      "width": 93,
+      "height": 82
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p15-badge.webp",
+    "dimensions": {
+      "width": 93,
+      "height": 82
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-stand-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2193,
+      "y": 184,
+      "width": 67,
+      "height": 127
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-stand-1.webp",
+    "dimensions": {
+      "width": 67,
+      "height": 127
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-stand-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2271,
+      "y": 179,
+      "width": 80,
+      "height": 133
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-stand-2.webp",
+    "dimensions": {
+      "width": 80,
+      "height": 133
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-stand-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2235,
+      "y": 256,
+      "width": 74,
+      "height": 118
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-stand-3.webp",
+    "dimensions": {
+      "width": 74,
+      "height": 118
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-badge-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2360,
+      "y": 183,
+      "width": 55,
+      "height": 56
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-badge-1.webp",
+    "dimensions": {
+      "width": 55,
+      "height": 56
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-badge-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2423,
+      "y": 183,
+      "width": 56,
+      "height": 57
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-badge-2.webp",
+    "dimensions": {
+      "width": 56,
+      "height": 57
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-badge-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2390,
+      "y": 239,
+      "width": 57,
+      "height": 57
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-badge-3.webp",
+    "dimensions": {
+      "width": 57,
+      "height": 57
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-seals",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2359,
+      "y": 344,
+      "width": 69,
+      "height": 89
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-seals.webp",
+    "dimensions": {
+      "width": 69,
+      "height": 89
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-hearts",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2357,
+      "y": 461,
+      "width": 71,
+      "height": 57
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-hearts.webp",
+    "dimensions": {
+      "width": 71,
+      "height": 57
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-postcard",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2199,
+      "y": 429,
+      "width": 130,
+      "height": 140
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-postcard.webp",
+    "dimensions": {
+      "width": 130,
+      "height": 140
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-headers",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2349,
+      "y": 541,
+      "width": 85,
+      "height": 77
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-headers.webp",
+    "dimensions": {
+      "width": 85,
+      "height": 77
+    }
+  },
+  {
+    "productId": "c02-thoya-p16-craft-pack",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2349,
+      "y": 344,
+      "width": 85,
+      "height": 274
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p16-craft-pack.webp",
+    "dimensions": {
+      "width": 85,
+      "height": 274
+    }
+  },
+  {
+    "productId": "c02-thoya-p17-art",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1145,
+      "y": 770,
+      "width": 101,
+      "height": 134
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p17-art.webp",
+    "dimensions": {
+      "width": 101,
+      "height": 134
+    }
+  },
+  {
+    "productId": "c02-thoya-p17-postcard",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1288,
+      "y": 765,
+      "width": 117,
+      "height": 84
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p17-postcard.webp",
+    "dimensions": {
+      "width": 117,
+      "height": 84
+    }
+  },
+  {
+    "productId": "c02-thoya-p17-photo",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1303,
+      "y": 883,
+      "width": 90,
+      "height": 67
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p17-photo.webp",
+    "dimensions": {
+      "width": 90,
+      "height": 67
+    }
+  },
+  {
+    "productId": "c02-thoya-p17-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1165,
+      "y": 954,
+      "width": 61,
+      "height": 89
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p17-badge.webp",
+    "dimensions": {
+      "width": 61,
+      "height": 89
+    }
+  },
+  {
+    "productId": "c02-thoya-p17-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1111,
+      "y": 761,
+      "width": 325,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p17-set.webp",
+    "dimensions": {
+      "width": 325,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p17-shared-card",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1288,
+      "y": 986,
+      "width": 119,
+      "height": 62
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p17-shared-card.webp",
+    "dimensions": {
+      "width": 119,
+      "height": 62
+    }
+  },
+  {
+    "productId": "c02-thoya-p18-brick",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1510,
+      "y": 768,
+      "width": 91,
+      "height": 140
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p18-brick.webp",
+    "dimensions": {
+      "width": 91,
+      "height": 140
+    }
+  },
+  {
+    "productId": "c02-thoya-p18-mini",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1673,
+      "y": 767,
+      "width": 57,
+      "height": 84
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p18-mini.webp",
+    "dimensions": {
+      "width": 57,
+      "height": 84
+    }
+  },
+  {
+    "productId": "c02-thoya-p18-photo",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1660,
+      "y": 883,
+      "width": 87,
+      "height": 66
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p18-photo.webp",
+    "dimensions": {
+      "width": 87,
+      "height": 66
+    }
+  },
+  {
+    "productId": "c02-thoya-p18-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1502,
+      "y": 942,
+      "width": 109,
+      "height": 105
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p18-badge.webp",
+    "dimensions": {
+      "width": 109,
+      "height": 105
+    }
+  },
+  {
+    "productId": "c02-thoya-p18-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1470,
+      "y": 761,
+      "width": 318,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p18-set.webp",
+    "dimensions": {
+      "width": 318,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p19-stand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1834,
+      "y": 763,
+      "width": 157,
+      "height": 125
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p19-stand.webp",
+    "dimensions": {
+      "width": 157,
+      "height": 125
+    }
+  },
+  {
+    "productId": "c02-thoya-p19-poster",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2019,
+      "y": 765,
+      "width": 90,
+      "height": 124
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p19-poster.webp",
+    "dimensions": {
+      "width": 90,
+      "height": 124
+    }
+  },
+  {
+    "productId": "c02-thoya-p19-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1852,
+      "y": 936,
+      "width": 58,
+      "height": 86
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p19-badge.webp",
+    "dimensions": {
+      "width": 58,
+      "height": 86
+    }
+  },
+  {
+    "productId": "c02-thoya-p19-clear",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1928,
+      "y": 954,
+      "width": 82,
+      "height": 61
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p19-clear.webp",
+    "dimensions": {
+      "width": 82,
+      "height": 61
+    }
+  },
+  {
+    "productId": "c02-thoya-p19-postcard",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2025,
+      "y": 941,
+      "width": 107,
+      "height": 79
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p19-postcard.webp",
+    "dimensions": {
+      "width": 107,
+      "height": 79
+    }
+  },
+  {
+    "productId": "c02-thoya-p19-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1821,
+      "y": 761,
+      "width": 311,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p19-set.webp",
+    "dimensions": {
+      "width": 311,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p20-stand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1137,
+      "y": 1219,
+      "width": 128,
+      "height": 134
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p20-stand.webp",
+    "dimensions": {
+      "width": 128,
+      "height": 134
+    }
+  },
+  {
+    "productId": "c02-thoya-p20-badge-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1287,
+      "y": 1227,
+      "width": 61,
+      "height": 63
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p20-badge-1.webp",
+    "dimensions": {
+      "width": 61,
+      "height": 63
+    }
+  },
+  {
+    "productId": "c02-thoya-p20-badge-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1351,
+      "y": 1226,
+      "width": 63,
+      "height": 63
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p20-badge-2.webp",
+    "dimensions": {
+      "width": 63,
+      "height": 63
+    }
+  },
+  {
+    "productId": "c02-thoya-p20-badge-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1350,
+      "y": 1291,
+      "width": 64,
+      "height": 62
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p20-badge-3.webp",
+    "dimensions": {
+      "width": 64,
+      "height": 62
+    }
+  },
+  {
+    "productId": "c02-thoya-p20-sticker-pack",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1144,
+      "y": 1402,
+      "width": 92,
+      "height": 85
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p20-sticker-pack.webp",
+    "dimensions": {
+      "width": 92,
+      "height": 85
+    }
+  },
+  {
+    "productId": "c02-thoya-p20-gift-card",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1281,
+      "y": 1395,
+      "width": 87,
+      "height": 87
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p20-gift-card.webp",
+    "dimensions": {
+      "width": 87,
+      "height": 87
+    }
+  },
+  {
+    "productId": "c02-thoya-p20-gift-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1370,
+      "y": 1444,
+      "width": 40,
+      "height": 41
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p20-gift-badge.webp",
+    "dimensions": {
+      "width": 40,
+      "height": 41
+    }
+  },
+  {
+    "productId": "c02-thoya-p20-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1111,
+      "y": 1214,
+      "width": 326,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p20-set.webp",
+    "dimensions": {
+      "width": 326,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p21-stand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1489,
+      "y": 1219,
+      "width": 136,
+      "height": 231
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p21-stand.webp",
+    "dimensions": {
+      "width": 136,
+      "height": 231
+    }
+  },
+  {
+    "productId": "c02-thoya-p21-postcard",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1669,
+      "y": 1216,
+      "width": 99,
+      "height": 142
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p21-postcard.webp",
+    "dimensions": {
+      "width": 99,
+      "height": 142
+    }
+  },
+  {
+    "productId": "c02-thoya-p21-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1665,
+      "y": 1412,
+      "width": 100,
+      "height": 67
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p21-badge.webp",
+    "dimensions": {
+      "width": 100,
+      "height": 67
+    }
+  },
+  {
+    "productId": "c02-thoya-p21-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1468,
+      "y": 1215,
+      "width": 321,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p21-set.webp",
+    "dimensions": {
+      "width": 321,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p22-board",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1853,
+      "y": 1222,
+      "width": 111,
+      "height": 111
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p22-board.webp",
+    "dimensions": {
+      "width": 111,
+      "height": 111
+    }
+  },
+  {
+    "productId": "c02-thoya-p22-coaster",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1834,
+      "y": 1372,
+      "width": 97,
+      "height": 97
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p22-coaster.webp",
+    "dimensions": {
+      "width": 97,
+      "height": 97
+    }
+  },
+  {
+    "productId": "c02-thoya-p22-photo",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1954,
+      "y": 1373,
+      "width": 70,
+      "height": 94
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p22-photo.webp",
+    "dimensions": {
+      "width": 70,
+      "height": 94
+    }
+  },
+  {
+    "productId": "c02-thoya-p22-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2044,
+      "y": 1386,
+      "width": 79,
+      "height": 77
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p22-badge.webp",
+    "dimensions": {
+      "width": 79,
+      "height": 77
+    }
+  },
+  {
+    "productId": "c02-thoya-p22-gift-postcard",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1998,
+      "y": 1232,
+      "width": 134,
+      "height": 100
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p22-gift-postcard.webp",
+    "dimensions": {
+      "width": 134,
+      "height": 100
+    }
+  },
+  {
+    "productId": "c02-thoya-p22-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 1823,
+      "y": 1215,
+      "width": 309,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p22-set.webp",
+    "dimensions": {
+      "width": 309,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p23-ticket",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 91,
+      "y": 1467,
+      "width": 84,
+      "height": 240
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p23-ticket.webp",
+    "dimensions": {
+      "width": 84,
+      "height": 240
+    }
+  },
+  {
+    "productId": "c02-thoya-p23-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 231,
+      "y": 1458,
+      "width": 108,
+      "height": 107
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p23-badge.webp",
+    "dimensions": {
+      "width": 108,
+      "height": 107
+    }
+  },
+  {
+    "productId": "c02-thoya-p23-card",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 218,
+      "y": 1607,
+      "width": 134,
+      "height": 108
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p23-card.webp",
+    "dimensions": {
+      "width": 134,
+      "height": 108
+    }
+  },
+  {
+    "productId": "c02-thoya-p23-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 54,
+      "y": 1450,
+      "width": 326,
+      "height": 315
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p23-set.webp",
+    "dimensions": {
+      "width": 326,
+      "height": 315
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-crane",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 442,
+      "y": 1455,
+      "width": 100,
+      "height": 146
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-crane.webp",
+    "dimensions": {
+      "width": 100,
+      "height": 146
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-sticker-pack",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 591,
+      "y": 1462,
+      "width": 89,
+      "height": 109
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-sticker-pack.webp",
+    "dimensions": {
+      "width": 89,
+      "height": 109
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-crane-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 442,
+      "y": 1454,
+      "width": 239,
+      "height": 147
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-crane-set.webp",
+    "dimensions": {
+      "width": 239,
+      "height": 147
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-mini-1",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 432,
+      "y": 1648,
+      "width": 51,
+      "height": 50
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-mini-1.webp",
+    "dimensions": {
+      "width": 51,
+      "height": 50
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-mini-2",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 483,
+      "y": 1643,
+      "width": 45,
+      "height": 55
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-mini-2.webp",
+    "dimensions": {
+      "width": 45,
+      "height": 55
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-mini-3",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 529,
+      "y": 1644,
+      "width": 47,
+      "height": 55
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-mini-3.webp",
+    "dimensions": {
+      "width": 47,
+      "height": 55
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-mini-4",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 579,
+      "y": 1645,
+      "width": 44,
+      "height": 55
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-mini-4.webp",
+    "dimensions": {
+      "width": 44,
+      "height": 55
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-mini-5",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 432,
+      "y": 1705,
+      "width": 48,
+      "height": 52
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-mini-5.webp",
+    "dimensions": {
+      "width": 48,
+      "height": 52
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-mini-6",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 479,
+      "y": 1706,
+      "width": 49,
+      "height": 51
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-mini-6.webp",
+    "dimensions": {
+      "width": 49,
+      "height": 51
+    }
+  },
+  {
+    "productId": "c02-thoya-p24-mini-set",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 431,
+      "y": 1643,
+      "width": 193,
+      "height": 116
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p24-mini-set.webp",
+    "dimensions": {
+      "width": 193,
+      "height": 116
+    }
+  },
+  {
+    "productId": "c02-thoya-p25-stand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 779,
+      "y": 1496,
+      "width": 112,
+      "height": 133
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p25-stand.webp",
+    "dimensions": {
+      "width": 112,
+      "height": 133
+    }
+  },
+  {
+    "productId": "c02-thoya-p25-badge",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 949,
+      "y": 1497,
+      "width": 91,
+      "height": 125
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p25-badge.webp",
+    "dimensions": {
+      "width": 91,
+      "height": 125
+    }
+  },
+  {
+    "productId": "c02-thoya-p26-stand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2186,
+      "y": 1494,
+      "width": 149,
+      "height": 133
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p26-stand.webp",
+    "dimensions": {
+      "width": 149,
+      "height": 133
+    }
+  },
+  {
+    "productId": "c02-thoya-p26-wand",
+    "source": "evidence/c02-thoyadoggy/menu-2.webp",
+    "sourcePoster": "assets/c02-thoyadoggy/menu-2.webp",
+    "sourceDimensions": {
+      "width": 2560,
+      "height": 1919
+    },
+    "crop": {
+      "x": 2355,
+      "y": 1506,
+      "width": 128,
+      "height": 121
+    },
+    "output": "dist/assets/c02-thoyadoggy/products/c02-thoya-p26-wand.webp",
+    "dimensions": {
+      "width": 128,
+      "height": 121
+    }
+  }
+]

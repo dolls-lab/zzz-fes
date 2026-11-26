@@ -1,0 +1,3106 @@
+{
+  "originals": [
+    "evidence/d05-noah-part1/menu-1.webp",
+    "evidence/d05-noah-part1/menu-2.webp",
+    "evidence/d05-noah-part1/menu-3.webp",
+    "evidence/d05-noah-part1/menu-4.webp",
+    "evidence/d05-noah-part1/menu-5.webp",
+    "evidence/d05-noah-part1/menu-6.webp",
+    "evidence/d05-noah-part2/menu-1.webp",
+    "evidence/d05-noah-part2/menu-2.webp",
+    "evidence/d05-noah-part2/menu-3.webp",
+    "evidence/d05-noah-part2/menu-4.webp",
+    "evidence/d05-noah-part3/menu-1.webp",
+    "evidence/d05-noah-part3/menu-2.webp",
+    "evidence/d05-noah-part3/menu-3.webp",
+    "evidence/d05-noah-part4/menu-1.webp",
+    "evidence/d05-noah-part4/menu-2.webp",
+    "evidence/d05-noah-part4/menu-3.webp",
+    "evidence/d05-noah-part4/menu-4.webp",
+    "evidence/d05-noah-part5/menu-1.webp"
+  ],
+  "records": [
+    {
+      "id": "d05-noah-hollow-vivian-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-3.webp",
+      "crop": {
+        "x": 59,
+        "y": 216,
+        "width": 470,
+        "height": 237
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-vivian-postcard.webp",
+      "sourceSize": [
+        1076,
+        850
+      ],
+      "outputSize": [
+        470,
+        237
+      ],
+      "sourceSha256": "1a248eaeebdb826cd2efb4f75993507e06545a4f7fe5cf3620b3d524ff27206e",
+      "outputSha256": "45c5de33508fe017472075d58c4ab54b5314dd9b5ecf3fdb3905d7afa840993a",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-hollow-vivian-cd",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-4.webp",
+      "crop": {
+        "x": 53,
+        "y": 187,
+        "width": 992,
+        "height": 819
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-vivian-cd.webp",
+      "sourceSize": [
+        1076,
+        2005
+      ],
+      "outputSize": [
+        992,
+        819
+      ],
+      "sourceSha256": "c60aacde8df9ab3356ceeffa55483b62a528026ad1234e25815247311e6bd3ea",
+      "outputSha256": "d265840c31dc21dfdd45c3198ddb3821e25db5b93bef1651a90aace85b808b43",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-hollow-vivian-frame",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-5.webp",
+      "crop": {
+        "x": 193,
+        "y": 185,
+        "width": 697,
+        "height": 418
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-vivian-frame.webp",
+      "sourceSize": [
+        1076,
+        1179
+      ],
+      "outputSize": [
+        697,
+        418
+      ],
+      "sourceSha256": "fd0ce623defff62aa3f83852d98282f9bb2f7fa90b573b0bbc885fb78c06f38e",
+      "outputSha256": "82be0a99c9f3d34e942a90635bc5f09e4e3f4d6634437d329a82ef8487398e46",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-hollow-vivian-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-6.webp",
+      "crop": {
+        "x": 162,
+        "y": 210,
+        "width": 751,
+        "height": 363
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-vivian-acrylic.webp",
+      "sourceSize": [
+        1076,
+        1113
+      ],
+      "outputSize": [
+        751,
+        363
+      ],
+      "sourceSha256": "511bef0fbf95e7f12f43770fdf9919a679aed4c8ec43246e93377d10d02d2b90",
+      "outputSha256": "30c13bb052e218ab3559f5e933c66a28756f4756acbe3cf6f41954ccfd21865d",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-hollow-ellen-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-3.webp",
+      "crop": {
+        "x": 59,
+        "y": 468,
+        "width": 470,
+        "height": 235
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-ellen-postcard.webp",
+      "sourceSize": [
+        1076,
+        850
+      ],
+      "outputSize": [
+        470,
+        235
+      ],
+      "sourceSha256": "1a248eaeebdb826cd2efb4f75993507e06545a4f7fe5cf3620b3d524ff27206e",
+      "outputSha256": "96100032ff709433335539edc6daaa7b48cbf4e6f98a7673c04c9676035091c5",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-hollow-ellen-cd",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-4.webp",
+      "crop": {
+        "x": 53,
+        "y": 1043,
+        "width": 992,
+        "height": 791
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-ellen-cd.webp",
+      "sourceSize": [
+        1076,
+        2005
+      ],
+      "outputSize": [
+        992,
+        791
+      ],
+      "sourceSha256": "c60aacde8df9ab3356ceeffa55483b62a528026ad1234e25815247311e6bd3ea",
+      "outputSha256": "c9ef0eace67c5012dd3e2f761d03b52afea06a33b6249117dc04e256226bb2b4",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-hollow-ellen-frame",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-5.webp",
+      "crop": {
+        "x": 193,
+        "y": 621,
+        "width": 697,
+        "height": 418
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-ellen-frame.webp",
+      "sourceSize": [
+        1076,
+        1179
+      ],
+      "outputSize": [
+        697,
+        418
+      ],
+      "sourceSha256": "fd0ce623defff62aa3f83852d98282f9bb2f7fa90b573b0bbc885fb78c06f38e",
+      "outputSha256": "7791bc54df66098ca8c59666ec1fc2137942fff7132264d404a0237fe2de92c7",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-hollow-ellen-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-6.webp",
+      "crop": {
+        "x": 162,
+        "y": 597,
+        "width": 751,
+        "height": 363
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-ellen-acrylic.webp",
+      "sourceSize": [
+        1076,
+        1113
+      ],
+      "outputSize": [
+        751,
+        363
+      ],
+      "sourceSha256": "511bef0fbf95e7f12f43770fdf9919a679aed4c8ec43246e93377d10d02d2b90",
+      "outputSha256": "298238e05ab77de911dc089ff9d15c0fbdcd833ce20825f13104dfc8bac7c0c2",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-hollow-bag",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part1/menu-2.webp",
+      "crop": {
+        "x": 58,
+        "y": 152,
+        "width": 940,
+        "height": 387
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-hollow-bag.webp",
+      "sourceSize": [
+        1076,
+        1035
+      ],
+      "outputSize": [
+        940,
+        387
+      ],
+      "sourceSha256": "e8506bf84a69016b4704a717da2e75b05a3b875907369538869a8d72bef2ca4d",
+      "outputSha256": "1443a2ac981caea876a58561cb8431311c70c4cdd63ac8f1de2e2340e05ac3e6",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-hugo-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 180,
+        "y": 66,
+        "width": 181,
+        "height": 183
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-hugo-badge.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        181,
+        183
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "53eac5dbb64c66df193842ca32ed5fd3e812bc84f687d2ae5db9ca683f239b1b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-hugo-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 209,
+        "y": 1075,
+        "width": 235,
+        "height": 264
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-hugo-postcard.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        235,
+        264
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "8a5693a40874e9deb386fd7526bfb5905d4a0c8e3728640c1e36f252cbb9951e",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-hugo-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 499,
+        "y": 1756,
+        "width": 172,
+        "height": 172
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-hugo-shikishi.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        172,
+        172
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "cc917da2d76e45d1df1475bce65418ee82e591accc91875c490e0087ec82c82d",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-hugo-brick",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 475,
+        "y": 2961,
+        "width": 200,
+        "height": 198
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-hugo-brick.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        200,
+        198
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "68ab909e06146e4321120f0bdf3cb27f23381e843ec5388091623dbc980be1c8",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-hugo-stand",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-4.webp",
+      "crop": {
+        "x": 341,
+        "y": 939,
+        "width": 179,
+        "height": 456
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-hugo-stand.webp",
+      "sourceSize": [
+        753,
+        3840
+      ],
+      "outputSize": [
+        179,
+        456
+      ],
+      "sourceSha256": "c2f6be1cd6b3ff618813eea180a6f5945eba09bc0f256912a1a9185095563e36",
+      "outputSha256": "12bcc4e877da108608ea6ed1178c5813e81938c6668e93460c96ff4b7b226a74",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-velina-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 398,
+        "y": 66,
+        "width": 184,
+        "height": 183
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-velina-badge.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        184,
+        183
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "9eadfd75782295e83f9c83007ecf83a70b9162dce529a323a2ef391c56b9af31",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-velina-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 488,
+        "y": 1172,
+        "width": 165,
+        "height": 195
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-velina-postcard.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        165,
+        195
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "d7067fd1139b425a96b423271fe76f60b2b8cabdb6732b8989a932725108d940",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-velina-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 75,
+        "y": 1756,
+        "width": 169,
+        "height": 172
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-velina-shikishi.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        169,
+        172
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "85d66ce6cf365776b2ba0dee09738313893a666f680c95d530e4fb4d8926722b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-velina-brick",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 197,
+        "y": 2720,
+        "width": 200,
+        "height": 199
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-velina-brick.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        200,
+        199
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "f5315f36f9fe4f428345b28f2b4ae3e34d2ebcee006851a19938c0e8cb2961bf",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-velina-stand",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-4.webp",
+      "crop": {
+        "x": 172,
+        "y": 1425,
+        "width": 181,
+        "height": 409
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-velina-stand.webp",
+      "sourceSize": [
+        753,
+        3840
+      ],
+      "outputSize": [
+        181,
+        409
+      ],
+      "sourceSha256": "c2f6be1cd6b3ff618813eea180a6f5945eba09bc0f256912a1a9185095563e36",
+      "outputSha256": "4fe9481f1eaab3454004af541f574570151e4ffe5101de80e842121e262c46ab",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-vivian-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 73,
+        "y": 260,
+        "width": 184,
+        "height": 182
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-vivian-badge.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        184,
+        182
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "878aece93fb619bda439284279e2c5f54dedbf027d21da2a173c12288d914fb4",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-vivian-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 164,
+        "y": 792,
+        "width": 237,
+        "height": 262
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-vivian-postcard.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        237,
+        262
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "c02a6143bdb0e39c880610abd44ba7d51f13659559128db7d265f238f047dfd8",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-vivian-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 392,
+        "y": 1962,
+        "width": 171,
+        "height": 171
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-vivian-shikishi.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        171,
+        171
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "dacf504800c98a1fb1e41c5ece9f204fc79e9b962545b46a37e20475a4fb2cc8",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-vivian-brick",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 30,
+        "y": 2961,
+        "width": 200,
+        "height": 198
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-vivian-brick.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        200,
+        198
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "9c544101068435bcd4d20e171ee2de2c0cf4c64d1d8fcf504925cb09c3138a44",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-vivian-stand",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-4.webp",
+      "crop": {
+        "x": 507,
+        "y": 940,
+        "width": 235,
+        "height": 455
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-vivian-stand.webp",
+      "sourceSize": [
+        753,
+        3840
+      ],
+      "outputSize": [
+        235,
+        455
+      ],
+      "sourceSha256": "c2f6be1cd6b3ff618813eea180a6f5945eba09bc0f256912a1a9185095563e36",
+      "outputSha256": "2f16411e5023786a1631506f9cc39e9b896b716361c5f6801d74dcf24abc7ce1",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-claret-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 291,
+        "y": 260,
+        "width": 185,
+        "height": 182
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-claret-badge.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        185,
+        182
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "6a4ac9a7c0e097d6fd19d5d3d50ecc9707355ce6a32612fcc02054e629193d9d",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-claret-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 490,
+        "y": 789,
+        "width": 165,
+        "height": 193
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-claret-postcard.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        165,
+        193
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "24890d2370add483890f2d7bac82b9d348553fbf139680854aeae2cf7e3cf0ab",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-claret-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 287,
+        "y": 1756,
+        "width": 172,
+        "height": 172
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-claret-shikishi.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        172,
+        172
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "d5dc7e25314e3a8601e9a02e8ddd0fb8ebc7997bbd9e8ffdb09e4b055b4dee00",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-claret-brick",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 251,
+        "y": 2961,
+        "width": 202,
+        "height": 198
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-claret-brick.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        202,
+        198
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "3e113439716c38996058e010cf34873a5f3cc6f03bfe5f2afb8a953974b852c8",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-claret-stand",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-4.webp",
+      "crop": {
+        "x": 7,
+        "y": 985,
+        "width": 328,
+        "height": 410
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-claret-stand.webp",
+      "sourceSize": [
+        753,
+        3840
+      ],
+      "outputSize": [
+        328,
+        410
+      ],
+      "sourceSha256": "c2f6be1cd6b3ff618813eea180a6f5945eba09bc0f256912a1a9185095563e36",
+      "outputSha256": "99719c3ffa72c6314843da9aa94ad12721240a5127d6f1352408c42c9339e8dc",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-norma-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 510,
+        "y": 260,
+        "width": 184,
+        "height": 182
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-norma-badge.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        184,
+        182
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "4bbd87e6877575f1da2fd2907d684068a6be9c63933e3a36eca06c59c81561f0",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-norma-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 485,
+        "y": 972,
+        "width": 169,
+        "height": 195
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-norma-postcard.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        169,
+        195
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "517e5beabd6ffdf311bdd71dfb1fb600b8eba2a491930931c7065e35f90495f3",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-norma-shikishi",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 176,
+        "y": 1962,
+        "width": 172,
+        "height": 171
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-norma-shikishi.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        172,
+        171
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "a71d99320c3d2c773d8637db58f01f13bbe03c61956fb2eb958ce5612c252770",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-norma-brick",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-3.webp",
+      "crop": {
+        "x": 425,
+        "y": 2720,
+        "width": 199,
+        "height": 199
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-norma-brick.webp",
+      "sourceSize": [
+        696,
+        3840
+      ],
+      "outputSize": [
+        199,
+        199
+      ],
+      "sourceSha256": "17b80ced46be003d08f3ce7cf2f2b3ec843b069ad8a410c418069c2cac0a2044",
+      "outputSha256": "88a78a97a17a73a9e7674ede9a0731386bf3f85ee6cad11fc0eb4e021d2e43fe",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-norma-stand",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-4.webp",
+      "crop": {
+        "x": 405,
+        "y": 1428,
+        "width": 275,
+        "height": 405
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-norma-stand.webp",
+      "sourceSize": [
+        753,
+        3840
+      ],
+      "outputSize": [
+        275,
+        405
+      ],
+      "sourceSha256": "c2f6be1cd6b3ff618813eea180a6f5945eba09bc0f256912a1a9185095563e36",
+      "outputSha256": "ecad2ae54e38999df5e3bf22f8eddbc3a3135720f5b9026433cfe9e35b5c1c39",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-group-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-4.webp",
+      "crop": {
+        "x": 188,
+        "y": 49,
+        "width": 524,
+        "height": 526
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-group-postcard.webp",
+      "sourceSize": [
+        753,
+        3840
+      ],
+      "outputSize": [
+        524,
+        526
+      ],
+      "sourceSha256": "c2f6be1cd6b3ff618813eea180a6f5945eba09bc0f256912a1a9185095563e36",
+      "outputSha256": "049104e092e5e0acc903bdc05247d569d15d642c07c71ca8b2001dd3872fda13",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-group-poster",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-4.webp",
+      "crop": {
+        "x": 357,
+        "y": 2201,
+        "width": 371,
+        "height": 514
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-group-poster.webp",
+      "sourceSize": [
+        753,
+        3840
+      ],
+      "outputSize": [
+        371,
+        514
+      ],
+      "sourceSha256": "c2f6be1cd6b3ff618813eea180a6f5945eba09bc0f256912a1a9185095563e36",
+      "outputSha256": "d7026dbb42fc584726b7bd16b7a4b331babded0950d735d6b3ee6216458abb14",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-group-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-4.webp",
+      "crop": {
+        "x": 337,
+        "y": 2967,
+        "width": 412,
+        "height": 526
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-group-scroll.webp",
+      "sourceSize": [
+        753,
+        3840
+      ],
+      "outputSize": [
+        412,
+        526
+      ],
+      "sourceSha256": "c2f6be1cd6b3ff618813eea180a6f5945eba09bc0f256912a1a9185095563e36",
+      "outputSha256": "a12b351ece79839b1c11bed8a2076077331418f57f0d63037b734221e4df861f",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-group-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-2.webp",
+      "crop": {
+        "x": 571,
+        "y": 196,
+        "width": 434,
+        "height": 601
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-group-micro.webp",
+      "sourceSize": [
+        1080,
+        3323
+      ],
+      "outputSize": [
+        434,
+        601
+      ],
+      "sourceSha256": "ccd9d055334fbf2fc2bf45e6c568fd5febb54800535c158d7735c1eccaeab64e",
+      "outputSha256": "45fbabdc115a4a0a10b5fbeb1d899dbaed4c18137eb1b2987c7687c18d2a3b99",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-group-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-2.webp",
+      "crop": {
+        "x": 573,
+        "y": 1047,
+        "width": 466,
+        "height": 693
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-group-acrylic.webp",
+      "sourceSize": [
+        1080,
+        3323
+      ],
+      "outputSize": [
+        466,
+        693
+      ],
+      "sourceSha256": "ccd9d055334fbf2fc2bf45e6c568fd5febb54800535c158d7735c1eccaeab64e",
+      "outputSha256": "f968587cf2dcab89c8f4211ccaf577b9b21209eff6f59b0ffecf2dfbf5cb942a",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fes-bag",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part2/menu-2.webp",
+      "crop": {
+        "x": 333,
+        "y": 2076,
+        "width": 723,
+        "height": 610
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fes-bag.webp",
+      "sourceSize": [
+        1080,
+        3323
+      ],
+      "outputSize": [
+        723,
+        610
+      ],
+      "sourceSha256": "ccd9d055334fbf2fc2bf45e6c568fd5febb54800535c158d7735c1eccaeab64e",
+      "outputSha256": "e121305f5f0bed247f88042945442b3f4fb2e8bea55e2d0f0d4dba277061f0fe",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-birthday-badge-set",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-2.webp",
+      "crop": {
+        "x": 77,
+        "y": 273,
+        "width": 328,
+        "height": 151
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-birthday-badge-set.webp",
+      "sourceSize": [
+        1080,
+        1528
+      ],
+      "outputSize": [
+        328,
+        151
+      ],
+      "sourceSha256": "e36bba7afbe051cbce68aeecb1b18a7d69a746ace143fd36c5c4d38b852df7e9",
+      "outputSha256": "3fdb6ec25187134c8e14c7d2516853b10b523ab099ca0c1c6428958c299afce5",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-birthday-instax",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-2.webp",
+      "crop": {
+        "x": 741,
+        "y": 261,
+        "width": 268,
+        "height": 189
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-birthday-instax.webp",
+      "sourceSize": [
+        1080,
+        1528
+      ],
+      "outputSize": [
+        268,
+        189
+      ],
+      "sourceSha256": "e36bba7afbe051cbce68aeecb1b18a7d69a746ace143fd36c5c4d38b852df7e9",
+      "outputSha256": "013d9beeb3f7e96db2cc646ad25ef9636f155ca071f242fc2faec2ece9711404",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-birthday-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-2.webp",
+      "crop": {
+        "x": 75,
+        "y": 573,
+        "width": 208,
+        "height": 324
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-birthday-micro.webp",
+      "sourceSize": [
+        1080,
+        1528
+      ],
+      "outputSize": [
+        208,
+        324
+      ],
+      "sourceSha256": "e36bba7afbe051cbce68aeecb1b18a7d69a746ace143fd36c5c4d38b852df7e9",
+      "outputSha256": "cecf0aa390796f98010bd7a2e8375a229ab681856a86c42c0adcd67852686905",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-birthday-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-2.webp",
+      "crop": {
+        "x": 493,
+        "y": 576,
+        "width": 167,
+        "height": 294
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-birthday-acrylic.webp",
+      "sourceSize": [
+        1080,
+        1528
+      ],
+      "outputSize": [
+        167,
+        294
+      ],
+      "sourceSha256": "e36bba7afbe051cbce68aeecb1b18a7d69a746ace143fd36c5c4d38b852df7e9",
+      "outputSha256": "79244760a676e69b065794577117ea9c013b9d85dff2f51df66e64d737bbe6f9",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-birthday-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-2.webp",
+      "crop": {
+        "x": 84,
+        "y": 1031,
+        "width": 232,
+        "height": 335
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-birthday-scroll.webp",
+      "sourceSize": [
+        1080,
+        1528
+      ],
+      "outputSize": [
+        232,
+        335
+      ],
+      "sourceSha256": "e36bba7afbe051cbce68aeecb1b18a7d69a746ace143fd36c5c4d38b852df7e9",
+      "outputSha256": "4173f784abc227aa0e46a7d8a62d018b671f72548d025db1b0849fde94418671",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bonsai-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-2.webp",
+      "crop": {
+        "x": 474,
+        "y": 1035,
+        "width": 209,
+        "height": 323
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bonsai-micro.webp",
+      "sourceSize": [
+        1080,
+        1528
+      ],
+      "outputSize": [
+        209,
+        323
+      ],
+      "sourceSha256": "e36bba7afbe051cbce68aeecb1b18a7d69a746ace143fd36c5c4d38b852df7e9",
+      "outputSha256": "9960205d0f745cce9d3cbd079773cbccb6670fd86e4f57d773b64da083b3d118",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-fione-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 382,
+        "y": 4215,
+        "width": 214,
+        "height": 331
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-fione-micro.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        214,
+        331
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "14ddedcb8511495ed70e4d588e00ef6b60368e62c0311951ee354e999a4ec157",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-remielle-diner-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-3.webp",
+      "crop": {
+        "x": 117,
+        "y": 615,
+        "width": 258,
+        "height": 205
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-remielle-diner-postcard.webp",
+      "sourceSize": [
+        451,
+        2560
+      ],
+      "outputSize": [
+        258,
+        205
+      ],
+      "sourceSha256": "c00948fbda88539e0b3f43d941c65abf3eec32f1fbf65a38ebbc784edd24c54f",
+      "outputSha256": "9f941e2fc27025b52cbe929d18b9373b23b60bf10f363c924573ca7d61cc7ebf",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-remielle-diner-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-3.webp",
+      "crop": {
+        "x": 108,
+        "y": 983,
+        "width": 171,
+        "height": 171
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-remielle-diner-badge.webp",
+      "sourceSize": [
+        451,
+        2560
+      ],
+      "outputSize": [
+        171,
+        171
+      ],
+      "sourceSha256": "c00948fbda88539e0b3f43d941c65abf3eec32f1fbf65a38ebbc784edd24c54f",
+      "outputSha256": "0d354218abe46b7e2369933ce7bb726495a5ed5616c014d903c73b990e57440b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-remielle-diner-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-3.webp",
+      "crop": {
+        "x": 59,
+        "y": 1356,
+        "width": 334,
+        "height": 190
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-remielle-diner-micro.webp",
+      "sourceSize": [
+        451,
+        2560
+      ],
+      "outputSize": [
+        334,
+        190
+      ],
+      "sourceSha256": "c00948fbda88539e0b3f43d941c65abf3eec32f1fbf65a38ebbc784edd24c54f",
+      "outputSha256": "cd75eafbaf972c4a32897ab4a6c2f9d8e68576e189021b1ee97e861858a52a7b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-remielle-diner-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-3.webp",
+      "crop": {
+        "x": 66,
+        "y": 1762,
+        "width": 327,
+        "height": 187
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-remielle-diner-acrylic.webp",
+      "sourceSize": [
+        451,
+        2560
+      ],
+      "outputSize": [
+        327,
+        187
+      ],
+      "sourceSha256": "c00948fbda88539e0b3f43d941c65abf3eec32f1fbf65a38ebbc784edd24c54f",
+      "outputSha256": "2d3916d3af87add0481a508d53b93b262f2df7422d0fae70c3154da7c457cbd3",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-remielle-diner-scroll",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part3/menu-3.webp",
+      "crop": {
+        "x": 66,
+        "y": 2116,
+        "width": 320,
+        "height": 229
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-remielle-diner-scroll.webp",
+      "sourceSize": [
+        451,
+        2560
+      ],
+      "outputSize": [
+        320,
+        229
+      ],
+      "sourceSha256": "c00948fbda88539e0b3f43d941c65abf3eec32f1fbf65a38ebbc784edd24c54f",
+      "outputSha256": "aa7a8afcf2bacff8280716ce07e046df663c34cbed0eb44fee45a0cbbc98b623",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-dessert-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 483,
+        "y": 1698,
+        "width": 269,
+        "height": 190
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-cissia-dessert-postcard.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        269,
+        190
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "95f7bd171958763204f35dc1367fb8ffed42946efc4ec4b4cd8f03bda96e97e8",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-meal-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 761,
+        "y": 1709,
+        "width": 270,
+        "height": 187
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-cissia-meal-postcard.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        270,
+        187
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "337c558d7f73a7871153ff7ea196ccf31186c1ac17ab5995db1e060eba94d8f2",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-anton-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 461,
+        "y": 1953,
+        "width": 275,
+        "height": 241
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-anton-postcard.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        275,
+        241
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "ab3251d94d0ebca401a35666f19f3fadee0a8f435d04e141f54871f3b764f3a4",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-billy-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 760,
+        "y": 1952,
+        "width": 267,
+        "height": 250
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-billy-postcard.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        267,
+        250
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "28033a3a8604899323ae1f95762a610cc3ba222e9deb5dcbcb295b9fb9a6d65c",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-dessert-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 414,
+        "y": 2566,
+        "width": 320,
+        "height": 182
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-cissia-dessert-micro.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        320,
+        182
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "329cc3c9df37064a219f48e2c3b1daa6b95c0470dd2c27adf14f712381ed1855",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-meal-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 414,
+        "y": 2783,
+        "width": 320,
+        "height": 183
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-cissia-meal-micro.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        320,
+        183
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "49e83d43e739d719245f5b0ae43db8d7040dd8aa3b138dd6665a306c7c9b09b0",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-billy-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 758,
+        "y": 2566,
+        "width": 259,
+        "height": 401
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-billy-micro.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        259,
+        401
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "3db2d66aa334e90078815d1bd3b3f62aa8896e923fdc50e83e62b60010bf275f",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-dessert-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 463,
+        "y": 3353,
+        "width": 554,
+        "height": 317
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-cissia-dessert-acrylic.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        554,
+        317
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "11ace1c18a27c3b267948095eefcf4b70efc161e69f88fe4f2ed26e9b8858116",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-dayoff-cissia-meal-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-2.webp",
+      "crop": {
+        "x": 463,
+        "y": 3731,
+        "width": 554,
+        "height": 320
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-dayoff-cissia-meal-acrylic.webp",
+      "sourceSize": [
+        1080,
+        4526
+      ],
+      "outputSize": [
+        554,
+        320
+      ],
+      "sourceSha256": "ccf797a5bef9fa7882183801388242c90e836a193566ebe99ed9292d603b2e58",
+      "outputSha256": "f16fc7e4a2eb44cdb54e344f7a82e6d8baa2882f6624a6b38ec14809d17804f5",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-promeia-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 533,
+        "y": 1683,
+        "width": 184,
+        "height": 188
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-promeia-badge.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        184,
+        188
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "de01ded4a7cb9efd1fd059d0926262910d47e064dda2d3011cecfb8bca1ec0be",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-promeia-instax",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 509,
+        "y": 2435,
+        "width": 191,
+        "height": 217
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-promeia-instax.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        191,
+        217
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "51d35cb95ba69f8da68383d8001ab2d9cec6ddd4546cdc6a8c6fa028aefd88c1",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-promeia-film",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 485,
+        "y": 3261,
+        "width": 266,
+        "height": 279
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-promeia-film.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        266,
+        279
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "d9c6e2cbff056e37c5e13b77b15a167315a2b7067f6386105d6d54ef9bbea086",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-promeia-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 618,
+        "y": 4216,
+        "width": 212,
+        "height": 329
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-promeia-micro.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        212,
+        329
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "cc8f600cd6c4e2dcec3e6bfb59cd326e683065f13e666c056370ba9cc2b67375",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-zhao-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 433,
+        "y": 1917,
+        "width": 187,
+        "height": 188
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-zhao-badge.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        187,
+        188
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "8d78aa7ca3d2a5577223c8bd5ea7d4b5984ab643f7a0815e11630eb2b3154b5c",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-zhao-instax",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 422,
+        "y": 2708,
+        "width": 201,
+        "height": 219
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-zhao-instax.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        201,
+        219
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "5d7b97cdfe84845215c93f0ed0e84cdfa65e57107763fb14932562a0f40a3471",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-zhao-film",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 775,
+        "y": 3264,
+        "width": 261,
+        "height": 276
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-zhao-film.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        261,
+        276
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "6216d865bad34532330399a1f884634ec703f0fd864942e62384bf79728806cd",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-zhao-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 845,
+        "y": 4216,
+        "width": 212,
+        "height": 329
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-zhao-micro.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        212,
+        329
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "7d4ec316cf822a65521a3498ccfe44e10da00a5980ce054c3c535fe54bc9caa7",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-dialyn-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 632,
+        "y": 1917,
+        "width": 185,
+        "height": 188
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-dialyn-badge.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        185,
+        188
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "f622b113e4ac8506c039183db7315f2102627d377cfc7d2d2917f09d963c5489",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-dialyn-instax",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 635,
+        "y": 2708,
+        "width": 187,
+        "height": 219
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-dialyn-instax.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        187,
+        219
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "19ab23286053bd04aa4655ac25b33b5c7df0048a7ae8847cde0d722197861fc1",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-dialyn-film",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 480,
+        "y": 3589,
+        "width": 265,
+        "height": 247
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-dialyn-film.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        265,
+        247
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "9981f56edb65b98c178a6c419ea805898f822c6db0ea00652885ae6270266c30",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-dialyn-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 506,
+        "y": 4615,
+        "width": 212,
+        "height": 328
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-dialyn-micro.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        212,
+        328
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "4d8c19f23b59e19275cfee1f808da306e4482b18b1b74cc14ef26d7905226129",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-banyue-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 833,
+        "y": 1917,
+        "width": 185,
+        "height": 188
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-banyue-badge.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        185,
+        188
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "86fb8e3144627dfc36a2919442846b1f2c54f90d4719bfc18e02e5787a662749",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-banyue-film",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 766,
+        "y": 3580,
+        "width": 270,
+        "height": 252
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-banyue-film.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        270,
+        252
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "71cd217a5f189d492ce8f3be764e08cb895c30bf873c38ea5a4fae6c2b05bb45",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-circus-banyue-micro",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-4.webp",
+      "crop": {
+        "x": 794,
+        "y": 4615,
+        "width": 212,
+        "height": 328
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-circus-banyue-micro.webp",
+      "sourceSize": [
+        1080,
+        5424
+      ],
+      "outputSize": [
+        212,
+        328
+      ],
+      "sourceSha256": "f4c33134954f6e432966e114a03c0b0874f4de908938f7e4d2045a5ba6f72441",
+      "outputSha256": "c445d3fd2a2cb50025d0acf75453c4379fd6e21ea63f7fae6d93280535642e97",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-ellen-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 17,
+        "y": 225,
+        "width": 73,
+        "height": 76
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-ellen-badge.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        73,
+        76
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "6ae9cf568b4236f40dd12514047a387c80e4e2ef4556137f41d003e27de6d6cf",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-ellen-folder",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 25,
+        "y": 375,
+        "width": 220,
+        "height": 80
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-ellen-folder.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        220,
+        80
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "9a82b9e2f740fee007ad01d42c25a3112e145e74848283e71fdabea65af55bcb",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-ellen-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 24,
+        "y": 530,
+        "width": 221,
+        "height": 67
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-ellen-postcard.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        221,
+        67
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "056aebb45124fff0c5994823b9342e792123bb106675bd502e33a2c463e7fb82",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-ellen-poster",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 51,
+        "y": 676,
+        "width": 174,
+        "height": 100
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-ellen-poster.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        174,
+        100
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "c7d84bddabfaf1d23f7db63f5e8835e57cc899d7a4c5dbd7550719aff04174ff",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-ellen-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 51,
+        "y": 676,
+        "width": 174,
+        "height": 100
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-ellen-acrylic.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        174,
+        100
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "c7d84bddabfaf1d23f7db63f5e8835e57cc899d7a4c5dbd7550719aff04174ff",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-ellen-fold-gift",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 136,
+        "y": 225,
+        "width": 119,
+        "height": 76
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-ellen-fold-gift.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        119,
+        76
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "d3da78ee015bedcfc8e3fba65ddcb8c00e77307371c21054e7dc2c92a6c585d7",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-memory-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 293,
+        "y": 215,
+        "width": 93,
+        "height": 87
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-memory-badge.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        93,
+        87
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "bd5234ca6743de215b7a0a878a1a108762322d91866c435698d85d55593c17db",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-memory-folder",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 295,
+        "y": 375,
+        "width": 220,
+        "height": 80
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-memory-folder.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        220,
+        80
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "ca11e7bba5d111784697dadc3d57b34a32b57a7f9df2559f0dff96710532af8b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-memory-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 294,
+        "y": 530,
+        "width": 221,
+        "height": 67
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-memory-postcard.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        221,
+        67
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "cd3031f816f76be8fcf2d51f93a0773c7f9451accdf6b61d89b990efc82deb52",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-memory-poster",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 321,
+        "y": 676,
+        "width": 174,
+        "height": 100
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-memory-poster.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        174,
+        100
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "7e31b2142a373b0d76adad6adf38f36ba9da448556cd9327601ac0d3722728d1",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-memory-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 321,
+        "y": 676,
+        "width": 174,
+        "height": 100
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-memory-acrylic.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        174,
+        100
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "7e31b2142a373b0d76adad6adf38f36ba9da448556cd9327601ac0d3722728d1",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-memory-fold-gift",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 405,
+        "y": 214,
+        "width": 121,
+        "height": 90
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-memory-fold-gift.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        121,
+        90
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "7524e33dd56d3a7118cd2303f959b8e32cd93e9d81396952dc71f55e31eb98c0",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-tea-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 557,
+        "y": 225,
+        "width": 73,
+        "height": 76
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-tea-badge.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        73,
+        76
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "223e31d4130cf06bc92d489ab407ad13e6ed246ebf44ab96503dcf58053cc708",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-tea-folder",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 565,
+        "y": 375,
+        "width": 220,
+        "height": 80
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-tea-folder.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        220,
+        80
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "b6f8590283e04ad6dc8c8ef7a1271076eca527160839d540d90ef059093794de",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-tea-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 564,
+        "y": 530,
+        "width": 221,
+        "height": 67
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-tea-postcard.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        221,
+        67
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "7aeb9ad51394c7e481df11a1e42cdd78c417904eee0ff29f5dfe61a72a6e4c5c",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-tea-poster",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 591,
+        "y": 676,
+        "width": 174,
+        "height": 100
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-tea-poster.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        174,
+        100
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "14322513a2907043a37598adbba3fc83631b4167751b18a38414b3e65184024c",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-tea-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 591,
+        "y": 676,
+        "width": 174,
+        "height": 100
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-tea-acrylic.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        174,
+        100
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "14322513a2907043a37598adbba3fc83631b4167751b18a38414b3e65184024c",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-tea-fold-gift",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 676,
+        "y": 225,
+        "width": 119,
+        "height": 76
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-tea-fold-gift.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        119,
+        76
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "426ce4f1d4b05bc59f0d8c704a344a7bf4df887f915c224924464fbd1c2841a3",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-puzzle-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 827,
+        "y": 225,
+        "width": 73,
+        "height": 76
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-puzzle-badge.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        73,
+        76
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "c3a9bf0da2d187bfb119c41ca104d847ab685a3712fdfa17d75cd0c8b884c683",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-puzzle-folder",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 835,
+        "y": 375,
+        "width": 220,
+        "height": 80
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-puzzle-folder.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        220,
+        80
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "b0c185c0906c6d31f5a80388ed7dc8b4c038173449b1e300409d56913dca6fec",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-puzzle-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 834,
+        "y": 530,
+        "width": 221,
+        "height": 67
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-puzzle-postcard.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        221,
+        67
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "8d49d5678bad4fe9debfd649cca5daa184333df5b5368614817963495e0840e4",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-puzzle-poster",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 861,
+        "y": 676,
+        "width": 174,
+        "height": 100
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-puzzle-poster.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        174,
+        100
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "c343b3b12fcaff0c95d13726865a87729653bcf828f88cdf675489606d685f37",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-puzzle-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 861,
+        "y": 676,
+        "width": 174,
+        "height": 100
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-puzzle-acrylic.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        174,
+        100
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "c343b3b12fcaff0c95d13726865a87729653bcf828f88cdf675489606d685f37",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-puzzle-fold-gift",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 946,
+        "y": 225,
+        "width": 119,
+        "height": 76
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-puzzle-fold-gift.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        119,
+        76
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "44c34d4440c0798e9000c9436773b7939fbc2764aa84f10a88a9fe1554f3dc1b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-angels-folder",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 25,
+        "y": 1116,
+        "width": 220,
+        "height": 77
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-angels-folder.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        220,
+        77
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "d16aed5c72e9c23b60b4c9add634e43f041f72674adb27716507fd3d37a8dba5",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-angels-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 24,
+        "y": 1270,
+        "width": 223,
+        "height": 67
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-angels-postcard.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        223,
+        67
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "5f4b7abe66bcc822c0f7cf9fe4689c784d3de8cf7575c4fcfb2eae401ab4d259",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-angels-poster",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 50,
+        "y": 1416,
+        "width": 176,
+        "height": 103
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-angels-poster.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        176,
+        103
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "9a7083d1ded298622eccbd7d97d6b1069873a5fbd88de639ba47c52654d6f938",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-angels-acrylic",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 50,
+        "y": 1416,
+        "width": 176,
+        "height": 103
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-angels-acrylic.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        176,
+        103
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "9a7083d1ded298622eccbd7d97d6b1069873a5fbd88de639ba47c52654d6f938",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-robot-folder",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 295,
+        "y": 1116,
+        "width": 220,
+        "height": 77
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-robot-folder.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        220,
+        77
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "769be2dc635a95b22622aa78b096a91d8558620260bac87dd200952586df5291",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-robot-postcard",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 294,
+        "y": 1300,
+        "width": 223,
+        "height": 67
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-robot-postcard.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        223,
+        67
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "5b901e3453938987d8a1b511a5d6334ab15cbeac0b3ed541d74490572dcdfb79",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-robot-poster",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 320,
+        "y": 1456,
+        "width": 176,
+        "height": 101
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-robot-poster.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        176,
+        101
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "a4e69bae640b259a07f2082932d1c53aec0753e63eaca3eeeae6ae20d0f937da",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-lucy-badge",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 556,
+        "y": 1115,
+        "width": 77,
+        "height": 77
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-lucy-badge.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        77,
+        77
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "63587af77857f7dca7d236f29ad19df1fb899721a453d35401b14c51534035b5",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-lucy-lenticular",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 574,
+        "y": 1267,
+        "width": 204,
+        "height": 99
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-lucy-lenticular.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        204,
+        99
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "322f5112b5073a270276a19c8b692ed29ec06ced31a9b507a5b1d104716ed28b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-lucy-fold-gift",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 676,
+        "y": 1115,
+        "width": 120,
+        "height": 81
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-lucy-fold-gift.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        120,
+        81
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "99e671f783ab86e82eb5ff9f13492e4b884f06c1d641abbb3a8a973cb718f5d9",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-action-shark",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 839,
+        "y": 1130,
+        "width": 214,
+        "height": 66
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-action-shark.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        214,
+        66
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "ce0e87522ac8dfcb1e994bb4224d9ec30d5329836c0a6ff4ecf634b359828480",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-action-fall",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 839,
+        "y": 1199,
+        "width": 214,
+        "height": 65
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-action-fall.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        214,
+        65
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "906786a8424112d4f4752680b05b3c9e3005ead13f05f4c00b825df8edcb14c5",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-archive-action-thrust",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-3.webp",
+      "crop": {
+        "x": 839,
+        "y": 1267,
+        "width": 214,
+        "height": 65
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-archive-action-thrust.webp",
+      "sourceSize": [
+        1080,
+        1637
+      ],
+      "outputSize": [
+        214,
+        65
+      ],
+      "sourceSha256": "7ff7acfc7a5787e43a2a35c6492fb6efcc926e8fc2797ce4e53b8c0813bcd84b",
+      "outputSha256": "5ed16fce2417cf7ded9899b69d536e1e158e145394a3bef04b95e7e5c6710634",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-1",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 70,
+        "y": 374,
+        "width": 89,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-1.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        89,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "87e706a0afaccdf9442caeb13b09e76d2d448679e92345a56ab6fbe7d44e9616",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-2",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 164,
+        "y": 374,
+        "width": 89,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-2.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        89,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "2c01bfb48e849db86511e8874e54db3506178ca07adc0b3e3f62229db400aaef",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-3",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 258,
+        "y": 374,
+        "width": 89,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-3.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        89,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "0ed3d0cc5ffcfab3e262cfa2e8fbb66c8700da91ca143e01094d21b2413ed219",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-4",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 352,
+        "y": 374,
+        "width": 89,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-4.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        89,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "9a4e1d9b4373485ba69b80799f965a9d2370df116a8f52cd0e9850dbdd891068",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-5",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 70,
+        "y": 511,
+        "width": 89,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-5.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        89,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "f5a39da17a2c45562c78eb94f2bc9b703c516a76f3f6140023f561980a511c52",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-6",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 164,
+        "y": 511,
+        "width": 89,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-6.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        89,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "625dbee84f5a34f312cb90ce432fd7b5dcf558f12bf6dc72dbb54967c87146d0",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-7",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 258,
+        "y": 511,
+        "width": 89,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-7.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        89,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "4fe9018b080b8999347d94485e099e859e22cc1da0a8545fd67f4aac8f47e77b",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-8",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 352,
+        "y": 511,
+        "width": 89,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-8.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        89,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "0e7915750650d0c1355f894e4b0825c32c7efe61984f1b18463f29bc26ac1a4a",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-photo-card",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 582,
+        "y": 174,
+        "width": 140,
+        "height": 179
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-photo-card.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        140,
+        179
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "a4d1d42df7f33bd408d90d5d65e200b7c605258319cdc8dc89c9874255bc4d22",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-tall-bunny-coaster-happy",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 503,
+        "y": 718,
+        "width": 135,
+        "height": 143
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-tall-bunny-coaster-happy.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        135,
+        143
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "91ce56f2860ae08f4bf68951e3731e4abeb48eeac0d7ce569232ad97f4c36a7c",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-tall-bunny-coaster-glasses",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 503,
+        "y": 861,
+        "width": 135,
+        "height": 124
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-tall-bunny-coaster-glasses.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        135,
+        124
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "9846806871fb2916a1ea7ef72c10090528caed044839f5b2bc98f7a3914052f2",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-menu-bag",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 1196,
+        "y": 493,
+        "width": 202,
+        "height": 150
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-menu-bag.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        202,
+        150
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "761e661dc23ce4a62b61d90912dc92a71e06948d2b65d9bd52a07cf097f722b1",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-pillow-orange",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 1476,
+        "y": 739,
+        "width": 103,
+        "height": 148
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-pillow-orange.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        103,
+        148
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "06781748a22f1ec6eeffe5eb0109dfad921a15272a6453f36e5cd85fdc1d0a33",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-pillow-white",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 1632,
+        "y": 719,
+        "width": 107,
+        "height": 134
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-pillow-white.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        107,
+        134
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "b3e3a0f962c535b6a7abddfb7705d50dcfe196277fb3e4889b09fc9d9a1c96bf",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-bangboo-pillow-shark",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 1555,
+        "y": 833,
+        "width": 139,
+        "height": 81
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-bangboo-pillow-shark.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        139,
+        81
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "5eab5cdc0ce03ed91e05a47755fb523185c7d1832b723a24ff1116ca6ee65610",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-montefio-gift-activity",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part4/menu-1.webp",
+      "crop": {
+        "x": 704,
+        "y": 669,
+        "width": 739,
+        "height": 335
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-montefio-gift-activity.webp",
+      "sourceSize": [
+        1795,
+        1080
+      ],
+      "outputSize": [
+        739,
+        335
+      ],
+      "sourceSha256": "26e947a7949c64f2eeedb73a2af6f5b9b28f0953118edd7ea147bbd5123ec0ec",
+      "outputSha256": "6149e31d2500efadcb4964ae8e68a7f5e1a094a8cfec49071461a53c4965f890",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-socks-sunbringer",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part5/menu-1.webp",
+      "crop": {
+        "x": 434,
+        "y": 1028,
+        "width": 209,
+        "height": 315
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-socks-sunbringer.webp",
+      "sourceSize": [
+        1080,
+        1454
+      ],
+      "outputSize": [
+        209,
+        315
+      ],
+      "sourceSha256": "586f6cd0004c6188cbefa0278985eea03db16f602a6e1675fadfcb3801af2e0a",
+      "outputSha256": "864b301412810f111a690ed103b112b268ed32993c237ca9baffa8da61d0ff46",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-socks-yeshunguang",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part5/menu-1.webp",
+      "crop": {
+        "x": 218,
+        "y": 1028,
+        "width": 212,
+        "height": 315
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-socks-yeshunguang.webp",
+      "sourceSize": [
+        1080,
+        1454
+      ],
+      "outputSize": [
+        212,
+        315
+      ],
+      "sourceSha256": "586f6cd0004c6188cbefa0278985eea03db16f602a6e1675fadfcb3801af2e0a",
+      "outputSha256": "f915c864ebfb5e816e8c90959250420b4d5833ca4a471f8f3fa6eb935e5f0e20",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-socks-ellen",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part5/menu-1.webp",
+      "crop": {
+        "x": 3,
+        "y": 1028,
+        "width": 212,
+        "height": 315
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-socks-ellen.webp",
+      "sourceSize": [
+        1080,
+        1454
+      ],
+      "outputSize": [
+        212,
+        315
+      ],
+      "sourceSha256": "586f6cd0004c6188cbefa0278985eea03db16f602a6e1675fadfcb3801af2e0a",
+      "outputSha256": "08504904bf53343c66c97519f4ee64f18169c0a82a37dc92c5cd52bbdc5ee288",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-socks-tiger",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part5/menu-1.webp",
+      "crop": {
+        "x": 861,
+        "y": 1028,
+        "width": 217,
+        "height": 315
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-socks-tiger.webp",
+      "sourceSize": [
+        1080,
+        1454
+      ],
+      "outputSize": [
+        217,
+        315
+      ],
+      "sourceSha256": "586f6cd0004c6188cbefa0278985eea03db16f602a6e1675fadfcb3801af2e0a",
+      "outputSha256": "fcc43796b866d68b06221d009029b6003fcf6b5fd9ac91c2be3ea24abf7f8e69",
+      "pixelMatch": true
+    },
+    {
+      "id": "d05-noah-socks-bangboo-pair",
+      "kind": "exact_crop",
+      "source": "evidence/d05-noah-part5/menu-1.webp",
+      "crop": {
+        "x": 77,
+        "y": 650,
+        "width": 250,
+        "height": 326
+      },
+      "output": "dist/assets/d05-noah/products/d05-noah-socks-bangboo-pair.webp",
+      "sourceSize": [
+        1080,
+        1454
+      ],
+      "outputSize": [
+        250,
+        326
+      ],
+      "sourceSha256": "586f6cd0004c6188cbefa0278985eea03db16f602a6e1675fadfcb3801af2e0a",
+      "outputSha256": "c29abe2125df53a3d29c4b5e3f1121e2df8e3d60154a97256945e0eb16154e48",
+      "pixelMatch": true
+    }
+  ]
+}

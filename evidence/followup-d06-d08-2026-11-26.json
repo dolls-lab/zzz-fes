@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-26T00:30:02+08:00",
+  "event": {
+    "name": "绝区零 2026 FES",
+    "city": "杭州",
+    "venue": "杭州大会展中心",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ]
+  },
+  "scope": "补搜 D06 与 D08 本届摊宣/单品菜单；仅使用网页搜索、公开页面及已有本地原图，不使用 CUA，不修改图鉴数据。",
+  "summary": {
+    "boothsChecked": 2,
+    "newVerifiedMenus": 0,
+    "newVerifiedProducts": 0,
+    "conclusion": "在本次可访问的公开检索结果中，未找到可作为本届单品目录的新菜单；两摊继续保留待菜单状态。这不是没有发布菜单的断言。"
+  },
+  "booths": [
+    {
+      "boothNumber": "D06",
+      "boothName": "ONANA Robotics",
+      "author": "ONANA Robotics",
+      "xhsId": "49299532604",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b",
+      "status": "searched_no_new_verifiable_menu",
+      "catalogueAction": "retain_awaiting_product_menu",
+      "products": [],
+      "verifiedSources": [
+        {
+          "type": "existing_first_party_announcement",
+          "url": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b/6af1965c0000000036016f75?xsec_token=ABmYIn2SU7nrjGXt-XtzEbTya_gOgTceSbve2HlkmQs8A=&xsec_source=pc_user",
+          "title": "2026绝区零FES 参展确认！",
+          "localEvidence": "evidence/d06-onana/source.json",
+          "facts": [
+            "作者原帖明确本届 11.27–11.29、杭州大会展中心 4 号馆 D06 参展。"
+          ],
+          "menuEvidence": false
+        },
+        {
+          "type": "existing_first_party_clarification_images_rechecked",
+          "url": "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b/6af305670000000024031998?xsec_token=ABJTKQDe4I7GKt1d_ltcPSK6QkRlcfYFsjQsivn7Wie3E=&xsec_source=pc_user",
+          "title": "澄清声明",
+          "statementDate": "2026-11-10",
+          "localImages": [
+            "evidence/d06-onana-statement/menu-1.webp",
+            "evidence/d06-onana-statement/menu-2.webp"
+          ],
+          "facts": [
+            "本次重新直接查看了两张已保存原图。作者说明为自主制作的邦布角色同人项目，非绝区零官方产品；无官方授权、监修、认可、合作或联名。",
+            "声明将展位界定为同人展位；图中没有可售单品、售价、满赠或购买条件。"
+          ],
+          "priority": "作者声明优先于二手新闻中的官方/联名/第一代机器人等误导表述。",
+          "menuEvidence": false
+        },
+        {
+          "type": "first_party_company_site",
+          "url": "https://onana-robotics.tech/",
+          "title": "灵栖物语｜ONANA Robotics",
+          "access": "opened_and_read",
+          "facts": [
+            "页面公司署名与原声明一致，为上海灵栖物语科技有限公司。",
+            "公开首页介绍角色具身机器人研发方向和招聘；未呈现本届单品菜单或价格。"
+          ],
+          "menuEvidence": false
+        },
+        {
+          "type": "first_party_company_site",
+          "url": "https://onana-robotics.tech/about",
+          "title": "关于我们｜灵栖物语｜ONANA Robotics",
+          "access": "opened_and_read",
+          "facts": [
+            "内容为公司理念、研发方向及招聘；未提供本届菜单、可售型号或单价。"
+          ],
+          "menuEvidence": false
+        },
+        {
+          "type": "first_party_company_site",
+          "url": "https://onana-robotics.tech/master-plan",
+          "title": "总体规划｜灵栖物语｜ONANA Robotics",
+          "access": "opened_via_homepage_link",
+          "menuEvidence": false
+        }
+      ],
+      "excludedResults": [
+        {
+          "url": "https://app.myzaker.com/news/article.php?pk=6af7eabd8e9f0970cf1b2e82",
+          "reason": "二手机器人新闻只描述参展/外形，不提供可售单品或价格；其官方关联用语不得覆盖作者澄清。"
+        },
+        {
+          "url": "https://tm.aliyun.com/detail/0a11_92911589_21",
+          "reason": "商标分类页不是本届产品菜单；商标商品类别不可导入图鉴。"
+        }
+      ],
+      "nextVerification": "如后续作者主页恢复可读，再核对最新笔记或置顶菜单。本轮保留待菜单状态；若仅机器人展演，不虚构可购买商品。"
+    },
+    {
+      "boothNumber": "D08",
+      "boothName": "哈米伦中天有限公司",
+      "requestedBoothName": "哈米伦&中天无限公司",
+      "author": "哈米伦的弄笛者",
+      "xhsId": "7137128699",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/659fb8d8000000001f038d2a",
+      "status": "searched_no_new_verifiable_menu",
+      "catalogueAction": "retain_awaiting_product_menu",
+      "products": [],
+      "verifiedSources": [
+        {
+          "type": "existing_first_party_announcement",
+          "url": "https://www.xiaohongshu.com/user/profile/659fb8d8000000001f038d2a/6afd7333000000002501e7f2?xsec_token=ABuZ6pRNiy--a04FXEmayWZxWxjDetxfGjMw4pSKP5rGk=&xsec_source=pc_user",
+          "title": "绝区零乐队 live 开演！【绝fes参展】",
+          "localEvidence": "evidence/d08-hamelin/source.json",
+          "facts": [
+            "原帖明确 11.27–11.29，D08 摊位：哈米伦中天有限公司。"
+          ],
+          "menuEvidence": false
+        },
+        {
+          "type": "first_party_bilibili_video_index",
+          "url": "https://www.bilibili.com/video/BV15GsU6dEjs/",
+          "title": "绝区零乐队 live 开演！【绝fes参展】",
+          "publishedAt": "2026-11-18T17:10:00+08:00",
+          "access": "search_index_reverified; direct_open_412",
+          "facts": [
+            "搜索索引中的作者视频说明再次确认 11.27–11.29、D08、哈米伦中天有限公司。",
+            "可见内容为乐队动画与参展邀请，没有菜单、单品清单或售价。"
+          ],
+          "menuEvidence": false
+        }
+      ],
+      "additionalAccountLeads": [
+        {
+          "url": "https://space.bilibili.com/11742550",
+          "access": "412 Precondition Failed",
+          "note": "已由作者相关视频列表及多个公开索引交叉定位；主页无法完整读取，未将未读取动态当成已检查。"
+        },
+        {
+          "url": "https://www.youtube.com/@hamelin_",
+          "access": "opened_but_only_channel_title_and_youtube_footer_readable",
+          "note": "页面标题为 Hamelin_哈米伦的弄笛者，无法据此核验最新投稿或社区菜单。"
+        }
+      ],
+      "excludedResults": [
+        {
+          "url": "https://www.bilibili.com/video/BV1aGS8B8Ezv/",
+          "reason": "2025 FES 省流攻略，年份不同。"
+        },
+        {
+          "url": "https://www.bilibili.com/list/11742550?bvid=BV1smkDYwEdH&oid=113686727366170",
+          "reason": "2024-12-21 的绝区零动画作品，不是本届商品菜单。"
+        },
+        {
+          "description": "【原神泳装】清凉一夏——原神 FES B16 摊宣，作者哈米伦的弄笛者，2024-08-10",
+          "reason": "同作者但不同游戏、年份、摊号，不合入本届。"
+        },
+        {
+          "description": "荷美尔 × 绝区零相关搜索结果",
+          "reason": "荷美尔是食品品牌，与哈米伦作者名不同。"
+        }
+      ],
+      "nextVerification": "如后续小红书主页或作者 B 站动态恢复可读，再检查是否有单独菜单帖。本轮保留待菜单状态；不把动画角色自动当成在售谷子。"
+    }
+  ],
+  "searchAudit": {
+    "method": "web search/open; local saved image inspection",
+    "queries": [
+      "ONANA Robotics 绝区零 FES 2026 摊宣 D06",
+      "哈米伦 中天无限公司 绝区零 FES 2026 摊宣 菜单 D08",
+      "哈米伦的弄笛者 2026 FES 周边 11月27",
+      "\"ONANA\" \"FES\"",
+      "\"ONANA Robotics\" \"绝区零\"",
+      "\"哈米伦\" \"摊宣\" \"2026\"",
+      "\"中天\" \"D08\" \"周边\"",
+      "哈米伦 绝区零 fes 周边 摊宣",
+      "哈米伦中天有限公司 周边",
+      "ONANA 邦布 2026 FES 价格",
+      "灵栖物语 绝区零 FES 机器人 官方 声明",
+      "\"哈米伦的弄笛者\" \"菜单\"",
+      "\"ONANA\" \"邦布\" \"摊宣\"",
+      "\"哈米伦\" \"FES\" \"明信片\"",
+      "\"哈米伦\" \"FES\" \"立牌\"",
+      "ONANA Robotics [domains: bilibili.com,weibo.com,xiaohongshu.com,miyoushe.com]",
+      "哈米伦的弄笛者 绝区零 周边 [domains: bilibili.com,weibo.com,xiaohongshu.com,miyoushe.com]",
+      "哈米伦 中天 FES [domains: weibo.com,sina.cn]",
+      "ONANA 灵栖物语 邦布 澄清",
+      "\"哈米伦的弄笛者\" \"2026\" \"周边\" [domain: bilibili.com]",
+      "\"哈米伦\" \"D08\" \"摊宣\"",
+      "\"ONANA Robotics\" \"菜单\"",
+      "\"ONANA\" \"邦布\" \"周边\"",
+      "\"哈米伦\" \"绝fes\"",
+      "\"哈米伦的弄笛者\" \"摊宣\" site:bilibili.com/opus",
+      "\"ONANA Robotics\" -filetype:pdf -site:fofarensheng.com",
+      "\"哈米伦中天有限公司\"",
+      "\"哈米伦的弄笛者\" \"绝区零\" \"FES\" \"2026\"",
+      "\"哈米伦\" \"中天\" \"周边\" \"绝区零\"",
+      "\"哈米伦的弄笛者\" \"11742550\"",
+      "\"ONANA\" \"2026\" \"FES\" site:onana-robotics.tech",
+      "\"Hamelin\" \"2026\" \"Zenless\" FES",
+      "\"哈米伦\" \"D08\"",
+      "\"哈米伦\" \"11.27\""
+    ],
+    "unreadableBatch": [
+      "\"ONANA Robotics\" -FES -filetype:pdf",
+      "\"ONANA\" \"灵栖物语\"",
+      "\"哈米伦\" \"D08\" \"2026\"",
+      "\"哈米伦\" \"绝fes\""
+    ],
+    "unreadableBatchNote": "这批工具输出因上下文长度被截断，未把其未知结果作为证据；后续更窄查询已重新检索。"
+  },
+  "accessLimitations": [
+    {
+      "service": "小红书公开网页",
+      "urls": [
+        "https://www.xiaohongshu.com/user/profile/6814ba2d000000000d008c0b",
+        "https://www.xiaohongshu.com/user/profile/659fb8d8000000001f038d2a"
+      ],
+      "result": "web open: URL not accessible via this tool",
+      "effect": "未能核完作者最新笔记；主控随后反馈已登录内置浏览器也超时，最新动态仍未核验。"
+    },
+    {
+      "service": "Bilibili",
+      "urls": [
+        "https://www.bilibili.com/video/BV15GsU6dEjs/",
+        "https://space.bilibili.com/11742550"
+      ],
+      "result": "412 Precondition Failed",
+      "effect": "仅使用可见搜索索引，不声称看过动态、评论、置顶或视频逐帧。"
+    },
+    {
+      "service": "微博",
+      "result": "web tool reported robots.txt block",
+      "effect": "平台无法直接完整读取；公开搜索未找到足够本届菜单证据。"
+    },
+    {
+      "service": "YouTube",
+      "url": "https://www.youtube.com/@hamelin_",
+      "result": "只读到频道标题和网站页脚",
+      "effect": "无法核验最新视频/社区发布。"
+    }
+  ],
+  "dataChanges": [],
+  "coordinationUpdate": {
+    "source": "parent_agent_report",
+    "checkedAt": "2026-11-26",
+    "facts": [
+      "主控尝试内置浏览器现有页和新搜索页均超时，native fallback 被中止。",
+      "主控补查 4 个精确小红书公开索引查询均无结果。",
+      "本轮未成功复核两作者最新主页动态，不能据此断言没有发布新菜单。"
+    ]
+  }
+}

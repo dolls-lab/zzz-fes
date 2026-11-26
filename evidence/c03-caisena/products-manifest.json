@@ -1,0 +1,922 @@
+[
+  {
+    "productId": "c03-caisena-p3-badge",
+    "source": "evidence/c03-caisena/menu-3.webp",
+    "sourcePoster": "assets/c03-caisena/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 121,
+      "y": 185,
+      "width": 256,
+      "height": 255
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p3-badge.webp",
+    "dimensions": {
+      "width": 256,
+      "height": 255
+    }
+  },
+  {
+    "productId": "c03-caisena-p3-ticket",
+    "source": "evidence/c03-caisena/menu-3.webp",
+    "sourcePoster": "assets/c03-caisena/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 417,
+      "y": 518,
+      "width": 598,
+      "height": 430
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p3-ticket.webp",
+    "dimensions": {
+      "width": 598,
+      "height": 430
+    }
+  },
+  {
+    "productId": "c03-caisena-p3-shikishi",
+    "source": "evidence/c03-caisena/menu-3.webp",
+    "sourcePoster": "assets/c03-caisena/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 103,
+      "y": 1006,
+      "width": 467,
+      "height": 239
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p3-shikishi.webp",
+    "dimensions": {
+      "width": 467,
+      "height": 239
+    }
+  },
+  {
+    "productId": "c03-caisena-p3-acrylic-art",
+    "source": "evidence/c03-caisena/menu-3.webp",
+    "sourcePoster": "assets/c03-caisena/menu-3.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 506,
+      "y": 1199,
+      "width": 493,
+      "height": 348
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p3-acrylic-art.webp",
+    "dimensions": {
+      "width": 493,
+      "height": 348
+    }
+  },
+  {
+    "productId": "c03-caisena-p4-badge-1",
+    "source": "evidence/c03-caisena/menu-4.webp",
+    "sourcePoster": "assets/c03-caisena/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 91,
+      "y": 202,
+      "width": 254,
+      "height": 256
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p4-badge-1.webp",
+    "dimensions": {
+      "width": 254,
+      "height": 256
+    }
+  },
+  {
+    "productId": "c03-caisena-p4-badge-2",
+    "source": "evidence/c03-caisena/menu-4.webp",
+    "sourcePoster": "assets/c03-caisena/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 377,
+      "y": 201,
+      "width": 258,
+      "height": 257
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p4-badge-2.webp",
+    "dimensions": {
+      "width": 258,
+      "height": 257
+    }
+  },
+  {
+    "productId": "c03-caisena-p4-ticket",
+    "source": "evidence/c03-caisena/menu-4.webp",
+    "sourcePoster": "assets/c03-caisena/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 418,
+      "y": 537,
+      "width": 600,
+      "height": 427
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p4-ticket.webp",
+    "dimensions": {
+      "width": 600,
+      "height": 427
+    }
+  },
+  {
+    "productId": "c03-caisena-p4-shikishi-1",
+    "source": "evidence/c03-caisena/menu-4.webp",
+    "sourcePoster": "assets/c03-caisena/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 71,
+      "y": 1055,
+      "width": 466,
+      "height": 238
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p4-shikishi-1.webp",
+    "dimensions": {
+      "width": 466,
+      "height": 238
+    }
+  },
+  {
+    "productId": "c03-caisena-p4-shikishi-2",
+    "source": "evidence/c03-caisena/menu-4.webp",
+    "sourcePoster": "assets/c03-caisena/menu-4.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 545,
+      "y": 1055,
+      "width": 466,
+      "height": 238
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p4-shikishi-2.webp",
+    "dimensions": {
+      "width": 466,
+      "height": 238
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-badge-1",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 93,
+      "y": 155,
+      "width": 253,
+      "height": 253
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-badge-1.webp",
+    "dimensions": {
+      "width": 253,
+      "height": 253
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-badge-2",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 379,
+      "y": 155,
+      "width": 255,
+      "height": 253
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-badge-2.webp",
+    "dimensions": {
+      "width": 255,
+      "height": 253
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-gem-1",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 470,
+      "y": 454,
+      "width": 167,
+      "height": 272
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-gem-1.webp",
+    "dimensions": {
+      "width": 167,
+      "height": 272
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-gem-2",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 654,
+      "y": 453,
+      "width": 166,
+      "height": 273
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-gem-2.webp",
+    "dimensions": {
+      "width": 166,
+      "height": 273
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-gem-3",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 838,
+      "y": 453,
+      "width": 171,
+      "height": 274
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-gem-3.webp",
+    "dimensions": {
+      "width": 171,
+      "height": 274
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-ticket",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 115,
+      "y": 777,
+      "width": 333,
+      "height": 482
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-ticket.webp",
+    "dimensions": {
+      "width": 333,
+      "height": 482
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-shikishi-1",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 507,
+      "y": 779,
+      "width": 302,
+      "height": 149
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-shikishi-1.webp",
+    "dimensions": {
+      "width": 302,
+      "height": 149
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-shikishi-2",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 507,
+      "y": 936,
+      "width": 302,
+      "height": 153
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-shikishi-2.webp",
+    "dimensions": {
+      "width": 302,
+      "height": 153
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-shikishi-3",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 820,
+      "y": 778,
+      "width": 169,
+      "height": 314
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-shikishi-3.webp",
+    "dimensions": {
+      "width": 169,
+      "height": 314
+    }
+  },
+  {
+    "productId": "c03-caisena-p5-pvc",
+    "source": "evidence/c03-caisena/menu-5.webp",
+    "sourcePoster": "assets/c03-caisena/menu-5.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 512,
+      "y": 1300,
+      "width": 199,
+      "height": 344
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p5-pvc.webp",
+    "dimensions": {
+      "width": 199,
+      "height": 344
+    }
+  },
+  {
+    "productId": "c03-caisena-p6-badge-1",
+    "source": "evidence/c03-caisena/menu-6.webp",
+    "sourcePoster": "assets/c03-caisena/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 92,
+      "y": 156,
+      "width": 254,
+      "height": 255
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p6-badge-1.webp",
+    "dimensions": {
+      "width": 254,
+      "height": 255
+    }
+  },
+  {
+    "productId": "c03-caisena-p6-badge-2",
+    "source": "evidence/c03-caisena/menu-6.webp",
+    "sourcePoster": "assets/c03-caisena/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 379,
+      "y": 155,
+      "width": 255,
+      "height": 258
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p6-badge-2.webp",
+    "dimensions": {
+      "width": 255,
+      "height": 258
+    }
+  },
+  {
+    "productId": "c03-caisena-p6-card-1",
+    "source": "evidence/c03-caisena/menu-6.webp",
+    "sourcePoster": "assets/c03-caisena/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 98,
+      "y": 487,
+      "width": 404,
+      "height": 287
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p6-card-1.webp",
+    "dimensions": {
+      "width": 404,
+      "height": 287
+    }
+  },
+  {
+    "productId": "c03-caisena-p6-card-2",
+    "source": "evidence/c03-caisena/menu-6.webp",
+    "sourcePoster": "assets/c03-caisena/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 578,
+      "y": 487,
+      "width": 405,
+      "height": 287
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p6-card-2.webp",
+    "dimensions": {
+      "width": 405,
+      "height": 287
+    }
+  },
+  {
+    "productId": "c03-caisena-p6-lenticular",
+    "source": "evidence/c03-caisena/menu-6.webp",
+    "sourcePoster": "assets/c03-caisena/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 93,
+      "y": 850,
+      "width": 430,
+      "height": 216
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p6-lenticular.webp",
+    "dimensions": {
+      "width": 430,
+      "height": 216
+    }
+  },
+  {
+    "productId": "c03-caisena-p6-acrylic-art",
+    "source": "evidence/c03-caisena/menu-6.webp",
+    "sourcePoster": "assets/c03-caisena/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 390,
+      "y": 1108,
+      "width": 260,
+      "height": 307
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p6-acrylic-art.webp",
+    "dimensions": {
+      "width": 260,
+      "height": 307
+    }
+  },
+  {
+    "productId": "c03-caisena-p6-shikishi",
+    "source": "evidence/c03-caisena/menu-6.webp",
+    "sourcePoster": "assets/c03-caisena/menu-6.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 688,
+      "y": 1056,
+      "width": 297,
+      "height": 301
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p6-shikishi.webp",
+    "dimensions": {
+      "width": 297,
+      "height": 301
+    }
+  },
+  {
+    "productId": "c03-caisena-p7-badge-1",
+    "source": "evidence/c03-caisena/menu-7.webp",
+    "sourcePoster": "assets/c03-caisena/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 92,
+      "y": 165,
+      "width": 254,
+      "height": 255
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p7-badge-1.webp",
+    "dimensions": {
+      "width": 254,
+      "height": 255
+    }
+  },
+  {
+    "productId": "c03-caisena-p7-badge-2",
+    "source": "evidence/c03-caisena/menu-7.webp",
+    "sourcePoster": "assets/c03-caisena/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 378,
+      "y": 165,
+      "width": 255,
+      "height": 256
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p7-badge-2.webp",
+    "dimensions": {
+      "width": 255,
+      "height": 256
+    }
+  },
+  {
+    "productId": "c03-caisena-p7-ticket",
+    "source": "evidence/c03-caisena/menu-7.webp",
+    "sourcePoster": "assets/c03-caisena/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 485,
+      "y": 459,
+      "width": 426,
+      "height": 320
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p7-ticket.webp",
+    "dimensions": {
+      "width": 426,
+      "height": 320
+    }
+  },
+  {
+    "productId": "c03-caisena-p7-photo-card",
+    "source": "evidence/c03-caisena/menu-7.webp",
+    "sourcePoster": "assets/c03-caisena/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 89,
+      "y": 729,
+      "width": 320,
+      "height": 218
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p7-photo-card.webp",
+    "dimensions": {
+      "width": 320,
+      "height": 218
+    }
+  },
+  {
+    "productId": "c03-caisena-p7-shikishi",
+    "source": "evidence/c03-caisena/menu-7.webp",
+    "sourcePoster": "assets/c03-caisena/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 483,
+      "y": 842,
+      "width": 449,
+      "height": 260
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p7-shikishi.webp",
+    "dimensions": {
+      "width": 449,
+      "height": 260
+    }
+  },
+  {
+    "productId": "c03-caisena-p7-pvc",
+    "source": "evidence/c03-caisena/menu-7.webp",
+    "sourcePoster": "assets/c03-caisena/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 129,
+      "y": 1170,
+      "width": 314,
+      "height": 183
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p7-pvc.webp",
+    "dimensions": {
+      "width": 314,
+      "height": 183
+    }
+  },
+  {
+    "productId": "c03-caisena-p7-acrylic-art",
+    "source": "evidence/c03-caisena/menu-7.webp",
+    "sourcePoster": "assets/c03-caisena/menu-7.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 477,
+      "y": 1330,
+      "width": 437,
+      "height": 314
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p7-acrylic-art.webp",
+    "dimensions": {
+      "width": 437,
+      "height": 314
+    }
+  },
+  {
+    "productId": "c03-caisena-p8-badge",
+    "source": "evidence/c03-caisena/menu-8.webp",
+    "sourcePoster": "assets/c03-caisena/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 120,
+      "y": 183,
+      "width": 258,
+      "height": 257
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p8-badge.webp",
+    "dimensions": {
+      "width": 258,
+      "height": 257
+    }
+  },
+  {
+    "productId": "c03-caisena-p8-ticket",
+    "source": "evidence/c03-caisena/menu-8.webp",
+    "sourcePoster": "assets/c03-caisena/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 418,
+      "y": 548,
+      "width": 599,
+      "height": 431
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p8-ticket.webp",
+    "dimensions": {
+      "width": 599,
+      "height": 431
+    }
+  },
+  {
+    "productId": "c03-caisena-p8-shikishi",
+    "source": "evidence/c03-caisena/menu-8.webp",
+    "sourcePoster": "assets/c03-caisena/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 83,
+      "y": 1048,
+      "width": 469,
+      "height": 238
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p8-shikishi.webp",
+    "dimensions": {
+      "width": 469,
+      "height": 238
+    }
+  },
+  {
+    "productId": "c03-caisena-p8-pvc",
+    "source": "evidence/c03-caisena/menu-8.webp",
+    "sourcePoster": "assets/c03-caisena/menu-8.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 596,
+      "y": 1049,
+      "width": 408,
+      "height": 238
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p8-pvc.webp",
+    "dimensions": {
+      "width": 408,
+      "height": 238
+    }
+  },
+  {
+    "productId": "c03-caisena-p9-angels-badge",
+    "source": "evidence/c03-caisena/menu-9.webp",
+    "sourcePoster": "assets/c03-caisena/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 120,
+      "y": 181,
+      "width": 258,
+      "height": 259
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p9-angels-badge.webp",
+    "dimensions": {
+      "width": 258,
+      "height": 259
+    }
+  },
+  {
+    "productId": "c03-caisena-p9-angels-shikishi",
+    "source": "evidence/c03-caisena/menu-9.webp",
+    "sourcePoster": "assets/c03-caisena/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 578,
+      "y": 531,
+      "width": 370,
+      "height": 369
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p9-angels-shikishi.webp",
+    "dimensions": {
+      "width": 370,
+      "height": 369
+    }
+  },
+  {
+    "productId": "c03-caisena-p9-astra-board",
+    "source": "evidence/c03-caisena/menu-9.webp",
+    "sourcePoster": "assets/c03-caisena/menu-9.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 211,
+      "y": 973,
+      "width": 658,
+      "height": 372
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p9-astra-board.webp",
+    "dimensions": {
+      "width": 658,
+      "height": 372
+    }
+  },
+  {
+    "productId": "c03-caisena-p10-ellen-doll",
+    "source": "evidence/c03-caisena/menu-10.webp",
+    "sourcePoster": "assets/c03-caisena/menu-10.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 113,
+      "y": 181,
+      "width": 385,
+      "height": 524
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p10-ellen-doll.webp",
+    "dimensions": {
+      "width": 385,
+      "height": 524
+    }
+  },
+  {
+    "productId": "c03-caisena-p11-gift-postcard-1",
+    "source": "evidence/c03-caisena/menu-11.webp",
+    "sourcePoster": "assets/c03-caisena/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 94,
+      "y": 1177,
+      "width": 288,
+      "height": 192
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-1.webp",
+    "dimensions": {
+      "width": 288,
+      "height": 192
+    }
+  },
+  {
+    "productId": "c03-caisena-p11-gift-postcard-2",
+    "source": "evidence/c03-caisena/menu-11.webp",
+    "sourcePoster": "assets/c03-caisena/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 397,
+      "y": 1177,
+      "width": 287,
+      "height": 192
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-2.webp",
+    "dimensions": {
+      "width": 287,
+      "height": 192
+    }
+  },
+  {
+    "productId": "c03-caisena-p11-gift-postcard-3",
+    "source": "evidence/c03-caisena/menu-11.webp",
+    "sourcePoster": "assets/c03-caisena/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 699,
+      "y": 1177,
+      "width": 288,
+      "height": 192
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-3.webp",
+    "dimensions": {
+      "width": 288,
+      "height": 192
+    }
+  },
+  {
+    "productId": "c03-caisena-p11-gift-postcard-set",
+    "source": "evidence/c03-caisena/menu-11.webp",
+    "sourcePoster": "assets/c03-caisena/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 94,
+      "y": 1177,
+      "width": 893,
+      "height": 192
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-set.webp",
+    "dimensions": {
+      "width": 893,
+      "height": 192
+    }
+  },
+  {
+    "productId": "c03-caisena-p11-blind-badge-activity",
+    "source": "evidence/c03-caisena/menu-11.webp",
+    "sourcePoster": "assets/c03-caisena/menu-11.webp",
+    "sourceDimensions": {
+      "width": 1080,
+      "height": 1920
+    },
+    "crop": {
+      "x": 79,
+      "y": 209,
+      "width": 936,
+      "height": 495
+    },
+    "output": "dist/assets/c03-caisena/products/c03-caisena-p11-blind-badge-activity.webp",
+    "dimensions": {
+      "width": 936,
+      "height": 495
+    }
+  }
+]

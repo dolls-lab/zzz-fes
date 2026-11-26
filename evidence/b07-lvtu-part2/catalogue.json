@@ -1,0 +1,1838 @@
+{
+  "boothFacts": {
+    "number": "B07",
+    "name": "旅涂剧社"
+  },
+  "unreadable": [
+    "第2页多数赠品与第1弹同款，已合并保留一次；纸袋新补“交换即领”条件。",
+    "夏夜星语及冬雪留影ALL IN标价与可见单品合计不一致，保留原价并提示确认。",
+    "第6页部分角色文字、第8/9页少数角色不清晰；保留图示款，不凭猜测归入角色。",
+    "双面及重叠展示已谨慎合并；浪尖假日拍立得是否两款未明确。",
+    "徽章个别尺寸文案与图形不符，原帖信息待核。"
+  ],
+  "products": [
+    {
+      "id": "b07-maguazuo-summer-badge0",
+      "name": "夏夜星语·ROXY·58mm双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge0.webp",
+        "alt": "夏夜星语·ROXY·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-key0",
+      "name": "夏夜星语·ROXY·70mm钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key0.webp",
+        "alt": "夏夜星语·ROXY·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-badge1",
+      "name": "夏夜星语·千夏·58mm双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge1.webp",
+        "alt": "夏夜星语·千夏·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-key1",
+      "name": "夏夜星语·千夏·70mm钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key1.webp",
+        "alt": "夏夜星语·千夏·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-badge2",
+      "name": "夏夜星语·叶瞬光·58mm双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge2.webp",
+        "alt": "夏夜星语·叶瞬光·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-key2",
+      "name": "夏夜星语·叶瞬光·70mm钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key2.webp",
+        "alt": "夏夜星语·叶瞬光·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-badge3",
+      "name": "夏夜星语·VELINA·58mm双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "VELINA"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge3.webp",
+        "alt": "夏夜星语·VELINA·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-key3",
+      "name": "夏夜星语·VELINA·70mm钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "VELINA"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key3.webp",
+        "alt": "夏夜星语·VELINA·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-badge4",
+      "name": "夏夜星语·伊芙琳·58mm双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge4.webp",
+        "alt": "夏夜星语·伊芙琳·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-key4",
+      "name": "夏夜星语·伊芙琳·70mm钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key4.webp",
+        "alt": "夏夜星语·伊芙琳·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-badge5",
+      "name": "夏夜星语·安比·58mm双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge5.webp",
+        "alt": "夏夜星语·安比·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-key5",
+      "name": "夏夜星语·安比·70mm钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key5.webp",
+        "alt": "夏夜星语·安比·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-badge6",
+      "name": "夏夜星语·艾莲·58mm双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge6.webp",
+        "alt": "夏夜星语·艾莲·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-key6",
+      "name": "夏夜星语·艾莲·70mm钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key6.webp",
+        "alt": "夏夜星语·艾莲·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-badge7",
+      "name": "夏夜星语·简·58mm双闪徽章",
+      "sourceImage": 1,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-badge7.webp",
+        "alt": "夏夜星语·简·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 124,
+        "sourceHeight": 141,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-key7",
+      "name": "夏夜星语·简·70mm钥匙扣",
+      "sourceImage": 1,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-key7.webp",
+        "alt": "夏夜星语·简·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 283,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand0",
+      "name": "夏夜星语·ROXY·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand0.webp",
+        "alt": "夏夜星语·ROXY·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 123,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand1",
+      "name": "夏夜星语·千夏·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand1.webp",
+        "alt": "夏夜星语·千夏·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 114,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand2",
+      "name": "夏夜星语·叶瞬光·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand2.webp",
+        "alt": "夏夜星语·叶瞬光·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 151,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand3",
+      "name": "夏夜星语·VELINA·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "VELINA"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand3.webp",
+        "alt": "夏夜星语·VELINA·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand4",
+      "name": "夏夜星语·伊芙琳·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "伊芙琳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand4.webp",
+        "alt": "夏夜星语·伊芙琳·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 139,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand5",
+      "name": "夏夜星语·安比·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "安比"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand5.webp",
+        "alt": "夏夜星语·安比·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 125,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand6",
+      "name": "夏夜星语·仪玄·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand6.webp",
+        "alt": "夏夜星语·仪玄·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 111,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand7",
+      "name": "夏夜星语·简·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "简"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand7.webp",
+        "alt": "夏夜星语·简·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 140,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-stand8",
+      "name": "夏夜星语·薇薇安·180mm立牌",
+      "sourceImage": 1,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "薇薇安"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图并排排列，裁图可能带邻款边缘。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-stand8.webp",
+        "alt": "夏夜星语·薇薇安·180mm立牌 · 原摊宣独立裁图",
+        "sourceWidth": 125,
+        "sourceHeight": 306,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-summer-allin",
+      "name": "夏夜星语 ALL IN套组",
+      "sourceImage": 1,
+      "price": 608,
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "ROXY",
+        "千夏",
+        "叶瞬光",
+        "VELINA",
+        "伊芙琳",
+        "安比",
+        "艾莲",
+        "简",
+        "仪玄",
+        "薇薇安"
+      ],
+      "unit": "套",
+      "creatorName": "麻瓜佐",
+      "note": "原图明确标608元；展示的25件逐项相加为582元，套组具体内容或标价须向摊主确认。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-summer-allin.webp",
+        "alt": "夏夜星语 ALL IN套组 · 原摊宣独立裁图",
+        "sourceWidth": 1018,
+        "sourceHeight": 766,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-1.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-gift-summer-bag",
+      "name": "浪尖假日插画纸袋",
+      "sourceImage": 2,
+      "price": null,
+      "category": "纸袋",
+      "acquisition": "unknown",
+      "characters": [
+        "铃",
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "在满赠页展示但未标对应门槛，不能据此计算领取资格。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-gift-summer-bag.webp",
+        "alt": "浪尖假日插画纸袋 · 原摊宣独立裁图",
+        "sourceWidth": 253,
+        "sourceHeight": 186,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-2.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-edge-photo",
+      "name": "锋芒·Eldreda·烫色拍立得",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色保留原图英文。拍立得正反面为一款，不分成两件。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-edge-photo.webp",
+        "alt": "锋芒·Eldreda·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 184,
+        "sourceHeight": 226,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-edge-badge",
+      "name": "锋芒·Eldreda·58mm双闪徽章",
+      "sourceImage": 3,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色保留原图英文。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-edge-badge.webp",
+        "alt": "锋芒·Eldreda·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 198,
+        "sourceHeight": 197,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-edge-key",
+      "name": "锋芒·Eldreda·70mm钥匙扣",
+      "sourceImage": 3,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色保留原图英文。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-edge-key.webp",
+        "alt": "锋芒·Eldreda·70mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 193,
+        "sourceHeight": 337,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-edge-shikishi",
+      "name": "锋芒·Eldreda·亚克力色纸",
+      "sourceImage": 3,
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "Eldreda"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色保留原图英文。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-edge-shikishi.webp",
+        "alt": "锋芒·Eldreda·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 323,
+        "sourceHeight": 221,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-silver-photo",
+      "name": "银灰·莱卡恩·烫色拍立得",
+      "sourceImage": 3,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "拍立得正反面为一款。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-silver-photo.webp",
+        "alt": "银灰·莱卡恩·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 237,
+        "sourceHeight": 273,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-silver-badge",
+      "name": "银灰·莱卡恩·双闪徽章",
+      "sourceImage": 3,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-silver-badge.webp",
+        "alt": "银灰·莱卡恩·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 172,
+        "sourceHeight": 258,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-silver-shikishi",
+      "name": "银灰·莱卡恩·亚克力色纸",
+      "sourceImage": 3,
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "莱卡恩"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-silver-shikishi.webp",
+        "alt": "银灰·莱卡恩·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 296,
+        "sourceHeight": 206,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-3.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-lucky-badge0",
+      "name": "一笼好彩·爱芮·双闪徽章",
+      "sourceImage": 4,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-badge0.webp",
+        "alt": "一笼好彩·爱芮·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 151,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-lucky-key0",
+      "name": "一笼好彩·爱芮·钥匙扣",
+      "sourceImage": 4,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-key0.webp",
+        "alt": "一笼好彩·爱芮·钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 133,
+        "sourceHeight": 341,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-lucky-badge1",
+      "name": "一笼好彩·千夏·双闪徽章",
+      "sourceImage": 4,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-badge1.webp",
+        "alt": "一笼好彩·千夏·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 149,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-lucky-key1",
+      "name": "一笼好彩·千夏·钥匙扣",
+      "sourceImage": 4,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-key1.webp",
+        "alt": "一笼好彩·千夏·钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 341,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-lucky-badge2",
+      "name": "一笼好彩·南宫羽·双闪徽章",
+      "sourceImage": 4,
+      "price": 15,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-badge2.webp",
+        "alt": "一笼好彩·南宫羽·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 151,
+        "sourceHeight": 225,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-lucky-key2",
+      "name": "一笼好彩·南宫羽·钥匙扣",
+      "sourceImage": 4,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-key2.webp",
+        "alt": "一笼好彩·南宫羽·钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 135,
+        "sourceHeight": 341,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-lucky-shikishi",
+      "name": "一笼好彩·妄想天使·亚克力色纸",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-shikishi.webp",
+        "alt": "一笼好彩·妄想天使·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 364,
+        "sourceHeight": 206,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-lucky-stand",
+      "name": "一笼好彩·妄想天使·亚克力立牌",
+      "sourceImage": 4,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "爱芮",
+        "千夏",
+        "南宫羽"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-lucky-stand.webp",
+        "alt": "一笼好彩·妄想天使·亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 415,
+        "sourceHeight": 216,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-4.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-splash-photo",
+      "name": "浪尖假日·烫色拍立得",
+      "sourceImage": 5,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔",
+        "铃"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图两张重叠展示，未说明是正反面或两款；先保留一个购买选项，具体款数与5元计价单位待核。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-photo.webp",
+        "alt": "浪尖假日·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 248,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-splash-badge",
+      "name": "浪尖假日·蕾米尔·双闪徽章",
+      "sourceImage": 5,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图画面为圆形，尺寸文字写4.3×7cm；按原帖价格记录，实际尺寸待核。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-badge.webp",
+        "alt": "浪尖假日·蕾米尔·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 231,
+        "sourceHeight": 221,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-splash-key0",
+      "name": "浪尖假日·蕾米尔·钥匙扣",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-key0.webp",
+        "alt": "浪尖假日·蕾米尔·钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 126,
+        "sourceHeight": 421,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-splash-key1",
+      "name": "浪尖假日·铃·钥匙扣",
+      "sourceImage": 5,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "铃"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-key1.webp",
+        "alt": "浪尖假日·铃·钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 117,
+        "sourceHeight": 421,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-splash-shikishi",
+      "name": "浪尖假日·蕾米尔/铃·亚克力色纸",
+      "sourceImage": 5,
+      "price": 38,
+      "category": "色纸",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔",
+        "铃"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-shikishi.webp",
+        "alt": "浪尖假日·蕾米尔/铃·亚克力色纸 · 原摊宣独立裁图",
+        "sourceWidth": 297,
+        "sourceHeight": 205,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-splash-stand",
+      "name": "浪尖假日·蕾米尔/铃·亚克力立牌",
+      "sourceImage": 5,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔",
+        "铃"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-splash-stand.webp",
+        "alt": "浪尖假日·蕾米尔/铃·亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 327,
+        "sourceHeight": 247,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-5.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-card0",
+      "name": "大丰小卡·黑发兽耳款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-card0.webp",
+        "alt": "大丰小卡·黑发兽耳款·双面光油浮雕镭射小卡 · 原摊宣独立裁图",
+        "sourceWidth": 267,
+        "sourceHeight": 284,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-card1",
+      "name": "大丰小卡·深绿长发款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "青衣"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-card1.webp",
+        "alt": "大丰小卡·深绿长发款·双面光油浮雕镭射小卡 · 原摊宣独立裁图",
+        "sourceWidth": 265,
+        "sourceHeight": 284,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-6.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-card1"
+      }
+    },
+    {
+      "id": "b07-maguazuo-card2",
+      "name": "大丰小卡·白发红饰款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-card2.webp",
+        "alt": "大丰小卡·白发红饰款·双面光油浮雕镭射小卡 · 原摊宣独立裁图",
+        "sourceWidth": 263,
+        "sourceHeight": 284,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-6.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-card2"
+      }
+    },
+    {
+      "id": "b07-maguazuo-card3",
+      "name": "大丰小卡·金发款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-card3.webp",
+        "alt": "大丰小卡·金发款·双面光油浮雕镭射小卡 · 原摊宣独立裁图",
+        "sourceWidth": 268,
+        "sourceHeight": 288,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-6.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-card3"
+      }
+    },
+    {
+      "id": "b07-maguazuo-card4",
+      "name": "大丰小卡·白发金饰款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "赛维里安"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-card4.webp",
+        "alt": "大丰小卡·白发金饰款·双面光油浮雕镭射小卡 · 原摊宣独立裁图",
+        "sourceWidth": 266,
+        "sourceHeight": 288,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-6.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-card5",
+      "name": "大丰小卡·粉发款·双面光油浮雕镭射小卡",
+      "sourceImage": 6,
+      "price": 9,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "86×54mm；一组正反面计一款。此款角色名无法从当前图可靠读取，暂以外观标识。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-card5.webp",
+        "alt": "大丰小卡·粉发款·双面光油浮雕镭射小卡 · 原摊宣独立裁图",
+        "sourceWidth": 264,
+        "sourceHeight": 288,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-6.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-card5"
+      }
+    },
+    {
+      "id": "b07-maguazuo-belly-photo",
+      "name": "肚兜·千夏·烫色拍立得",
+      "sourceImage": 7,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-belly-photo.webp",
+        "alt": "肚兜·千夏·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 208,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-belly-badge",
+      "name": "肚兜·千夏·双闪徽章",
+      "sourceImage": 7,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-belly-badge.webp",
+        "alt": "肚兜·千夏·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 220,
+        "sourceHeight": 222,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-belly-key",
+      "name": "肚兜·千夏·钥匙扣",
+      "sourceImage": 7,
+      "price": 18,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-belly-key.webp",
+        "alt": "肚兜·千夏·钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 193,
+        "sourceHeight": 319,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-belly-stand",
+      "name": "肚兜·千夏·亚克力立牌",
+      "sourceImage": 7,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "千夏"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-belly-stand.webp",
+        "alt": "肚兜·千夏·亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 218,
+        "sourceHeight": 334,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-7.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-hongdou-badge",
+      "name": "黄金万两·红豆·双闪徽章",
+      "sourceImage": 7,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "红豆"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-hongdou-badge.webp",
+        "alt": "黄金万两·红豆·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 199,
+        "sourceHeight": 198,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-7.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-hongdou-badge"
+      }
+    },
+    {
+      "id": "b07-maguazuo-hongdou-photo",
+      "name": "黄金万两·红豆·烫色拍立得",
+      "sourceImage": 7,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "红豆"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-hongdou-photo.webp",
+        "alt": "黄金万两·红豆·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 248,
+        "sourceHeight": 257,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-7.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-hongdou-photo"
+      }
+    },
+    {
+      "id": "b07-maguazuo-mingxing-badge",
+      "name": "情人节礼物·君明星·双闪徽章",
+      "sourceImage": 7,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-mingxing-badge.webp",
+        "alt": "情人节礼物·君明星·双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 193,
+        "sourceHeight": 199,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-7.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-mingxing-badge"
+      }
+    },
+    {
+      "id": "b07-maguazuo-mingxing-photo",
+      "name": "情人节礼物·君明星·烫色拍立得",
+      "sourceImage": 7,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-mingxing-photo.webp",
+        "alt": "情人节礼物·君明星·烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 252,
+        "sourceHeight": 261,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-7.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-mingxing-photo"
+      }
+    },
+    {
+      "id": "b07-maguazuo-badge58-0",
+      "name": "蕾米尔双人款·58mm双闪徽章",
+      "sourceImage": 8,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-badge58-0.webp",
+        "alt": "蕾米尔双人款·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 276,
+        "sourceHeight": 276,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-8.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-badge58-1",
+      "name": "蕾米尔女仆款·58mm双闪徽章",
+      "sourceImage": 8,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "蕾米尔"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-badge58-1.webp",
+        "alt": "蕾米尔女仆款·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 279,
+        "sourceHeight": 276,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-8.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-badge58-2",
+      "name": "灰发女仆款·58mm双闪徽章",
+      "sourceImage": 8,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "哲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "角色名未清晰标示。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-badge58-2.webp",
+        "alt": "灰发女仆款·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 277,
+        "sourceHeight": 279,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-8.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-badge58-2"
+      }
+    },
+    {
+      "id": "b07-maguazuo-watermelon-badge",
+      "name": "西瓜汽水·艾莲·58mm双闪徽章",
+      "sourceImage": 8,
+      "price": 12,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-watermelon-badge.webp",
+        "alt": "西瓜汽水·艾莲·58mm双闪徽章 · 原摊宣独立裁图",
+        "sourceWidth": 265,
+        "sourceHeight": 266,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-8.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-watermelon-stand",
+      "name": "西瓜汽水·艾莲·155mm亚克力立牌",
+      "sourceImage": 8,
+      "price": 38,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "艾莲"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-watermelon-stand.webp",
+        "alt": "西瓜汽水·艾莲·155mm亚克力立牌 · 原摊宣独立裁图",
+        "sourceWidth": 262,
+        "sourceHeight": 386,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-8.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-movie-key0",
+      "name": "映画·KRAMPUS·90mm钥匙扣",
+      "sourceImage": 9,
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "普罗米娅"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key0.webp",
+        "alt": "映画·KRAMPUS·90mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 272,
+        "sourceHeight": 373,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-9.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-movie-key0"
+      }
+    },
+    {
+      "id": "b07-maguazuo-movie-key1",
+      "name": "映画·叶瞬光·90mm钥匙扣",
+      "sourceImage": 9,
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key1.webp",
+        "alt": "映画·叶瞬光·90mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 272,
+        "sourceHeight": 367,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-9.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-movie-key2",
+      "name": "映画·白发红饰角色·90mm钥匙扣",
+      "sourceImage": 9,
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "仪玄"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图角色名不完整，待确认。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key2.webp",
+        "alt": "映画·白发红饰角色·90mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 274,
+        "sourceHeight": 367,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-9.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-movie-key2"
+      }
+    },
+    {
+      "id": "b07-maguazuo-movie-key3",
+      "name": "映画·金发角色·90mm钥匙扣",
+      "sourceImage": 9,
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "爱丽丝"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "末款原图英文/中文角色名未完整可读，暂不强认。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-movie-key3.webp",
+        "alt": "映画·金发角色·90mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 272,
+        "sourceHeight": 367,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-9.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-movie-key3"
+      }
+    },
+    {
+      "id": "b07-maguazuo-winter-yixuan-card",
+      "name": "冬雪留影·黑发红装角色·65×95mm透卡",
+      "sourceImage": 9,
+      "price": 12,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图未标角色名，暂不凭画风推断。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-yixuan-card.webp",
+        "alt": "冬雪留影·黑发红装角色·65×95mm透卡 · 原摊宣独立裁图",
+        "sourceWidth": 312,
+        "sourceHeight": 207,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-9.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-winter-yixuan-card"
+      }
+    },
+    {
+      "id": "b07-maguazuo-winter-yixuan-key",
+      "name": "冬雪留影·黑发红装角色·90mm钥匙扣",
+      "sourceImage": 9,
+      "price": 19,
+      "category": "挂件",
+      "acquisition": "sale",
+      "characters": [
+        "耀嘉音"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图未标角色名，暂不凭画风推断。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-yixuan-key.webp",
+        "alt": "冬雪留影·黑发红装角色·90mm钥匙扣 · 原摊宣独立裁图",
+        "sourceWidth": 314,
+        "sourceHeight": 258,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-9.webp"
+      },
+      "sourceKey": "b07-lvtu-part2",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-ab-20261126.json",
+        "id": "b07-maguazuo-winter-yixuan-key"
+      }
+    },
+    {
+      "id": "b07-maguazuo-winter-miyabi-card",
+      "name": "冬雪留影·雅/柳·65×95mm透卡",
+      "sourceImage": 10,
+      "price": 12,
+      "category": "卡片",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "月城柳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "画面包含雅与柳。拍立得正反面展示合一款。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-miyabi-card.webp",
+        "alt": "冬雪留影·雅/柳·65×95mm透卡 · 原摊宣独立裁图",
+        "sourceWidth": 265,
+        "sourceHeight": 383,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-10.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-winter-miyabi-badge",
+      "name": "冬雪留影·雅/柳·93×63mm烫色徽章",
+      "sourceImage": 10,
+      "price": 18,
+      "category": "吧唧",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "月城柳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "画面包含雅与柳。拍立得正反面展示合一款。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-miyabi-badge.webp",
+        "alt": "冬雪留影·雅/柳·93×63mm烫色徽章 · 原摊宣独立裁图",
+        "sourceWidth": 257,
+        "sourceHeight": 369,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-10.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-winter-miyabi-photo",
+      "name": "冬雪留影·雅/柳·65×100mm烫色拍立得",
+      "sourceImage": 10,
+      "price": 5,
+      "category": "拍立得",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "月城柳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "画面包含雅与柳。拍立得正反面展示合一款。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-miyabi-photo.webp",
+        "alt": "冬雪留影·雅/柳·65×100mm烫色拍立得 · 原摊宣独立裁图",
+        "sourceWidth": 258,
+        "sourceHeight": 381,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-10.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-winter-miyabi-allin",
+      "name": "冬雪留影·雅/柳·ALL IN套组",
+      "sourceImage": 10,
+      "price": 45,
+      "category": "套组",
+      "acquisition": "sale",
+      "characters": [
+        "星见雅",
+        "月城柳"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "原图标45元，展示单品12+18+5元共35元，套组范围或价格需现场确认。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-winter-miyabi-allin.webp",
+        "alt": "冬雪留影·雅/柳·ALL IN套组 · 原摊宣独立裁图",
+        "sourceWidth": 900,
+        "sourceHeight": 384,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-10.webp"
+      }
+    },
+    {
+      "id": "b07-maguazuo-rabbit-mini",
+      "name": "摸摸兔头·5cm小粒牌",
+      "sourceImage": 10,
+      "price": 18,
+      "category": "立牌",
+      "acquisition": "sale",
+      "characters": [
+        "狛野真斗",
+        "波可娜"
+      ],
+      "unit": "个",
+      "creatorName": "麻瓜佐",
+      "note": "1cm厚；双人共一件。",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b02bdeb000000002b0335ec?xsec_token=ABiARdW8TY_KwFxv4o6tmLgwrU-3Hvy7G2UfP4iOl9s5Y=&xsec_source=pc_user",
+      "image": {
+        "src": "assets/b07-lvtu-part2/products/b07-maguazuo-rabbit-mini.webp",
+        "alt": "摸摸兔头·5cm小粒牌 · 原摊宣独立裁图",
+        "sourceWidth": 344,
+        "sourceHeight": 300,
+        "sourcePoster": "assets/b07-lvtu-part2/menu-10.webp"
+      }
+    }
+  ],
+  "counts": {
+    "products": 78,
+    "independentProductImages": 78
+  },
+  "method": "人工逐项读取图片及价格，原图坐标精确裁切并逐像素验证独立WebP。"
+}

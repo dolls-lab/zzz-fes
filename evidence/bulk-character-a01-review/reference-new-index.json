@@ -1,0 +1,556 @@
+[
+  {
+    "character": "雨果",
+    "id": "d01-ym-character-set-hugo",
+    "name": "单人套组·雨果",
+    "category": "套组",
+    "acquisition": "sale",
+    "characters": [
+      "雨果"
+    ],
+    "price": 95,
+    "unit": "套",
+    "note": "徽章、拍立得、摆台、全员明信片、全员色纸各1；每角色每天限10套，先到先得；每人限购1套。图为已公开单品裁图组成的内容概览，不是原帖实拍套组。套组将相卡称为拍立得，未另给新图。",
+    "sourceImage": 6,
+    "creatorName": "原汁云喵",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+    "componentIds": [
+      "d01-ym-badge-target-hugo",
+      "d01-ym-photo-target-hugo",
+      "d01-ym-stand-hugo",
+      "d01-ym-postcard",
+      "d01-ym-shikishi"
+    ],
+    "image": {
+      "src": "assets/d01-yunmiao/products/d01-ym-character-set-hugo.webp",
+      "alt": "雨果套组 · 真实裁片内容概览",
+      "sourceWidth": 1200,
+      "sourceHeight": 800,
+      "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+    },
+    "imageStatus": "component_overview",
+    "sourceKey": "d01-yunmiao"
+  },
+  {
+    "character": "伊德海莉",
+    "id": "b07-lxae-q-key13",
+    "name": "软萌Q版亚克力钥匙扣·Yidhari",
+    "sourceImage": 5,
+    "price": 18,
+    "category": "钥匙扣",
+    "acquisition": "sale",
+    "characters": [
+      "伊德海莉"
+    ],
+    "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+    "unit": "个",
+    "creatorName": "LxAE_owo",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key13.webp",
+      "alt": "软萌Q版亚克力钥匙扣·Yidhari · 原摊宣独立裁图",
+      "sourceWidth": 241,
+      "sourceHeight": 251,
+      "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+    },
+    "sourceKey": "b07-lvtu-part3",
+    "sourceCharacters": [
+      "Yidhari"
+    ]
+  },
+  {
+    "character": "卢西娅",
+    "id": "b07-lxae-q-key8",
+    "name": "软萌Q版亚克力钥匙扣·Lucia",
+    "sourceImage": 5,
+    "price": 18,
+    "category": "钥匙扣",
+    "acquisition": "sale",
+    "characters": [
+      "卢西娅"
+    ],
+    "note": "7cm；挂链原图与前一行有交叠，保留可见区域。",
+    "unit": "个",
+    "creatorName": "LxAE_owo",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/b07-lvtu-part3/products/b07-lxae-q-key8.webp",
+      "alt": "软萌Q版亚克力钥匙扣·Lucia · 原摊宣独立裁图",
+      "sourceWidth": 204,
+      "sourceHeight": 244,
+      "sourcePoster": "assets/b07-lvtu-part3/menu-5.webp"
+    },
+    "sourceKey": "b07-lvtu-part3",
+    "sourceCharacters": [
+      "Lucia"
+    ]
+  },
+  {
+    "character": "琉音",
+    "id": "kkomda-liuyin-door-hanger",
+    "name": "琉音门挂",
+    "category": "生活用品",
+    "acquisition": "sale",
+    "characters": [
+      "琉音"
+    ],
+    "price": 10,
+    "unit": "件",
+    "note": "原图注明「图为正背面展示」；两面图案对应同一件门挂。",
+    "sourceImage": 3,
+    "creatorName": "KKOMDA",
+    "sourceUrl": "https://www.xiaohongshu.com/explore/6afecb2700000000240330e2?xsec_token=ABJ_rbuRNT_NuyPQ6ZgntDIwbTyrZCB94RE0MYNImuT6g=&xsec_source=pc_feed",
+    "image": {
+      "src": "assets/d09-kkomda/products/kkomda-liuyin-door-hanger.webp",
+      "alt": "琉音门挂 · 原摊宣独立裁图",
+      "sourceWidth": 335,
+      "sourceHeight": 323,
+      "sourcePoster": "assets/d09-kkomda/menu-3.webp"
+    },
+    "sourceKey": "d09-kkomda"
+  },
+  {
+    "character": "般岳",
+    "id": "d05-noah-circus-banyue-micro",
+    "name": "黑枝马戏团·般岳艺术微喷色纸",
+    "category": "色纸",
+    "acquisition": "sale",
+    "characters": [
+      "般岳"
+    ],
+    "price": 24,
+    "unit": "张",
+    "note": "210×132mm，琉光纸及不同滚边；按清晰菜单中文字保留角色名。",
+    "sourceImage": 4,
+    "sourcePart": 4,
+    "creatorName": "寰宇诺亚",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/d05-noah/products/d05-noah-circus-banyue-micro.webp",
+      "alt": "黑枝马戏团·般岳艺术微喷色纸 · 原摊宣独立裁图",
+      "sourceWidth": 212,
+      "sourceHeight": 328,
+      "sourcePoster": "assets/d05-noah-part4/menu-4.webp"
+    },
+    "sourceKey": "d05-noah"
+  },
+  {
+    "character": "希格莉德",
+    "id": "d02-seseren-magnetic-sigrid",
+    "name": "磁吸亚克力立牌冰箱贴·希格莉德",
+    "category": "摆件",
+    "acquisition": "sale",
+    "price": 35,
+    "characters": [
+      "希格莉德"
+    ],
+    "note": "可以贴在冰箱或有铁的地方；图中同一件上的所有可确认角色均已记录。",
+    "sourceImage": 1,
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/666bd21a000000001c000558/6b057c6d000000002a019178?xsec_token=ABilI8RkEyDYET4YyD4-TuWeKvlPzKSPgtm0YUgMzRed0=&xsec_source=pc_user",
+    "creatorName": "Seseren",
+    "unit": "",
+    "image": {
+      "src": "assets/d02-seseren/products/d02-seseren-magnetic-sigrid.webp",
+      "alt": "磁吸亚克力立牌冰箱贴·希格莉德 · 原摊宣独立裁图",
+      "sourceWidth": 115,
+      "sourceHeight": 110,
+      "sourcePoster": "assets/d02-seseren/menu-1.webp"
+    },
+    "sourceKey": "d02-seseren"
+  },
+  {
+    "character": "艾尔妲",
+    "id": "b08-yuyi-gem-badge-1",
+    "name": "宝石系列第二弹·Eldreda·烫色水滴双闪徽章·右款",
+    "sourceImage": 1,
+    "price": 18,
+    "category": "吧唧",
+    "acquisition": "sale",
+    "characters": [
+      "艾尔妲"
+    ],
+    "note": "角色名依原图英文；上下两排分别是徽章与钥匙扣，按原图标签录入。",
+    "unit": "个",
+    "creatorName": "yuyiosang厂妹杰衣酱",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040983000000002b0290d6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ZISD91zeAB0N1jFMbKnBTc=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/b08-lvtu-part1/products/b08-yuyi-gem-badge-1.webp",
+      "alt": "宝石系列第二弹·Eldreda·烫色水滴双闪徽章·右款 · 原摊宣独立裁图",
+      "sourceWidth": 279,
+      "sourceHeight": 443,
+      "sourcePoster": "assets/b08-lvtu-part1/menu-1.webp"
+    },
+    "sourceKey": "b08-lvtu-part1",
+    "characterReviewEvidence": {
+      "reason": "已核验别名/全名/服装后缀规范化；商品名称保持原文。",
+      "evidence": [
+        {
+          "path": "evidence/b08-lvtu-part1/menu-1.webp",
+          "sourceUrls": [
+            "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b040983000000002b0290d6?xsec_token=ABUWWNxvjB5Ua7yyS67SO81ZISD91zeAB0N1jFMbKnBTc=&xsec_source=pc_user"
+          ],
+          "detail": "已核验别名/全名/服装后缀规范化；商品名称保持原文。"
+        }
+      ]
+    },
+    "sourceCharacters": [
+      "Eldreda"
+    ]
+  },
+  {
+    "character": "普罗米娅",
+    "id": "c08-hj-promeia-instax",
+    "name": "PROMEIA·双面逆向拍立得",
+    "category": "卡片",
+    "acquisition": "sale",
+    "characters": [
+      "普罗米娅"
+    ],
+    "price": 7,
+    "unit": "个",
+    "note": "65×100mm，素面镭射；正背面同一张。角色名称按商品大字PROMEIA保留，中文名未见本来源。",
+    "sourceImage": 7,
+    "creatorName": "花久花酒",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/66960ab8000000000f037b66/6b067b1f000000001802a8b4?xsec_token=ABKn2YAeZRRfz0ovWFcfZ0mZ7RylB0dwuyuJUJ5oFMPSQ=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/c08-huajiu/products/c08-hj-promeia-instax.webp",
+      "alt": "PROMEIA·双面逆向拍立得 · 原摊宣独立裁图",
+      "sourceWidth": 691,
+      "sourceHeight": 573,
+      "sourcePoster": "assets/c08-huajiu/menu-7.webp"
+    },
+    "sourceKey": "c08-huajiu",
+    "sourceCharacters": [
+      "PROMEIA"
+    ]
+  },
+  {
+    "character": "照",
+    "id": "b07-lxae-candy-key",
+    "name": "糖果系列·KRAMPIS·钥匙扣",
+    "sourceImage": 3,
+    "price": 18,
+    "category": "钥匙扣",
+    "acquisition": "sale",
+    "characters": [
+      "照"
+    ],
+    "note": "7cm亚克力",
+    "unit": "个",
+    "creatorName": "LxAE_owo",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/b07-lvtu-part3/products/b07-lxae-candy-key.webp",
+      "alt": "糖果系列·KRAMPIS·钥匙扣 · 原摊宣独立裁图",
+      "sourceWidth": 286,
+      "sourceHeight": 373,
+      "sourcePoster": "assets/b07-lvtu-part3/menu-3.webp"
+    },
+    "sourceKey": "b07-lvtu-part3",
+    "characterReviewEvidence": {
+      "reason": "只更正这五个糖果系列商品的characters，不把其它出现的KRAMPIS或Krampus全局映射为照。",
+      "evidence": [
+        {
+          "path": "evidence/b07-lvtu-part3/menu-3.webp",
+          "url": "https://www.xiaohongshu.com/user/profile/650f2a6d0000000012007699/6b03ffe8000000002a02619a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gXLhe43t7Xb6Bh3ptR7f7mA=&xsec_source=pc_user",
+          "detail": "五款糖果系列同一粉色兔希人，画面中的蓝色小圆明确写照；大标题KRAMPIS不能据此作为全局角色别名。"
+        },
+        {
+          "path": "evidence/a07-santian/common-menu-4.webp",
+          "detail": "丽都一瞬第5款同一粉色兔希人明确题为照，作为交叉核对。"
+        },
+        {
+          "url": "https://zenless.hoyoverse.com/zh-cn/character",
+          "detail": "官方照的英文名为Zhao，非KRAMPIS。"
+        }
+      ]
+    },
+    "sourceCharacters": [
+      "KRAMPIS"
+    ]
+  },
+  {
+    "character": "维琳娜",
+    "id": "a08-moka-beauty-velina-set",
+    "name": "Little Beauty·维琳娜立牌吧唧套组",
+    "category": "套装",
+    "acquisition": "sale",
+    "characters": [
+      "维琳娜"
+    ],
+    "price": 49,
+    "unit": "套",
+    "note": "满版立牌和双闪吧唧各1件。",
+    "sourceImage": 2,
+    "sourcePart": 3,
+    "creatorName": "摩卡北北",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/67d178b1000000000d009505/6b03e590000000002501c92a?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-ga4gos1UgEzvUiQGkcUczW8=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/a08-mokabeibei/products/a08-moka-beauty-velina-set.webp",
+      "alt": "Little Beauty·维琳娜立牌吧唧套组 · 原摊宣独立裁图",
+      "sourceWidth": 1037,
+      "sourceHeight": 824,
+      "sourcePoster": "assets/a08-mokabeibei-part3/menu-2.webp"
+    },
+    "componentIds": [
+      "a08-moka-beauty-velina-badge",
+      "a08-moka-beauty-velina-stand"
+    ],
+    "sourceKey": "a08-mokabeibei"
+  },
+  {
+    "character": "菲欧妮",
+    "id": "d02-apple-lenticular-fiona",
+    "name": "光栅吧唧·菲欧妮款",
+    "category": "徽章",
+    "price": 15,
+    "characters": [
+      "菲欧妮"
+    ],
+    "unit": "个",
+    "note": "6×6cm；图示带多层轮廓，为原帖光栅效果展示，未拆成不同图案。",
+    "acquisition": "sale",
+    "sourceImage": 3,
+    "imageStatus": "original-crop",
+    "image": {
+      "src": "assets/d02-superapple-menu/products/d02-apple-lenticular-fiona.webp",
+      "alt": "光栅吧唧·菲欧妮款（原帖局部）",
+      "sourceWidth": 354,
+      "sourceHeight": 353,
+      "sourcePoster": "assets/d02-superapple-menu/menu-3.webp"
+    },
+    "sourceKey": "d02-superapple-menu",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
+    "creatorName": "SuperAppleMan"
+  },
+  {
+    "character": "克拉蕾",
+    "id": "a03-ch-flint-tv",
+    "name": "弗林特TV·原来大小姐是这样的",
+    "sourceImage": 3,
+    "price": 59,
+    "category": "摆件",
+    "acquisition": "sale",
+    "characters": [
+      "克拉蕾"
+    ],
+    "note": "菜单展示同一物品不同状态时合并为一项。",
+    "unit": "个",
+    "image": {
+      "src": "assets/a03-cuihuoshe/products/a03-ch-flint-tv.webp",
+      "alt": "弗林特TV·原来大小姐是这样的 · 原摊宣独立裁图",
+      "sourceWidth": 546,
+      "sourceHeight": 400,
+      "sourcePoster": "assets/a03-cuihuoshe/menu-3.webp"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/681cb15e000000000d008c2d/6b01cf89000000002b01f3f0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TP3pcTPC9-U1KPdKC7FP1VI=&xsec_source=pc_user",
+    "creatorName": "淬火社同人周边",
+    "sourceKey": "a03-cuihuoshe",
+    "characterReviewEvidence": {
+      "reason": "已核验别名/全名/服装后缀规范化；商品名称保持原文。",
+      "evidence": [
+        {
+          "path": "evidence/a03-cuihuoshe/menu-3.webp",
+          "sourceUrls": [
+            "https://www.xiaohongshu.com/user/profile/681cb15e000000000d008c2d/6b01cf89000000002b01f3f0?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TP3pcTPC9-U1KPdKC7FP1VI=&xsec_source=pc_user"
+          ],
+          "detail": "已核验别名/全名/服装后缀规范化；商品名称保持原文。"
+        }
+      ]
+    },
+    "sourceCharacters": [
+      "克拉蕾·弗林特"
+    ]
+  },
+  {
+    "character": "洛克茜",
+    "id": "c02-kawaii-f03-pose-set-2",
+    "name": "POSE·洛克茜单角色SET（含挂画）",
+    "category": "套装",
+    "price": 109,
+    "unit": "套",
+    "characters": [
+      "洛克茜"
+    ],
+    "note": "原帖单角色SET109（含挂画）；展示图为整系列陈列，选择对应角色的单品及共用挂画，具体包装以摊主为准。",
+    "acquisition": "sale",
+    "sourceImage": 3,
+    "imageStatus": "original-video-frame-crop",
+    "image": {
+      "src": "assets/c02-kawaii/products/c02-kawaii-f03-pose-set-2.webp",
+      "alt": "POSE·洛克茜单角色SET（含挂画）（原帖视频帧局部）",
+      "sourceWidth": 644,
+      "sourceHeight": 197,
+      "sourcePoster": "assets/c02-kawaii/frame-03.webp"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f9186d30000000001004330/6af3f4cb000000001802a649?xsec_token=ABJTKQDe4I7GKt1d_ltcPSKzY5oU5RIj86U2N5baH67Ns=&xsec_source=pc_user",
+    "sourceKey": "c02-kawaii",
+    "creatorName": "可爱公馆（绝FES准备中）"
+  },
+  {
+    "character": "诺姆",
+    "id": "d05-noah-fes-norma-stand",
+    "name": "2026FES·Norma立牌",
+    "category": "立牌",
+    "acquisition": "sale",
+    "characters": [
+      "诺姆"
+    ],
+    "price": 30,
+    "unit": "个",
+    "note": "高185mm内，底座85×40mm，单插、双层印刷；底座随主体完整保留。",
+    "sourceImage": 4,
+    "sourcePart": 2,
+    "creatorName": "寰宇诺亚",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b000e44000000002b0363b7?xsec_token=ABFYkFJ0oIujpfRzyqUIrEYayI88g0Q2XMXS68ozE3_0g=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/d05-noah/products/d05-noah-fes-norma-stand.webp",
+      "alt": "2026FES·Norma立牌 · 原摊宣独立裁图",
+      "sourceWidth": 275,
+      "sourceHeight": 405,
+      "sourcePoster": "assets/d05-noah-part2/menu-4.webp"
+    },
+    "sourceKey": "d05-noah",
+    "sourceCharacters": [
+      "Norma"
+    ]
+  },
+  {
+    "character": "林德薇恩",
+    "id": "d04-dream-badge-3",
+    "name": "循旧时梦·Lindverne·圆形双闪吧唧",
+    "sourceImage": 5,
+    "price": 15,
+    "category": "吧唧",
+    "acquisition": "sale",
+    "characters": [
+      "林德薇恩"
+    ],
+    "note": "拉丝镭射，58mm。",
+    "unit": "枚",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+    "creatorName": "七赫兹_SevenHz",
+    "image": {
+      "src": "assets/d04-sevenhz-dream/products/d04-dream-badge-3.webp",
+      "alt": "循旧时梦·Lindverne·圆形双闪吧唧 · 原摊宣独立裁图",
+      "sourceWidth": 273,
+      "sourceHeight": 276,
+      "sourcePoster": "assets/d04-sevenhz-dream/menu-5.webp"
+    },
+    "sourceKey": "d04-sevenhz-dream",
+    "characterReviewEvidence": {
+      "reason": "已核验别名/全名/服装后缀规范化；商品名称保持原文。",
+      "evidence": [
+        {
+          "path": "evidence/d04-sevenhz-dream/menu-5.webp",
+          "sourceUrls": [
+            "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user"
+          ],
+          "detail": "已核验别名/全名/服装后缀规范化；商品名称保持原文。"
+        }
+      ]
+    },
+    "sourceCharacters": [
+      "Lindverne"
+    ]
+  },
+  {
+    "character": "德蕾琪娜",
+    "id": "d04-dream-badge-1",
+    "name": "循旧时梦·Dracaene·圆形双闪吧唧",
+    "sourceImage": 5,
+    "price": 15,
+    "category": "吧唧",
+    "acquisition": "sale",
+    "characters": [
+      "德蕾琪娜"
+    ],
+    "note": "拉丝镭射，58mm。",
+    "unit": "枚",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user",
+    "creatorName": "七赫兹_SevenHz",
+    "image": {
+      "src": "assets/d04-sevenhz-dream/products/d04-dream-badge-1.webp",
+      "alt": "循旧时梦·Dracaene·圆形双闪吧唧 · 原摊宣独立裁图",
+      "sourceWidth": 276,
+      "sourceHeight": 274,
+      "sourcePoster": "assets/d04-sevenhz-dream/menu-5.webp"
+    },
+    "sourceKey": "d04-sevenhz-dream",
+    "characterReviewEvidence": {
+      "reason": "已核验别名/全名/服装后缀规范化；商品名称保持原文。",
+      "evidence": [
+        {
+          "path": "evidence/d04-sevenhz-dream/menu-5.webp",
+          "sourceUrls": [
+            "https://www.xiaohongshu.com/user/profile/5d0480380000000011011dd7/6b05a245000000001802a930?xsec_token=ABilI8RkEyDYET4YyD4-TuWeIgWASavV7RJRXNJ17njOE=&xsec_source=pc_user"
+          ],
+          "detail": "已核验别名/全名/服装后缀规范化；商品名称保持原文。"
+        }
+      ]
+    },
+    "sourceCharacters": [
+      "Dracaene"
+    ]
+  },
+  {
+    "character": "赛维里安",
+    "id": "d01-ym-character-set-severian",
+    "name": "单人套组·SEVERIAN LOWELL（白发兽耳款）",
+    "category": "套组",
+    "acquisition": "sale",
+    "characters": [
+      "赛维里安"
+    ],
+    "price": 95,
+    "unit": "套",
+    "note": "徽章、拍立得、摆台、全员明信片、全员色纸各1；每角色每天限10套，先到先得；每人限购1套。图为已公开单品裁图组成的内容概览，不是原帖实拍套组。套组将相卡称为拍立得，未另给新图。",
+    "sourceImage": 6,
+    "creatorName": "原汁云喵",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/63dba288000000002702b44a/6afff1de0000000009022e4c?xsec_token=ABv65Wqxj1iyykusbQv0_PIZzzfuAi1ZnueYGVyYZSITU=&xsec_source=pc_user",
+    "componentIds": [
+      "d01-ym-badge-target-severian",
+      "d01-ym-photo-target-severian",
+      "d01-ym-stand-severian",
+      "d01-ym-postcard",
+      "d01-ym-shikishi"
+    ],
+    "image": {
+      "src": "assets/d01-yunmiao/products/d01-ym-character-set-severian.webp",
+      "alt": "SEVERIAN LOWELL（白发兽耳款）套组 · 真实裁片内容概览",
+      "sourceWidth": 1200,
+      "sourceHeight": 800,
+      "sourcePoster": "assets/d01-yunmiao/menu-6.webp"
+    },
+    "imageStatus": "component_overview",
+    "sourceKey": "d01-yunmiao",
+    "sourceCharacters": [
+      "SEVERIAN LOWELL"
+    ]
+  },
+  {
+    "character": "希希芙",
+    "id": "d05-noah-dayoff-cissia-meal-acrylic",
+    "name": "非委托日·希希芙蛋包饭亚克力色纸",
+    "category": "色纸",
+    "acquisition": "sale",
+    "characters": [
+      "希希芙"
+    ],
+    "price": 38,
+    "unit": "张",
+    "note": "230×130mm，柯印、双层景深。",
+    "sourceImage": 2,
+    "sourcePart": 4,
+    "creatorName": "寰宇诺亚",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5b0362e511be1004582134da/6b02a6eb0000000025011c0d?xsec_token=ABiARdW8TY_KwFxv4o6tmLg9cbP0LzrH1DaevE82TYoL0=&xsec_source=pc_user",
+    "image": {
+      "src": "assets/d05-noah/products/d05-noah-dayoff-cissia-meal-acrylic.webp",
+      "alt": "非委托日·希希芙蛋包饭亚克力色纸 · 原摊宣独立裁图",
+      "sourceWidth": 554,
+      "sourceHeight": 320,
+      "sourcePoster": "assets/d05-noah-part4/menu-2.webp"
+    },
+    "sourceKey": "d05-noah"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-26",
+  "removed": [
+    "目录资料覆盖及四项统计",
+    "库存与获取方式统计脚注",
+    "区域已核实数字及图例"
+  ],
+  "oldProgressBanner": "当前源码与构建均无此段；两浏览器已刷新缓存",
+  "validation": {
+    "syntax": "passed",
+    "build": "passed",
+    "offlineResources": "fully inlined",
+    "ui": [
+      "Codex in-app browser",
+      "Chrome"
+    ],
+    "renderedBoothCards": 36,
+    "removedCopyAbsent": true,
+    "zipCrc": "passed"
+  },
+  "personalDataModified": false
+}

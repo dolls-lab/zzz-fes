@@ -1,0 +1,594 @@
+{
+  "date": "2026-11-26",
+  "reference": "../march7/dist/catalog.js",
+  "referenceTypes": [
+    "徽章",
+    "色纸",
+    "亚克力",
+    "纸片",
+    "毛绒",
+    "手办",
+    "预售卡",
+    "挂件",
+    "服饰配件",
+    "生活用品",
+    "其他",
+    "杂志",
+    "书签"
+  ],
+  "groups": [
+    "徽章",
+    "色纸",
+    "亚克力 / 摆件",
+    "纸片",
+    "毛绒",
+    "挂件",
+    "服饰配件",
+    "生活用品",
+    "书刊",
+    "书签",
+    "套组",
+    "其他"
+  ],
+  "sourceCategoryCount": 72,
+  "productCount": 4217,
+  "groupCounts": {
+    "徽章": 844,
+    "色纸": 301,
+    "亚克力 / 摆件": 1070,
+    "纸片": 1104,
+    "毛绒": 32,
+    "挂件": 171,
+    "服饰配件": 23,
+    "生活用品": 429,
+    "书刊": 2,
+    "书签": 16,
+    "套组": 99,
+    "其他": 126
+  },
+  "mappings": [
+    {
+      "sourceCategory": "吧唧",
+      "count": 285,
+      "groups": {
+        "徽章": 285
+      }
+    },
+    {
+      "sourceCategory": "摆件",
+      "count": 385,
+      "groups": {
+        "亚克力 / 摆件": 385
+      }
+    },
+    {
+      "sourceCategory": "包袋",
+      "count": 28,
+      "groups": {
+        "服饰配件": 8,
+        "生活用品": 20
+      }
+    },
+    {
+      "sourceCategory": "抱枕",
+      "count": 8,
+      "groups": {
+        "毛绒": 8
+      }
+    },
+    {
+      "sourceCategory": "杯垫",
+      "count": 36,
+      "groups": {
+        "生活用品": 36
+      }
+    },
+    {
+      "sourceCategory": "冰箱贴",
+      "count": 11,
+      "groups": {
+        "生活用品": 11
+      }
+    },
+    {
+      "sourceCategory": "册本",
+      "count": 1,
+      "groups": {
+        "纸片": 1
+      }
+    },
+    {
+      "sourceCategory": "唱片",
+      "count": 2,
+      "groups": {
+        "其他": 2
+      }
+    },
+    {
+      "sourceCategory": "筹码",
+      "count": 31,
+      "groups": {
+        "其他": 31
+      }
+    },
+    {
+      "sourceCategory": "打卡棒",
+      "count": 4,
+      "groups": {
+        "亚克力 / 摆件": 4
+      }
+    },
+    {
+      "sourceCategory": "发夹",
+      "count": 2,
+      "groups": {
+        "服饰配件": 2
+      }
+    },
+    {
+      "sourceCategory": "帆布袋",
+      "count": 1,
+      "groups": {
+        "服饰配件": 1
+      }
+    },
+    {
+      "sourceCategory": "方卡",
+      "count": 1,
+      "groups": {
+        "纸片": 1
+      }
+    },
+    {
+      "sourceCategory": "服饰",
+      "count": 5,
+      "groups": {
+        "服饰配件": 5
+      }
+    },
+    {
+      "sourceCategory": "服装",
+      "count": 2,
+      "groups": {
+        "服饰配件": 2
+      }
+    },
+    {
+      "sourceCategory": "挂画",
+      "count": 21,
+      "groups": {
+        "生活用品": 21
+      }
+    },
+    {
+      "sourceCategory": "挂件",
+      "count": 253,
+      "groups": {
+        "挂件": 157,
+        "亚克力 / 摆件": 94,
+        "毛绒": 2
+      }
+    },
+    {
+      "sourceCategory": "海报",
+      "count": 31,
+      "groups": {
+        "纸片": 24,
+        "生活用品": 7
+      }
+    },
+    {
+      "sourceCategory": "海报／挂画",
+      "count": 11,
+      "groups": {
+        "纸片": 6,
+        "生活用品": 5
+      }
+    },
+    {
+      "sourceCategory": "红包",
+      "count": 1,
+      "groups": {
+        "纸片": 1
+      }
+    },
+    {
+      "sourceCategory": "画册",
+      "count": 2,
+      "groups": {
+        "纸片": 2
+      }
+    },
+    {
+      "sourceCategory": "徽章",
+      "count": 559,
+      "groups": {
+        "徽章": 559
+      }
+    },
+    {
+      "sourceCategory": "活动",
+      "count": 11,
+      "groups": {
+        "其他": 11
+      }
+    },
+    {
+      "sourceCategory": "键帽",
+      "count": 9,
+      "groups": {
+        "生活用品": 9
+      }
+    },
+    {
+      "sourceCategory": "卡包",
+      "count": 1,
+      "groups": {
+        "服饰配件": 1
+      }
+    },
+    {
+      "sourceCategory": "卡册",
+      "count": 1,
+      "groups": {
+        "生活用品": 1
+      }
+    },
+    {
+      "sourceCategory": "卡片",
+      "count": 581,
+      "groups": {
+        "纸片": 581
+      }
+    },
+    {
+      "sourceCategory": "卡套",
+      "count": 2,
+      "groups": {
+        "服饰配件": 2
+      }
+    },
+    {
+      "sourceCategory": "立牌",
+      "count": 346,
+      "groups": {
+        "亚克力 / 摆件": 346
+      }
+    },
+    {
+      "sourceCategory": "麻将",
+      "count": 3,
+      "groups": {
+        "其他": 3
+      }
+    },
+    {
+      "sourceCategory": "满赠",
+      "count": 44,
+      "groups": {
+        "其他": 44
+      }
+    },
+    {
+      "sourceCategory": "毛巾",
+      "count": 2,
+      "groups": {
+        "生活用品": 2
+      }
+    },
+    {
+      "sourceCategory": "毛绒",
+      "count": 17,
+      "groups": {
+        "毛绒": 17
+      }
+    },
+    {
+      "sourceCategory": "明信片",
+      "count": 176,
+      "groups": {
+        "纸片": 176
+      }
+    },
+    {
+      "sourceCategory": "拍立得",
+      "count": 70,
+      "groups": {
+        "纸片": 70
+      }
+    },
+    {
+      "sourceCategory": "拍立得／卡片",
+      "count": 142,
+      "groups": {
+        "纸片": 142
+      }
+    },
+    {
+      "sourceCategory": "拍照道具",
+      "count": 9,
+      "groups": {
+        "亚克力 / 摆件": 9
+      }
+    },
+    {
+      "sourceCategory": "票根",
+      "count": 2,
+      "groups": {
+        "纸片": 2
+      }
+    },
+    {
+      "sourceCategory": "其他",
+      "count": 20,
+      "groups": {
+        "其他": 20
+      }
+    },
+    {
+      "sourceCategory": "其他制品",
+      "count": 3,
+      "groups": {
+        "其他": 3
+      }
+    },
+    {
+      "sourceCategory": "签绘",
+      "count": 11,
+      "groups": {
+        "其他": 11
+      }
+    },
+    {
+      "sourceCategory": "日历",
+      "count": 2,
+      "groups": {
+        "生活用品": 2
+      }
+    },
+    {
+      "sourceCategory": "色纸",
+      "count": 301,
+      "groups": {
+        "色纸": 301
+      }
+    },
+    {
+      "sourceCategory": "扇子",
+      "count": 3,
+      "groups": {
+        "生活用品": 3
+      }
+    },
+    {
+      "sourceCategory": "生活用品",
+      "count": 327,
+      "groups": {
+        "生活用品": 242,
+        "亚克力 / 摆件": 85
+      }
+    },
+    {
+      "sourceCategory": "饰品",
+      "count": 2,
+      "groups": {
+        "服饰配件": 2
+      }
+    },
+    {
+      "sourceCategory": "收纳",
+      "count": 6,
+      "groups": {
+        "生活用品": 6
+      }
+    },
+    {
+      "sourceCategory": "收纳包",
+      "count": 2,
+      "groups": {
+        "生活用品": 2
+      }
+    },
+    {
+      "sourceCategory": "手机支架",
+      "count": 1,
+      "groups": {
+        "生活用品": 1
+      }
+    },
+    {
+      "sourceCategory": "手偶",
+      "count": 5,
+      "groups": {
+        "毛绒": 5
+      }
+    },
+    {
+      "sourceCategory": "书签",
+      "count": 16,
+      "groups": {
+        "书签": 16
+      }
+    },
+    {
+      "sourceCategory": "鼠标垫",
+      "count": 23,
+      "groups": {
+        "生活用品": 23
+      }
+    },
+    {
+      "sourceCategory": "套装",
+      "count": 67,
+      "groups": {
+        "套组": 67
+      }
+    },
+    {
+      "sourceCategory": "套组",
+      "count": 32,
+      "groups": {
+        "套组": 32
+      }
+    },
+    {
+      "sourceCategory": "贴纸",
+      "count": 51,
+      "groups": {
+        "纸片": 51
+      }
+    },
+    {
+      "sourceCategory": "透卡",
+      "count": 24,
+      "groups": {
+        "纸片": 24
+      }
+    },
+    {
+      "sourceCategory": "图集",
+      "count": 2,
+      "groups": {
+        "书刊": 2
+      }
+    },
+    {
+      "sourceCategory": "图纸",
+      "count": 2,
+      "groups": {
+        "纸片": 2
+      }
+    },
+    {
+      "sourceCategory": "文件夹",
+      "count": 6,
+      "groups": {
+        "生活用品": 6
+      }
+    },
+    {
+      "sourceCategory": "文具",
+      "count": 10,
+      "groups": {
+        "生活用品": 10
+      }
+    },
+    {
+      "sourceCategory": "无料",
+      "count": 1,
+      "groups": {
+        "其他": 1
+      }
+    },
+    {
+      "sourceCategory": "相纸",
+      "count": 3,
+      "groups": {
+        "纸片": 3
+      }
+    },
+    {
+      "sourceCategory": "亚克力摆件",
+      "count": 15,
+      "groups": {
+        "亚克力 / 摆件": 15
+      }
+    },
+    {
+      "sourceCategory": "亚克力摇摇乐",
+      "count": 62,
+      "groups": {
+        "亚克力 / 摆件": 62
+      }
+    },
+    {
+      "sourceCategory": "亚克力砖",
+      "count": 49,
+      "groups": {
+        "亚克力 / 摆件": 49
+      }
+    },
+    {
+      "sourceCategory": "钥匙扣",
+      "count": 35,
+      "groups": {
+        "挂件": 14,
+        "亚克力 / 摆件": 21
+      }
+    },
+    {
+      "sourceCategory": "印章",
+      "count": 3,
+      "groups": {
+        "生活用品": 3
+      }
+    },
+    {
+      "sourceCategory": "折页",
+      "count": 6,
+      "groups": {
+        "纸片": 6
+      }
+    },
+    {
+      "sourceCategory": "纸袋",
+      "count": 9,
+      "groups": {
+        "生活用品": 9
+      }
+    },
+    {
+      "sourceCategory": "纸品",
+      "count": 12,
+      "groups": {
+        "纸片": 12
+      }
+    },
+    {
+      "sourceCategory": "装饰画",
+      "count": 7,
+      "groups": {
+        "生活用品": 7
+      }
+    },
+    {
+      "sourceCategory": "桌垫",
+      "count": 3,
+      "groups": {
+        "生活用品": 3
+      }
+    }
+  ],
+  "policy": [
+    "只改变浏览分组，不改商品原分类、名称、ID、价格或获取方式。",
+    "亚克力 / 摆件是包含多种展示类制品的大类，不代表所有商品都是亚克力材质。",
+    "原套组、套装统一保留为套组，不依据标题中一个组件降类。",
+    "明确亚克力挂件/冰箱贴归亚克力 / 摆件，明确毛绒挂件归毛绒；不读取note猜材料。",
+    "皮质卡册按收纳用途归生活用品；集章/打卡册、折页册归纸片；图集归书刊。",
+    "其他、未知、活动、满赠、无料等原类型归其他；获取方式保持独立筛选。"
+  ],
+  "validation": {
+    "all4217ProductsCovered": true,
+    "groupCount": 12,
+    "sourceDataNotMutated": true,
+    "legacyBackupCategoryPreserved": true,
+    "oldAndNewCategorySearch": true,
+    "personalMarksAndCartPreserved": true,
+    "tests": {
+      "passed": 74,
+      "failed": 0,
+      "log": "evidence/product-type-tests-20261126.tap"
+    },
+    "browser": {
+      "inAppAndChromeUpdated": true,
+      "categoryChoices": 12,
+      "paperFilterBooths": 31,
+      "iceMagnetSearchBooths": 13,
+      "a01DetailGroups": 8,
+      "detailTagsUseBroadGroups": true,
+      "resetRestoresBooths": 36,
+      "javascriptErrors": []
+    },
+    "offlineZipCrc": "passed"
+  }
+}

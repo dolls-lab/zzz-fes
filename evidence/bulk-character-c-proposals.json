@@ -1,0 +1,3292 @@
+{
+  "reviewedIds": [
+    "c02-kawaii-f05-face-card-1",
+    "c02-kawaii-f05-face-card-2",
+    "c02-kawaii-f05-face-card-3",
+    "c02-kawaii-f05-face-card-4",
+    "c02-kawaii-f05-face-card-set",
+    "c02-kawaii-f05-face-coaster-1",
+    "c02-kawaii-f05-face-coaster-2",
+    "c02-kawaii-f05-face-coaster-3",
+    "c02-kawaii-f05-face-coaster-4",
+    "c02-kawaii-f05-face-badge-1",
+    "c02-kawaii-f05-face-badge-2",
+    "c02-kawaii-f05-face-badge-3",
+    "c02-kawaii-f05-face-badge-4",
+    "c02-kawaii-f05-face-clip-1",
+    "c02-kawaii-f05-face-clip-2",
+    "c02-kawaii-f05-face-clip-3",
+    "c02-kawaii-f05-face-clip-4",
+    "c02-kawaii-f05-face-charm-1",
+    "c02-kawaii-f05-face-charm-2",
+    "c02-kawaii-f05-face-charm-3",
+    "c02-kawaii-f05-face-charm-4",
+    "c02-kawaii-f05-face-character-set",
+    "c02-kawaii-f07-pixel-fridge-10",
+    "c02-kawaii-f07-pixel-badge-1",
+    "c02-kawaii-f07-pixel-badge-2",
+    "c02-kawaii-f07-pixel-badge-3",
+    "c02-kawaii-f07-pixel-badge-4",
+    "c02-kawaii-f07-pixel-badge-5",
+    "c02-kawaii-f07-pixel-badge-6",
+    "c02-kawaii-f07-pixel-badge-7",
+    "c02-kawaii-f07-pixel-badge-8",
+    "c02-kawaii-f07-pixel-badge-9",
+    "c02-kawaii-f07-pixel-badge-10",
+    "c02-kawaii-f07-pixel-badge-11",
+    "c02-kawaii-f07-pixel-badge-12",
+    "c02-kawaii-f07-pixel-badge-13",
+    "c02-kawaii-f07-pixel-badge-14",
+    "c02-kawaii-f07-pixel-badge-15",
+    "c02-kawaii-f07-pixel-badge-16",
+    "c02-kawaii-f07-pixel-badge-17",
+    "c02-kawaii-f07-pixel-badge-18",
+    "c02-kawaii-f07-pixel-badge-19",
+    "c02-kawaii-f07-pixel-badge-20",
+    "c02-kawaii-f07-pixel-badge-21",
+    "c02-kawaii-f07-pixel-badge-22",
+    "c02-kawaii-act-related-card-2",
+    "c02-kawaii-act-related-card-3",
+    "c02-kawaii-act-related-card-4",
+    "c02-kawaii-act-pixel-draw",
+    "c02-kawaii-act-pixel-set-sketch",
+    "c02-thoya-p00-free-card-1",
+    "c02-thoya-p00-kraft-bag",
+    "c02-thoya-p00-random-paper",
+    "c02-thoya-p10-badge-1",
+    "c02-thoya-p10-badge-2",
+    "c02-thoya-p10-badge-3",
+    "c02-thoya-p10-badge-4",
+    "c02-thoya-p11-badge-set-1",
+    "c02-thoya-p11-badge-set-2",
+    "c02-thoya-p11-gift-book",
+    "c02-thoya-p11-stand-1",
+    "c02-thoya-p11-stand-2",
+    "c02-thoya-p11-stand-3",
+    "c02-thoya-p11-stand-4",
+    "c02-thoya-p11-stand-5",
+    "c02-thoya-p11-stand-6",
+    "c02-thoya-p11-stand-7",
+    "c02-thoya-p11-stand-8",
+    "c02-thoya-p11-stand-9",
+    "c02-thoya-p11-stand-10",
+    "c02-thoya-p11-stand-11",
+    "c02-thoya-p11-stand-12",
+    "c02-thoya-p11-stand-13",
+    "c02-thoya-p11-stand-14",
+    "c02-thoya-p11-stand-15",
+    "c02-thoya-p20-gift-badge",
+    "c03-caisena-p11-gift-postcard-1",
+    "c03-caisena-p11-gift-postcard-2",
+    "c03-caisena-p11-gift-postcard-set",
+    "c04-bc-thick-acrylic-white-ears",
+    "c04-bc-foil-card-white-ears",
+    "c04-bc-thick-acrylic-green-glasses",
+    "c04-bc-foil-card-green-glasses",
+    "c04-bc-thick-acrylic-green-ears",
+    "c04-bc-foil-card-green-ears",
+    "c04-bc-glitter-sticker-pack",
+    "c04-bc-foil-card-set",
+    "c04-bc-acrylic-shikishi-purple-hair",
+    "c04-bc-acrylic-shikishi-white-ears",
+    "c04-bc-acrylic-shikishi-green-glasses",
+    "c04-bc-pet-sticker-pack",
+    "c04-bc-small-card-set",
+    "c04-bc-instax-set",
+    "c04-bc-checkin-stick-check",
+    "c04-bc-checkin-stick-cross",
+    "c04-bc-checkin-stick-plain",
+    "c04-bc-clear-card-single",
+    "c04-bc-clear-card-group",
+    "c04-bc-square-card-gift-set",
+    "c05-wwc-blanket",
+    "c05-wwc-canvasbag",
+    "c05-wwc-token-gold",
+    "c05-wwc-token-silver",
+    "c05-wwc-token-set",
+    "c05-wwc-pet-sticker-01",
+    "c05-wwc-pet-sticker-02",
+    "c05-wwc-pet-sticker-03",
+    "c05-wwc-pet-sticker-04",
+    "c05-wwc-stationery-set",
+    "c05-wwc-mini-human-01",
+    "c05-wwc-mini-human-02",
+    "c05-wwc-mini-human-03",
+    "c05-wwc-mini-human-04",
+    "c05-wwc-mini-human-05",
+    "c05-wwc-mini-human-06",
+    "c05-wwc-mini-human-07",
+    "c05-wwc-display-box",
+    "c05-wwc-badge-frame-01",
+    "c05-wwc-badge-frame-02",
+    "c05-wwc-large-clearcard-01",
+    "c05-wwc-large-clearcard-02",
+    "c05-wwc-stamp-01",
+    "c05-wwc-stamp-02",
+    "c05-wwc-stamp-03",
+    "c05-wwc-stamp-04",
+    "c05-wwc-stamp-05",
+    "c05-wwc-stamp-06",
+    "c05-wwc-stamp-07",
+    "c05-wwc-stamp-08",
+    "c05-wwc-stamp-09",
+    "c05-wwc-stamp-10",
+    "c05-wwc-badge38-fullset",
+    "c05-wwc-gift-bag-01",
+    "c05-wwc-gift-bag-02",
+    "c05-wwc-gift-photostick",
+    "c05-wwc-gift-canvasbag",
+    "c05-wwc-gift-blanket",
+    "c05-wwc-gift-paper-01",
+    "c05-wwc-gift-paper-02",
+    "c05-wwc-gift-paper-03",
+    "c05-wwc-gift-acrylic-bean-01",
+    "c05-wwc-gift-acrylic-bean-02",
+    "c05-wwc-gift-acrylic-bean-03",
+    "c05-wwc-gift-acrylic-bean-04",
+    "c05-wwc-gift-acrylic-bean-05",
+    "c05-az-fingertip-postcard",
+    "c05-az-fingertip-bookmark",
+    "c05-az-fingertip-badge",
+    "c06-p2-shikishi-1",
+    "c06-p2-shikishi-2",
+    "c06-p2-shikishi-3",
+    "c06-p3-gacha-single",
+    "c06-p3-gacha-box",
+    "c06-p4-tissue-box",
+    "c06-p5-blanket",
+    "c06-p5-silver-postcard",
+    "c06-p6-mini-album",
+    "c06-p7-investigation-board",
+    "c06-p8-suit-badge-3",
+    "c06-p11-fridge-magnet-3",
+    "c06-p11-stand-animal",
+    "c06-electronic-p1-bagel-gacha-1",
+    "c06-electronic-p1-bagel-gacha-2",
+    "c06-electronic-p1-bagel-gacha-3",
+    "c06-electronic-p1-bagel-gacha-4",
+    "c06-electronic-p1-bagel-gacha-5",
+    "c06-electronic-p1-bagel-gacha-6",
+    "c06-electronic-p1-tissue-box",
+    "c06-electronic-p1-zero-board",
+    "c06-electronic-p2-suit-badge-2",
+    "c06-electronic-p2-suit-badge-5",
+    "c06-electronic-p2-suit-charm-1",
+    "c06-electronic-p2-suit-charm-3",
+    "c06-electronic-p4-band-postcard",
+    "c06-electronic-p4-band-blanket",
+    "c06-electronic-p4-band-cd",
+    "c06-electronic-p6-gift-random-card-1",
+    "c06-electronic-p6-gift-random-card-2",
+    "c06-electronic-p6-gift-card-pair",
+    "c06-electronic-p6-gift-sketch",
+    "c07-via-free-instax-1",
+    "c07-via-free-instax-2",
+    "c07-via-free-instax-3",
+    "c07-via-exchange-genderbend-black",
+    "c07-via-exchange-genderbend-blond",
+    "c09-bw-coaster-0",
+    "c09-bw-coaster-1",
+    "c09-bw-coaster-2",
+    "c09-bw-coaster-3",
+    "c09-bw-coaster-4",
+    "c09-bw-coaster-5",
+    "c09-bw-coaster-6",
+    "c09-qq-stamps",
+    "c09-qq-pet",
+    "c09-qq-chain-0",
+    "c09-qq-chain-1",
+    "c09-qq-chain-2",
+    "c09-qq-chain-3",
+    "c09-film-2-10",
+    "c09-film-3-6",
+    "c09-film-4-1",
+    "c09-film-4-2",
+    "c09-film-4-3",
+    "c09-film-4-4",
+    "c09-film-4-5",
+    "c09-film-4-6",
+    "c09-film-4-8",
+    "c09-film-5-1",
+    "c09-film-5-2",
+    "c09-film-5-4",
+    "c09-film-5-5",
+    "c09-film-5-6",
+    "c09-film-5-7",
+    "c09-film-5-8",
+    "c09-film-5-9",
+    "c09-film-5-10",
+    "c09-film-6-3",
+    "c09-film-6-4",
+    "c09-film-6-5",
+    "c09-film-6-9",
+    "c09-film-6-10",
+    "c09-free-badge-10",
+    "c09-free-charm-10",
+    "c09-buygift-stand-9",
+    "c09-film-complete-set"
+  ],
+  "proposals": [
+    {
+      "id": "c02-kawaii-f05-face-card-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-card-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-card-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-card-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-card-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-card-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-card-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "套组实图含绿色长发千夏、黑发南宫羽及爱芮人形/机体四幅，去重为三人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-coaster-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-coaster-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-coaster-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-coaster-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-coaster-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-coaster-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-coaster-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-coaster-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-badge-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-badge-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-badge-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-badge-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-badge-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-badge-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-badge-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-badge-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-clip-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-clip-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-clip-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-clip-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-clip-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-clip-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-clip-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-clip-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-charm-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-charm-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-charm-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-charm-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-charm-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-charm-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-charm-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-charm-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "逐图检查搓脸脸系列；与同页有名字的妄想天使对应，粉发人形和黑粉机体均是爱芮，不重复算人。"
+    },
+    {
+      "id": "c02-kawaii-f05-face-character-set",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f05-face-character-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-05.webp"
+      ],
+      "reason": "缩图展示系列全部内容，但商品是单角色SET且未明确选择哪人，不能据总图给单人选项标成三人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-fridge-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "苍角"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-fridge-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-6",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-7",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-7.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-8",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-8.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-9",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-9.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "苍角"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-11",
+      "oldCharacters": [],
+      "newCharacters": [
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-11.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-12",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-12.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-13",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-13.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-14",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-14.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-15",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-15.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-16",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-16.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-17",
+      "oldCharacters": [],
+      "newCharacters": [
+        "可琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-17.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-18",
+      "oldCharacters": [],
+      "newCharacters": [
+        "丽娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-18.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-19",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-19.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-20",
+      "oldCharacters": [],
+      "newCharacters": [
+        "妮可"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-20.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-21",
+      "oldCharacters": [],
+      "newCharacters": [
+        "安比"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-21.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-f07-pixel-badge-22",
+      "oldCharacters": [],
+      "newCharacters": [
+        "猫又"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/products/c02-kawaii-f07-pixel-badge-22.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii/frame-07.webp"
+      ],
+      "reason": "像素头像逐款视觉核对；多款图内印有英文名，结合对应发型、服饰和同页角色字样确认。叶瞬光两种发色仍为同一人。"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/menu-1.webp"
+      ],
+      "reason": "同作者洋装与旗袍系列图对应铃，图案分别为短发与盘发换装；不是按盘发外观误认成青衣。"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/menu-1.webp"
+      ],
+      "reason": "同作者洋装与旗袍系列图对应铃，图案分别为短发与盘发换装；不是按盘发外观误认成青衣。"
+    },
+    {
+      "id": "c02-kawaii-act-related-card-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/products/c02-kawaii-act-related-card-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/menu-1.webp"
+      ],
+      "reason": "黑色鼠耳、短黑发红色发尾与紧身战斗服和同页Jane商品图一致。"
+    },
+    {
+      "id": "c02-kawaii-act-pixel-draw",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/products/c02-kawaii-act-pixel-draw.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/menu-1.webp"
+      ],
+      "reason": "该项为随机抽奖活动图，展示角色池不等于一次取得多人制品，保留活动选项空角色。"
+    },
+    {
+      "id": "c02-kawaii-act-pixel-set-sketch",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光",
+        "仪玄",
+        "薇薇安",
+        "铃",
+        "哲",
+        "简·杜",
+        "赛斯",
+        "星见雅",
+        "蕾米埃尔",
+        "浅羽悠真",
+        "莱特",
+        "可琳",
+        "艾莲",
+        "莱卡恩",
+        "安比",
+        "妮可",
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/products/c02-kawaii-act-pixel-set-sketch.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-kawaii-activities/menu-1.webp"
+      ],
+      "reason": "18张像素小卡全套实图逐排检查并读取姓名；叶瞬光两形态去重后17人。"
+    },
+    {
+      "id": "c02-thoya-p00-free-card-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安",
+        "雨果",
+        "克拉蕾",
+        "诺姆",
+        "维琳娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p00-free-card-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "menu-2左上角方卡清晰画五头像并逐个标Vivian/Hugo/Claref/Norma/Velina。"
+    },
+    {
+      "id": "c02-thoya-p00-kraft-bag",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p00-kraft-bag.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "纸袋/随机赠纸活动示意未展示可可靠识别的具体人物。"
+    },
+    {
+      "id": "c02-thoya-p00-random-paper",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p00-random-paper.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "纸袋/随机赠纸活动示意未展示可可靠识别的具体人物。"
+    },
+    {
+      "id": "c02-thoya-p10-badge-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p10-badge-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "原菜单虚狩线稿四款，与同页各人的头像及邻接具名商品图核对；末款为蕾米埃尔而非挽昼。"
+    },
+    {
+      "id": "c02-thoya-p10-badge-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p10-badge-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "原菜单虚狩线稿四款，与同页各人的头像及邻接具名商品图核对；末款为蕾米埃尔而非挽昼。"
+    },
+    {
+      "id": "c02-thoya-p10-badge-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p10-badge-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "原菜单虚狩线稿四款，与同页各人的头像及邻接具名商品图核对；末款为蕾米埃尔而非挽昼。"
+    },
+    {
+      "id": "c02-thoya-p10-badge-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p10-badge-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "原菜单虚狩线稿四款，与同页各人的头像及邻接具名商品图核对；末款为蕾米埃尔而非挽昼。"
+    },
+    {
+      "id": "c02-thoya-p11-badge-set-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-badge-set-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c02-thoya-p11-badge-set-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-badge-set-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c02-thoya-p11-gift-book",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣",
+        "安比",
+        "莱卡恩"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-gift-book.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "折页本展示多张档案，青衣全身图以及ANBY/LYCAON栏可确认；其余微小图无法全部可靠识别。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "青衣"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-6",
+      "oldCharacters": [],
+      "newCharacters": [
+        "比利"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-7",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-7.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-8",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-8.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-9",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-9.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-11",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-11.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-12",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-12.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-13",
+      "oldCharacters": [],
+      "newCharacters": [
+        "可琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-13.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-14",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-14.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p11-stand-15",
+      "oldCharacters": [],
+      "newCharacters": [
+        "丽娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p11-stand-15.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "放大QQ人区域逐一核对，并与同页相同画稿的合影透卡及明确姓名角色图对照。"
+    },
+    {
+      "id": "c02-thoya-p20-gift-badge",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/products/c02-thoya-p20-gift-badge.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c02-thoyadoggy/menu-2.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c03-caisena-p11-gift-postcard-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/menu-11.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c03-caisena-p11-gift-postcard-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星期日"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/menu-11.webp"
+      ],
+      "reason": "原图中蓝发人物有金色羽翼光环，背景写Sunday，抱着两只角色玩偶；为星穹铁道星期日，并非绝区零人物。"
+    },
+    {
+      "id": "c03-caisena-p11-gift-postcard-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星期日",
+        "蕾米埃尔"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c03-caisena/menu-11.webp"
+      ],
+      "reason": "三张全套实图，中间Sunday和右侧蕾米埃尔确认，左侧灰黑发侧躺人物未能可靠识别。"
+    },
+    {
+      "id": "c04-bc-thick-acrylic-white-ears",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-thick-acrylic-white-ears.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-1.webp"
+      ],
+      "reason": "原图白蓝兽耳、紫色眼睛，与卡面Seth字样及角色同款画像对应。 白发兽耳人物经再次放大红色签名读为Severian，金瞳长蓝白发，对应赛维里安，已纠正小图误读。"
+    },
+    {
+      "id": "c04-bc-foil-card-white-ears",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-foil-card-white-ears.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-4.webp"
+      ],
+      "reason": "最后放大原卡复核红色签名字样为Severian（金瞳、长蓝白发），不是Seth；同画稿归赛维里安。 白发兽耳人物经再次放大红色签名读为Severian，金瞳长蓝白发，对应赛维里安，已纠正小图误读。"
+    },
+    {
+      "id": "c04-bc-thick-acrylic-green-glasses",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-thick-acrylic-green-glasses.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-1.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-foil-card-green-glasses",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-foil-card-green-glasses.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-4.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-thick-acrylic-green-ears",
+      "oldCharacters": [],
+      "newCharacters": [
+        "凯撒"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-thick-acrylic-green-ears.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-1.webp"
+      ],
+      "reason": "卡面写Caesar；绿发兽耳状发束、红色菱形发饰与同款紫色单色画稿一致。"
+    },
+    {
+      "id": "c04-bc-foil-card-green-ears",
+      "oldCharacters": [],
+      "newCharacters": [
+        "凯撒"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-foil-card-green-ears.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-4.webp"
+      ],
+      "reason": "卡面写Caesar；绿发兽耳状发束、红色菱形发饰与同款紫色单色画稿一致。"
+    },
+    {
+      "id": "c04-bc-glitter-sticker-pack",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安",
+        "莱特",
+        "蕾米埃尔",
+        "希希芙",
+        "凯撒"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-glitter-sticker-pack.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-3.webp"
+      ],
+      "reason": "逐个对照同页五张具名烫色卡及同画稿，套组包含五个不同角色。 白发兽耳人物经再次放大红色签名读为Severian，金瞳长蓝白发，对应赛维里安，已纠正小图误读。"
+    },
+    {
+      "id": "c04-bc-foil-card-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安",
+        "莱特",
+        "蕾米埃尔",
+        "希希芙",
+        "凯撒"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-foil-card-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-4.webp"
+      ],
+      "reason": "逐个对照同页五张具名烫色卡及同画稿，套组包含五个不同角色。 白发兽耳人物经再次放大红色签名读为Severian，金瞳长蓝白发，对应赛维里安，已纠正小图误读。"
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-purple-hair",
+      "oldCharacters": [],
+      "newCharacters": [
+        "凯撒"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-acrylic-shikishi-purple-hair.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-5.webp"
+      ],
+      "reason": "卡面写Caesar；绿发兽耳状发束、红色菱形发饰与同款紫色单色画稿一致。"
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-white-ears",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-acrylic-shikishi-white-ears.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-5.webp"
+      ],
+      "reason": "最后放大原卡复核红色签名字样为Severian（金瞳、长蓝白发），不是Seth；同画稿归赛维里安。 白发兽耳人物经再次放大红色签名读为Severian，金瞳长蓝白发，对应赛维里安，已纠正小图误读。"
+    },
+    {
+      "id": "c04-bc-acrylic-shikishi-green-glasses",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-acrylic-shikishi-green-glasses.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-5.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-pet-sticker-pack",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-pet-sticker-pack.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-small-card-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-small-card-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-instax-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-instax-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-checkin-stick-check",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-checkin-stick-check.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-checkin-stick-cross",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-checkin-stick-cross.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-checkin-stick-plain",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-checkin-stick-plain.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-clear-card-single",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-clear-card-single.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "卡面可读Lighter；绿色调短发、墨镜与红围巾为同一角色换装/不同色调。"
+    },
+    {
+      "id": "c04-bc-clear-card-group",
+      "oldCharacters": [],
+      "newCharacters": [
+        "凯撒",
+        "莱特",
+        "露西",
+        "派派",
+        "柏妮思"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-clear-card-group.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-2.webp"
+      ],
+      "reason": "放大原图透卡区域可见五个小人：绿发凯撒、墨镜莱特、帽饰露西、浅金发派派及双马尾柏妮思；猪形搭配并未当作额外人物。"
+    },
+    {
+      "id": "c04-bc-square-card-gift-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安",
+        "莱特",
+        "蕾米埃尔",
+        "希希芙",
+        "凯撒"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/products/c04-bc-square-card-gift-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c04-blackcat/menu-7.webp"
+      ],
+      "reason": "逐个对照同页五张具名烫色卡及同画稿，套组包含五个不同角色。 白发兽耳人物经再次放大红色签名读为Severian，金瞳长蓝白发，对应赛维里安，已纠正小图误读。"
+    },
+    {
+      "id": "c05-wwc-blanket",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-blanket.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "毛毯和帆布包A/B两面图中是妄想天使三人，B面围边各一人，A面同三人坐车。"
+    },
+    {
+      "id": "c05-wwc-canvasbag",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-canvasbag.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "毛毯和帆布包A/B两面图中是妄想天使三人，B面围边各一人，A面同三人坐车。"
+    },
+    {
+      "id": "c05-wwc-token-gold",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-token-gold.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "金色令牌图含白长发、金瞳、仪玄额饰；同图可见仪玄风格标志。"
+    },
+    {
+      "id": "c05-wwc-token-silver",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-token-silver.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "银色令牌图为叶瞬光白发形态，红色眼睛与发饰。"
+    },
+    {
+      "id": "c05-wwc-token-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄",
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-token-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "令牌套装清楚包含两张分别为仪玄和叶瞬光的画稿。"
+    },
+    {
+      "id": "c05-wwc-pet-sticker-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲",
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-pet-sticker-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "已放大整版贴纸：左侧黑发鲨尾艾莲（多种换装）、白狼莱卡恩、金发雨果；上方小头像对应相同三人。"
+    },
+    {
+      "id": "c05-wwc-pet-sticker-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果",
+        "薇薇安",
+        "赛斯",
+        "简·杜",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-pet-sticker-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "放大整版图：警服雨果和薇薇安与同作者38款编号23/24具名头像一致；下方有赛斯与简，圆头像还有悠真。"
+    },
+    {
+      "id": "c05-wwc-pet-sticker-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特",
+        "星见雅",
+        "浅羽悠真",
+        "维琳娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-pet-sticker-03.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "放大整版图：鼓手莱特红围巾，星见雅兽耳，悠真黄色额饰，白发长辫维琳娜与同作者编号04/28具名图一致。"
+    },
+    {
+      "id": "c05-wwc-pet-sticker-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱特",
+        "薇薇安",
+        "哲",
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-pet-sticker-04.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "放大整版贴纸，可见莱特墨镜、薇薇安紫发短帽、灰发哲及蓝黑发黄额饰悠真，多种服装重复不新增人名。"
+    },
+    {
+      "id": "c05-wwc-stationery-set",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "星见雅",
+        "安比",
+        "耀嘉音",
+        "艾莲",
+        "浅羽悠真",
+        "雨果",
+        "薇薇安",
+        "克拉蕾",
+        "诺姆",
+        "维琳娜",
+        "莱卡恩"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stationery-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-2.webp"
+      ],
+      "reason": "文具套组原图展示10张贴纸、多张卡与套装外壳；按可看清画稿确认这些角色，极小局部仍有未明确人物。"
+    },
+    {
+      "id": "c05-wwc-mini-human-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "淡绿色头发、绿色三角发饰和妄想天使同图角色相符。"
+    },
+    {
+      "id": "c05-wwc-mini-human-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "黑发红色蝶形/耳饰与同页妄想天使具名原图相符。"
+    },
+    {
+      "id": "c05-wwc-mini-human-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "耀嘉音"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-03.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "黑紫双色双束发、圆耳饰与同作者38款中耀嘉音头部及衣着一致。"
+    },
+    {
+      "id": "c05-wwc-mini-human-04",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-04.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c05-wwc-mini-human-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-05.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "粉发人形与黑粉机体两种形态，均与同页妄想天使原图对应爱芮。"
+    },
+    {
+      "id": "c05-wwc-mini-human-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-06.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "粉发人形与黑粉机体两种形态，均与同页妄想天使原图对应爱芮。"
+    },
+    {
+      "id": "c05-wwc-mini-human-07",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-mini-human-07.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c05-wwc-display-box",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-display-box.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "此项为展示盒或吧唧框；内置照片/徽章是摆拍示范，不把示例插入物当作框商品的人物。"
+    },
+    {
+      "id": "c05-wwc-badge-frame-01",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-badge-frame-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "此项为展示盒或吧唧框；内置照片/徽章是摆拍示范，不把示例插入物当作框商品的人物。"
+    },
+    {
+      "id": "c05-wwc-badge-frame-02",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-badge-frame-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "此项为展示盒或吧唧框；内置照片/徽章是摆拍示范，不把示例插入物当作框商品的人物。"
+    },
+    {
+      "id": "c05-wwc-large-clearcard-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲",
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-large-clearcard-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "放大透卡可确认鲨尾艾莲、白狼莱卡恩、金发雨果；边缘还有未可靠辨明的小头像。"
+    },
+    {
+      "id": "c05-wwc-large-clearcard-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾莲",
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-large-clearcard-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "放大透卡可确认鲨尾艾莲、白狼莱卡恩、金发雨果；边缘还有未可靠辨明的小头像。"
+    },
+    {
+      "id": "c05-wwc-stamp-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "邮票画稿印Von Lycaon并含白狼与金发雨果，二人并列。"
+    },
+    {
+      "id": "c05-wwc-stamp-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "金色长刘海、西装与同页具名雨果头像一致，邮票只见一人。"
+    },
+    {
+      "id": "c05-wwc-stamp-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-03.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "蓝紫色短卷发、单侧花饰，与同页标名薇薇安的25号同画稿对应。"
+    },
+    {
+      "id": "c05-wwc-stamp-04",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-04.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c05-wwc-stamp-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "维琳娜",
+        "Fairy"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-05.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "灰白发长辫维琳娜与同页04/28具名头像相符，左侧是Fairy同心圆眼球标志。"
+    },
+    {
+      "id": "c05-wwc-stamp-06",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-06.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "与该页mini人物款01为同款千夏淡绿发造型。"
+    },
+    {
+      "id": "c05-wwc-stamp-07",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-07.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "粉发与绿色三角发饰妄想天使造型，和同页原图对应。"
+    },
+    {
+      "id": "c05-wwc-stamp-08",
+      "oldCharacters": [],
+      "newCharacters": [
+        "南宫羽"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-08.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "黑发红饰和同页妄想天使原图对应。"
+    },
+    {
+      "id": "c05-wwc-stamp-09",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-09.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "Dreamening Angel邮票清楚画三人坐紫色车，逐个对应千夏、南宫羽、爱芮。"
+    },
+    {
+      "id": "c05-wwc-stamp-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "洛克茜",
+        "克拉蕾"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-stamp-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp",
+        "evidence/bulk-character-bd-review/roxy-official.jpg"
+      ],
+      "reason": "与官方洛克茜立绘交叉确认左侧薄荷短发、红瞳、黑框眼镜、尖角头箍；右侧金发红瞳为克拉蕾，不再把同页另一个绿发画稿视为同人。"
+    },
+    {
+      "id": "c05-wwc-badge38-fullset",
+      "oldCharacters": [],
+      "newCharacters": [
+        "薇薇安",
+        "雨果",
+        "克拉蕾",
+        "维琳娜",
+        "诺姆",
+        "莱卡恩",
+        "蕾米埃尔",
+        "哲",
+        "浅羽悠真",
+        "星见雅",
+        "耀嘉音",
+        "安比",
+        "艾莲",
+        "爱丽丝",
+        "浮波柚叶",
+        "铃",
+        "伊芙琳",
+        "赛维里安",
+        "狛野真斗",
+        "莱特",
+        "简·杜",
+        "般岳",
+        "艾尔妲"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-badge38-fullset.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "逐个读取原图38款具名编号，与同画稿对应；多款换装去重。原图第06放大可读艾尔妲·挽昼，按具体人物加入艾尔妲。 第38号姓名微小，未将其并入洛克茜，也暂不扩充该姓名标签。"
+    },
+    {
+      "id": "c05-wwc-gift-bag-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "蕾米埃尔",
+        "仪玄",
+        "叶瞬光",
+        "般岳",
+        "星见雅"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-bag-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "满赠纸袋正面展示虚狩海报拼图，可确认五人；另面与折边是否还有人无法完整看清。"
+    },
+    {
+      "id": "c05-wwc-gift-bag-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "薇薇安",
+        "雨果",
+        "克拉蕾",
+        "诺姆",
+        "维琳娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-bag-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "两面纸袋分别显示妄想天使三人坐车、罗斯凯利法五人组，同作者具名全套图可对应。"
+    },
+    {
+      "id": "c05-wwc-gift-photostick",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-photostick.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "黑灰/蓝发两人配合原图法厄同主题，画稿对应哲与铃的换装。"
+    },
+    {
+      "id": "c05-wwc-gift-canvasbag",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-canvasbag.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "毛毯和帆布包A/B两面图中是妄想天使三人，B面围边各一人，A面同三人坐车。"
+    },
+    {
+      "id": "c05-wwc-gift-blanket",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-blanket.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "毛毯和帆布包A/B两面图中是妄想天使三人，B面围边各一人，A面同三人坐车。"
+    },
+    {
+      "id": "c05-wwc-gift-paper-01",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-paper-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c05-wwc-gift-paper-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-paper-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "黑灰/蓝发两人配合原图法厄同主题，画稿对应哲与铃的换装。"
+    },
+    {
+      "id": "c05-wwc-gift-paper-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-paper-03.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "图内清楚写LYCAON与HUGO，并有白狼与金发人物。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-01",
+      "oldCharacters": [],
+      "newCharacters": [
+        "耀嘉音"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-acrylic-bean-01.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "原menu-2动物塑粒旁逐个列耀嘉音、雨果、千夏、浅羽悠真、苍角，与五只动物发色/饰物及顺序核对。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-02",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-acrylic-bean-02.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "原menu-2动物塑粒旁逐个列耀嘉音、雨果、千夏、浅羽悠真、苍角，与五只动物发色/饰物及顺序核对。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-03",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-acrylic-bean-03.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "原menu-2动物塑粒旁逐个列耀嘉音、雨果、千夏、浅羽悠真、苍角，与五只动物发色/饰物及顺序核对。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-04",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-acrylic-bean-04.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "原menu-2动物塑粒旁逐个列耀嘉音、雨果、千夏、浅羽悠真、苍角，与五只动物发色/饰物及顺序核对。"
+    },
+    {
+      "id": "c05-wwc-gift-acrylic-bean-05",
+      "oldCharacters": [],
+      "newCharacters": [
+        "苍角"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-wwc-gift-acrylic-bean-05.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/supplement-gifts.webp"
+      ],
+      "reason": "原menu-2动物塑粒旁逐个列耀嘉音、雨果、千夏、浅羽悠真、苍角，与五只动物发色/饰物及顺序核对。"
+    },
+    {
+      "id": "c05-az-fingertip-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-az-fingertip-postcard.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/az-menu-1.webp"
+      ],
+      "reason": "三件同图制品均有白狼莱卡恩和金发雨果两人，非一人正反面。"
+    },
+    {
+      "id": "c05-az-fingertip-bookmark",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-az-fingertip-bookmark.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/az-menu-1.webp"
+      ],
+      "reason": "三件同图制品均有白狼莱卡恩和金发雨果两人，非一人正反面。"
+    },
+    {
+      "id": "c05-az-fingertip-badge",
+      "oldCharacters": [],
+      "newCharacters": [
+        "莱卡恩",
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/products/c05-az-fingertip-badge.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c05-wawacai/az-menu-1.webp"
+      ],
+      "reason": "三件同图制品均有白狼莱卡恩和金发雨果两人，非一人正反面。"
+    },
+    {
+      "id": "c06-p2-shikishi-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p2-shikishi-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-2.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c06-p2-shikishi-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p2-shikishi-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-2.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c06-p2-shikishi-3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p2-shikishi-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-2.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c06-p3-gacha-single",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p3-gacha-single.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-3.webp"
+      ],
+      "reason": "六款/全版图中可确认法厄同两人、妄想天使三人与挽昼三分体；其余三个独立头像尚未可靠确认。随机单抽仅指展示候选池，不能理解为一次取得全部人物。"
+    },
+    {
+      "id": "c06-p3-gacha-box",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p3-gacha-box.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-3.webp"
+      ],
+      "reason": "六款/全版图中可确认法厄同两人、妄想天使三人与挽昼三分体；其余三个独立头像尚未可靠确认。随机单抽仅指展示候选池，不能理解为一次取得全部人物。"
+    },
+    {
+      "id": "c06-p4-tissue-box",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p4-tissue-box.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-4.webp"
+      ],
+      "reason": "六款/全版图中可确认法厄同两人、妄想天使三人与挽昼三分体；其余三个独立头像尚未可靠确认。随机单抽仅指展示候选池，不能理解为一次取得全部人物。"
+    },
+    {
+      "id": "c06-p5-blanket",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p5-blanket.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-5.webp",
+        "https://zzz.mihoyo.com/character?id=166978"
+      ],
+      "reason": "原菜单明确为乐队PA四挽昼；画面有原身及三分体四个独立人物。已结合官方角色页“我们三人并肩”“你们当然不是她”确认不作单一人形态去重。"
+    },
+    {
+      "id": "c06-p5-silver-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p5-silver-postcard.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-5.webp",
+        "https://zzz.mihoyo.com/character?id=166978"
+      ],
+      "reason": "原菜单明确为乐队PA四挽昼；画面有原身及三分体四个独立人物。已结合官方角色页“我们三人并肩”“你们当然不是她”确认不作单一人形态去重。"
+    },
+    {
+      "id": "c06-p6-mini-album",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p6-mini-album.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-6.webp",
+        "https://zzz.mihoyo.com/character?id=166978"
+      ],
+      "reason": "原菜单明确为乐队PA四挽昼；画面有原身及三分体四个独立人物。已结合官方角色页“我们三人并肩”“你们当然不是她”确认不作单一人形态去重。"
+    },
+    {
+      "id": "c06-p7-investigation-board",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p7-investigation-board.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-7.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c06-p8-suit-badge-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "雨果"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p8-suit-badge-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-8.webp"
+      ],
+      "reason": "西装派对图背景印HUGO VLAD，与同作者雨果金发黑白西装造型对应；单色图不按发色误认席德。"
+    },
+    {
+      "id": "c06-p11-fridge-magnet-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p11-fridge-magnet-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-11.webp"
+      ],
+      "reason": "粉黑机体小动物化，白色菱形额饰、粉色大耳和黑色面罩与爱芮机体造型相符。"
+    },
+    {
+      "id": "c06-p11-stand-animal",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/products/c06-p11-stand-animal.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06/menu-11.webp"
+      ],
+      "reason": "粉黑机体小动物化，白色菱形额饰、粉色大耳和黑色面罩与爱芮机体造型相符。"
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "reason": "原图三个小人分别有长黑弯角、双黑菱形发饰、遮单眼金瞳短发，对应挽昼的三个独立分体。"
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "千夏",
+        "南宫羽",
+        "爱芮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "reason": "挂件主体淡绿发绿色三角饰千夏，下方黑发南宫羽及爱芮机体；同页妄想天使造型可对应。"
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "reason": "原图两人，蓝黑发橙色N型发饰铃与灰发哲；同作者法厄同图明确标WISE&BELLE。"
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-5",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-6",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c06-electronic-p1-tissue-box",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃",
+        "千夏",
+        "南宫羽",
+        "爱芮",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "partial",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-tissue-box.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "reason": "六款/全版图中可确认法厄同两人、妄想天使三人与挽昼三分体；其余三个独立头像尚未可靠确认。随机单抽仅指展示候选池，不能理解为一次取得全部人物。"
+    },
+    {
+      "id": "c06-electronic-p1-zero-board",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p1-zero-board.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c06-electronic-p2-suit-badge-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p2-suit-badge-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-2.webp"
+      ],
+      "reason": "玫瑰西装图背景可读JANE，与黑发灰眼简的性转/换装画稿一致。"
+    },
+    {
+      "id": "c06-electronic-p2-suit-badge-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p2-suit-badge-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-2.webp"
+      ],
+      "reason": "图背景写HARUMASA，黑发黄色额饰及黑金西装与悠真一致。"
+    },
+    {
+      "id": "c06-electronic-p2-suit-charm-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p2-suit-charm-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-2.webp"
+      ],
+      "reason": "图背景写HARUMASA，黑发黄色额饰及黑金西装与悠真一致。"
+    },
+    {
+      "id": "c06-electronic-p2-suit-charm-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p2-suit-charm-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-2.webp"
+      ],
+      "reason": "玫瑰西装图背景可读JANE，与黑发灰眼简的性转/换装画稿一致。"
+    },
+    {
+      "id": "c06-electronic-p4-band-postcard",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p4-band-postcard.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-4.webp",
+        "https://zzz.mihoyo.com/character?id=166978"
+      ],
+      "reason": "原菜单明确为乐队PA四挽昼；画面有原身及三分体四个独立人物。已结合官方角色页“我们三人并肩”“你们当然不是她”确认不作单一人形态去重。"
+    },
+    {
+      "id": "c06-electronic-p4-band-blanket",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p4-band-blanket.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-4.webp",
+        "https://zzz.mihoyo.com/character?id=166978"
+      ],
+      "reason": "原菜单明确为乐队PA四挽昼；画面有原身及三分体四个独立人物。已结合官方角色页“我们三人并肩”“你们当然不是她”确认不作单一人形态去重。"
+    },
+    {
+      "id": "c06-electronic-p4-band-cd",
+      "oldCharacters": [],
+      "newCharacters": [
+        "挽昼",
+        "艾尔妲",
+        "林德薇恩",
+        "德蕾琪娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p4-band-cd.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-4.webp",
+        "https://zzz.mihoyo.com/character?id=166978"
+      ],
+      "reason": "原菜单明确为乐队PA四挽昼；画面有原身及三分体四个独立人物。已结合官方角色页“我们三人并肩”“你们当然不是她”确认不作单一人形态去重。"
+    },
+    {
+      "id": "c06-electronic-p6-gift-random-card-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p6-gift-random-card-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-6.webp"
+      ],
+      "reason": "同作者C06/menu-2明确写哲铃衍射卡一对，此款为灰发戴帽的哲。"
+    },
+    {
+      "id": "c06-electronic-p6-gift-random-card-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p6-gift-random-card-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-6.webp"
+      ],
+      "reason": "同作者C06/menu-2明确写哲铃衍射卡一对，此款为蓝发的铃。"
+    },
+    {
+      "id": "c06-electronic-p6-gift-card-pair",
+      "oldCharacters": [],
+      "newCharacters": [
+        "哲",
+        "铃"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p6-gift-card-pair.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-6.webp"
+      ],
+      "reason": "套装明确两张哲铃衍射卡，原图上有二人。"
+    },
+    {
+      "id": "c06-electronic-p6-gift-sketch",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/products/c06-electronic-p6-gift-sketch.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c06-electronic/menu-6.webp"
+      ],
+      "reason": "图片仅为签绘文字，未指定角色。"
+    },
+    {
+      "id": "c07-via-free-instax-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/products/c07-via-free-instax-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/menu-2.webp"
+      ],
+      "reason": "白长发、金瞳、兽耳，与同页写Severian Lowell的邮票/无料画像一致。"
+    },
+    {
+      "id": "c07-via-free-instax-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/products/c07-via-free-instax-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/menu-2.webp"
+      ],
+      "reason": "黑长发狐耳红瞳，与同页Miyabi画像对应。"
+    },
+    {
+      "id": "c07-via-free-instax-3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/products/c07-via-free-instax-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/menu-2.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c07-via-exchange-genderbend-black",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/products/c07-via-exchange-genderbend-black.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/menu-2.webp"
+      ],
+      "reason": "原图写此两图性转，黑发兽耳图背景MIYABI，与星见雅特征对应。"
+    },
+    {
+      "id": "c07-via-exchange-genderbend-blond",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊芙琳"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/products/c07-via-exchange-genderbend-blond.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c07-via/menu-2.webp"
+      ],
+      "reason": "原图写此两图性转，金发蓝瞳图背景EVELYN，服装与伊芙琳对应。"
+    },
+    {
+      "id": "c09-bw-coaster-0",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-0.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c09-bw-coaster-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c09-bw-coaster-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp"
+      ],
+      "reason": "杯垫线稿额头明确为仪玄标志，长发和发饰一致。"
+    },
+    {
+      "id": "c09-bw-coaster-3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c09-bw-coaster-4",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c09-bw-coaster-5",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c09-bw-coaster-6",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-bw-coaster-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-1.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c09-qq-stamps",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-stamps.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c09-qq-pet",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-pet.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "reason": "已查看单品裁图及所在联系表；现有图示不足以可靠对应具体角色，保留空角色。"
+    },
+    {
+      "id": "c09-qq-chain-0",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-chain-0.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "reason": "珠链/摇摇乐外壳示意，没有人物；不能以可搭配的角色粒推定该外壳人物。"
+    },
+    {
+      "id": "c09-qq-chain-1",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-chain-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "reason": "珠链/摇摇乐外壳示意，没有人物；不能以可搭配的角色粒推定该外壳人物。"
+    },
+    {
+      "id": "c09-qq-chain-2",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-chain-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "reason": "珠链/摇摇乐外壳示意，没有人物；不能以可搭配的角色粒推定该外壳人物。"
+    },
+    {
+      "id": "c09-qq-chain-3",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-qq-chain-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-3.webp"
+      ],
+      "reason": "珠链/摇摇乐外壳示意，没有人物；不能以可搭配的角色粒推定该外壳人物。"
+    },
+    {
+      "id": "c09-film-2-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-2-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-3-6",
+      "oldCharacters": [],
+      "newCharacters": [
+        "波可娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-3-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-4-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "卢西娅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-4-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-4-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "卢西娅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-4-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-4-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "伊德海莉"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-4-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-4-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "爱丽丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-4-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-4-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-4-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-4-6",
+      "oldCharacters": [],
+      "newCharacters": [
+        "狛野真斗"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-4-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-4-8",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛斯"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-4-8.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-1",
+      "oldCharacters": [],
+      "newCharacters": [
+        "奥菲丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-1.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-2",
+      "oldCharacters": [],
+      "newCharacters": [
+        "仪玄"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-2.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "扳机"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "11号"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-6",
+      "oldCharacters": [],
+      "newCharacters": [
+        "琉音"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-6.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-7",
+      "oldCharacters": [],
+      "newCharacters": [
+        "照"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-7.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-8",
+      "oldCharacters": [],
+      "newCharacters": [
+        "橘福福"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-8.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-9",
+      "oldCharacters": [],
+      "newCharacters": [
+        "普罗米娅"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-9.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-5-10",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "uncertain",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-5-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "短黑发蓝眼与铃常见造型存在区别，未见名字或可确认发饰，撤销仅凭发色的猜测。"
+    },
+    {
+      "id": "c09-film-6-3",
+      "oldCharacters": [],
+      "newCharacters": [
+        "希格莉德"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-6-3.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-6-4",
+      "oldCharacters": [],
+      "newCharacters": [
+        "维琳娜"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-6-4.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-6-5",
+      "oldCharacters": [],
+      "newCharacters": [
+        "诺姆"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-6-5.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-6-9",
+      "oldCharacters": [],
+      "newCharacters": [
+        "菲欧妮"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-6-9.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp",
+        "evidence/bulk-character-bd-review/phoenix-official.jpg"
+      ],
+      "reason": "与官方菲欧妮立绘交叉确认：浅金两侧发束、头顶两枚圆形金饰、金瞳及白色服装。"
+    },
+    {
+      "id": "c09-film-6-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "克拉蕾"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-6-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-free-badge-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-free-badge-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-5.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-free-charm-10",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浮波柚叶"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-free-charm-10.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-5.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-buygift-stand-9",
+      "oldCharacters": [],
+      "newCharacters": [
+        "奥菲丝"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-buygift-stand-9.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-5.webp"
+      ],
+      "reason": "逐图核对发型、耳饰及衣服；与其他摊已读具名原图交叉。赛斯为紫瞳浅蓝灰兽耳蓝制服；奥菲丝为橙发及大型机械耳饰；11号为白发橙护目镜，不当成款式编号。"
+    },
+    {
+      "id": "c09-film-complete-set",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "not-character",
+      "evidence": [
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/products/c09-film-complete-set.webp",
+        "/Users/mmj/Projects/redbooks/zzz-fes/dist/assets/c09-noon/menu-4.webp"
+      ],
+      "reason": "珠链/摇摇乐外壳示意，没有人物；不能以可搭配的角色粒推定该外壳人物。"
+    }
+  ],
+  "summary": {
+    "area": "C",
+    "reviewed": 225,
+    "statusCounts": {
+      "confirmed": 175,
+      "uncertain": 27,
+      "not-character": 12,
+      "partial": 11
+    },
+    "withConfirmedCharacters": 186,
+    "multiCharacterEntries": 48,
+    "method": "逐张查看15张带索引联系表；重点多人条目进一步查看原菜单及局部放大，身份参考同作者具名原图和已核验官方角色页。",
+    "limitations": "小尺寸单色线稿、部分二创特殊造型仍留空；partial仅列确认成员，其余不猜。随机池/套组选项并不表示可单买或保证抽取。未改运行数据或页面。"
+  },
+  "extraProposals": [
+    {
+      "id": "c05-wwc-badge38-06",
+      "oldCharacters": [
+        "挽昼"
+      ],
+      "newCharacters": [
+        "艾尔妲"
+      ],
+      "status": "confirmed",
+      "evidence": [
+        "evidence/bulk-character-c-contact/badge06-name-check.png",
+        "assets/c05-wawacai/menu-3.webp"
+      ],
+      "reason": "原菜单06号明确写艾尔妲·挽昼，按具体人物细分，不将共有身份当作独立原身。"
+    }
+  ]
+}

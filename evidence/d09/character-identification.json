@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-26",
+  "products": [
+    {
+      "id": "2026-kv-poster",
+      "name": "2026生日会 KV 海报",
+      "category": "海报",
+      "note": "购物满100元：海报1张＋圆角方卡1张。满150元档另含角色棋子立牌印章1个。满赠赠完即止，原图未说明可循环叠加。",
+      "acquisition": "gift",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "铃",
+        "哲",
+        "蕾米埃尔",
+        "千夏",
+        "邦布"
+      ],
+      "sourceImage": 4,
+      "image": {
+        "src": "assets/d09/products/2026-kv-poster.webp",
+        "alt": "2026生日会 KV 海报 · 摊宣商品图",
+        "sourceWidth": 384,
+        "sourceHeight": 305,
+        "sourcePoster": "assets/d09/menu-4.webp"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "id": "character-stamp",
+      "name": "角色棋子立牌印章",
+      "category": "印章",
+      "note": "购物满150元：海报1张＋圆角方卡1张＋棋子立牌印章1个，满赠赠完即止。展示4种图案，未说明随机或自选。",
+      "acquisition": "gift",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "爱芮",
+        "邦布",
+        "铃",
+        "哲"
+      ],
+      "sourceImage": 4,
+      "image": {
+        "src": "assets/d09/products/character-stamp.webp",
+        "alt": "角色棋子立牌印章 · 摊宣商品图",
+        "sourceWidth": 693,
+        "sourceHeight": 447,
+        "sourcePoster": "assets/d09/menu-4.webp"
+      }
+    },
+    {
+      "id": "freeze-frame-postcards",
+      "name": "世界定格帧明信片套组",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "橘福福"
+      ],
+      "price": 25,
+      "unit": "套",
+      "note": "第三弹（内含6张）；据正式摊宣图2标价；实际售卖产品以现场展示为主。",
+      "groupId": "freeze-frame-postcards",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/d09/products/freeze-frame-postcards.webp",
+        "alt": "世界定格帧明信片套组 · 摊宣商品图",
+        "sourceWidth": 312,
+        "sourceHeight": 244,
+        "sourcePoster": "assets/d09/menu-2.webp"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "id": "remember-light-postcards",
+      "name": "《记住所有光》明信片套组",
+      "category": "明信片",
+      "acquisition": "sale",
+      "characters": [
+        "叶瞬光"
+      ],
+      "price": 18,
+      "unit": "套",
+      "note": "内含6张；据正式摊宣图2标价；实际售卖产品以现场展示为主。",
+      "groupId": "remember-light-postcards",
+      "sourceImage": 2,
+      "image": {
+        "src": "assets/d09/products/remember-light-postcards.webp",
+        "alt": "《记住所有光》明信片套组 · 摊宣商品图",
+        "sourceWidth": 276,
+        "sourceHeight": 249,
+        "sourcePoster": "assets/d09/menu-2.webp"
+      },
+      "characterIdentification": "partial"
+    },
+    {
+      "id": "countdown-card",
+      "name": "倒计时圆角方卡",
+      "category": "卡片",
+      "note": "购物满100元：海报1张＋圆角方卡1张。满150元档另含角色棋子立牌印章1个。满赠赠完即止。",
+      "acquisition": "gift",
+      "price": null,
+      "unit": "",
+      "characters": [
+        "蕾米埃尔",
+        "铃",
+        "哲",
+        "邦布"
+      ],
+      "sourceImage": 4,
+      "image": {
+        "src": "assets/d09/products/countdown-card.webp",
+        "alt": "倒计时圆角方卡 · 摊宣商品图",
+        "sourceWidth": 306,
+        "sourceHeight": 305,
+        "sourcePoster": "assets/d09/menu-4.webp"
+      },
+      "characterIdentification": "partial"
+    }
+  ]
+}

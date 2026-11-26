@@ -1,0 +1,1044 @@
+{
+  "boothFacts": {
+    "number": "C03",
+    "zone": "C",
+    "name": "蔷薇石英",
+    "event": "绝区零FES2026",
+    "venue": "杭州大会展中心",
+    "dates": [],
+    "creator": {
+      "name": "CAISENA",
+      "xhsId": "9962060975",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/64ef84d30000000004027a9b",
+      "verifiedAt": "2026-11-25"
+    },
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ef84d30000000004027a9b/6b011b480000000016031e89?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFLEVqRYYEy8bFQJY-29k6c=&xsec_source=pc_user",
+    "sourceImageCount": 11,
+    "note": "封面及购买须知明确C03蔷薇石英；原图说明摊宣工艺、尺寸仅作示意，具体设计以场贩实物为准。"
+  },
+  "products": [
+    {
+      "id": "c03-caisena-p3-badge",
+      "name": "蕾米埃尔＆铃·双闪烫色吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "note": "58mm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p3-badge.webp",
+        "alt": "蕾米埃尔＆铃·双闪烫色吧唧（原帖局部）",
+        "sourceWidth": 256,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/c03-caisena/menu-3.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p3-ticket",
+      "name": "蕾米埃尔＆铃·对裱逆向镭射票",
+      "category": "卡片",
+      "price": 12,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "note": "21×7cm；原图明确正面、背面，作为同一张票保留。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p3-ticket.webp",
+        "alt": "蕾米埃尔＆铃·对裱逆向镭射票（原帖局部）",
+        "sourceWidth": 598,
+        "sourceHeight": 430,
+        "sourcePoster": "assets/c03-caisena/menu-3.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p3-shikishi",
+      "name": "蕾米埃尔＆铃·流沙边色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "note": "28×14cm。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p3-shikishi.webp",
+        "alt": "蕾米埃尔＆铃·流沙边色纸（原帖局部）",
+        "sourceWidth": 467,
+        "sourceHeight": 239,
+        "sourcePoster": "assets/c03-caisena/menu-3.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p3-acrylic-art",
+      "name": "蕾米埃尔＆铃·亚克力板画",
+      "category": "摆件",
+      "price": 60,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔",
+        "铃"
+      ],
+      "note": "20×11cm；原图展示厚度，保留为一件。",
+      "acquisition": "sale",
+      "sourceImage": 3,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p3-acrylic-art.webp",
+        "alt": "蕾米埃尔＆铃·亚克力板画（原帖局部）",
+        "sourceWidth": 493,
+        "sourceHeight": 348,
+        "sourcePoster": "assets/c03-caisena/menu-3.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p4-badge-1",
+      "name": "蕾米埃尔·双闪烫色吧唧·白衣款",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm，共2款，单个定价。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p4-badge-1.webp",
+        "alt": "蕾米埃尔·双闪烫色吧唧·白衣款（原帖局部）",
+        "sourceWidth": 254,
+        "sourceHeight": 256,
+        "sourcePoster": "assets/c03-caisena/menu-4.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p4-badge-2",
+      "name": "蕾米埃尔·双闪烫色吧唧·黑衣款",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm，共2款，单个定价。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p4-badge-2.webp",
+        "alt": "蕾米埃尔·双闪烫色吧唧·黑衣款（原帖局部）",
+        "sourceWidth": 258,
+        "sourceHeight": 257,
+        "sourcePoster": "assets/c03-caisena/menu-4.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p4-ticket",
+      "name": "蕾米埃尔白衣/黑衣·对裱逆向镭射票",
+      "category": "卡片",
+      "price": 12,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "21×7cm；明确正面白衣、背面黑衣，是一张双面票。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p4-ticket.webp",
+        "alt": "蕾米埃尔白衣/黑衣·对裱逆向镭射票（原帖局部）",
+        "sourceWidth": 600,
+        "sourceHeight": 427,
+        "sourcePoster": "assets/c03-caisena/menu-4.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p4-shikishi-1",
+      "name": "蕾米埃尔·镭射边色纸·白衣款",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "27×14cm，共2款。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p4-shikishi-1.webp",
+        "alt": "蕾米埃尔·镭射边色纸·白衣款（原帖局部）",
+        "sourceWidth": 466,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/c03-caisena/menu-4.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p4-shikishi-2",
+      "name": "蕾米埃尔·镭射边色纸·黑衣款",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "27×14cm，共2款。",
+      "acquisition": "sale",
+      "sourceImage": 4,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p4-shikishi-2.webp",
+        "alt": "蕾米埃尔·镭射边色纸·黑衣款（原帖局部）",
+        "sourceWidth": 466,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/c03-caisena/menu-4.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-badge-1",
+      "name": "蕾米埃尔白羽·双闪烫色吧唧·图示款1",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm，共2款；按原图左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-badge-1.webp",
+        "alt": "蕾米埃尔白羽·双闪烫色吧唧·图示款1（原帖局部）",
+        "sourceWidth": 253,
+        "sourceHeight": 253,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-badge-2",
+      "name": "蕾米埃尔白羽·双闪烫色吧唧·图示款2",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "58mm，共2款；按原图左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-badge-2.webp",
+        "alt": "蕾米埃尔白羽·双闪烫色吧唧·图示款2（原帖局部）",
+        "sourceWidth": 255,
+        "sourceHeight": 253,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-gem-1",
+      "name": "蕾米埃尔·亚克力宝石切·图示款1",
+      "category": "摆件",
+      "price": 30,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "5×8cm，共3款；按原图左至右编号。原帖计价单位写张。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-gem-1.webp",
+        "alt": "蕾米埃尔·亚克力宝石切·图示款1（原帖局部）",
+        "sourceWidth": 167,
+        "sourceHeight": 272,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-gem-2",
+      "name": "蕾米埃尔·亚克力宝石切·图示款2",
+      "category": "摆件",
+      "price": 30,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "5×8cm，共3款；按原图左至右编号。原帖计价单位写张。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-gem-2.webp",
+        "alt": "蕾米埃尔·亚克力宝石切·图示款2（原帖局部）",
+        "sourceWidth": 166,
+        "sourceHeight": 273,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-gem-3",
+      "name": "蕾米埃尔·亚克力宝石切·图示款3",
+      "category": "摆件",
+      "price": 30,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "5×8cm，共3款；按原图左至右编号。原帖计价单位写张。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-gem-3.webp",
+        "alt": "蕾米埃尔·亚克力宝石切·图示款3（原帖局部）",
+        "sourceWidth": 171,
+        "sourceHeight": 274,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-ticket",
+      "name": "蕾米埃尔白羽·对裱逆向镭射票",
+      "category": "卡片",
+      "price": 12,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "21×7cm；两面图案作为一张对裱票，不拆为两款。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-ticket.webp",
+        "alt": "蕾米埃尔白羽·对裱逆向镭射票（原帖局部）",
+        "sourceWidth": 333,
+        "sourceHeight": 482,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-shikishi-1",
+      "name": "蕾米埃尔白羽·幻彩边色纸·横版上图款",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "27×14cm；原图明确共3款。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-shikishi-1.webp",
+        "alt": "蕾米埃尔白羽·幻彩边色纸·横版上图款（原帖局部）",
+        "sourceWidth": 302,
+        "sourceHeight": 149,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-shikishi-2",
+      "name": "蕾米埃尔白羽·幻彩边色纸·横版下图款",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "27×14cm；原图明确共3款。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-shikishi-2.webp",
+        "alt": "蕾米埃尔白羽·幻彩边色纸·横版下图款（原帖局部）",
+        "sourceWidth": 302,
+        "sourceHeight": 153,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-shikishi-3",
+      "name": "蕾米埃尔白羽·幻彩边色纸·竖版款",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "14×24cm；原图明确共3款。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-shikishi-3.webp",
+        "alt": "蕾米埃尔白羽·幻彩边色纸·竖版款（原帖局部）",
+        "sourceWidth": 169,
+        "sourceHeight": 314,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p5-pvc",
+      "name": "蕾米埃尔白羽·PVC透卡",
+      "category": "卡片",
+      "price": 10,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "8×14cm。",
+      "acquisition": "sale",
+      "sourceImage": 5,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p5-pvc.webp",
+        "alt": "蕾米埃尔白羽·PVC透卡（原帖局部）",
+        "sourceWidth": 199,
+        "sourceHeight": 344,
+        "sourcePoster": "assets/c03-caisena/menu-5.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p6-badge-1",
+      "name": "叶瞬光·双闪烫色吧唧·花景款",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "58mm，共2款；原图署名 Ye Shunguang。",
+      "acquisition": "sale",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p6-badge-1.webp",
+        "alt": "叶瞬光·双闪烫色吧唧·花景款（原帖局部）",
+        "sourceWidth": 254,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/c03-caisena/menu-6.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p6-badge-2",
+      "name": "叶瞬光·双闪烫色吧唧·黑红款",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "58mm，共2款；原图署名 Ye Shunguang。",
+      "acquisition": "sale",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p6-badge-2.webp",
+        "alt": "叶瞬光·双闪烫色吧唧·黑红款（原帖局部）",
+        "sourceWidth": 255,
+        "sourceHeight": 258,
+        "sourcePoster": "assets/c03-caisena/menu-6.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p6-card-1",
+      "name": "叶瞬光·对裱烫色小卡·花景款",
+      "category": "卡片",
+      "price": 10,
+      "unit": "张",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "100×68mm，共2款；每款正背面合为一个商品。",
+      "acquisition": "sale",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p6-card-1.webp",
+        "alt": "叶瞬光·对裱烫色小卡·花景款（原帖局部）",
+        "sourceWidth": 404,
+        "sourceHeight": 287,
+        "sourcePoster": "assets/c03-caisena/menu-6.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p6-card-2",
+      "name": "叶瞬光·对裱烫色小卡·黑红款",
+      "category": "卡片",
+      "price": 10,
+      "unit": "张",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "100×68mm，共2款；每款正背面合为一个商品。",
+      "acquisition": "sale",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p6-card-2.webp",
+        "alt": "叶瞬光·对裱烫色小卡·黑红款（原帖局部）",
+        "sourceWidth": 405,
+        "sourceHeight": 287,
+        "sourcePoster": "assets/c03-caisena/menu-6.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p6-lenticular",
+      "name": "叶瞬光·PVC光栅卡",
+      "category": "卡片",
+      "price": 15,
+      "unit": "张",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "10×10cm；图示两种状态，标题未标两款，作为同一光栅卡的效果展示保留。",
+      "acquisition": "sale",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p6-lenticular.webp",
+        "alt": "叶瞬光·PVC光栅卡（原帖局部）",
+        "sourceWidth": 430,
+        "sourceHeight": 216,
+        "sourcePoster": "assets/c03-caisena/menu-6.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p6-acrylic-art",
+      "name": "叶瞬光·亚克力板画",
+      "category": "摆件",
+      "price": 50,
+      "unit": "张",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "15×15cm。",
+      "acquisition": "sale",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p6-acrylic-art.webp",
+        "alt": "叶瞬光·亚克力板画（原帖局部）",
+        "sourceWidth": 260,
+        "sourceHeight": 307,
+        "sourcePoster": "assets/c03-caisena/menu-6.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p6-shikishi",
+      "name": "叶瞬光黑红·流沙边色纸",
+      "category": "色纸",
+      "price": 20,
+      "unit": "张",
+      "characters": [
+        "叶瞬光"
+      ],
+      "note": "16×16cm。",
+      "acquisition": "sale",
+      "sourceImage": 6,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p6-shikishi.webp",
+        "alt": "叶瞬光黑红·流沙边色纸（原帖局部）",
+        "sourceWidth": 297,
+        "sourceHeight": 301,
+        "sourcePoster": "assets/c03-caisena/menu-6.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p7-badge-1",
+      "name": "星见雅银杏·双闪烫色吧唧·图示款1",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "58mm，共2款；按原图左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p7-badge-1.webp",
+        "alt": "星见雅银杏·双闪烫色吧唧·图示款1（原帖局部）",
+        "sourceWidth": 254,
+        "sourceHeight": 255,
+        "sourcePoster": "assets/c03-caisena/menu-7.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p7-badge-2",
+      "name": "星见雅银杏·双闪烫色吧唧·图示款2",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "58mm，共2款；按原图左至右编号。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p7-badge-2.webp",
+        "alt": "星见雅银杏·双闪烫色吧唧·图示款2（原帖局部）",
+        "sourceWidth": 255,
+        "sourceHeight": 256,
+        "sourcePoster": "assets/c03-caisena/menu-7.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p7-ticket",
+      "name": "星见雅银杏·对裱逆向镭射票",
+      "category": "卡片",
+      "price": 12,
+      "unit": "张",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "21×7cm；正背面是同一张票。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p7-ticket.webp",
+        "alt": "星见雅银杏·对裱逆向镭射票（原帖局部）",
+        "sourceWidth": 426,
+        "sourceHeight": 320,
+        "sourcePoster": "assets/c03-caisena/menu-7.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p7-photo-card",
+      "name": "星见雅银杏·亚克力合影卡",
+      "category": "卡片",
+      "price": 15,
+      "unit": "张",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "18×12cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p7-photo-card.webp",
+        "alt": "星见雅银杏·亚克力合影卡（原帖局部）",
+        "sourceWidth": 320,
+        "sourceHeight": 218,
+        "sourcePoster": "assets/c03-caisena/menu-7.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p7-shikishi",
+      "name": "星见雅银杏·流沙边色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "25×14cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p7-shikishi.webp",
+        "alt": "星见雅银杏·流沙边色纸（原帖局部）",
+        "sourceWidth": 449,
+        "sourceHeight": 260,
+        "sourcePoster": "assets/c03-caisena/menu-7.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p7-pvc",
+      "name": "星见雅银杏·PVC透卡",
+      "category": "卡片",
+      "price": 10,
+      "unit": "张",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "原图尺寸写14cm×8mm，可能有排版笔误，未擅自改为8cm，需以现场实物确认。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p7-pvc.webp",
+        "alt": "星见雅银杏·PVC透卡（原帖局部）",
+        "sourceWidth": 314,
+        "sourceHeight": 183,
+        "sourcePoster": "assets/c03-caisena/menu-7.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p7-acrylic-art",
+      "name": "星见雅银杏·亚克力板画",
+      "category": "摆件",
+      "price": 60,
+      "unit": "张",
+      "characters": [
+        "星见雅"
+      ],
+      "note": "18×11cm。",
+      "acquisition": "sale",
+      "sourceImage": 7,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p7-acrylic-art.webp",
+        "alt": "星见雅银杏·亚克力板画（原帖局部）",
+        "sourceWidth": 437,
+        "sourceHeight": 314,
+        "sourcePoster": "assets/c03-caisena/menu-7.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p8-badge",
+      "name": "柚叶＆爱丽丝·双闪烫色吧唧",
+      "category": "徽章",
+      "price": 12,
+      "unit": "个",
+      "characters": [
+        "柚叶",
+        "爱丽丝"
+      ],
+      "note": "58mm；原图署名 Yuzuha & Alice。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p8-badge.webp",
+        "alt": "柚叶＆爱丽丝·双闪烫色吧唧（原帖局部）",
+        "sourceWidth": 258,
+        "sourceHeight": 257,
+        "sourcePoster": "assets/c03-caisena/menu-8.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p8-ticket",
+      "name": "柚叶＆爱丽丝·对裱逆向镭射票",
+      "category": "卡片",
+      "price": 12,
+      "unit": "张",
+      "characters": [
+        "柚叶",
+        "爱丽丝"
+      ],
+      "note": "21×7cm；正背面为同一张。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p8-ticket.webp",
+        "alt": "柚叶＆爱丽丝·对裱逆向镭射票（原帖局部）",
+        "sourceWidth": 599,
+        "sourceHeight": 431,
+        "sourcePoster": "assets/c03-caisena/menu-8.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p8-shikishi",
+      "name": "柚叶＆爱丽丝·幻彩边色纸",
+      "category": "色纸",
+      "price": 25,
+      "unit": "张",
+      "characters": [
+        "柚叶",
+        "爱丽丝"
+      ],
+      "note": "27×14cm。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p8-shikishi.webp",
+        "alt": "柚叶＆爱丽丝·幻彩边色纸（原帖局部）",
+        "sourceWidth": 469,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/c03-caisena/menu-8.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p8-pvc",
+      "name": "柚叶＆爱丽丝·PVC透卡",
+      "category": "卡片",
+      "price": 10,
+      "unit": "张",
+      "characters": [
+        "柚叶",
+        "爱丽丝"
+      ],
+      "note": "14×8cm。",
+      "acquisition": "sale",
+      "sourceImage": 8,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p8-pvc.webp",
+        "alt": "柚叶＆爱丽丝·PVC透卡（原帖局部）",
+        "sourceWidth": 408,
+        "sourceHeight": 238,
+        "sourcePoster": "assets/c03-caisena/menu-8.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p9-angels-badge",
+      "name": "妄想天使·双闪烫色吧唧",
+      "category": "徽章",
+      "price": 15,
+      "unit": "个",
+      "characters": [
+        "南宫羽",
+        "千夏",
+        "爱芮"
+      ],
+      "note": "75mm。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p9-angels-badge.webp",
+        "alt": "妄想天使·双闪烫色吧唧（原帖局部）",
+        "sourceWidth": 258,
+        "sourceHeight": 259,
+        "sourcePoster": "assets/c03-caisena/menu-9.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p9-angels-shikishi",
+      "name": "妄想天使·流沙边色纸",
+      "category": "色纸",
+      "price": 20,
+      "unit": "张",
+      "characters": [
+        "南宫羽",
+        "千夏",
+        "爱芮"
+      ],
+      "note": "16×16cm。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p9-angels-shikishi.webp",
+        "alt": "妄想天使·流沙边色纸（原帖局部）",
+        "sourceWidth": 370,
+        "sourceHeight": 369,
+        "sourcePoster": "assets/c03-caisena/menu-9.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p9-astra-board",
+      "name": "耀嘉音·双闪亚克力色纸",
+      "category": "色纸",
+      "price": 35,
+      "unit": "张",
+      "characters": [
+        "耀嘉音"
+      ],
+      "note": "24×14cm；原图署名 Astra。",
+      "acquisition": "sale",
+      "sourceImage": 9,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p9-astra-board.webp",
+        "alt": "耀嘉音·双闪亚克力色纸（原帖局部）",
+        "sourceWidth": 658,
+        "sourceHeight": 372,
+        "sourcePoster": "assets/c03-caisena/menu-9.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p10-ellen-doll",
+      "name": "艾莲·乔坐姿棉花娃娃",
+      "category": "毛绒",
+      "price": 188,
+      "unit": "只",
+      "characters": [
+        "艾莲"
+      ],
+      "note": "30cm，包含纸质展示箱。原帖说明为手工制品，存在个体差异；袖套和背部魔术贴蝴蝶结为易掉落配件。其余照片均为同一娃娃实拍细节，不重复建商品。",
+      "acquisition": "sale",
+      "sourceImage": 10,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p10-ellen-doll.webp",
+        "alt": "艾莲·乔坐姿棉花娃娃（原帖局部）",
+        "sourceWidth": 385,
+        "sourceHeight": 524,
+        "sourcePoster": "assets/c03-caisena/menu-10.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p11-gift-postcard-1",
+      "name": "明信片·左图款（角色待确认）",
+      "category": "明信片",
+      "price": null,
+      "unit": "张",
+      "characters": [
+        "卡芙卡"
+      ],
+      "note": "消费即送任意一款；或关注 @CAISENA 的米游社/B站/抖音/小红书任一平台可领取任意一款。三日均分限量，每日数量有限、送完即止。正反图只算一张。",
+      "acquisition": "gift",
+      "sourceImage": 11,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p11-gift-postcard-1.webp",
+        "alt": "明信片·左图款（角色待确认）（原帖局部）",
+        "sourceWidth": 288,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/c03-caisena/menu-11.webp"
+      },
+      "sourceKey": "c03-caisena",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ef84d30000000004027a9b/6b011b480000000016031e89?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFLEVqRYYEy8bFQJY-29k6c=&xsec_source=pc_user",
+      "creatorName": "CAISENA",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c03-caisena-p11-gift-postcard-1"
+      }
+    },
+    {
+      "id": "c03-caisena-p11-gift-postcard-2",
+      "name": "明信片·中图款（角色待确认）",
+      "category": "明信片",
+      "price": null,
+      "unit": "张",
+      "characters": [
+        "星期日"
+      ],
+      "note": "消费即送任意一款；或关注 @CAISENA 的米游社/B站/抖音/小红书任一平台可领取任意一款。三日均分限量，每日数量有限、送完即止。正反图只算一张。",
+      "acquisition": "gift",
+      "sourceImage": 11,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p11-gift-postcard-2.webp",
+        "alt": "明信片·中图款（角色待确认）（原帖局部）",
+        "sourceWidth": 287,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/c03-caisena/menu-11.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p11-gift-postcard-3",
+      "name": "明信片·蕾米埃尔款",
+      "category": "明信片",
+      "price": null,
+      "unit": "张",
+      "characters": [
+        "蕾米埃尔"
+      ],
+      "note": "消费即送任意一款；或关注 @CAISENA 的米游社/B站/抖音/小红书任一平台可领取任意一款。三日均分限量，每日数量有限、送完即止。正反图只算一张。",
+      "acquisition": "gift",
+      "sourceImage": 11,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p11-gift-postcard-3.webp",
+        "alt": "明信片·蕾米埃尔款（原帖局部）",
+        "sourceWidth": 288,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/c03-caisena/menu-11.webp"
+      }
+    },
+    {
+      "id": "c03-caisena-p11-gift-postcard-set",
+      "name": "明信片·三张满赠套组",
+      "category": "套装",
+      "price": null,
+      "unit": "张",
+      "characters": [
+        "卡芙卡",
+        "星期日",
+        "蕾米埃尔"
+      ],
+      "note": "消费满30元赠明信片一套（3张）；三日均分限量，送完即止。30元是门槛，不是售价。",
+      "acquisition": "gift",
+      "sourceImage": 11,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p11-gift-postcard-set.webp",
+        "alt": "明信片·三张满赠套组（原帖局部）",
+        "sourceWidth": 893,
+        "sourceHeight": 192,
+        "sourcePoster": "assets/c03-caisena/menu-11.webp"
+      },
+      "sourceKey": "c03-caisena",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ef84d30000000004027a9b/6b011b480000000016031e89?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFLEVqRYYEy8bFQJY-29k6c=&xsec_source=pc_user",
+      "creatorName": "CAISENA",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/role-rereview-cd-20261126.json",
+        "id": "c03-caisena-p11-gift-postcard-set"
+      }
+    },
+    {
+      "id": "c03-caisena-p11-blind-badge-activity",
+      "name": "妄想天使盲抽吧唧·满赠活动",
+      "category": "活动",
+      "price": null,
+      "unit": "张",
+      "characters": [
+        "南宫羽",
+        "千夏",
+        "爱芮"
+      ],
+      "note": "消费每满60元可抽盲抽吧唧一次；每购买一只娃娃可抽三次。展示9个常规图案及南宫羽隐藏款，不可推定可自选。三日均分限量、送完即止，隐藏款概率未公开。两种获抽方式是否叠加未说明。",
+      "acquisition": "gift",
+      "sourceImage": 11,
+      "imageStatus": "original-crop",
+      "image": {
+        "src": "assets/c03-caisena/products/c03-caisena-p11-blind-badge-activity.webp",
+        "alt": "妄想天使盲抽吧唧·满赠活动（原帖局部）",
+        "sourceWidth": 936,
+        "sourceHeight": 495,
+        "sourcePoster": "assets/c03-caisena/menu-11.webp"
+      }
+    }
+  ],
+  "unreadable": [
+    {
+      "sourceImage": 7,
+      "field": "星见雅PVC透卡尺寸",
+      "note": "原图写14cm×8mm，保留原文并标待核。"
+    },
+    {
+      "sourceImage": 11,
+      "field": "前两款赠品明信片角色",
+      "note": "未见文字角色标签，暂用图示位置区分，不猜填角色。"
+    },
+    {
+      "sourceImage": 11,
+      "field": "盲抽叠加与概率",
+      "note": "消费满60和每买娃娃三次是否额外叠加未说明；隐藏款没有公开具体概率。"
+    }
+  ],
+  "counts": {
+    "originalImages": 11,
+    "products": 46,
+    "saleProducts": 41,
+    "giftProducts": 5
+  },
+  "checkedAt": "2026-11-25",
+  "extractionNote": "按明确共几款拆分可选品；正反面、光栅状态、娃娃细节图去重。随机盲抽作为活动，未标为可自选单款。"
+}

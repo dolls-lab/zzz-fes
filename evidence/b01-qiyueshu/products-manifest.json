@@ -1,0 +1,362 @@
+[
+  {
+    "id": "b01-qs-tv-eous",
+    "source": "menu-1.webp",
+    "box": [
+      294,
+      286,
+      437,
+      422
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-eous.webp",
+    "sha256": "d9ae4e34534033f58b6a472f1a3f13aa2dc6917b51e9009189eb6c164537ac1c"
+  },
+  {
+    "id": "b01-qs-tv-harumaboo",
+    "source": "menu-1.webp",
+    "box": [
+      434,
+      280,
+      575,
+      422
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-harumaboo.webp",
+    "sha256": "c83f590c3f80ede2cfc71d75b0a7e946c36104dc28b7be7d44666d80ef2946b5"
+  },
+  {
+    "id": "b01-qs-tv-butler",
+    "source": "menu-1.webp",
+    "box": [
+      571,
+      275,
+      756,
+      424
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-butler.webp",
+    "sha256": "f4d6096494ab72fe1f7c75f2d773517b9679983738423140327605891ab2a58c"
+  },
+  {
+    "id": "b01-qs-tv-miyabi",
+    "source": "menu-1.webp",
+    "box": [
+      292,
+      454,
+      437,
+      598
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-miyabi.webp",
+    "sha256": "bffe49525590cfeff58903e8d0107658aa756893c31c34e06759a33cdf1de5d1"
+  },
+  {
+    "id": "b01-qs-tv-anby",
+    "source": "menu-1.webp",
+    "box": [
+      433,
+      462,
+      573,
+      599
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-anby.webp",
+    "sha256": "5bd51331c2bbf10b7f4f354e7138a421b35f2b93c464168a523cb0afc6b3fef2"
+  },
+  {
+    "id": "b01-qs-tv-perois",
+    "source": "menu-1.webp",
+    "box": [
+      572,
+      463,
+      756,
+      600
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-perois.webp",
+    "sha256": "33d16504bdb5c059128352af4dca4450cd413d89a0efbd52c3049a782490fd85"
+  },
+  {
+    "id": "b01-qs-tv-vivian",
+    "source": "menu-1.webp",
+    "box": [
+      295,
+      639,
+      440,
+      769
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-vivian.webp",
+    "sha256": "80b3629be02ab33201051ac96657e909beef8a631ce8ffd9a2cc15929bde3b33"
+  },
+  {
+    "id": "b01-qs-tv-harumasa",
+    "source": "menu-1.webp",
+    "box": [
+      437,
+      633,
+      577,
+      769
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-harumasa.webp",
+    "sha256": "f2b6de31b94a8bfc2ce6dd6c84adf4effc430dfd24e0c55f6d7d7c54208e8171"
+  },
+  {
+    "id": "b01-qs-tv-gold",
+    "source": "menu-1.webp",
+    "box": [
+      574,
+      632,
+      757,
+      769
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-gold.webp",
+    "sha256": "90b40572ae3ac3151aa0e1eaa1ede717fbbefbff6952814aa70e69ff86264f47"
+  },
+  {
+    "id": "b01-qs-tv-potion",
+    "source": "menu-1.webp",
+    "box": [
+      64,
+      381,
+      240,
+      515
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-potion.webp",
+    "sha256": "da9343099474c8c7f3f6e0485706e14ff239ff3ef393c05f36b86c9fdf889491"
+  },
+  {
+    "id": "b01-qs-tv-vivian-fes",
+    "source": "menu-1.webp",
+    "box": [
+      60,
+      601,
+      241,
+      747
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-tv-vivian-fes.webp",
+    "sha256": "5c346cbc86af4b0c8113e9e6cf0e2cc120553404be6c9ce86c5c4cbbe0317ab6"
+  },
+  {
+    "id": "b01-qs-magnet-yeshunguang",
+    "source": "menu-1.webp",
+    "box": [
+      791,
+      145,
+      971,
+      305
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-magnet-yeshunguang.webp",
+    "sha256": "07c326f4a6183d555496302621b75abd197eb1b7062d50be8c42e11cb183573d"
+  },
+  {
+    "id": "b01-qs-magnet-wanzhou",
+    "source": "menu-1.webp",
+    "box": [
+      1041,
+      83,
+      1203,
+      279
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-magnet-wanzhou.webp",
+    "sha256": "268b4eb6c5fffdb1d850e0e1ae089c009d71e4e966974a2c4c60ebb28e7b9a50"
+  },
+  {
+    "id": "b01-qs-magnet-hugo",
+    "source": "menu-1.webp",
+    "box": [
+      1247,
+      75,
+      1439,
+      285
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-magnet-hugo.webp",
+    "sha256": "00eee2839c1003ad96073ae95e6a6d59c010f57fe2ca9b5783cfff73b1f37bed"
+  },
+  {
+    "id": "b01-qs-magnet-aria",
+    "source": "menu-1.webp",
+    "box": [
+      815,
+      326,
+      1001,
+      486
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-magnet-aria.webp",
+    "sha256": "5e30ac1539dc85b78aa3c54ab08b101c8264b554e4342c783bb7077e1511f5a7"
+  },
+  {
+    "id": "b01-qs-magnet-sunna",
+    "source": "menu-1.webp",
+    "box": [
+      1044,
+      280,
+      1212,
+      453
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-magnet-sunna.webp",
+    "sha256": "5bd085047de7b1c2722735e1661bcbdf6596a617f4d8fa1c8195e4c7e1532fea"
+  },
+  {
+    "id": "b01-qs-magnet-yixuan",
+    "source": "menu-1.webp",
+    "box": [
+      1258,
+      280,
+      1435,
+      461
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-magnet-yixuan.webp",
+    "sha256": "c04eaf3006052a26e91c4805ee48f0558bd31ff73b06df136a000e59b31bcf06"
+  },
+  {
+    "id": "b01-qs-toy-aria",
+    "source": "menu-1.webp",
+    "box": [
+      795,
+      508,
+      1084,
+      782
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-toy-aria.webp",
+    "sha256": "633be770ae3f4c26c1a6eb7eb19fb7977779003fdfe2fc2433969ff0d2c4d71c"
+  },
+  {
+    "id": "b01-qs-toy-sunna",
+    "source": "menu-1.webp",
+    "box": [
+      1143,
+      575,
+      1327,
+      855
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-toy-sunna.webp",
+    "sha256": "2a810e8b990f1842a5af8bbb1fc9c68ff40345f4cedc24b103141929400d5dfb"
+  },
+  {
+    "id": "b01-qs-toy-yeshunguang",
+    "source": "menu-1.webp",
+    "box": [
+      918,
+      792,
+      1133,
+      1049
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-toy-yeshunguang.webp",
+    "sha256": "dd92a65e3b2c085542e79975b4ec86c98cf0dfde1b236b4d54a35c5aaa94cc2f"
+  },
+  {
+    "id": "b01-qs-toy-miyabi",
+    "source": "menu-1.webp",
+    "box": [
+      1295,
+      738,
+      1471,
+      1049
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-toy-miyabi.webp",
+    "sha256": "ce044651eaae04a0f8936a61ac30cb00d17027476e05d7a4c38f13ec3e70ff91"
+  },
+  {
+    "id": "b01-qs-apron",
+    "source": "menu-1.webp",
+    "box": [
+      40,
+      814,
+      241,
+      1045
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-apron.webp",
+    "sha256": "62f689c1503014f5bcb1446c82f88627f956cfbf0a24ec5cd3b48fd5f5409589"
+  },
+  {
+    "id": "b01-qs-blind-stand",
+    "source": "menu-1.webp",
+    "box": [
+      499,
+      893,
+      729,
+      1046
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-blind-stand.webp",
+    "sha256": "f87c53d223ea4fe9f8d33cad734a8c0bf95f901ea46b0cfecc81c61ebabffcf4"
+  },
+  {
+    "id": "b01-qs-flip-tiger",
+    "source": "menu-2.webp",
+    "box": [
+      101,
+      221,
+      342,
+      424
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-flip-tiger.webp",
+    "sha256": "40296039ea0149eacb0905eb5677458dad1ba06d23200c4f1d47db24276240d1"
+  },
+  {
+    "id": "b01-qs-flip-miyabi",
+    "source": "menu-2.webp",
+    "box": [
+      319,
+      108,
+      557,
+      323
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-flip-miyabi.webp",
+    "sha256": "c6e329448a6a9c09791b49405776c04abbbe9e42a3be6cec7467e3de37815fb6"
+  },
+  {
+    "id": "b01-qs-flip-dance",
+    "source": "menu-2.webp",
+    "box": [
+      370,
+      300,
+      623,
+      508
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-flip-dance.webp",
+    "sha256": "c5f102dc2da372718a0063340d1e03a13c108f9d827097a9693fd6894e666f83"
+  },
+  {
+    "id": "b01-qs-squishy-eous",
+    "source": "menu-2.webp",
+    "box": [
+      811,
+      154,
+      1102,
+      432
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-squishy-eous.webp",
+    "sha256": "66573e913b900a3271cdd236ae83ab9ce373c2a718c6a822ae489fef1a09213b"
+  },
+  {
+    "id": "b01-qs-squishy-wanzhou",
+    "source": "menu-2.webp",
+    "box": [
+      1163,
+      154,
+      1454,
+      433
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-squishy-wanzhou.webp",
+    "sha256": "df27f0eb7d9b5a0321abd98740013880addf21c8b60f431b84516f2076edcca6"
+  },
+  {
+    "id": "b01-qs-chain-harumasa",
+    "source": "menu-2.webp",
+    "box": [
+      834,
+      609,
+      1072,
+      940
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-chain-harumasa.webp",
+    "sha256": "f176f32290d780c796b3f7cc728bc2df9610f09cc72d65cb25eaa3635dc735b2"
+  },
+  {
+    "id": "b01-qs-chain-master",
+    "source": "menu-2.webp",
+    "box": [
+      1209,
+      620,
+      1423,
+      935
+    ],
+    "file": "assets/b01-qiyueshu/products/b01-qs-chain-master.webp",
+    "sha256": "d6b860ec476e351beade545363acb0140cd0996300e0b7b9345e6b2cd04b686a"
+  }
+]
