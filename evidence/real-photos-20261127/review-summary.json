@@ -1,0 +1,2571 @@
+{
+  "suppliedPhotos": 54,
+  "matchedSourcePhotos": 36,
+  "products": 372,
+  "references": 372,
+  "uniqueCrops": 372,
+  "reviews": [
+    {
+      "file": "images/20261127-215612.jpeg",
+      "status": "matched",
+      "note": "D05 FES 系列黑底字形立牌、透明方砖、徽章、色纸与明信片可逐图对应；部分背景物仅露边，未配。"
+    },
+    {
+      "file": "images/20261127-215631.jpeg",
+      "status": "skipped",
+      "note": "长方形Q版群像画、压盘和多款袋装挂件；未找到能用现有预览核验的同一画面与售卖单位，不按角色或猜测摊位强配。"
+    },
+    {
+      "file": "images/20261127-215632.jpeg",
+      "status": "skipped",
+      "note": "画面主要是多色心形毛绒挂件及Q版角色矩形收纳袋；现有预览未确认到这组同柄心形毛绒，不以角色相同建立对应。"
+    },
+    {
+      "file": "images/20261127-215634.jpeg",
+      "status": "matched",
+      "note": "A08 黑蕾丝雷米尔卡、椭圆徽章和维琳娜徽章有完整特征；海报缩印与遮挡过重的立牌未当作实物主图。"
+    },
+    {
+      "file": "images/20261127-215635.jpeg",
+      "status": "matched",
+      "note": "A08 陈列立牌与徽章可用姿态、底座文字及外轮廓对应；下半部遮挡的款在evidence明确说明。"
+    },
+    {
+      "file": "images/20261127-215637.jpeg",
+      "status": "skipped",
+      "note": "B07 超大耀嘉音立牌的同尺寸商品未见于现有目录；后方放课后卡片另选11更清楚视角，不把展示道具配成其他立牌。"
+    },
+    {
+      "file": "images/20261127-215638.jpeg",
+      "status": "matched",
+      "note": "B07 放课后晴日立牌、鲜血邀约与糖果KRAMPIS徽章均有同图同形证据；底部被截断物未配。"
+    },
+    {
+      "file": "images/20261127-215641.jpeg",
+      "status": "matched",
+      "note": "B09 20款绝区零宝宝圆徽章与现有预览精确对应；星见雅、爱丽丝、红发款与目录有同柄销售/无料版本，现场不能稳判工艺，暂未配；外围仅露边商品未配。"
+    },
+    {
+      "file": "images/20261127-215642.jpeg",
+      "status": "matched",
+      "note": "B07 夏夜星语立牌按服装、手势、饰物与轮廓对应；中央耀嘉音款不在当前系列商品清单，未借用其他耀嘉音条目。"
+    },
+    {
+      "file": "images/20261127-215644.jpeg",
+      "status": "matched",
+      "note": "B09 32款圆角PU软徽章逐个对照同图；左下红发新方徽章没有可确认现有条目、前排圆徽章视角和工艺版本不明，未配。"
+    },
+    {
+      "file": "images/20261127-215645.jpeg",
+      "status": "matched",
+      "note": "B07 放课后晴日卡、假日闲暇徽章、娃娃机徽章等可对应；两枚千夏同柄仅取右边较清楚一枚；大框插画的制品形态无法稳判，未配。"
+    },
+    {
+      "file": "images/20261127-215647.jpeg",
+      "status": "matched",
+      "note": "与09同一组B07立牌，选此前未给清晰完整视角的简、维琳娜、伊芙琳；避免给其余同款重复视角。"
+    },
+    {
+      "file": "images/20261127-215648.jpeg",
+      "status": "matched",
+      "note": "B06 粉丝绒装裱画、拍立得和光栅明信片区；重复的EX色纸和邦布卡改用14近景。"
+    },
+    {
+      "file": "images/20261127-215650.jpeg",
+      "status": "matched",
+      "note": "B06 爱芮EX滚边色纸、邦布满赠明信片近景，其他相同商品用13更完整画面。"
+    },
+    {
+      "file": "images/20261127-215651.jpeg",
+      "status": "matched",
+      "note": "B06 透明厚摆台、千夏票根、爱芮杯垫与Q版厚立，按透明边缘、票码0718、底座轮廓区分制品。"
+    },
+    {
+      "file": "images/20261127-215653.jpeg",
+      "status": "skipped",
+      "note": "银紫发人物长方形挂件、相同画面的方形印刷品及多款徽章；B06当前目录只找到妄想特调系列，未确认照片中的这组同柄商品，保留未配。"
+    },
+    {
+      "file": "images/20261127-215654.jpeg",
+      "status": "matched",
+      "note": "B05 SECRET黑白彩底卡及SHOOTA LOVE魔女立牌，人物姿态与版式逐项对照；小动物同柄有多工艺/动作版本且画面较小，未按颜色强配。"
+    },
+    {
+      "file": "images/20261127-215656.jpeg",
+      "status": "matched",
+      "note": "B05 半醒悠时、HIS CAT、睡前故事、MELODY STAGE小卡与吧唧、四宫格相纸。四宫格按整张售卖单位裁切，不拆成四张。"
+    },
+    {
+      "file": "images/20261127-215658.jpeg",
+      "status": "matched",
+      "note": "确认B04猫毛过敏中心：按黑白羽翼立牌、百合粉框、猫猫绿底座、蕾丝卡及套组同画匹配；背景B05招牌不作为摊位依据。"
+    },
+    {
+      "file": "images/20261127-215659.jpeg",
+      "status": "matched",
+      "note": "确认B04挂件、套组和竖卡；左右对照时纠正了窗挂与同图色纸、春之希德矩形卡与椭圆徽章的区分。 薇薇安疑似夏日竖卡受反光影响、画面未能精确核实，未关联。"
+    },
+    {
+      "file": "images/20261127-215701.jpeg",
+      "status": "matched",
+      "note": "A04已对照6项；移除无法可靠区分同图明信片/亚克力的仲夏晴光样品；校园MR立牌未在现有菜单找到相同商品。"
+    },
+    {
+      "file": "images/20261127-215702.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215704.jpeg",
+      "status": "matched",
+      "note": "A04已关联明确相同造型的立牌；有少量前后排遮挡，已在证据逐项注明；移除遮挡过重的南宫羽立牌。"
+    },
+    {
+      "file": "images/20261127-215706.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215708.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215710.jpeg",
+      "status": "skipped",
+      "note": "画面主要为BRILLIANCE校园MR大立牌和中央黑翼蕾米埃尔，已查当前A04及其他摊位预览，没有确认完全相同构图的现有商品；不按角色强配。"
+    },
+    {
+      "file": "images/20261127-215711.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215713.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。 莱特立牌虽可辨认，但有前排遮挡及反光模糊，复核后移除其实拍关联。"
+    },
+    {
+      "file": "images/20261127-215715.jpeg",
+      "status": "matched",
+      "note": "B01慢回弹、挂件和电视样品已按图案与外形匹配；四枚屏幕反光或模糊的电视无法确认具体款（两枚黄蓝框及药剂师/佩罗伊斯疑似款），已排除。"
+    },
+    {
+      "file": "images/20261127-215716.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215718.jpeg",
+      "status": "matched",
+      "note": "C04透明色纸、小卡与白翼坐姿立牌已关联；桌面同画贴纸/厚粒无法仅凭此角度判定，未强配；方卡仅见部分套组，不拆分挂接。"
+    },
+    {
+      "file": "images/20261127-215719.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215721.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215723.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215724.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215728.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215729.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215731.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215732.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215734.jpeg",
+      "status": "skipped",
+      "note": "已比对现有目录221项其他蕾米埃尔商品及A08摩卡预览；现场CYBER票/黑白翼系列无完全一致图案对应，摊位及商品ID不能确证。"
+    },
+    {
+      "file": "images/20261127-215735.jpeg",
+      "status": "skipped",
+      "note": "与40为同一蕾米埃尔展示；已比对现有目录蕾米埃尔系列，现场菜单及立牌未找到完全一致预览，不按角色强配。"
+    },
+    {
+      "file": "images/20261127-215737.jpeg",
+      "status": "skipped",
+      "note": "现场罐装娃娃/盲盒摊位，暂不能与现有目录图案及产品形态确证。"
+    },
+    {
+      "file": "images/20261127-215738.jpeg",
+      "status": "skipped",
+      "note": "现场徽章和亚克力板与罐装娃娃同摊，尚未找到完全一致原预览。"
+    },
+    {
+      "file": "images/20261127-215740.jpeg",
+      "status": "skipped",
+      "note": "现场罐装娃娃及薇薇安插画，尚未找到完全一致原预览；不以相同角色匹配。"
+    },
+    {
+      "file": "images/20261127-215741.jpeg",
+      "status": "skipped",
+      "note": "罐装坐姿娃娃无现有商品预览的确切对应，跳过。"
+    },
+    {
+      "file": "images/20261127-215742.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215744.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215745.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215747.jpeg",
+      "status": "duplicate",
+      "note": "与编号38 images/20261127-215731.jpeg 的SHA256完全相同，采用38。"
+    },
+    {
+      "file": "images/20261127-215748.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215750.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215751.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215752.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215754.jpeg",
+      "status": "duplicate",
+      "note": "与编号37 images/20261127-215729.jpeg 的SHA256完全相同，采用37。"
+    }
+  ],
+  "sourceHashes": {
+    "images/20261127-215612.jpeg": "30896ebc5d6d4707ef7496329152833cbf9d3168cc60e8a829948df249114a66",
+    "images/20261127-215631.jpeg": "4760be6d6795f4045b3d7871f9d86231e1937ed29f2dcad7bde6d1737e11f34f",
+    "images/20261127-215632.jpeg": "fd795bace0129fccc33ae8403e9c8da6819cd7d015d2bd9049355e17c623d6bd",
+    "images/20261127-215634.jpeg": "cfad0ab8ca1e08f16d6718f6cd4c5f0a2b20eaeb145acfe94e10d9518469bf4d",
+    "images/20261127-215635.jpeg": "75d032fcc108822d8675bacb1b860e3d9d0f09b9f37bda63cc2cbc33e5ab9006",
+    "images/20261127-215637.jpeg": "fce94f259ed34534a3fa0acd2ffe04961dab667e627c5b54af1c1807b2dedd27",
+    "images/20261127-215638.jpeg": "f06891772dc6b05c54172c8aed39ea3816a98ebaf1d41c533599631c9922d6c5",
+    "images/20261127-215641.jpeg": "033f59842d42d2a58bffd18ffdd6740a79b1014d16293424be3655d747dea313",
+    "images/20261127-215642.jpeg": "1d7784e41678ed1f374d12fefda82a28766c91674cec5729b5ada104044f0b62",
+    "images/20261127-215644.jpeg": "4754ace1084f2913fde059b6435e309bdb5c160e879212a928a402b381eb0374",
+    "images/20261127-215645.jpeg": "94c8eb3729e95b795581a9201917a3dff225aab0f7f6917e40fc79fe3cf3c64c",
+    "images/20261127-215647.jpeg": "487980748c8425c85d610912c2a89d76b43aece70b0f08bff95621648c56504c",
+    "images/20261127-215648.jpeg": "29d36fa812b010426a83a5d1a1897c3045cd7f193fbfd30cf848a775c8690def",
+    "images/20261127-215650.jpeg": "b939d78433cb4705d0ce0d7ba4578634ce83a5b1948696807b2b5025d0fe33a2",
+    "images/20261127-215651.jpeg": "ce19a58cd74f5f6cb0c7fcef33ba8d8988d80027ffef3605b82020288dc974ca",
+    "images/20261127-215653.jpeg": "9785a179d6c40160183352e544ec96f9af0afaea45c85e9142bc5a10902c2058",
+    "images/20261127-215654.jpeg": "f5f35238ba2cf410bfe3003d6bec4ee79b8ce9a1ece7f68daad6f77f10ab406b",
+    "images/20261127-215656.jpeg": "673df47c79c5d57c13efe8dcb647baf3836123a4a736d7ccbb59cb27d2a5ae80",
+    "images/20261127-215658.jpeg": "d4f37aa76d1b948200cb470093a5a76245955afc8e5903cea2f03aaac31e8cd8",
+    "images/20261127-215659.jpeg": "895c478164a383fba3aa1d8ca29c1b7aafede27453fe75b9fa645aa9d1676299",
+    "images/20261127-215701.jpeg": "3d65e0ceffad1f66d86a70adeea85a7b9b1563c6a35fbb5116d65e4d793806ef",
+    "images/20261127-215702.jpeg": "5ce01e87c7b056e60e6178ee8f9534d17bfa7b1c71de0096ea1045e9a4d71073",
+    "images/20261127-215704.jpeg": "0df7a690f19577dcdc8e5561c2b3f0823e4238381029fd76c7eb8133a5ca6810",
+    "images/20261127-215706.jpeg": "d063f2c7f55b6a50682d13d2284c6ddbbf3714e4bb27b018fd99b2518c2c258e",
+    "images/20261127-215708.jpeg": "a25f1e6e0ca5697aad98a41e53f35fac422791207fecb56b248d212fbc4e4bfa",
+    "images/20261127-215710.jpeg": "d1ae79bc2b979b3fcdbdf82e2972c415d2f7b2653c4958febbebbe9bdabe1165",
+    "images/20261127-215711.jpeg": "7c1f9ddc94f15473d87ca2e8b294f12d61a0c9d930fc925f40d8cacfdcce2c82",
+    "images/20261127-215713.jpeg": "cdcc60f83c954c46ddc35b371adb20e467197d901d3d75506636212b5edb2ce1",
+    "images/20261127-215715.jpeg": "7abd0fb991efa5deacdaf0a5a09ceecdb7654fb9dcc45dfbc15f16f37651cbf7",
+    "images/20261127-215716.jpeg": "2a51cb3e30393accdb413e0064143bdbdfa22cfdbd96f63b922300d8c52a23d3",
+    "images/20261127-215718.jpeg": "3756100c6836d25f26231df7199491977e95cba49955b297d8298193e3a93828",
+    "images/20261127-215719.jpeg": "001496929f60bc4aee14d3af715522e10ad0e9244c2ea4b72d80267cd7c4e8e2",
+    "images/20261127-215721.jpeg": "2059f7de712a8b9c660e56cb5061fb2f82174972849a3e6f8b0147d0cfb48575",
+    "images/20261127-215723.jpeg": "86eb0f0f328ca4c745bccdf92e2eaef3f1c0dfb09170f6543b639de2966dc725",
+    "images/20261127-215724.jpeg": "4f8d4c1f0c6bf05398e6657106bd41b3c5c3640fcc2266b628bef6c2d03724e6",
+    "images/20261127-215728.jpeg": "a4eb4945d840cdd960ee31736d81d3aee340157fce5707379ff53054311309f4",
+    "images/20261127-215729.jpeg": "3b669ad559d9c7bda64b59e39a942d4d8b42fc5c646dcf5fdf6dfdfbedd6acb3",
+    "images/20261127-215731.jpeg": "78a083d2d39fbc32b6b6d0357c4a9445708e24262b25103c59057895483f5c99",
+    "images/20261127-215732.jpeg": "5805a420127c182c5ffb4c4d2d0a0291648ab80b19e5acdb65ab8e498998a093",
+    "images/20261127-215734.jpeg": "75c79f90c7bf6cad6b5e9f398dd20f54ad2a4f21bbbc797f96ccc5ae8f24ecf9",
+    "images/20261127-215735.jpeg": "9e34c9f944438cd43ab50250af3c8501ad6b1272709ef150d28adc55cfc565d9",
+    "images/20261127-215737.jpeg": "e51c447fa6673418f6af52ba9cd8e908e9fd78eb7a2ffc815843f17685d770e0",
+    "images/20261127-215738.jpeg": "efe75a2e6de1b4eb512bf1fee1a7e7ab3d38c562e3c9fef5164f14cde17c4065",
+    "images/20261127-215740.jpeg": "e344e664002e1ae0ea11e0a3edea6447c148de8be4d68b6bea822901ab23b820",
+    "images/20261127-215741.jpeg": "834290fc7d3a2460938ee6c3c98f797feec3d6d20e374343fb08a69c0edfe0d2",
+    "images/20261127-215742.jpeg": "d833ccfcfb4c1909ae278854871462811db5c11664d93737d9ddbee302e99e9b",
+    "images/20261127-215744.jpeg": "16b499e19155f38b71a1825521986b4d3dcb61ecb1be122b838ee58652c321a9",
+    "images/20261127-215745.jpeg": "4effa9c445c31fd0bda5fa05db555e754517ea45bee1c59a895fd8f0e13bca29",
+    "images/20261127-215747.jpeg": "78a083d2d39fbc32b6b6d0357c4a9445708e24262b25103c59057895483f5c99",
+    "images/20261127-215748.jpeg": "8f4c880f1af6455cd1fa98cdbe3c8c171cde364db19294785b502ec9b3da180e",
+    "images/20261127-215750.jpeg": "541a300e8c8fd4e0ac28dbe426be13b76b55b0efd75527031a6acf3f09032ba5",
+    "images/20261127-215751.jpeg": "925a02cdbe5ff45807e9faf40d9160302abdb0800fc768e1bf629fa88d392c30",
+    "images/20261127-215752.jpeg": "74a94b2dc9f89a6b1e4e561aba20379113b5afadd4bc362c67b581d60bc779aa",
+    "images/20261127-215754.jpeg": "3b669ad559d9c7bda64b59e39a942d4d8b42fc5c646dcf5fdf6dfdfbedd6acb3"
+  },
+  "webHashes": {
+    "assets/reference-photos/photo-09b9d9b5cb6fb844.webp": "6d750728869f5d8c92f24a104a9e56c0f55d0586913b7f8f21f9a3d08414b6e7",
+    "assets/reference-photos/photo-0e33cd9770a6b564.webp": "7ee572fe4002b0c25c78620336ff91841a8269add5665cd57ee28ea89d561aef",
+    "assets/reference-photos/photo-257f00be9c3c416f.webp": "cd7be401c60a58b23aa4d3d996232e5922a674f1e6efef475a2bb32d18953f21",
+    "assets/reference-photos/photo-27ec80fe6b9641fa.webp": "e6127d7925e6714e93807d3c16fc6ecfa53541f3f5bd1d8f3c00b0f849cbb007",
+    "assets/reference-photos/photo-37a7920a5baac003.webp": "cdf229342910dfc0eb7ee451a639b73573bac4ee7b75543222e18e02a11f2c6f",
+    "assets/reference-photos/photo-4d8216d9ec59a658.webp": "89acbb41862ba9b8daec49b447eb51d1c0ad51007285dae8acc601799f6a4499",
+    "assets/reference-photos/photo-75e8dceee903098d.webp": "99e89ee0626a39fd6c036beb9955a3b86e264b0a6c2acb47928d4f233726300d",
+    "assets/reference-photos/photo-7d5e30479b30654a.webp": "3e2229ae1255e47670be645d2e844fb1e55a0357fb4d5cf3a20e917799cd3c56",
+    "assets/reference-photos/photo-8102fc1b7a7cf71d.webp": "2571d37928f2a72ef7365d92369125ffe85e6ae2e91486bff4c65e25d45e233e",
+    "assets/reference-photos/photo-915c138a7e9620eb.webp": "bf756676ce40c4e598b697c758d9b0f0cc985ab70a12f3ce104e9d90fe8c600d",
+    "assets/reference-photos/photo-9653dfdcee535c09.webp": "b9b9a6ef68348cd4c578d22de635f37794e43d661e552d5e0238eb986ae77a63",
+    "assets/reference-photos/photo-99b4ed3fc8bcbdb1.webp": "676b07ee6fa69385e73989944866723885f9949f43064eea442cc67da01b087e",
+    "assets/reference-photos/photo-a4c297738e4294e0.webp": "8437de72aa30cdd2fd39766b395c68c0a969e2fba666e97ee6f3ce9b32084dde",
+    "assets/reference-photos/photo-a6f4b30fb86ed961.webp": "e42a0d60d6469f88886bb44f1458bcc69a6724568316ee62bdc5d6fcc71084af",
+    "assets/reference-photos/photo-a9ced5782aa44a65.webp": "e2b9eba036008f4dc5cd8f10331785e2340a818e94045e4b40617ecce25ee98e",
+    "assets/reference-photos/photo-d181bf61ff8322be.webp": "25e60d0bf22e205c16eeea91a72341ec97bf29c065f45c056cb4a36eef01fbc6",
+    "assets/reference-photos/photo-dab03b0c172bc8b6.webp": "2e0d7ba4f4a999da1bc78ef9235f37dbc8e75903653ed795165d464549d07e36",
+    "assets/reference-photos/photo-e5df36e15f595b22.webp": "0de350541469051270f17a5ec22b6e8c156c316d5ff51955dae7635a9e3d4164",
+    "assets/reference-photos/photo-f70f46b6fa1e7c3b.webp": "a964c8946512a1c3a1a7ed908aab1b65247b3ebe8668d35c9543d96dacd22109",
+    "assets/reference-photos/photo-7201af3d32925afd.webp": "c9f6f8573d943e8d9a2734a40a0527a01efa1181553512fc1a9ea6591d69fd5a",
+    "assets/reference-photos/photo-a90c183d105fc724.webp": "f9a45eed8db69bff259093f31a5de8dcfb5a869638bbc2fc1ddae1b0346deb0e",
+    "assets/reference-photos/photo-c38afc1f631dbe55.webp": "9de523081ca6fd90239dbaa67a650070ef8de486eba088104f10ef654e45a154",
+    "assets/reference-photos/photo-186be0eda02725ad.webp": "f11788295624786d1012f5e370b31d04a319229d93f2e7bc1feeeebd6868a9bf",
+    "assets/reference-photos/photo-23e548913a0d2cef.webp": "cdc031d85440f17f398e182ec0a78a04be627270587d04c96dbc42c7fc9c76c7",
+    "assets/reference-photos/photo-278d3931bb38e739.webp": "ad3db594a29b512ae0459099e3b2dd8cd850a9099115ffc7240a72c04c7ae2f6",
+    "assets/reference-photos/photo-37c876389503d021.webp": "21722e8a3f15f321cad601112502306275497d8bcd3a52ddd14ca16e9df5995f",
+    "assets/reference-photos/photo-3c6dde813faaf3ac.webp": "8ce4252203cc80cb1d0ebf28da2558bc9e63098c9e19f20032540f60d38aab71",
+    "assets/reference-photos/photo-67ae2bca5632cac3.webp": "e812384ac8e0739c8e073938c04995c75e561d7963faa960ae9ecc330a7ef80b",
+    "assets/reference-photos/photo-7b8fea2930fac5ff.webp": "e5b19b77b3b685efc8d7947442e753c919e50c168b010a82e531f1e1ff02dcd2",
+    "assets/reference-photos/photo-a6d76304c9b0d9d0.webp": "737e38631603cf6efac2eab56558a08b8c34e5e16b91c83294b22d327621335a",
+    "assets/reference-photos/photo-a9c69f12ed37d353.webp": "954e46891a7d4cadcf57e307a9dfb0863cdeb275039071c1585526ed098a9368",
+    "assets/reference-photos/photo-acaf600facf92a10.webp": "9ff2649376b2e7e6a881ad2b508b0b920b0b8edd00e1344fa7718da849b19840",
+    "assets/reference-photos/photo-af7d11f855022b8c.webp": "2e4ea9031e35f18d365c62f0bccc800c1dd0f6a67adf53d9989a6051d4011b49",
+    "assets/reference-photos/photo-d8d3ec271141c671.webp": "b6262c21be97496dc9b01c0614b06bed8588a5bf5011ecc4f68c0b5861906bf8",
+    "assets/reference-photos/photo-e1ae210ecdd772f2.webp": "6bc41d6f3ad875a22aaf48b8334778b0ea0200ca57ad4af1cca49ecc709f43df",
+    "assets/reference-photos/photo-f72cd2e853557ea1.webp": "6efb670ff5bd8a77858ad3b9b5b6c05050dc7b18e8c224fd8ca473b2e1dd0912",
+    "assets/reference-photos/photo-001c3453183c51fc.webp": "feb89689fa8181c0998c1e8c93d0ec3d3ecd73d1ddebd0e05be2034e09ea3c4d",
+    "assets/reference-photos/photo-0b01416c74a4cca7.webp": "f48572607a0a7171a6d103c2e8d9fc0c8b7493e91e04f702213af3bf0c99de33",
+    "assets/reference-photos/photo-4020ff0921d92626.webp": "be7a68def7ede535f33b5a616387ab6f99e748d3975800187a2d4e6bb612a76b",
+    "assets/reference-photos/photo-779a5ee7facf8584.webp": "94595c0b6da1f8059c95e904ac288a533c557a908fbbcd02f10d71e6508c03fe",
+    "assets/reference-photos/photo-b548355affdadcd8.webp": "26cc1b9bfbebaf874340570179d9e1fd7e56fd61a22a5ff8ad3ee5907bfb3d43",
+    "assets/reference-photos/photo-c44ba4f3c59fe1e5.webp": "65eba578181bbbc7e67aaaa01f053ee7624729b2eb69d2d7247929e773053a61",
+    "assets/reference-photos/photo-f6c8dde3142ff8b3.webp": "6258e9d2d71335d662338bc04502b8ec46cf72926145192be0558e510a293524",
+    "assets/reference-photos/photo-048813a3953c41b1.webp": "7299a0fd746151eb49535e484a9eedfcd51aff8bca5f99b300b9316c7cc3bac9",
+    "assets/reference-photos/photo-151f656cfae4e22a.webp": "6da5560c239253c2cfc0e28568c4c6c16a7c6d0923dc2518b7abadf6ea1c68ba",
+    "assets/reference-photos/photo-19a0bd5b7c9309df.webp": "2ebd510bd61b6a5ebc0695f17c00d8607ede6cbc794a4174bc8690c3e6190f6f",
+    "assets/reference-photos/photo-1e8d93cd292d8fb8.webp": "425f2e5877bf63b70c81029474593c09436d1f1833abbb5dcc5f08e6acc71fe0",
+    "assets/reference-photos/photo-215243169377fd4b.webp": "d8e56f675b9fd978ff50d741bec60cde4b20ea9db4c2613ff92e54c2b288e0a3",
+    "assets/reference-photos/photo-4af9d46b305ad095.webp": "12e5c82006888e18b5dcc12067bbb322abf5012acef1c0960a4b82a5d77766b4",
+    "assets/reference-photos/photo-56cb14e4659261a8.webp": "41e9e4ba62a9cba1a0b9c5ed840d5c30c7e38acae1f5e7712eea9ace1b6bfd02",
+    "assets/reference-photos/photo-5c1238bd46fbf941.webp": "17bcd773d37109f5ffefe0cfe91bda2a5374fa8c53ec9cc89edf974608e1235e",
+    "assets/reference-photos/photo-5cf1e0b00fcf9a8c.webp": "c22b42dbc69802174a8f30e6810290cc2cd753c47e86893e52abde7b4b5ddbd8",
+    "assets/reference-photos/photo-6d576408ac25e795.webp": "82083cf9098184a4c19aefd38d6031a4a2c867d2937bf74791f26bb0013db5c0",
+    "assets/reference-photos/photo-8602049d9841873d.webp": "6649a2b313d1a7a74beabbe24fbf91a4cfdf43a1c70a46a321c627560153603f",
+    "assets/reference-photos/photo-9876a540a3956940.webp": "fd580271d4e3853ba74489b6becd510fdbbcae6b0f99eeb03560fc5a708ba79b",
+    "assets/reference-photos/photo-b5ad2f0034b07273.webp": "b47a48b72e76b09d17fa11167021a7f665ae15035b536ad6b536131ed98f1f47",
+    "assets/reference-photos/photo-b5c4e17000ad0322.webp": "a9177dbf867ef7118de87870583696b68850e28e6c7bd7e79a31a9826f453215",
+    "assets/reference-photos/photo-bea71aa02c726159.webp": "e3dfe241ace7b524c3ca3cc8a286e85c021f5966adcde833daae213eee93d195",
+    "assets/reference-photos/photo-c0536bbcc872e904.webp": "2260bbf5c900785d8ea89990dc82c018934b243ebd7cfe2392f4aa9a4e3190e1",
+    "assets/reference-photos/photo-c8a980fdbdf47e1b.webp": "60fcad5508d41f1d72d21c5c996437846fe5056c68591b991270082b63382e8e",
+    "assets/reference-photos/photo-d0c5b350947b6cc6.webp": "d33e79b8e9fdd2f9bed0b2c2e6b04acee98d259ab0ca6499cadaf7999e0bf8a5",
+    "assets/reference-photos/photo-ead75bdc0482d686.webp": "cd0939555917ef6939a745e136991cc2f875c0cac48971a64a17eeeb60a7c7f5",
+    "assets/reference-photos/photo-f5ddc54074cdaa19.webp": "08b88319810e998980bb9387c482edcd6abaa997204c67b9c09c3fc141702920",
+    "assets/reference-photos/photo-1e004aa37528f028.webp": "d4a974d6af0c6153a7ba4d3652fc7880de8563c422def084a7ad69b4695e50c5",
+    "assets/reference-photos/photo-29dc0580a2be8ab5.webp": "26aa045baa50ffbeeba64575c0d14a1edf1a8727cce958b8fcca74ee50bc6638",
+    "assets/reference-photos/photo-2f2d57774f9fcab6.webp": "a5c762bac82cdee95c3af3940cd4a1082c0506ca5acdcb7822dd3e65c632618a",
+    "assets/reference-photos/photo-496c0c866fe8226b.webp": "272559bd25148e048610e5351c6496ab6d80514b9bad0278c01c4a8b3d89e73a",
+    "assets/reference-photos/photo-b43c979a189f7746.webp": "8dfefd2c16b387b93a80dc25807eaf186d492991da45621bd318d99b13fadde5",
+    "assets/reference-photos/photo-d736aae268f5a0f2.webp": "67127c2e304a4f89793a959808f983aa1c9ec4914bf6726d2d72c204118667a9",
+    "assets/reference-photos/photo-03c977c8be094973.webp": "45026cc15b04f8b3196c60fc53e5d1cdfe8687cec492c2872624922919501294",
+    "assets/reference-photos/photo-085fa74b00cf01bc.webp": "cb65e35aa0722697dd12133d76d0d3d6d32ee5765ac018086e1a95078c66a149",
+    "assets/reference-photos/photo-0ec3a221d775b335.webp": "6ac58ca5a7d8860b19d558c3b7786badfc2ad0741f93cd8ec8260606590ae5fa",
+    "assets/reference-photos/photo-1eac48e03b817223.webp": "73809f0898e01587caf1e8c865f48304be1f60758515d9820b3392f33b1839a3",
+    "assets/reference-photos/photo-226d974d0162291f.webp": "7fb1c9b85116a0c55d354f0cd9c4db2b2301bfefd225894d318ceeab2584ac11",
+    "assets/reference-photos/photo-4b8eb8a1752adcef.webp": "bf6b4e09ec816c4e581e03fe073f17bd808c214b2c343193313eceef522dc5e5",
+    "assets/reference-photos/photo-54549ebb65b24b5b.webp": "92ca3604165334f13caf79ac3b974c85369c15b1cee4e665091e121b640816d9",
+    "assets/reference-photos/photo-57ebea9593d88bbb.webp": "8062a3969143f346c8db22ea8aa6fa1340b5f5c1c7916f8846842bc92dfc803b",
+    "assets/reference-photos/photo-58963c81f093161b.webp": "f38f444a05f12f144000ca30a192f7ba0cc92393120f27db46e97da13282a8a9",
+    "assets/reference-photos/photo-77ce17fb87527cbe.webp": "a8f949883ee878264183d0941b09563eb2564f608a64ca3cc70d0bed8fd67a0e",
+    "assets/reference-photos/photo-7abe14899726a71e.webp": "28a91cd55f988c08b6c4e08fa6b6567442fd415e4f77562bd552bb13f868cc16",
+    "assets/reference-photos/photo-7eb2480fe90289ed.webp": "9e132e1d4cb34d44275f639a6a65ed557793e28d8e67c9af7375c56640663b36",
+    "assets/reference-photos/photo-85abbedaf6c1452d.webp": "6d61bf693307049cab7b032db7245080e7d45c0f069ea6d089795f3a7b5e2211",
+    "assets/reference-photos/photo-86088be49f20835d.webp": "060bd2007f05991c36fe7195bf1a4f71b377b1943a4abb36e1fd3d585eb53c7a",
+    "assets/reference-photos/photo-89612c9b7ecc8430.webp": "f824ba1a44331c820f49ea0d2e5497d4edfb9aafc6729b666ebf69e7b0cf0fdc",
+    "assets/reference-photos/photo-89fb24174ec08e73.webp": "185de738d83ad3bcb23dead30677a5e827ec5eb8b7d174cfcbc51ce618e55d2a",
+    "assets/reference-photos/photo-8baeef12c7cadd03.webp": "d16062e4970af1841928747492ab8acbbef6c3c38db1adcccd225d1f7f507916",
+    "assets/reference-photos/photo-9aa44744dcd49291.webp": "4648a6b79131492c941335c06f53074e7723609bce50f4aee00d02585a48cdc5",
+    "assets/reference-photos/photo-9c5e2f49c147234e.webp": "40be85c30bdaad8788b543f455ba4bbdf2e800b0c4f68a7dc6166c7514259e2f",
+    "assets/reference-photos/photo-9e31535a3c4866d4.webp": "133a60e24aeb0e885edf54c92006faa7e6fa2c4e24fdf39a74238732182a8308",
+    "assets/reference-photos/photo-a93de856d36a629f.webp": "e86771d5eebc7e20abdb3567e102a824e1f42557e191e8a4828ddff88a69a538",
+    "assets/reference-photos/photo-b7da621714f7721d.webp": "b066ef1d4098bfa739cab9cc2ceb223bf1c0bd44d6ebc63b19e4176240033ae5",
+    "assets/reference-photos/photo-bf0aeb53ef9e1a94.webp": "472be2e583b318de4c29f8c24749436c77c9e27b1a65804624e2e5323a330d8e",
+    "assets/reference-photos/photo-c117fc2699c22f51.webp": "f10b204cfef1bd2c028bc18a30e9e0fad522769616fe5646a5db7b253eb50fcf",
+    "assets/reference-photos/photo-c50a8f2a438d5ad5.webp": "e2ddfcffbaf89ab298a2d034bff83c0001427c6e1d2c152ba990d0b8dd464171",
+    "assets/reference-photos/photo-c7f7e0829cd9e2eb.webp": "6b6196c0090735bde66d1aae562a6c2357c9cc66007b029b9de116c6b88b6bcf",
+    "assets/reference-photos/photo-ce15a08927b3cd38.webp": "f0f39c7dc14e9cd0261e80ca50e57ab08c77dadd204c1aeddaafedc1a6f45804",
+    "assets/reference-photos/photo-d85f38795945cf9c.webp": "4916633f123e67a7a726ae60280fd1f481c75aa4e23ad028c178150a046a3607",
+    "assets/reference-photos/photo-dc02b8ffdfc9a3c5.webp": "d0d9dc042e8f30c8a685513cd291f851957e381623838884fb4672d2435cc536",
+    "assets/reference-photos/photo-dc9716175fe3857b.webp": "c03052bcb88ef032203752a54a1723fc8e4f4638fbee8cd673e230c4328cc9b2",
+    "assets/reference-photos/photo-f25f2aa037b357e9.webp": "e463af12fab3d1b7af07ac070b6e9bf6dc59721ffcd19d88049928b7eeb64cec",
+    "assets/reference-photos/photo-f30b7800e5610a5f.webp": "9a2b5e9da36802ee64df1b6183e81a7fb7c4fa0ddac370502122f1d29c3cb8d4",
+    "assets/reference-photos/photo-08e19a7579b6b2fe.webp": "758ee73d853489df37f801f4c53e0837a8afe4c6b194b600553dadb36dd73ac4",
+    "assets/reference-photos/photo-243ba127988fb11e.webp": "9f2eb752a6bae6a2e284fd0b6fc718395a8b1669e542c72f95b5a2819673b64e",
+    "assets/reference-photos/photo-3b5e2484e4bd897d.webp": "5623286561e51a19a53e6474cfc66f1fa26e09535cd38d5c39abd9730e549d70",
+    "assets/reference-photos/photo-5ef5b136261242db.webp": "896cea291fc4cefff0a08e3e50db0c3ddd97ddfeddd186beabfe4747701ac148",
+    "assets/reference-photos/photo-9f543fe8e33a47f7.webp": "9b549492dd1f2ab00c82ef7e3806c614b6d3de42c571949e96c3463bdfb42bed",
+    "assets/reference-photos/photo-cacfa9a07da1e216.webp": "20a532eeba01781b2904758ada0476e1ba93861c9477fa186055056868f2e15d",
+    "assets/reference-photos/photo-f35e623c39dec0c1.webp": "6dbeed0ae3f6d21a5a8d8fa9035f49c24a8cd2596843f39139a1d05533f78a13",
+    "assets/reference-photos/photo-f850a179d62e8fcf.webp": "2c4d3d96751dd8b6919554cf2ec48451bf03981a25c710573a5850d084d96e5a",
+    "assets/reference-photos/photo-303332637abce4a1.webp": "976f5fde7fc2254aef8abf72c3f1eda65782e95f23b8e3cd7b926cab09536ce9",
+    "assets/reference-photos/photo-d9c09a7c30943018.webp": "1486843817dcddca5dd1db89d58751e48c34d5e667fa01d7d71040334464685e",
+    "assets/reference-photos/photo-fbe5b30a847ee8e3.webp": "cb70b7aec363e6e651c97558b7a635af2faf370aad0741942a3deb1cd0d2076f",
+    "assets/reference-photos/photo-0cbcb25cc62cf0d2.webp": "68c99b8a91a355f3fb1017168ae466f3ffe64fc31c18962366d63b40cdcf0a2e",
+    "assets/reference-photos/photo-1360b6d553b69c44.webp": "fcdf462a23ce0738f78f0c1676639232830d6f56b816245d0e8a54998753fc55",
+    "assets/reference-photos/photo-3f66722a3315658a.webp": "cb7aa3978b9315137786a5f0d760fb51715592465688834f02287f22c22e1375",
+    "assets/reference-photos/photo-742927061f9da061.webp": "69a22db3f4d3664ed046135bfce4f71edf4cf787cea7e74a6d60ea12ba154001",
+    "assets/reference-photos/photo-808c337aa2fb3cf0.webp": "fd5f4bb74fae01c4a56248cbf55cbbf9090441223a35dccbfcd664f780807d26",
+    "assets/reference-photos/photo-e610329b01e0ada9.webp": "fb78743b0780518f0963617d6db1043598ef43ee8598726748f314a4ae990be3",
+    "assets/reference-photos/photo-f78e757d18944354.webp": "2e9a04addf13c64d58558945f41c54997f97debc243d02a386c8ba4b38771392",
+    "assets/reference-photos/photo-a9b47f70cd0637ab.webp": "20ea68176a72f5113b3618fa332b27ccdc87b3b5f868058c211993fcda81c985",
+    "assets/reference-photos/photo-b7be1eaf78e8f2f2.webp": "f8030b63a0b4714d639129bbcc68e2a298b10b572e5594b88c63f85828194d1f",
+    "assets/reference-photos/photo-0e5aec074bfb2532.webp": "d3f277c171ea7831519e16df28acd6c080b4175351b1004df68ab6427d55a790",
+    "assets/reference-photos/photo-1e9d4f3f09551fc5.webp": "a6229488fef2fe62c8dc3c0937153ef6cbbd4ac78d71e8987432e7fc3adec1f4",
+    "assets/reference-photos/photo-77a56a0c061b84ee.webp": "f267cf3778fb32340bffa4fe8711acc43ac0fac9351a4b6761692c831a17a182",
+    "assets/reference-photos/photo-856216a56516db42.webp": "e6b8f453ec8acf276398948905bdaccb24844e07c91f9273e5d70ea1797baa49",
+    "assets/reference-photos/photo-9aeca60ed1d2a9b2.webp": "4f3cb5be2845765ef4f6fdd802105de15b101269ad1f47f30d0088a6238dae06",
+    "assets/reference-photos/photo-d2fac07610360ddb.webp": "dba8f8be019896efa4bef49f2176c96e949eaa0faf592a40e554f8b0c57d447e",
+    "assets/reference-photos/photo-fd5010bc5e7bb111.webp": "4eca7f1f15d42625521ce2399673609fafb1a8b8c858c7ffb12ca97c1652fae1",
+    "assets/reference-photos/photo-26c9d4374d9a0bf8.webp": "dceed41aa070414db7e90b7de9a34cf280c57f8adee29db72761d91c9bee22a0",
+    "assets/reference-photos/photo-274dcefaa9214740.webp": "806fe9d278007efa5aa80b81eab079dc877bdce417c5112033410f17c7c21a98",
+    "assets/reference-photos/photo-28c5e54b2a769aab.webp": "bcd0093de3723da351e734a69c5b8084c654f086b94af5653ce7ff1af9e5b49e",
+    "assets/reference-photos/photo-5d1acd66a2e2cdb5.webp": "c09b5587755d97072fb4f79456414ac072c6e9e02dfc8a184a259431ea4f4417",
+    "assets/reference-photos/photo-783dacb3e7cc8d42.webp": "5a121dd29466c603d7c60cec33eb60db9315714c19eb75fdee9d81217876fe61",
+    "assets/reference-photos/photo-b0531fe9da8c0c5f.webp": "d3c5bb4cd826652d0c07d6dca95a9c3d8ec9edeccd747d2e1e38e1401e56c090",
+    "assets/reference-photos/photo-bc191a056d060618.webp": "6b05a9aa20bc1d74be91a7c8538b03bc4d55e5e257643efdf60ab7328744e724",
+    "assets/reference-photos/photo-c563436692c9ee93.webp": "bf38c9c27642f306615b280319137b000be1236ddadfe37288b4e3254c2e7fb9",
+    "assets/reference-photos/photo-e2637bb88128f8c5.webp": "a5e84e52b57e30e8ff3de1a6034efa166e3c8ea48c204dec197ef8261139dff2",
+    "assets/reference-photos/photo-0d748321ee25512a.webp": "008b9a1f04e9d0551a1c65193b20d9df973fb884743e04ff2eed237cad5b8427",
+    "assets/reference-photos/photo-1ff1369806750282.webp": "e3da9b64d49b81b7e8a17a7bee52f498937558bc7fcc315b9c60ef68b2cce877",
+    "assets/reference-photos/photo-229df0287171a2e8.webp": "b9c8839abd17aafc51f5657a63cc279467b952aa362e597f4e950eee79b0d8bd",
+    "assets/reference-photos/photo-452a643bca79b9aa.webp": "9a426a130dd38d1c675fa305169e8ae88c299963089e1299b667aa8024bad567",
+    "assets/reference-photos/photo-50082059056c34c4.webp": "c53af48c56bec97b8ab9cc6d2935ff9b9f9f50bc4b810a2463e152a78cfb44e6",
+    "assets/reference-photos/photo-78bcf1d99c5f7652.webp": "07adf17367ad48a30b56400a0467ac0049813f86c2e98d0548116954fdcd17c0",
+    "assets/reference-photos/photo-8c069294b6131232.webp": "0dd87e5fc4b27f0c002e5523c8821eaa57d2feebd67d6c821b25252693a59089",
+    "assets/reference-photos/photo-95c5903f5ac1f441.webp": "939dea7c6c562bb41195ae6c821f4c41e6a02c2c17ee0a160292abf7536fa081",
+    "assets/reference-photos/photo-a5d56d8e8248f489.webp": "e972786f00d62ac48f8a6795c8db4259524be7edeb1c5fe352ca8637d13ed7b7",
+    "assets/reference-photos/photo-b4f2a61ed2336333.webp": "48dc144df0a8ccaa34d10d97156fbafffaaafc6173400411869167ba3af3ae11",
+    "assets/reference-photos/photo-27e7609e00ce1436.webp": "1369a9c5bce86fa3be0baa749ce7f9a85d035f591948c3289da8a23d84fb8e8c",
+    "assets/reference-photos/photo-28c347826fd93489.webp": "e9d0ae3df8fdf7f2b0414aa6db240b7986c382c3f00fee794b0d4fd1abd48acd",
+    "assets/reference-photos/photo-29e8d1b9b4d5f4ca.webp": "0dbdeec0882798225d559fea20086ce7e4f9a08c93738591e146e14e0160fb6a",
+    "assets/reference-photos/photo-34dbfce6d902a163.webp": "0703aa4d6ff16033514696e46c3e2d3cd076ae426c267a3ba12dd295ac59ba3b",
+    "assets/reference-photos/photo-386cb9cb674ea739.webp": "d12d18cd6c867dfdfcddbb4bc5b80d5741cc504d396415eec2924f04d141a656",
+    "assets/reference-photos/photo-397b3f3e9723972a.webp": "e46030daf31d17213b30e3261b52115be1081b2110ca13c1ce6dd691ec946dc6",
+    "assets/reference-photos/photo-4429c77f23c06bed.webp": "7d513117dd9d097ed55a37d4b8dfdb38f1715b3f8d47f72d523c9336a83561ec",
+    "assets/reference-photos/photo-4edef97ddae1da47.webp": "f5aa3fabc0d0a07371a2be25416473e38395f8cfb662ae84202b0994fb379088",
+    "assets/reference-photos/photo-6a76629d381c162b.webp": "d3028d32ce920664672db6bb708250b78f52575aa52a5103b6f9fd235042d7b7",
+    "assets/reference-photos/photo-7178ebfe157839b1.webp": "f1b9fef897659b8632e4db009e886bf60ef63463f321222f8ae9d6a87912a4bd",
+    "assets/reference-photos/photo-7907677d4a4e6a6f.webp": "b57b514c5a133d5810ea095a6c4479d756785525244a61ef8d5af7614a2bb49d",
+    "assets/reference-photos/photo-83fcf72ac5e4361c.webp": "abfaebb656c8b4fc3a6e1b6a140e7eccccb99f3b591c81cadfc476fa8b642381",
+    "assets/reference-photos/photo-8612cb6ed7132f49.webp": "1d82daae144dd89af9eb1bfa37249298b2e73745d579fdae06aa2becfbb2aab6",
+    "assets/reference-photos/photo-9b8b19824b1fe8cb.webp": "daf33cf4504d4833aef19e310e7044007e0a550056fbbbb0c6c02a8a88ee9102",
+    "assets/reference-photos/photo-c03a0ba3ca169a27.webp": "55ecf0af03d2bd82ba951c99cafc3a084e705c36dd7e3fa43345d251016daafa",
+    "assets/reference-photos/photo-dfb1073faac954f0.webp": "4dc0bfe7e42da4acd22d935d3c28f4115a05d7f3f1a80db672a25c39ba8140bb",
+    "assets/reference-photos/photo-f15c897a3622dfc8.webp": "90df3482855477685d969c963c8caf19fd75914e1b7053e58688f307dbd2d92a",
+    "assets/reference-photos/photo-f71536def1fc3896.webp": "0542e44a0ce2048e582e908fa31bff3cea04dbcee6f973f3b3772462097238e4",
+    "assets/reference-photos/photo-0d1a8281641859a1.webp": "7ad852d33718abe9e963ab3eaf7f8be05f22fda3a8b5abd2b5da14367082c5f9",
+    "assets/reference-photos/photo-0e737d20fc68f9e0.webp": "ff6f6eaeec6ad66c0b1f37b0c64e9b6d899a00c8698a19e91a098903a015822b",
+    "assets/reference-photos/photo-1032fabce0eaaca6.webp": "c5942196886f9f686e5dabe45df2d7b58803d239baca827d8cd3fbbd2d437e08",
+    "assets/reference-photos/photo-2e1bff60ce5abdf4.webp": "7705ab4974a9094345056d8f4783fe88374d2f34f5731dabee19405bb1385ada",
+    "assets/reference-photos/photo-3b47d81404a05e4e.webp": "1136563a8932fe0ba9a69a1fce4b0c163e980ed1e77b32fc1d7db90f08378b4c",
+    "assets/reference-photos/photo-4255eddbd64acac1.webp": "4a4ce7df37ae39cc103e6a6d4799691e616b2aad6bc0d01a0fbe5266743852f4",
+    "assets/reference-photos/photo-474fff47157578da.webp": "9a852802ed129c81d07c6d5b82ac1f9c6ef0b651f069cb25cdf4a0b5a9f1c025",
+    "assets/reference-photos/photo-5d98686e7f32d88a.webp": "2a825fc4fd9c2fb9c61c3df05aef79728c4edc015c6037191ffe6e87875d1181",
+    "assets/reference-photos/photo-610da6ea16d77114.webp": "7533f417835fc9d7a3e9b1138d64884c24e86bf756172859f9e243212e499926",
+    "assets/reference-photos/photo-83d2cb068cefd92b.webp": "ef0618e7044f71b5fa0a652a500798cd1338ec64fa3652c8faf29a19163eda4c",
+    "assets/reference-photos/photo-a885dbe006719d3a.webp": "06aa6c7601812306427926810e5bffef7bf6e3b2eb4c38f2751f5aefeca38079",
+    "assets/reference-photos/photo-c700dee7824023d2.webp": "01c1b0e392f9330fff8e31909e79d051f11e421ca994542ba814cd5d337b9fb1",
+    "assets/reference-photos/photo-c72d79458862fc53.webp": "113750647c7e68ecf5fc16f6629c57613f9ad7b33deef2799c5e912df614601b",
+    "assets/reference-photos/photo-e5c2ade05274eb96.webp": "72c80e54099b4521800b10c14640a9af8c6c19b10d2ac1da76e293b1acbc461c",
+    "assets/reference-photos/photo-e68c7aee70c93931.webp": "4bbd404237c17c53323903dead3ff9587082ad14ca9a746585baac727e593cb1",
+    "assets/reference-photos/photo-e843bb13dbebac03.webp": "5188fc94d293a61cfb023e657ca113333a1f7f8d63e88de806d87e4b8d9d01c0",
+    "assets/reference-photos/photo-f1b4bc72b604cd00.webp": "034efed64cb7033d84214599d1fdda6dcadf6189a293e70ffbb35eabb6e05a68",
+    "assets/reference-photos/photo-f200a7b4713abf79.webp": "b1d7affa171590a74685f117d6b5c67a26d8706b28f6d9249e239b025f6c75da",
+    "assets/reference-photos/photo-027e8afb84b7a65e.webp": "94020f8ff42d7e15b2c79dcf27fb8a7220357a15383ef9058498f484bba83ee3",
+    "assets/reference-photos/photo-6647df24b222739a.webp": "ae51e05ae31a1cfc1cf216ba1b097e1f6ef218e5d4ae7125d5e45f7d3c87af37",
+    "assets/reference-photos/photo-6b100f51178579b5.webp": "bc1b3570c56a40f525cc9386e2796441633556925da0e4d5d72ab8eb0a7ae862",
+    "assets/reference-photos/photo-89e95668baad4503.webp": "cf7ac3006050630455cd01af9ffa19a0313be2405b8aa63e3f64905e4c59f46c",
+    "assets/reference-photos/photo-9157721cf843c915.webp": "79fa816941908abb2eb174dc23f12e7e1f57ca4ac9d8602b6f44cb9b26e10c80",
+    "assets/reference-photos/photo-b35c961e274c96e8.webp": "c85b1ad724155d529994a9a5fb22e106583deed505f71f3bdd5d13fe23b362eb",
+    "assets/reference-photos/photo-702c970cd302e086.webp": "8d2ffc52abcdf2801c088eb35530dd4cff8838214776f860e0d132908bd1920f",
+    "assets/reference-photos/photo-a01afc9ac9743a28.webp": "ddc9bd7c0b293d7298b1b86b91f0e9669406018f6bfb48ffa32a2c051c55ec29",
+    "assets/reference-photos/photo-ff3cc2d48cc29968.webp": "d9d64d0978ba961f3327a032cdd1e709783b58a54327d875f0d356f127e90503",
+    "assets/reference-photos/photo-2f0b8ba7f5870987.webp": "b333761bfbdb55bcf5239d25cc8b52986d91bc6086872228f76c285c5ff8b718",
+    "assets/reference-photos/photo-3b78da3ccc84693d.webp": "134cad18b955d99cd2a12e85983f96696278d4daa290b32f450ecc90cc4a8b4a",
+    "assets/reference-photos/photo-7875212aa02c9881.webp": "7a1ad24114f328db776c5b525aede8aaf711c53846ecdba6b996675b1cbf96a0",
+    "assets/reference-photos/photo-8db1d9e455f7a17f.webp": "f0c8b1386a49e1c94004d424703ed0e80f7e3ea3418381c61e5e1c574b4f251a",
+    "assets/reference-photos/photo-b920ea2803333719.webp": "e8016bc9d8df71f35c04c244cf7bbf228d4d40ac4a5c881649df5b07153f3e1e",
+    "assets/reference-photos/photo-0d8106f2b984a892.webp": "9e7dc2cfc93e78ce5f58496aab16e10db2996808ae71737efbad2028a1540305",
+    "assets/reference-photos/photo-30dedfd67f32bfe1.webp": "431578014ef09f5070a8fdcfba086ae3df710022ba321a20584976c55cd81691",
+    "assets/reference-photos/photo-5af012d4340e4c4d.webp": "fbfa243f2d724041c9488cfa22b0398ae73f2139f6b30521a3c24d7205abbb08",
+    "assets/reference-photos/photo-64dc7fba998dc9f3.webp": "7b0b722758a090ca0811e5a1ebcb89c857482a30e71ab971ec0f79de0eb7762f",
+    "assets/reference-photos/photo-7ea15b4caa892117.webp": "890a4d48136d250312b56a55f87a3a49bb2bd8573765f45bd034a16b5f950f10",
+    "assets/reference-photos/photo-8eb30e79ce276f9f.webp": "8d10727df0318e2e802d33833bc0bbb01a9aa7b69eb7a8f9b605ccbd836c3458",
+    "assets/reference-photos/photo-d4ca044f0ac409dd.webp": "3efb35d77e24591f3f6d5a3fdc4c956f65c47097266361de8b1df760b67ec80d",
+    "assets/reference-photos/photo-d6a492e2871cf0ee.webp": "62f7e7eade775e26d5668bd49325411a8eccec8a9bdbb9f43ca213b4b99f7c80",
+    "assets/reference-photos/photo-f86de2a244b4a657.webp": "d0a8125c4827f019d71e7632b065416e64c4f09d0cd3abff9043f323c163ec42",
+    "assets/reference-photos/photo-27305a073ab48c15.webp": "354ed283ddcb2208eb2749e2b0c7bbe979de740872c0ec2077ce2669780e6cbf",
+    "assets/reference-photos/photo-289c801fa7158b82.webp": "4591d9fe1ce1d24a018469c2e551f60bbcb921c837d21c5913396cbe21057985",
+    "assets/reference-photos/photo-4b8442477b6009e7.webp": "ad60446dc719a078ee936eb520084383ecd4f3da27accd3e7c9ac4b8d7b75ed5",
+    "assets/reference-photos/photo-542bbdba5bc98413.webp": "d4dda96d0b4297e31d4afaea01dede0e63e9d691fcfff2aa74055d540b03181d",
+    "assets/reference-photos/photo-68589364c9a4365f.webp": "b96c37e1fd5567aa8ab29cbe159cdf1744fafc43ab5776132ba235d824826f56",
+    "assets/reference-photos/photo-7b35023c9fb79187.webp": "359e0cb8802f9709f1b6691384156c081c6bff3cc2c36f00c2123332feabeac5",
+    "assets/reference-photos/photo-82a23d200297b30c.webp": "3a7f75f48801b5d20804a7d58fd6ca08928056ba8ba4c6212b1481fd058b21d7",
+    "assets/reference-photos/photo-9a0c82dc4b1018a7.webp": "cc573ec1bae363bc48ee46374bae9caf3acfb5dd50d793a087e8913a93038f5a",
+    "assets/reference-photos/photo-9d1d8326702f7e6f.webp": "d580436dc0392ec8d8e019f562b5a38085ec2f2074afe91b71b68579a9c286de",
+    "assets/reference-photos/photo-a3eb83b712eba412.webp": "22c7213faebd8778ebd7713c588e4abe266b2b76dd54d5900caedbe9243501f9",
+    "assets/reference-photos/photo-b2a2e7d13257c4cb.webp": "044646d305d765990a1c2ee9084ca1d1aa58ba286ccd4f180eed81c47e37760a",
+    "assets/reference-photos/photo-b2da6d57f3050d5b.webp": "3e141ec9810e13ae198715600b991646cc6c2c4fb513d04c2bee45e3d6021926",
+    "assets/reference-photos/photo-ca3d5e75f9be7eff.webp": "68de592a4a6f1b3f3c313c4d8e1c6a5768523875f65d40489768bd095e6e8c45",
+    "assets/reference-photos/photo-049a66d23a54ca49.webp": "145bcaa12a052742658c3e74f1fbb9eab1369543f3b4b74deab115090b828bfb",
+    "assets/reference-photos/photo-1cccdca1a76ede55.webp": "85a990f95e0a2d5af1b7c2fd1a463061493ab21c34b7654f08c2dd06dd7d78df",
+    "assets/reference-photos/photo-1f63e0f593ffb723.webp": "add8ad55bcd7aaedd0e6789dcdf5d32f34449d16d9f68f6d5140dc2c321e7341",
+    "assets/reference-photos/photo-234ff552ef7715cd.webp": "1aaae184ecfe03f9829ab94df57b9a42b567314b9ea613800081c1711351a690",
+    "assets/reference-photos/photo-2a62ba6f26b89771.webp": "d3b5837d0956172f797562753352d3b01e2d7b17bce5757c2edcddb1ba800068",
+    "assets/reference-photos/photo-3a4ff31bd6ae06f6.webp": "1f286046440e283d5fe73e8d295989d1a90137cb776b139521aab67ca6f66068",
+    "assets/reference-photos/photo-3b0b2819efdf154a.webp": "4b08a91cd6093b3425834b724eb6e5aa468bdbc0cccc1bb4ce8462b90ebd9168",
+    "assets/reference-photos/photo-42488c783ed7442c.webp": "c56ce056cd6a8c6c4806c8329cb6c602e1ef2490d2f6818638c32555711858aa",
+    "assets/reference-photos/photo-472f13ead0cbe296.webp": "1fa170f786dc6953820ffc0af674fe9a19138c51e104d83033722fb1a358fedb",
+    "assets/reference-photos/photo-4f7c98892c9a8a85.webp": "d97015dae793d0fc826e438eb8dd25f7cea101e63f9a81ea1afb9b642a86e405",
+    "assets/reference-photos/photo-4ff65d546e74b6b6.webp": "2da47b41ee92228ff3644edafff34a71743c710b43d7b610dbc7f4e7a1861b17",
+    "assets/reference-photos/photo-7343731c1126e306.webp": "0f6bfea5154592ffa6b2d0bbfd1befe2c6cb6b37acba453674486ac57cef3312",
+    "assets/reference-photos/photo-81fdfa7f0f6a24c5.webp": "3f1e2d97f926ecee3d49a51bc73d991e00c4d43b49124abe66a0ec28a1686e5b",
+    "assets/reference-photos/photo-83e13586e68a4137.webp": "2ebe4d9cf1283508c2b37a6070ae4ec44d22be598d49c6862db1a67a4cce281f",
+    "assets/reference-photos/photo-9a9bba1afecec70a.webp": "33ec17b139aa3f3e2cb6cf5e2cec4674db8409a60436cf9c0261c3174ce5d96f",
+    "assets/reference-photos/photo-9adb66e13d192251.webp": "ad53c0e2ee83b3092a5ea941cbd1a7cb87c484e01918d8bc2e977f20a710e457",
+    "assets/reference-photos/photo-9ca870d09077b8b4.webp": "8a38615659b27b4208aee0b416d2bff20a40e4d30e585b7f169aca5aed26cfc0",
+    "assets/reference-photos/photo-9f224dbe256f264a.webp": "195d4e326ab698a3fa8241e25175dd4d97cb32544e8e8bdb2032d8f353472435",
+    "assets/reference-photos/photo-a1b1fb0adce6cae9.webp": "64f0df98eabe3daab0fe123c31d79f4859f123a5c2dc8f2260904bab4b46f740",
+    "assets/reference-photos/photo-ae500525803f71cc.webp": "e2068f207007d2c85be0f565006a1be6759693ea46f5916d8b126a0b27c59d77",
+    "assets/reference-photos/photo-b7520d75927c3eee.webp": "62e5aad5d0f289a87b3ca976b134ffc53bd73e7a91b1a9f87a038bde28f668d1",
+    "assets/reference-photos/photo-ca347961bb48f34e.webp": "66757315e45a678634ed512f0fbda9d65611b526b6b99522c8d990fba3307640",
+    "assets/reference-photos/photo-d5bcc10b7e42171e.webp": "1c9bc1b0c05290bf72f4b643c13e2d2a7e33c3317b4f4eef63c1f64650a71ca8",
+    "assets/reference-photos/photo-e76151786bed3d8c.webp": "b5bc00f8806e6e8ea50b2caf053bbf7355cc7aafe8f00dc9dead51e201e907a0",
+    "assets/reference-photos/photo-00ca9c5bd56baa5b.webp": "6061d6bd33dc128097b1fc3ce6eb835e81a35c53fbfe665322a5b0439a25d770",
+    "assets/reference-photos/photo-0428cd6731b1f2ee.webp": "ce9b4e7987d45f28019fbe6ea46dd516556e2c068d1857eb2302c2d48ccc945b",
+    "assets/reference-photos/photo-08e5e28bcf33c2f1.webp": "43ea824c7ace5a6c3616a1d0a3fa745bfb6fbcee7edbb685e79968ae58ec81d1",
+    "assets/reference-photos/photo-0e0b5faabd9215f1.webp": "9d4d56c3ebde8a3c373d4a2df255d85e79a029257d99488d9402dc09aec51e19",
+    "assets/reference-photos/photo-1a09d61295c78687.webp": "5c757f5f77155bfd73757d03953764924676fe970ca861959c74879241cb3bcf",
+    "assets/reference-photos/photo-36fd05bf8c983b44.webp": "fed4f493a1164cad9a101931081d562cb0cb307a34029283f9be768ad9be4190",
+    "assets/reference-photos/photo-44c30efc9046aac9.webp": "bac5ba3773d230d88d42a3e93bd4439115c44767eb9ab2edf7b61f1399702d66",
+    "assets/reference-photos/photo-6df8afb10f04f153.webp": "cf52f9106621655b7e39e9299adc5e5af86fe302019c19d1f1814c47b394c33f",
+    "assets/reference-photos/photo-6e19965142df4f5b.webp": "5ae5708f3e8dcf520d5313f34548a09b8b3d9492f7763aee71977cdd23996ee4",
+    "assets/reference-photos/photo-70f696fee6575514.webp": "f1b0af08d902da7276d3a885f6af2a7a78bca183a5147006f7ac7aa4f43a6e03",
+    "assets/reference-photos/photo-f12b6a9084e9d35c.webp": "23395c26d644e74dcea667496a51c5e795b067b38f9e8a628cf6385ee2724eaf",
+    "assets/reference-photos/photo-0f31f935c393f25e.webp": "01af4b900f7f21834dfc32f9f1301348c883f152640208e8ca10566333b9c9d5",
+    "assets/reference-photos/photo-21de3be26adf11fb.webp": "f7eed9acf3c06e88aa22dbd19db4344645b5320d03c369a8d98f4422677a4196",
+    "assets/reference-photos/photo-2741dfd0c751c881.webp": "759c7a0a5e6e4302bd14e5080df772ae5d3d39a63023142ece2c3c0d2b5c92c7",
+    "assets/reference-photos/photo-2fc8d9c1de235713.webp": "92a95e9604439a0312e1fe24e76feaedecd37e7a7a74078b4073c8415063f20e",
+    "assets/reference-photos/photo-47a11a032f439bcc.webp": "a265956c5e191014ce2b8c087e55545d6d0bca52ce8622976148c8adaa14e5d3",
+    "assets/reference-photos/photo-752ef6a13e89466f.webp": "09c8784eb217bc6bb9fa801d7912655f88eb8b70c52bc818f3e9dbc3d04c7eed",
+    "assets/reference-photos/photo-af94458a0b8902c8.webp": "71fb006dc924d65e9921bb92b606e278263f0bb4c591f98ada6e420c55d4489a",
+    "assets/reference-photos/photo-df8ec8bfac92f353.webp": "3c7cbc1f61fa5933e5cfc1973a47e4a9f07bdc20ddf396366fd046e6f661fc26",
+    "assets/reference-photos/photo-f738091d8cb681fd.webp": "85e5b2f8e21cfc4063dbd8fff6ea78d9c2ac51058cf94790258dd27b2d05d89d",
+    "assets/reference-photos/photo-309f934172ab1719.webp": "e026aefd7cb8a040376236cd0cac3f50bb5c2b728bbf335350975d4b31e59133",
+    "assets/reference-photos/photo-39a712ae63aa2071.webp": "475c70e155e9c3d127c53066bc8e83d83ff7dc676f8e751dceb6dc8c94993b23",
+    "assets/reference-photos/photo-792adda6728adb4e.webp": "2ed18f04317cbd5b103d035b5c4e546eaf25af50f33a698f23048d90d000ef06",
+    "assets/reference-photos/photo-9879464027da15ea.webp": "1e4d61f68a1f92a4ca84f482cc65a14e30e94cd47dad65e65606618bfb98523c",
+    "assets/reference-photos/photo-a27a640ab626530c.webp": "a48e4178eae93333a5ebfcd4dcfae91523b198f10fcd0f711e85efdaedc10335",
+    "assets/reference-photos/photo-b348a700d75dfcb4.webp": "55b537c76652382119f4179dcb0ca0927173bfd1b9c142500f9af33c45ed365f",
+    "assets/reference-photos/photo-b6ec5f4d4ebfb4a0.webp": "8906f57dc4039dac84866e1ea5d01c5bce80426099302ec388d418079e01b79d",
+    "assets/reference-photos/photo-b7c809c1c274c14f.webp": "4a7fa209a22db8deb9a52188df7df53db335eca29c3a8860d2b9baa28360d025",
+    "assets/reference-photos/photo-c8672c5a70d28b46.webp": "5a9e5bd90878f44dbdd30462e26c7c542244d0d72feb125aceeb3d4a87c382d0",
+    "assets/reference-photos/photo-ef706e3d3f1b3335.webp": "e0e64d20c23c27b2f28b2b63deb6f5ebde12682caf777394229daa16ca756be5",
+    "assets/reference-photos/photo-f14d3d1d96629c41.webp": "b8a16c49d9fbe1be0a6a475174d689fcafafa9bc5e1eaf9fe73a2ce5ffa2f6c5",
+    "assets/reference-photos/photo-f235408847d6d049.webp": "434ab9c4b1def1355ee21cbc075ba21750e29636eb2105fd902f4198388a1da8",
+    "assets/reference-photos/photo-09b2347627408eee.webp": "ac210d87f30c9e76396be98efe5e1144edfc2b9e3e6c7ad88fff850739628c6d",
+    "assets/reference-photos/photo-24687d5d61185fb3.webp": "d607ce6f60bee973d3e0798aba67b7c48fea6d7d570fbd022e77498aa3209aad",
+    "assets/reference-photos/photo-898d070afa1b947c.webp": "b9640b8ef1259f2ff68157e25c504243c4bae6850ee18296715cd2a7c520f637",
+    "assets/reference-photos/photo-a06b29ae9fc0704c.webp": "6af779df3e5f5958aa04d1417dd390f6cd243c9e957d82f8ddd795b585f3f682",
+    "assets/reference-photos/photo-a8b0e3be85e6b99d.webp": "c7456286580ea47d423381b10f5a5d11705815f71bed5707b9056f39e7533fb1",
+    "assets/reference-photos/photo-accb7eb84266afd9.webp": "ceb4f75db3f5430fbfbdafda1ac13ef99c7413d6ec1656fd201b2a5de2af1737",
+    "assets/reference-photos/photo-cb7b2c1cba136978.webp": "024a48e58d4e745090f1a05e72794f92516eed7d65edd5a0ef77dc0dd51d942f",
+    "assets/reference-photos/photo-cddd151facd898bd.webp": "4fbb16f0be4874050345282e54d02dff61963f650fed711c0f0ca214cda175b0",
+    "assets/reference-photos/photo-f745720d512a76c8.webp": "fd9eba24a280497d20e8314acc9e0d7d017c2b999e9a63b07c3bde37fb24fea2",
+    "assets/reference-photos/photo-011247caae759bcf.webp": "bf30b07e2bfd824de373149c2b8efc182ae7a48105e62d77ea1653240aa60d37",
+    "assets/reference-photos/photo-0518c34f8372aad3.webp": "d6141e0f9aaea320432c6e2e06831467a90cf0369b364c9ca2e793b1c15135d5",
+    "assets/reference-photos/photo-071d99d34f68cb44.webp": "4bd2e2dd5ff302be2b0286dfd1fe7b8f06bfcb68431c9f7c600379e2348f0614",
+    "assets/reference-photos/photo-295603e292888ae3.webp": "1efa9ed182e600d41d5cb225dfa582bce832d2934027f5fd77114e305588c8d6",
+    "assets/reference-photos/photo-414e66cf4404f856.webp": "660aec3756f342c66d1807dedef5e3e9df984e266ed21bc1cdd24d6fe25b107a",
+    "assets/reference-photos/photo-6c6ddaf3f42b0380.webp": "01509f4c082a5c798c3a353bc28c85f348f59d2de1c1db15773b880fc8234e97",
+    "assets/reference-photos/photo-6cbca634e36ddf9d.webp": "a784cd651e2205007d0ba2b5c181cdfc292a3b21fbd8781bbec66a467fb889e7",
+    "assets/reference-photos/photo-761c13ab986c8b59.webp": "1720ec83d1b256fe012101aa5ab59734bd60dcb321563b9fbf470ed70d9154c5",
+    "assets/reference-photos/photo-7d05fbf5032dfb4b.webp": "ddc73da256a8996f83b30d93c0272a3443f95a109ce41b097553d214f44d0b8a",
+    "assets/reference-photos/photo-812e5946ffbe6a2f.webp": "21ed42921996db0ccbc56c64e5b68f385778161bec0f9651dbe0e7500c463e1e",
+    "assets/reference-photos/photo-8f5abc2322afc9eb.webp": "33597c303e89adaa638f7ec5b55f64545e96f8d753db00d53e8d6a3c1fb46c16",
+    "assets/reference-photos/photo-e94053733eeabdbd.webp": "337525663f8a8fab77aca532fb98f06f9cedb845d7ed0821ad2756250c575127",
+    "assets/reference-photos/photo-ea994ec8db4c8003.webp": "8671fc4bd8d349722c718e7fd106869b564e53f37027471d1b98a9060fbc4c74",
+    "assets/reference-photos/photo-f00f1ed20e295c91.webp": "3cfbcf68f0dbc6b9c19e4c028f1d3e3911c54660933312b7e2a11a4aa51b9b59",
+    "assets/reference-photos/photo-f0993ee2749f6681.webp": "21caa02b20e025e8b391562590ec640dfd59b1956096f3d7055b5619fc34cd1d",
+    "assets/reference-photos/photo-fda282eb8300d4dc.webp": "83d5d9d6868ef53562df7f7333e3aec435c06c5961cc0919ccb97dc839dd4b56",
+    "assets/reference-photos/photo-150a0c5a1194ae68.webp": "e0cbf7d122580c210931e6e7fcbb65a7dbd5c2f4cd3630636e97dd63e12e778f",
+    "assets/reference-photos/photo-1a3504e4a977bd91.webp": "2bc53bd8d809668b209093267e5754c918d7f74b8359a1e820a199c073fa461e",
+    "assets/reference-photos/photo-22d5ed83a9157afd.webp": "0d11fe4edf5aa660a198ffce7edcb9ee5faa6a2748d160c54018a78f440f9283",
+    "assets/reference-photos/photo-371de74a7f6ec3f8.webp": "6cb5510bfc93327ac86c64ac14ab6d63378d04fc8098ffdedfb1d4190cf391be",
+    "assets/reference-photos/photo-4bb5b5faca9bfeaf.webp": "3fe28258b3c5877959f3de901bb494ff00bdf2b2d64f0f6d6a7be9f45e057b9b",
+    "assets/reference-photos/photo-5628d6ddbde7be3f.webp": "0fb384fdd65355458e268d0da71de2f0e125540d0d5dd6d69377cbdf4f34ca74",
+    "assets/reference-photos/photo-59a3a84860bd3b61.webp": "1adbfdbaa9e36a77625a37c050b56d58c754f8ae352d5efd078c7a04a9a7b578",
+    "assets/reference-photos/photo-6c30045c2a8abdf7.webp": "ec671e9902751e3910ef8c60578e9e94f5475aa0f53f6ca4c73ee71d13c7572c",
+    "assets/reference-photos/photo-8e69e32334a2baa8.webp": "fa89cec1c85a3ae951c361d9d52bf7a8aed6b0e9bbc5a13397279efa48d6cab2",
+    "assets/reference-photos/photo-a018d1ac5ffca7e0.webp": "cd7811131227af7591bf065efc2adfb7b6bded7ddcfa1d13f8ad449afccd7eb5",
+    "assets/reference-photos/photo-ab2b0a8a10df10cd.webp": "5a61fd536e4a231230f78bfed26927c23d16d9e56fe03d465bf4ba6bfff5c50b",
+    "assets/reference-photos/photo-f2c2e50668051b4c.webp": "787702c415891888318cfa66a9e38b2255f61588c5bc1c31ccdb885b6010de42",
+    "assets/reference-photos/photo-68b4877460f4d166.webp": "1b7a2cc21c73ac1a65e40b2058d86781c4c8938395cdc848773ec795d673a138",
+    "assets/reference-photos/photo-a5e4330648415706.webp": "d09ad56fa87e5e1c7514f9d4f8765680993f71cb5332d188cd67ee64abad702d",
+    "assets/reference-photos/photo-cf1b001d7e663d25.webp": "f5c68db778260aafe74c38951af2001f5977e3d01b97f978879d9b7c077c54e1",
+    "assets/reference-photos/photo-f46297a2893cb8fe.webp": "7169a0f5ce204d8fec80cce9e7ad6ec65ed7f3dd08c835118b7c858d22197550",
+    "assets/reference-photos/photo-f6178c28122245ba.webp": "e4930f32197d2059e9e43c2434f16f1f7ec8f8da847aaafc7fe6e835dd119210",
+    "assets/reference-photos/photo-0014183bf31e0318.webp": "9f07f8eafedad72ad4969890845f6860157245f436bf52d672e3685ae80c7a48",
+    "assets/reference-photos/photo-00ae6edadd8a8176.webp": "3cfd7cc0e5d5fca631cd3b390802c1d4584d5eed0f5008915a7840b247794f83",
+    "assets/reference-photos/photo-0d359fa8c49b8868.webp": "17ad970893d19c09d9d6b0c13ea81ad2b55e8ad18507df00a591ea40ad14c92b",
+    "assets/reference-photos/photo-1a9c403de8217004.webp": "7041868a9b1b2ed73510687b51f1ef388a24d9713738aa99a221c8faefbfa902",
+    "assets/reference-photos/photo-2474c2af21837a04.webp": "2aad37bb8f66a4b5fb43c9c5140c4ca118175bc187f89e220478a29a70687e92",
+    "assets/reference-photos/photo-2850d6d7803c0dcd.webp": "2080842e5e54edea286b6e7cdbf101fdad9f95226dcb994d24ca1df2b6bc0cf0",
+    "assets/reference-photos/photo-2b733cb5b3db1943.webp": "9f136bc17d587b2fff2deae9a6faa31e300c1c13965525b274e6b66d790aa6ca",
+    "assets/reference-photos/photo-4776dfa13f36abb8.webp": "97ae84207e025fc79870e4675c6eb8ded050e84d61a64034d721b3ceb2fcec33",
+    "assets/reference-photos/photo-4bde1b0472bf118d.webp": "84509a64b99409d6584d34ef7414539390756a9d7f9f982303dae2aa1b3d8025",
+    "assets/reference-photos/photo-5d10c2f684c3eed0.webp": "9ff41716c991cb61ae5a8ddc062af90449d42ad2e15e828fe698ba9571e4e3b5",
+    "assets/reference-photos/photo-620f69a0a586ffb9.webp": "7d7d7ba7e6b59301f430af4447022eddd192b731b2ce6ea3ff62ea288cdfbaf3",
+    "assets/reference-photos/photo-72392dfc5c2cebc9.webp": "a6888e8ee71aace207512326cfed475f4bd506e8637554a0757c1f556f9b70fc",
+    "assets/reference-photos/photo-7f771fb9ffd4166f.webp": "7b3a50fa925083aa85b60a43b6c2718db483e90f4ffe05f7f773c68fb5b8d705",
+    "assets/reference-photos/photo-801800474373525d.webp": "825e4a8ab5031e1d3b7c60532a046fcab5306eb3373f2a8aa2ef659bb905530f",
+    "assets/reference-photos/photo-88c49cc6e515e46a.webp": "60612bdadd209a4936c712a1556e68245534cdfb52f672489d4690b24b983290",
+    "assets/reference-photos/photo-895b9be2187db20a.webp": "114fe722b85798c5c9fa26e0557d5d5cdf7491412233dc33fcd9a32b3195eac1",
+    "assets/reference-photos/photo-8a9d41ae869bdcf8.webp": "fc6bfafac84e30db119c4559b7ee32ab16c6d9d4a2f9edb589fd5e796aba67de",
+    "assets/reference-photos/photo-8b7a46e6a4a83ef6.webp": "0bee70c34cb7720e39bf31fb905db376d4010b461a89407852982b44ae434f46",
+    "assets/reference-photos/photo-9ef816ad2711e477.webp": "0a6eb618d8a533254a630bf9b4661e8ee1d714503fd4fe81299aec1dd19d387e",
+    "assets/reference-photos/photo-a7406e990d60e12b.webp": "a648a30fd12175a5b71ce997f5c1f5bbc040b1a17179b5261fbd1d01c3d15eab",
+    "assets/reference-photos/photo-ab66a53924103cb3.webp": "5e176800f7463932e24396f2ea932feba7eccc2d0601b24b643546490af6b594",
+    "assets/reference-photos/photo-ac585f9ac4d7a727.webp": "5c57c0a70eac1ad2e8169fe27236b45969e742fa91337357a2a733156fb37561",
+    "assets/reference-photos/photo-b54f72fb6eeb88bb.webp": "509dac489c533658cc1b487112cc7fce811df61776985d2265db0325a2ebf011",
+    "assets/reference-photos/photo-b673f25489294ed0.webp": "197cb70487822c1eb67faf6e5f879b44ecaa236dfeda53171914aeb1775abe6f",
+    "assets/reference-photos/photo-b90187c3b02e3d18.webp": "00c720188249a1af547ba5fb8ed8aee4908a600edfd07383be0d1f2bd1c7777c",
+    "assets/reference-photos/photo-bfa265c034137e1b.webp": "bbf4d4aaa37c181670320d6bfb4e22309f9a44596fb09bdcbf8da8faf1758425",
+    "assets/reference-photos/photo-bfcbff5625c938ce.webp": "bbacb25d2d4f766cec655afc0a56561809105152650d41cf7a9ca72b91d61174",
+    "assets/reference-photos/photo-c1f0b5225ebe755e.webp": "2184cde168d158852aeba398b7018ce8e16acd77cc0ffc58446bf70c5c540f3b",
+    "assets/reference-photos/photo-c44541320eda06c1.webp": "2eccf6f2724e9139ec500823b8a3c6a15f69a2487687d5f7dae525972581b5ee",
+    "assets/reference-photos/photo-d39a7dec64581ac5.webp": "86ea109f6fb6c190acc19efb0a6f62c001e04586bd2bd6ac59ccf9e546e0b1b0",
+    "assets/reference-photos/photo-d82b689e8eb2cc4e.webp": "0c92cca84ec34a16a86df27862c083e550e55d01b5090498f3eca85b4622a9f9",
+    "assets/reference-photos/photo-e8fe663f58e871b8.webp": "c9cc5b7d3b5811302fd008daad9ea31ac14bbb34bf1d2fd035360eb2a8340603",
+    "assets/reference-photos/photo-ef886796a5f6ea0d.webp": "ae27712e8de7e31b097d57a7c2d4a7836eeae82103bb4e936b08ff87c552890e",
+    "assets/reference-photos/photo-ef9f54a205e5793d.webp": "abc57fde24825971c5cfbc1a1aad0673b4ba44deca2e2e58253c9ef881c7b990",
+    "assets/reference-photos/photo-f704e5ddb4265b0b.webp": "1c0c6704f9ee2020d522aa455db274315774476cbdbc7f6ccb1a3289b3f7b6a4",
+    "assets/reference-photos/photo-2b79f30b1ad7e4b0.webp": "2bd2981ce02c8597fe6fb1d2db27da2605b978b43a6777d99681f1044f376885",
+    "assets/reference-photos/photo-c72f82f9901e0d81.webp": "60df2a47b20fee0295766a78cbd447c2b8592499296cec00cb77c0ce97e06be4",
+    "assets/reference-photos/photo-1cdb9a7dc07fc3cd.webp": "5d0f27a332e8148a2b173c5dda814bd8d79b333c53fd6a929ef6bf5c988ff979",
+    "assets/reference-photos/photo-577fd83b04551b68.webp": "b8f23bfccedb20781ac8411ca5f7ef53de6d786f3c529a59a1b66c712d751037",
+    "assets/reference-photos/photo-c3147e4bce0bbc62.webp": "a109534e4e91d9aeb2d6b751e71b61723ce1b5859845da91bc24573e909123a9",
+    "assets/reference-photos/photo-1f860af5a7a83a42.webp": "6cfb7ca819d9046ef25d42e8ab8e84c9f918cb8ded35287caceafad341a1fdde",
+    "assets/reference-photos/photo-b085c851f866e0db.webp": "9e6c636b82229668aa917b0522f37a028374cf6da0e25afd330ccd9cc92a9c0d",
+    "assets/reference-photos/photo-b68f6a7e02581322.webp": "6200d90cd22a1145a9c1f85b66e7c7ab6f7db97d532d39d73405a9b2e7ebe012",
+    "assets/reference-photos/photo-8a635dc8b725d950.webp": "5c0e3aff17dee29b636a97531333a2315b6415d03d27a86f33f29d0b8b3b9d45",
+    "assets/reference-photos/photo-d83c80b9ff4df8b2.webp": "b10bbc2b37016125ad99c498ed7091adf485a7771864571a851d11a3f6e4cb26",
+    "assets/reference-photos/photo-002871a9648f7700.webp": "d300d729bab226d56318b74befd8b4f6b6829f686f6b940a44df6c874f3a7967",
+    "assets/reference-photos/photo-027551ac795303c4.webp": "318d79da29dc1b001d27e59f1ce564e065f6f11d2e3557c0c04da8ed74dbc0e5",
+    "assets/reference-photos/photo-83c2c8d8c4ed8e4e.webp": "3aab119280d0eccdb7028f55d1c06867f1427351e70fd19f547489a015ee2a7c",
+    "assets/reference-photos/photo-9f230bfbbe1f5a09.webp": "eed131c902a3fa45759c5a14a346a3b370c804826217af6159cf1155aee234b9",
+    "assets/reference-photos/photo-a68461b1f555b2e7.webp": "32dd2664e46f434abd233a1bd1cb600f0425edc73117af62a537f007d48cd9d5",
+    "assets/reference-photos/photo-c0c26ba8b60cc676.webp": "65baf2db7f7e919a8bcdec1fe27874f051a93cca2edcc5fe56689964f40af92c",
+    "assets/reference-photos/photo-d280fe3d0ba37887.webp": "9707ff7cba13125daf7027e1dd52607cdad722778f0f1eeb55efb58cc516bce6",
+    "assets/reference-photos/photo-f332cea23d8c5024.webp": "8d48fb8dc92f5fddc162ebdc90f5b77c9a8cc37b32363561ffa9659a2e487101",
+    "assets/reference-photos/photo-f3a7596fbe803912.webp": "251ad7419f20b2e4e232f135374299e1a8a311953a4796bec28a84a53b53792d",
+    "assets/reference-photos/photo-f6d01ab849efcde5.webp": "e6f8d811b091e67a94ab6a926b5d6a2b3f0e06214fcf096d7aec864958c079d4"
+  },
+  "webReferences": {
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p3-dream-postcard": [
+      {
+        "src": "assets/reference-photos/photo-9157721cf843c915.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p3-drift-polaroid": [
+      {
+        "src": "assets/reference-photos/photo-89e95668baad4503.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p3-season-polaroid-01": [
+      {
+        "src": "assets/reference-photos/photo-6b100f51178579b5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p3-season-polaroid-02": [
+      {
+        "src": "assets/reference-photos/photo-6647df24b222739a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p3-supper-polaroid-01": [
+      {
+        "src": "assets/reference-photos/photo-027e8afb84b7a65e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p3-supper-polaroid-02": [
+      {
+        "src": "assets/reference-photos/photo-b35c961e274c96e8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-call-fridgestand-01": [
+      {
+        "src": "assets/reference-photos/photo-82a23d200297b30c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-call-fridgestand-02": [
+      {
+        "src": "assets/reference-photos/photo-7b35023c9fb79187.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-coast-stand-01": [
+      {
+        "src": "assets/reference-photos/photo-3b78da3ccc84693d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-coast-stand-02": [
+      {
+        "src": "assets/reference-photos/photo-8db1d9e455f7a17f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-coast-stand-03": [
+      {
+        "src": "assets/reference-photos/photo-b920ea2803333719.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-coast-stand-04": [
+      {
+        "src": "assets/reference-photos/photo-2f0b8ba7f5870987.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-coast-stand-05": [
+      {
+        "src": "assets/reference-photos/photo-ff3cc2d48cc29968.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-curtain-postcard": [
+      {
+        "src": "assets/reference-photos/photo-d4ca044f0ac409dd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-dance-stand": [
+      {
+        "src": "assets/reference-photos/photo-a01afc9ac9743a28.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-hatching-charm-03": [
+      {
+        "src": "assets/reference-photos/photo-f86de2a244b4a657.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-hatching-fridge-01": [
+      {
+        "src": "assets/reference-photos/photo-ca3d5e75f9be7eff.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-hatching-fridge-02": [
+      {
+        "src": "assets/reference-photos/photo-289c801fa7158b82.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-hatching-fridge-03": [
+      {
+        "src": "assets/reference-photos/photo-9a0c82dc4b1018a7.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-hatching-fridge-04": [
+      {
+        "src": "assets/reference-photos/photo-68589364c9a4365f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-heartbeat-card-01": [
+      {
+        "src": "assets/reference-photos/photo-30dedfd67f32bfe1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-heartbeat-card-02": [
+      {
+        "src": "assets/reference-photos/photo-64dc7fba998dc9f3.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-heartbeat-card-03": [
+      {
+        "src": "assets/reference-photos/photo-0d8106f2b984a892.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-heartbeat-clearcard-01": [
+      {
+        "src": "assets/reference-photos/photo-8eb30e79ce276f9f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-heartbeat-clearcard-02": [
+      {
+        "src": "assets/reference-photos/photo-5af012d4340e4c4d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-heartbeat-clearcard-03": [
+      {
+        "src": "assets/reference-photos/photo-d6a492e2871cf0ee.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-heartbeat-stand-01": [
+      {
+        "src": "assets/reference-photos/photo-702c970cd302e086.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-heartbeat-stand-03": [
+      {
+        "src": "assets/reference-photos/photo-7875212aa02c9881.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-invite-badge-01": [
+      {
+        "src": "assets/reference-photos/photo-4b8442477b6009e7.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-invite-badge-02": [
+      {
+        "src": "assets/reference-photos/photo-27305a073ab48c15.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-invite-badge-03": [
+      {
+        "src": "assets/reference-photos/photo-a3eb83b712eba412.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-invite-badge-04": [
+      {
+        "src": "assets/reference-photos/photo-b2da6d57f3050d5b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-invite-badge-05": [
+      {
+        "src": "assets/reference-photos/photo-542bbdba5bc98413.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-relax-postcard": [
+      {
+        "src": "assets/reference-photos/photo-7ea15b4caa892117.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-sweet-badge-01": [
+      {
+        "src": "assets/reference-photos/photo-b2a2e7d13257c4cb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a04/a04-fp-p4-sweet-badge-02": [
+      {
+        "src": "assets/reference-photos/photo-9d1d8326702f7e6f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-404-stand-aria": [
+      {
+        "src": "assets/reference-photos/photo-3c6dde813faaf3ac.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-404-stand-nangong": [
+      {
+        "src": "assets/reference-photos/photo-186be0eda02725ad.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-404-stand-sunna": [
+      {
+        "src": "assets/reference-photos/photo-7b8fea2930fac5ff.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-beauty-jane-stand": [
+      {
+        "src": "assets/reference-photos/photo-acaf600facf92a10.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-beauty-miyabi-stand": [
+      {
+        "src": "assets/reference-photos/photo-67ae2bca5632cac3.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-beauty-velina-badge": [
+      {
+        "src": "assets/reference-photos/photo-a90c183d105fc724.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-beauty-velina-stand": [
+      {
+        "src": "assets/reference-photos/photo-37c876389503d021.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-large-harumasa-stand": [
+      {
+        "src": "assets/reference-photos/photo-a9c69f12ed37d353.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-newyear-harumasa-stand": [
+      {
+        "src": "assets/reference-photos/photo-23e548913a0d2cef.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-newyear-miyabi-stand": [
+      {
+        "src": "assets/reference-photos/photo-a6d76304c9b0d9d0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-remielle-badge-black": [
+      {
+        "src": "assets/reference-photos/photo-7201af3d32925afd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-remielle-lace-card-black": [
+      {
+        "src": "assets/reference-photos/photo-c38afc1f631dbe55.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-z-badge-harumasa": [
+      {
+        "src": "assets/reference-photos/photo-f72cd2e853557ea1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-z-badge-miyabi": [
+      {
+        "src": "assets/reference-photos/photo-d8d3ec271141c671.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-z-stand-ellen": [
+      {
+        "src": "assets/reference-photos/photo-af7d11f855022b8c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-z-stand-harumasa": [
+      {
+        "src": "assets/reference-photos/photo-e1ae210ecdd772f2.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-a08/a08-moka-z-stand-miyabi": [
+      {
+        "src": "assets/reference-photos/photo-278d3931bb38e739.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-gk-cissia": [
+      {
+        "src": "assets/reference-photos/photo-b7c809c1c274c14f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-gk-phaethon": [
+      {
+        "src": "assets/reference-photos/photo-c8672c5a70d28b46.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-gk-remielle": [
+      {
+        "src": "assets/reference-photos/photo-309f934172ab1719.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-gk-rosca-silver": [
+      {
+        "src": "assets/reference-photos/photo-9879464027da15ea.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-gk-yeshunguang": [
+      {
+        "src": "assets/reference-photos/photo-b6ec5f4d4ebfb4a0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-chain-master": [
+      {
+        "src": "assets/reference-photos/photo-af94458a0b8902c8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-magnet-hugo": [
+      {
+        "src": "assets/reference-photos/photo-39a712ae63aa2071.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-magnet-wanzhou": [
+      {
+        "src": "assets/reference-photos/photo-b348a700d75dfcb4.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-magnet-yeshunguang": [
+      {
+        "src": "assets/reference-photos/photo-792adda6728adb4e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-squishy-eous": [
+      {
+        "src": "assets/reference-photos/photo-21de3be26adf11fb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-squishy-wanzhou": [
+      {
+        "src": "assets/reference-photos/photo-f738091d8cb681fd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-toy-aria": [
+      {
+        "src": "assets/reference-photos/photo-f235408847d6d049.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-toy-miyabi": [
+      {
+        "src": "assets/reference-photos/photo-f14d3d1d96629c41.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-toy-sunna": [
+      {
+        "src": "assets/reference-photos/photo-a27a640ab626530c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-toy-yeshunguang": [
+      {
+        "src": "assets/reference-photos/photo-ef706e3d3f1b3335.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-tv-anby": [
+      {
+        "src": "assets/reference-photos/photo-752ef6a13e89466f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-tv-butler": [
+      {
+        "src": "assets/reference-photos/photo-0f31f935c393f25e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-tv-eous": [
+      {
+        "src": "assets/reference-photos/photo-2fc8d9c1de235713.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-tv-miyabi": [
+      {
+        "src": "assets/reference-photos/photo-df8ec8bfac92f353.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-tv-vivian": [
+      {
+        "src": "assets/reference-photos/photo-47a11a032f439bcc.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b01/b01-qs-tv-vivian-fes": [
+      {
+        "src": "assets/reference-photos/photo-2741dfd0c751c881.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-badge-2": [
+      {
+        "src": "assets/reference-photos/photo-d5bcc10b7e42171e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-badge-3": [
+      {
+        "src": "assets/reference-photos/photo-b7520d75927c3eee.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-badge-5": [
+      {
+        "src": "assets/reference-photos/photo-9adb66e13d192251.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-photo-1": [
+      {
+        "src": "assets/reference-photos/photo-83e13586e68a4137.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-photo-2": [
+      {
+        "src": "assets/reference-photos/photo-1cccdca1a76ede55.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-photo-3": [
+      {
+        "src": "assets/reference-photos/photo-81fdfa7f0f6a24c5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-photo-4": [
+      {
+        "src": "assets/reference-photos/photo-472f13ead0cbe296.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-photo-5": [
+      {
+        "src": "assets/reference-photos/photo-4f7c98892c9a8a85.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-postcard-1": [
+      {
+        "src": "assets/reference-photos/photo-3b0b2819efdf154a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-postcard-2": [
+      {
+        "src": "assets/reference-photos/photo-9f224dbe256f264a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-postcard-3": [
+      {
+        "src": "assets/reference-photos/photo-ae500525803f71cc.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-fashion-postcard-5": [
+      {
+        "src": "assets/reference-photos/photo-a1b1fb0adce6cae9.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-mini-bottom-1": [
+      {
+        "src": "assets/reference-photos/photo-08e5e28bcf33c2f1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-mini-bottom-4": [
+      {
+        "src": "assets/reference-photos/photo-6df8afb10f04f153.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-mini-bottom-5": [
+      {
+        "src": "assets/reference-photos/photo-0428cd6731b1f2ee.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-mini-bottom-6": [
+      {
+        "src": "assets/reference-photos/photo-36fd05bf8c983b44.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-mini-top-2": [
+      {
+        "src": "assets/reference-photos/photo-0e0b5faabd9215f1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-mini-top-4": [
+      {
+        "src": "assets/reference-photos/photo-00ca9c5bd56baa5b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-mini-top-5": [
+      {
+        "src": "assets/reference-photos/photo-1a09d61295c78687.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-badge-1": [
+      {
+        "src": "assets/reference-photos/photo-234ff552ef7715cd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-badge-2": [
+      {
+        "src": "assets/reference-photos/photo-2a62ba6f26b89771.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-badge-3": [
+      {
+        "src": "assets/reference-photos/photo-9a9bba1afecec70a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-badge-4": [
+      {
+        "src": "assets/reference-photos/photo-9ca870d09077b8b4.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-badge-5": [
+      {
+        "src": "assets/reference-photos/photo-1f63e0f593ffb723.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-stand-1": [
+      {
+        "src": "assets/reference-photos/photo-44c30efc9046aac9.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-stand-2": [
+      {
+        "src": "assets/reference-photos/photo-70f696fee6575514.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-stand-3": [
+      {
+        "src": "assets/reference-photos/photo-f12b6a9084e9d35c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-net-stand-5": [
+      {
+        "src": "assets/reference-photos/photo-6e19965142df4f5b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-tv-magnet-1": [
+      {
+        "src": "assets/reference-photos/photo-e76151786bed3d8c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-tv-magnet-2": [
+      {
+        "src": "assets/reference-photos/photo-ca347961bb48f34e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-tv-magnet-3": [
+      {
+        "src": "assets/reference-photos/photo-4ff65d546e74b6b6.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-tv-magnet-4": [
+      {
+        "src": "assets/reference-photos/photo-42488c783ed7442c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-tv-magnet-5": [
+      {
+        "src": "assets/reference-photos/photo-049a66d23a54ca49.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-white-acrylic": [
+      {
+        "src": "assets/reference-photos/photo-7343731c1126e306.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b03/b03-ls-white-badge": [
+      {
+        "src": "assets/reference-photos/photo-3a4ff31bd6ae06f6.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-angels-beat-stamp-set": [
+      {
+        "src": "assets/reference-photos/photo-a885dbe006719d3a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-birthday-charm-01": [
+      {
+        "src": "assets/reference-photos/photo-0e737d20fc68f9e0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-birthday-charm-02": [
+      {
+        "src": "assets/reference-photos/photo-610da6ea16d77114.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-birthday-charm-04": [
+      {
+        "src": "assets/reference-photos/photo-2e1bff60ce5abdf4.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-birthday-charm-05": [
+      {
+        "src": "assets/reference-photos/photo-e68c7aee70c93931.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-birthday-charm-06": [
+      {
+        "src": "assets/reference-photos/photo-474fff47157578da.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-birthday-charm-07": [
+      {
+        "src": "assets/reference-photos/photo-0d1a8281641859a1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-chinatsu-cat-polaroid": [
+      {
+        "src": "assets/reference-photos/photo-c72d79458862fc53.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-chinatsu-cat-stand": [
+      {
+        "src": "assets/reference-photos/photo-9b8b19824b1fe8cb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-gift-fufu": [
+      {
+        "src": "assets/reference-photos/photo-5d98686e7f32d88a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-harumasa-letter-polaroid": [
+      {
+        "src": "assets/reference-photos/photo-3b47d81404a05e4e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-harumasa-letter-postcard": [
+      {
+        "src": "assets/reference-photos/photo-f200a7b4713abf79.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-harumasa-pale-postcard-set": [
+      {
+        "src": "assets/reference-photos/photo-386cb9cb674ea739.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-ju-fufu-spring-stand": [
+      {
+        "src": "assets/reference-photos/photo-c03a0ba3ca169a27.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-miyabi-break-stand": [
+      {
+        "src": "assets/reference-photos/photo-4edef97ddae1da47.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-phoenix-fantasy-lace": [
+      {
+        "src": "assets/reference-photos/photo-7178ebfe157839b1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-phoenix-love-heart": [
+      {
+        "src": "assets/reference-photos/photo-e5c2ade05274eb96.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-phoenix-love-lace": [
+      {
+        "src": "assets/reference-photos/photo-6a76629d381c162b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-chibi-standcharm": [
+      {
+        "src": "assets/reference-photos/photo-29e8d1b9b4d5f4ca.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-lily-lace": [
+      {
+        "src": "assets/reference-photos/photo-34dbfce6d902a163.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-lily-polaroid": [
+      {
+        "src": "assets/reference-photos/photo-83d2cb068cefd92b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-lily-stand": [
+      {
+        "src": "assets/reference-photos/photo-dfb1073faac954f0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-night-lace-set": [
+      {
+        "src": "assets/reference-photos/photo-f15c897a3622dfc8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-night-stand-black": [
+      {
+        "src": "assets/reference-photos/photo-f71536def1fc3896.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-night-stand-white": [
+      {
+        "src": "assets/reference-photos/photo-27e7609e00ce1436.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-oldcity-lace": [
+      {
+        "src": "assets/reference-photos/photo-7907677d4a4e6a6f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-oldcity-stand": [
+      {
+        "src": "assets/reference-photos/photo-397b3f3e9723972a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-remiel-oldcity-uv": [
+      {
+        "src": "assets/reference-photos/photo-1032fabce0eaaca6.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-seed-butterfly-stand": [
+      {
+        "src": "assets/reference-photos/photo-28c347826fd93489.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-seed-spring-ovalbadge": [
+      {
+        "src": "assets/reference-photos/photo-e843bb13dbebac03.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-seed-spring-polaroid": [
+      {
+        "src": "assets/reference-photos/photo-f1b4bc72b604cd00.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-seed-stars-stand": [
+      {
+        "src": "assets/reference-photos/photo-83fcf72ac5e4361c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-velina-classic-lace": [
+      {
+        "src": "assets/reference-photos/photo-8612cb6ed7132f49.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-velina-classic-window-set": [
+      {
+        "src": "assets/reference-photos/photo-c700dee7824023d2.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-vivian-night-heart": [
+      {
+        "src": "assets/reference-photos/photo-4255eddbd64acac1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b04/b04-cat-vivian-summer-lace": [
+      {
+        "src": "assets/reference-photos/photo-4429c77f23c06bed.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-bed-card0": [
+      {
+        "src": "assets/reference-photos/photo-8c069294b6131232.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-bed-card1": [
+      {
+        "src": "assets/reference-photos/photo-50082059056c34c4.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-cat-badge": [
+      {
+        "src": "assets/reference-photos/photo-229df0287171a2e8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-cat-card": [
+      {
+        "src": "assets/reference-photos/photo-78bcf1d99c5f7652.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-half-badge": [
+      {
+        "src": "assets/reference-photos/photo-0d748321ee25512a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-half-card": [
+      {
+        "src": "assets/reference-photos/photo-1ff1369806750282.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-half-photo": [
+      {
+        "src": "assets/reference-photos/photo-a5d56d8e8248f489.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-melody-card": [
+      {
+        "src": "assets/reference-photos/photo-b4f2a61ed2336333.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-secret-13": [
+      {
+        "src": "assets/reference-photos/photo-e2637bb88128f8c5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-secret-14": [
+      {
+        "src": "assets/reference-photos/photo-28c5e54b2a769aab.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-secret-15": [
+      {
+        "src": "assets/reference-photos/photo-26c9d4374d9a0bf8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-secret-16": [
+      {
+        "src": "assets/reference-photos/photo-783dacb3e7cc8d42.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-secret-17": [
+      {
+        "src": "assets/reference-photos/photo-b0531fe9da8c0c5f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-secret-18": [
+      {
+        "src": "assets/reference-photos/photo-c563436692c9ee93.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-shoota-photo0": [
+      {
+        "src": "assets/reference-photos/photo-95c5903f5ac1f441.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-shoota-photo1": [
+      {
+        "src": "assets/reference-photos/photo-452a643bca79b9aa.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-shoota-stand0": [
+      {
+        "src": "assets/reference-photos/photo-274dcefaa9214740.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-shoota-stand1": [
+      {
+        "src": "assets/reference-photos/photo-5d1acd66a2e2cdb5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b05/b05-tn-shoota-stand2": [
+      {
+        "src": "assets/reference-photos/photo-bc191a056d060618.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-acrylic-block-aria": [
+      {
+        "src": "assets/reference-photos/photo-fd5010bc5e7bb111.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-acrylic-block-nangong": [
+      {
+        "src": "assets/reference-photos/photo-1e9d4f3f09551fc5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-acrylic-block-sunna": [
+      {
+        "src": "assets/reference-photos/photo-77a56a0c061b84ee.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-ex-shikishi-aria": [
+      {
+        "src": "assets/reference-photos/photo-a9b47f70cd0637ab.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-framed-print-aria": [
+      {
+        "src": "assets/reference-photos/photo-f78e757d18944354.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-framed-print-nangong": [
+      {
+        "src": "assets/reference-photos/photo-808c337aa2fb3cf0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-framed-print-sunna": [
+      {
+        "src": "assets/reference-photos/photo-742927061f9da061.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-gift-bangboo-postcard": [
+      {
+        "src": "assets/reference-photos/photo-b7be1eaf78e8f2f2.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-gift-coaster-aria": [
+      {
+        "src": "assets/reference-photos/photo-0e5aec074bfb2532.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-instax-sunna": [
+      {
+        "src": "assets/reference-photos/photo-3f66722a3315658a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-lenticular-postcard-nangong": [
+      {
+        "src": "assets/reference-photos/photo-1360b6d553b69c44.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-lenticular-postcard-starry": [
+      {
+        "src": "assets/reference-photos/photo-0cbcb25cc62cf0d2.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-lenticular-postcard-sunna": [
+      {
+        "src": "assets/reference-photos/photo-e610329b01e0ada9.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-thick-acrylic-stand-aria": [
+      {
+        "src": "assets/reference-photos/photo-856216a56516db42.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-thick-acrylic-stand-sunna": [
+      {
+        "src": "assets/reference-photos/photo-9aeca60ed1d2a9b2.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b06/b06-rs-ticket-sunna": [
+      {
+        "src": "assets/reference-photos/photo-d2fac07610360ddb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-claw-badge-h": [
+      {
+        "src": "assets/reference-photos/photo-9f543fe8e33a47f7.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-claw-badge-v": [
+      {
+        "src": "assets/reference-photos/photo-f850a179d62e8fcf.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-court-remielle1": [
+      {
+        "src": "assets/reference-photos/photo-cacfa9a07da1e216.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-holiday-badge1": [
+      {
+        "src": "assets/reference-photos/photo-243ba127988fb11e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-holiday-badge2": [
+      {
+        "src": "assets/reference-photos/photo-3b5e2484e4bd897d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-school-photo0": [
+      {
+        "src": "assets/reference-photos/photo-5ef5b136261242db.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-school-photo1": [
+      {
+        "src": "assets/reference-photos/photo-f35e623c39dec0c1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-school-photo2": [
+      {
+        "src": "assets/reference-photos/photo-08e19a7579b6b2fe.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-school-stand0": [
+      {
+        "src": "assets/reference-photos/photo-0b01416c74a4cca7.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-school-stand1": [
+      {
+        "src": "assets/reference-photos/photo-f6c8dde3142ff8b3.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-coria-school-stand2": [
+      {
+        "src": "assets/reference-photos/photo-4020ff0921d92626.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-lxae-candy-badge": [
+      {
+        "src": "assets/reference-photos/photo-c44ba4f3c59fe1e5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-lxae-crimson-key0": [
+      {
+        "src": "assets/reference-photos/photo-b548355affdadcd8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-lxae-crimson-key1": [
+      {
+        "src": "assets/reference-photos/photo-001c3453183c51fc.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-lxae-crimson-stand": [
+      {
+        "src": "assets/reference-photos/photo-779a5ee7facf8584.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand0": [
+      {
+        "src": "assets/reference-photos/photo-29dc0580a2be8ab5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand1": [
+      {
+        "src": "assets/reference-photos/photo-1e004aa37528f028.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand2": [
+      {
+        "src": "assets/reference-photos/photo-496c0c866fe8226b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand3": [
+      {
+        "src": "assets/reference-photos/photo-d9c09a7c30943018.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand4": [
+      {
+        "src": "assets/reference-photos/photo-fbe5b30a847ee8e3.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand5": [
+      {
+        "src": "assets/reference-photos/photo-2f2d57774f9fcab6.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand6": [
+      {
+        "src": "assets/reference-photos/photo-b43c979a189f7746.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand7": [
+      {
+        "src": "assets/reference-photos/photo-303332637abce4a1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b07/b07-maguazuo-summer-stand8": [
+      {
+        "src": "assets/reference-photos/photo-d736aae268f5a0f2.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge580": [
+      {
+        "src": "assets/reference-photos/photo-c0536bbcc872e904.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5810": [
+      {
+        "src": "assets/reference-photos/photo-b5ad2f0034b07273.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5811": [
+      {
+        "src": "assets/reference-photos/photo-d0c5b350947b6cc6.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5812": [
+      {
+        "src": "assets/reference-photos/photo-151f656cfae4e22a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5813": [
+      {
+        "src": "assets/reference-photos/photo-19a0bd5b7c9309df.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5815": [
+      {
+        "src": "assets/reference-photos/photo-1e8d93cd292d8fb8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5816": [
+      {
+        "src": "assets/reference-photos/photo-8602049d9841873d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5817": [
+      {
+        "src": "assets/reference-photos/photo-c8a980fdbdf47e1b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5818": [
+      {
+        "src": "assets/reference-photos/photo-9876a540a3956940.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5820": [
+      {
+        "src": "assets/reference-photos/photo-5c1238bd46fbf941.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5821": [
+      {
+        "src": "assets/reference-photos/photo-ead75bdc0482d686.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5823": [
+      {
+        "src": "assets/reference-photos/photo-6d576408ac25e795.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5824": [
+      {
+        "src": "assets/reference-photos/photo-215243169377fd4b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5825": [
+      {
+        "src": "assets/reference-photos/photo-bea71aa02c726159.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5827": [
+      {
+        "src": "assets/reference-photos/photo-048813a3953c41b1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5829": [
+      {
+        "src": "assets/reference-photos/photo-f5ddc54074cdaa19.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge5830": [
+      {
+        "src": "assets/reference-photos/photo-56cb14e4659261a8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge587": [
+      {
+        "src": "assets/reference-photos/photo-5cf1e0b00fcf9a8c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge588": [
+      {
+        "src": "assets/reference-photos/photo-4af9d46b305ad095.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-badge589": [
+      {
+        "src": "assets/reference-photos/photo-b5c4e17000ad0322.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft0": [
+      {
+        "src": "assets/reference-photos/photo-86088be49f20835d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft1": [
+      {
+        "src": "assets/reference-photos/photo-b7da621714f7721d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft10": [
+      {
+        "src": "assets/reference-photos/photo-f30b7800e5610a5f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft11": [
+      {
+        "src": "assets/reference-photos/photo-7abe14899726a71e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft12": [
+      {
+        "src": "assets/reference-photos/photo-c50a8f2a438d5ad5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft13": [
+      {
+        "src": "assets/reference-photos/photo-ce15a08927b3cd38.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft14": [
+      {
+        "src": "assets/reference-photos/photo-03c977c8be094973.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft15": [
+      {
+        "src": "assets/reference-photos/photo-9c5e2f49c147234e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft16": [
+      {
+        "src": "assets/reference-photos/photo-bf0aeb53ef9e1a94.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft17": [
+      {
+        "src": "assets/reference-photos/photo-c117fc2699c22f51.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft18": [
+      {
+        "src": "assets/reference-photos/photo-a93de856d36a629f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft19": [
+      {
+        "src": "assets/reference-photos/photo-085fa74b00cf01bc.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft2": [
+      {
+        "src": "assets/reference-photos/photo-c7f7e0829cd9e2eb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft20": [
+      {
+        "src": "assets/reference-photos/photo-d85f38795945cf9c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft22": [
+      {
+        "src": "assets/reference-photos/photo-dc02b8ffdfc9a3c5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft23": [
+      {
+        "src": "assets/reference-photos/photo-7eb2480fe90289ed.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft24": [
+      {
+        "src": "assets/reference-photos/photo-77ce17fb87527cbe.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft25": [
+      {
+        "src": "assets/reference-photos/photo-0ec3a221d775b335.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft26": [
+      {
+        "src": "assets/reference-photos/photo-226d974d0162291f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft27": [
+      {
+        "src": "assets/reference-photos/photo-89612c9b7ecc8430.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft28": [
+      {
+        "src": "assets/reference-photos/photo-1eac48e03b817223.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft29": [
+      {
+        "src": "assets/reference-photos/photo-8baeef12c7cadd03.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft3": [
+      {
+        "src": "assets/reference-photos/photo-9aa44744dcd49291.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft30": [
+      {
+        "src": "assets/reference-photos/photo-9e31535a3c4866d4.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft31": [
+      {
+        "src": "assets/reference-photos/photo-89fb24174ec08e73.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft32": [
+      {
+        "src": "assets/reference-photos/photo-58963c81f093161b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft4": [
+      {
+        "src": "assets/reference-photos/photo-dc9716175fe3857b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft5": [
+      {
+        "src": "assets/reference-photos/photo-f25f2aa037b357e9.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft6": [
+      {
+        "src": "assets/reference-photos/photo-57ebea9593d88bbb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft7": [
+      {
+        "src": "assets/reference-photos/photo-54549ebb65b24b5b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft8": [
+      {
+        "src": "assets/reference-photos/photo-4b8eb8a1752adcef.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-b09/b09-xmm-soft9": [
+      {
+        "src": "assets/reference-photos/photo-85abbedaf6c1452d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-acrylic-shikishi-green-glasses": [
+      {
+        "src": "assets/reference-photos/photo-accb7eb84266afd9.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-acrylic-shikishi-remielle": [
+      {
+        "src": "assets/reference-photos/photo-cddd151facd898bd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-acrylic-shikishi-white-ears": [
+      {
+        "src": "assets/reference-photos/photo-a06b29ae9fc0704c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-foil-card-cissia": [
+      {
+        "src": "assets/reference-photos/photo-cb7b2c1cba136978.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-foil-card-green-ears": [
+      {
+        "src": "assets/reference-photos/photo-09b2347627408eee.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-foil-card-green-glasses": [
+      {
+        "src": "assets/reference-photos/photo-898d070afa1b947c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-foil-card-remielle": [
+      {
+        "src": "assets/reference-photos/photo-24687d5d61185fb3.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-foil-card-white-ears": [
+      {
+        "src": "assets/reference-photos/photo-f745720d512a76c8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c04/c04-bc-remielle-seated-stand": [
+      {
+        "src": "assets/reference-photos/photo-a8b0e3be85e6b99d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-badgecard-01": [
+      {
+        "src": "assets/reference-photos/photo-011247caae759bcf.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-badgecard-02": [
+      {
+        "src": "assets/reference-photos/photo-e94053733eeabdbd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-badgecard-03": [
+      {
+        "src": "assets/reference-photos/photo-071d99d34f68cb44.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-badgecard-04": [
+      {
+        "src": "assets/reference-photos/photo-fda282eb8300d4dc.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-coaster-01": [
+      {
+        "src": "assets/reference-photos/photo-f00f1ed20e295c91.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-coaster-03": [
+      {
+        "src": "assets/reference-photos/photo-f0993ee2749f6681.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-coaster-04": [
+      {
+        "src": "assets/reference-photos/photo-6cbca634e36ddf9d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-coaster-05": [
+      {
+        "src": "assets/reference-photos/photo-761c13ab986c8b59.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-stand-01": [
+      {
+        "src": "assets/reference-photos/photo-68b4877460f4d166.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-stand-02": [
+      {
+        "src": "assets/reference-photos/photo-8a635dc8b725d950.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-stand-03": [
+      {
+        "src": "assets/reference-photos/photo-d83c80b9ff4df8b2.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-stand-04": [
+      {
+        "src": "assets/reference-photos/photo-b085c851f866e0db.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-dessert-stand-05": [
+      {
+        "src": "assets/reference-photos/photo-b68f6a7e02581322.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-glory-badges": [
+      {
+        "src": "assets/reference-photos/photo-59a3a84860bd3b61.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-glory-decoration": [
+      {
+        "src": "assets/reference-photos/photo-c0c26ba8b60cc676.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lemon-badge": [
+      {
+        "src": "assets/reference-photos/photo-83c2c8d8c4ed8e4e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lemon-postcard": [
+      {
+        "src": "assets/reference-photos/photo-6c30045c2a8abdf7.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lemon-shikishi": [
+      {
+        "src": "assets/reference-photos/photo-d280fe3d0ba37887.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-coaster-01": [
+      {
+        "src": "assets/reference-photos/photo-8e69e32334a2baa8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-coaster-02": [
+      {
+        "src": "assets/reference-photos/photo-4bb5b5faca9bfeaf.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-coaster-03": [
+      {
+        "src": "assets/reference-photos/photo-5628d6ddbde7be3f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-coaster-04": [
+      {
+        "src": "assets/reference-photos/photo-371de74a7f6ec3f8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-coaster-05": [
+      {
+        "src": "assets/reference-photos/photo-f2c2e50668051b4c.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-coaster-06": [
+      {
+        "src": "assets/reference-photos/photo-a018d1ac5ffca7e0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-shikishi-01": [
+      {
+        "src": "assets/reference-photos/photo-f3a7596fbe803912.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-shikishi-02": [
+      {
+        "src": "assets/reference-photos/photo-002871a9648f7700.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-shikishi-03": [
+      {
+        "src": "assets/reference-photos/photo-027551ac795303c4.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-lens-shikishi-04": [
+      {
+        "src": "assets/reference-photos/photo-f6d01ab849efcde5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-phaethon-cup": [
+      {
+        "src": "assets/reference-photos/photo-1f860af5a7a83a42.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-phaethon-noodle": [
+      {
+        "src": "assets/reference-photos/photo-a5e4330648415706.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-phaethon-plate": [
+      {
+        "src": "assets/reference-photos/photo-a68461b1f555b2e7.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-unwrap-pvc-01": [
+      {
+        "src": "assets/reference-photos/photo-ab2b0a8a10df10cd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-unwrap-pvc-03": [
+      {
+        "src": "assets/reference-photos/photo-1a3504e4a977bd91.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-badge-01": [
+      {
+        "src": "assets/reference-photos/photo-150a0c5a1194ae68.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-badge-02": [
+      {
+        "src": "assets/reference-photos/photo-9f230bfbbe1f5a09.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-badge-03": [
+      {
+        "src": "assets/reference-photos/photo-f332cea23d8c5024.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-badge-04": [
+      {
+        "src": "assets/reference-photos/photo-22d5ed83a9157afd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-decoration-01": [
+      {
+        "src": "assets/reference-photos/photo-8f5abc2322afc9eb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-decoration-04": [
+      {
+        "src": "assets/reference-photos/photo-7d05fbf5032dfb4b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-postcard-01": [
+      {
+        "src": "assets/reference-photos/photo-812e5946ffbe6a2f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-postcard-02": [
+      {
+        "src": "assets/reference-photos/photo-0518c34f8372aad3.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-postcard-04": [
+      {
+        "src": "assets/reference-photos/photo-295603e292888ae3.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-shikishi-01": [
+      {
+        "src": "assets/reference-photos/photo-ea994ec8db4c8003.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-shikishi-02": [
+      {
+        "src": "assets/reference-photos/photo-6c6ddaf3f42b0380.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-az-veronica-shikishi-03": [
+      {
+        "src": "assets/reference-photos/photo-414e66cf4404f856.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-01": [
+      {
+        "src": "assets/reference-photos/photo-00ae6edadd8a8176.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-02": [
+      {
+        "src": "assets/reference-photos/photo-c44541320eda06c1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-03": [
+      {
+        "src": "assets/reference-photos/photo-a7406e990d60e12b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-04": [
+      {
+        "src": "assets/reference-photos/photo-9ef816ad2711e477.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-05": [
+      {
+        "src": "assets/reference-photos/photo-88c49cc6e515e46a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-06": [
+      {
+        "src": "assets/reference-photos/photo-8b7a46e6a4a83ef6.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-07": [
+      {
+        "src": "assets/reference-photos/photo-ac585f9ac4d7a727.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-08": [
+      {
+        "src": "assets/reference-photos/photo-895b9be2187db20a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-09": [
+      {
+        "src": "assets/reference-photos/photo-d82b689e8eb2cc4e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-10": [
+      {
+        "src": "assets/reference-photos/photo-f704e5ddb4265b0b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-11": [
+      {
+        "src": "assets/reference-photos/photo-0014183bf31e0318.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-12": [
+      {
+        "src": "assets/reference-photos/photo-e8fe663f58e871b8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-13": [
+      {
+        "src": "assets/reference-photos/photo-8a9d41ae869bdcf8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-14": [
+      {
+        "src": "assets/reference-photos/photo-620f69a0a586ffb9.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-15": [
+      {
+        "src": "assets/reference-photos/photo-bfcbff5625c938ce.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-16": [
+      {
+        "src": "assets/reference-photos/photo-1a9c403de8217004.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-17": [
+      {
+        "src": "assets/reference-photos/photo-801800474373525d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-18": [
+      {
+        "src": "assets/reference-photos/photo-d39a7dec64581ac5.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-19": [
+      {
+        "src": "assets/reference-photos/photo-ef9f54a205e5793d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-20": [
+      {
+        "src": "assets/reference-photos/photo-ab66a53924103cb3.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-21": [
+      {
+        "src": "assets/reference-photos/photo-4bde1b0472bf118d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-22": [
+      {
+        "src": "assets/reference-photos/photo-b54f72fb6eeb88bb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-23": [
+      {
+        "src": "assets/reference-photos/photo-7f771fb9ffd4166f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-24": [
+      {
+        "src": "assets/reference-photos/photo-2b733cb5b3db1943.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-25": [
+      {
+        "src": "assets/reference-photos/photo-b673f25489294ed0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-26": [
+      {
+        "src": "assets/reference-photos/photo-c1f0b5225ebe755e.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-28": [
+      {
+        "src": "assets/reference-photos/photo-bfa265c034137e1b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-30": [
+      {
+        "src": "assets/reference-photos/photo-ef886796a5f6ea0d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-31": [
+      {
+        "src": "assets/reference-photos/photo-5d10c2f684c3eed0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-32": [
+      {
+        "src": "assets/reference-photos/photo-4776dfa13f36abb8.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-33": [
+      {
+        "src": "assets/reference-photos/photo-b90187c3b02e3d18.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-34": [
+      {
+        "src": "assets/reference-photos/photo-72392dfc5c2cebc9.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-35": [
+      {
+        "src": "assets/reference-photos/photo-2474c2af21837a04.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-badge38-36": [
+      {
+        "src": "assets/reference-photos/photo-0d359fa8c49b8868.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-bracelet": [
+      {
+        "src": "assets/reference-photos/photo-2850d6d7803c0dcd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-gift-poster-01": [
+      {
+        "src": "assets/reference-photos/photo-1cdb9a7dc07fc3cd.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-gift-poster-02": [
+      {
+        "src": "assets/reference-photos/photo-c3147e4bce0bbc62.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-gift-poster-03": [
+      {
+        "src": "assets/reference-photos/photo-577fd83b04551b68.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-gift-poster-04": [
+      {
+        "src": "assets/reference-photos/photo-c72f82f9901e0d81.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-gift-poster-05": [
+      {
+        "src": "assets/reference-photos/photo-2b79f30b1ad7e4b0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-metalbadge-harumasa": [
+      {
+        "src": "assets/reference-photos/photo-f6178c28122245ba.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-metalbadge-lycaon": [
+      {
+        "src": "assets/reference-photos/photo-f46297a2893cb8fe.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-c05/c05-wwc-metalbadge-miyabi": [
+      {
+        "src": "assets/reference-photos/photo-cf1b001d7e663d25.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-claret-badge": [
+      {
+        "src": "assets/reference-photos/photo-37a7920a5baac003.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-claret-brick": [
+      {
+        "src": "assets/reference-photos/photo-dab03b0c172bc8b6.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-claret-postcard": [
+      {
+        "src": "assets/reference-photos/photo-a6f4b30fb86ed961.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-claret-shikishi": [
+      {
+        "src": "assets/reference-photos/photo-27ec80fe6b9641fa.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-claret-stand": [
+      {
+        "src": "assets/reference-photos/photo-a4c297738e4294e0.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-hugo-badge": [
+      {
+        "src": "assets/reference-photos/photo-f70f46b6fa1e7c3b.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-hugo-brick": [
+      {
+        "src": "assets/reference-photos/photo-4d8216d9ec59a658.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-hugo-stand": [
+      {
+        "src": "assets/reference-photos/photo-257f00be9c3c416f.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-norma-brick": [
+      {
+        "src": "assets/reference-photos/photo-915c138a7e9620eb.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-norma-shikishi": [
+      {
+        "src": "assets/reference-photos/photo-09b9d9b5cb6fb844.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-velina-badge": [
+      {
+        "src": "assets/reference-photos/photo-75e8dceee903098d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-velina-brick": [
+      {
+        "src": "assets/reference-photos/photo-8102fc1b7a7cf71d.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-velina-postcard": [
+      {
+        "src": "assets/reference-photos/photo-9653dfdcee535c09.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-velina-shikishi": [
+      {
+        "src": "assets/reference-photos/photo-a9ced5782aa44a65.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-velina-stand": [
+      {
+        "src": "assets/reference-photos/photo-7d5e30479b30654a.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-vivian-badge": [
+      {
+        "src": "assets/reference-photos/photo-0e33cd9770a6b564.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-vivian-brick": [
+      {
+        "src": "assets/reference-photos/photo-99b4ed3fc8bcbdb1.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-vivian-postcard": [
+      {
+        "src": "assets/reference-photos/photo-e5df36e15f595b22.webp"
+      }
+    ],
+    "zzz-fes-2026-hangzhou-d05/d05-noah-fes-vivian-stand": [
+      {
+        "src": "assets/reference-photos/photo-d181bf61ff8322be.webp"
+      }
+    ]
+  }
+}

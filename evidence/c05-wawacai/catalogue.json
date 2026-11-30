@@ -1775,7 +1775,7 @@
     },
     {
       "id": "c05-wwc-pet-sticker-01",
-      "name": "A6尺寸PET满版贴纸·款01",
+      "name": "A6尺寸PET满版贴纸·艾莲、莱卡恩、雨果",
       "category": "贴纸",
       "price": 8,
       "unit": "张",
@@ -1799,7 +1799,7 @@
     },
     {
       "id": "c05-wwc-pet-sticker-02",
-      "name": "A6尺寸PET满版贴纸·款02",
+      "name": "A6尺寸PET满版贴纸·雨果、薇薇安、赛斯、简·杜、浅羽悠真",
       "category": "贴纸",
       "price": 8,
       "unit": "张",
@@ -1825,7 +1825,7 @@
     },
     {
       "id": "c05-wwc-pet-sticker-03",
-      "name": "A6尺寸PET满版贴纸·款03",
+      "name": "A6尺寸PET满版贴纸·莱特、星见雅、浅羽悠真、维琳娜",
       "category": "贴纸",
       "price": 8,
       "unit": "张",
@@ -1850,7 +1850,7 @@
     },
     {
       "id": "c05-wwc-pet-sticker-04",
-      "name": "A6尺寸PET满版贴纸·款04",
+      "name": "A6尺寸PET满版贴纸·莱特、薇薇安、哲、浅羽悠真",
       "category": "贴纸",
       "price": 8,
       "unit": "张",
@@ -1917,7 +1917,7 @@
     },
     {
       "id": "c05-wwc-mini-human-01",
-      "name": "4cm厚亚克力小立牌·人物款01",
+      "name": "4cm厚亚克力小立牌·千夏",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -1939,7 +1939,7 @@
     },
     {
       "id": "c05-wwc-mini-human-02",
-      "name": "4cm厚亚克力小立牌·人物款02",
+      "name": "4cm厚亚克力小立牌·南宫羽",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -1961,7 +1961,7 @@
     },
     {
       "id": "c05-wwc-mini-human-03",
-      "name": "4cm厚亚克力小立牌·人物款03",
+      "name": "4cm厚亚克力小立牌·耀嘉音",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -1983,12 +1983,14 @@
     },
     {
       "id": "c05-wwc-mini-human-04",
-      "name": "4cm厚亚克力小立牌·人物款04",
+      "name": "4cm厚亚克力小立牌·照",
       "category": "立牌",
       "price": 10,
       "unit": "款",
       "acquisition": "sale",
-      "characters": [],
+      "characters": [
+        "照"
+      ],
       "sourceImage": 3,
       "creatorName": "高山娃娃菜",
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
@@ -2001,15 +2003,15 @@
         "sourcePoster": "assets/c05-wawacai/menu-3.webp"
       },
       "sourceKey": "c05-wawacai",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c05-wwc-mini-human-04"
       }
     },
     {
       "id": "c05-wwc-mini-human-05",
-      "name": "4cm厚亚克力小立牌·人物款05",
+      "name": "4cm厚亚克力小立牌·爱芮",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2031,7 +2033,7 @@
     },
     {
       "id": "c05-wwc-mini-human-06",
-      "name": "4cm厚亚克力小立牌·人物款06",
+      "name": "4cm厚亚克力小立牌·爱芮",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2053,7 +2055,7 @@
     },
     {
       "id": "c05-wwc-mini-human-07",
-      "name": "4cm厚亚克力小立牌·人物款07",
+      "name": "4cm厚亚克力小立牌·艾莲",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2159,7 +2161,7 @@
     },
     {
       "id": "c05-wwc-mini-bangboo-01",
-      "name": "4cm厚亚克力小立牌·邦布款01",
+      "name": "4cm厚亚克力小立牌·邦布",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2181,7 +2183,7 @@
     },
     {
       "id": "c05-wwc-mini-bangboo-02",
-      "name": "4cm厚亚克力小立牌·邦布款02",
+      "name": "4cm厚亚克力小立牌·邦布",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2203,7 +2205,7 @@
     },
     {
       "id": "c05-wwc-mini-bangboo-03",
-      "name": "4cm厚亚克力小立牌·邦布款03",
+      "name": "4cm厚亚克力小立牌·邦布",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2225,7 +2227,7 @@
     },
     {
       "id": "c05-wwc-mini-bangboo-04",
-      "name": "4cm厚亚克力小立牌·邦布款04",
+      "name": "4cm厚亚克力小立牌·邦布",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2247,7 +2249,7 @@
     },
     {
       "id": "c05-wwc-mini-bangboo-05",
-      "name": "4cm厚亚克力小立牌·邦布款05",
+      "name": "4cm厚亚克力小立牌·邦布",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2269,7 +2271,7 @@
     },
     {
       "id": "c05-wwc-mini-bangboo-06",
-      "name": "4cm厚亚克力小立牌·邦布款06",
+      "name": "4cm厚亚克力小立牌·邦布",
       "category": "立牌",
       "price": 10,
       "unit": "款",
@@ -2291,7 +2293,7 @@
     },
     {
       "id": "c05-wwc-large-clearcard-01",
-      "name": "大尺寸透卡明信片·款01",
+      "name": "大尺寸透卡明信片·艾莲、莱卡恩、雨果",
       "category": "透卡",
       "price": 6,
       "unit": "款",
@@ -2321,7 +2323,7 @@
     },
     {
       "id": "c05-wwc-large-clearcard-02",
-      "name": "大尺寸透卡明信片·款02",
+      "name": "大尺寸透卡明信片·艾莲、莱卡恩、雨果",
       "category": "透卡",
       "price": 6,
       "unit": "款",
@@ -2373,7 +2375,7 @@
     },
     {
       "id": "c05-wwc-stamp-01",
-      "name": "烫色邮票·原图01款",
+      "name": "烫色邮票·莱卡恩、雨果",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
@@ -2396,7 +2398,7 @@
     },
     {
       "id": "c05-wwc-stamp-02",
-      "name": "烫色邮票·原图02款",
+      "name": "烫色邮票·雨果",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
@@ -2418,7 +2420,7 @@
     },
     {
       "id": "c05-wwc-stamp-03",
-      "name": "烫色邮票·原图03款",
+      "name": "烫色邮票·薇薇安",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
@@ -2440,12 +2442,14 @@
     },
     {
       "id": "c05-wwc-stamp-04",
-      "name": "烫色邮票·原图04款",
+      "name": "烫色邮票·诺姆",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
       "acquisition": "sale",
-      "characters": [],
+      "characters": [
+        "诺姆"
+      ],
       "sourceImage": 3,
       "creatorName": "高山娃娃菜",
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
@@ -2458,22 +2462,21 @@
         "sourcePoster": "assets/c05-wawacai/menu-3.webp"
       },
       "sourceKey": "c05-wawacai",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c05-wwc-stamp-04"
       }
     },
     {
       "id": "c05-wwc-stamp-05",
-      "name": "烫色邮票·原图05款",
+      "name": "烫色邮票·维琳娜",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
       "acquisition": "sale",
       "characters": [
-        "维琳娜",
-        "Fairy"
+        "维琳娜"
       ],
       "sourceImage": 3,
       "creatorName": "高山娃娃菜",
@@ -2485,11 +2488,16 @@
         "sourceWidth": 135,
         "sourceHeight": 81,
         "sourcePoster": "assets/c05-wawacai/menu-3.webp"
+      },
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "c05-wwc-stamp-05"
       }
     },
     {
       "id": "c05-wwc-stamp-06",
-      "name": "烫色邮票·原图06款",
+      "name": "烫色邮票·千夏",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
@@ -2511,7 +2519,7 @@
     },
     {
       "id": "c05-wwc-stamp-07",
-      "name": "烫色邮票·原图07款",
+      "name": "烫色邮票·爱芮",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
@@ -2533,7 +2541,7 @@
     },
     {
       "id": "c05-wwc-stamp-08",
-      "name": "烫色邮票·原图08款",
+      "name": "烫色邮票·南宫羽",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
@@ -2555,7 +2563,7 @@
     },
     {
       "id": "c05-wwc-stamp-09",
-      "name": "烫色邮票·原图09款",
+      "name": "烫色邮票·千夏、南宫羽、爱芮",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
@@ -2579,7 +2587,7 @@
     },
     {
       "id": "c05-wwc-stamp-10",
-      "name": "烫色邮票·原图10款",
+      "name": "烫色邮票·洛克茜、克拉蕾",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
@@ -2737,7 +2745,7 @@
     },
     {
       "id": "c05-wwc-badge38-01",
-      "name": "薇薇安·38mm柯印双闪吧唧·01款",
+      "name": "薇薇安·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2759,7 +2767,7 @@
     },
     {
       "id": "c05-wwc-badge38-02",
-      "name": "雨果·38mm柯印双闪吧唧·02款",
+      "name": "雨果·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2781,7 +2789,7 @@
     },
     {
       "id": "c05-wwc-badge38-03",
-      "name": "克拉蕾·38mm柯印双闪吧唧·03款",
+      "name": "克拉蕾·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2803,7 +2811,7 @@
     },
     {
       "id": "c05-wwc-badge38-04",
-      "name": "维琳娜·38mm柯印双闪吧唧·04款",
+      "name": "维琳娜·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2825,7 +2833,7 @@
     },
     {
       "id": "c05-wwc-badge38-05",
-      "name": "诺姆·38mm柯印双闪吧唧·05款",
+      "name": "诺姆·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2847,7 +2855,7 @@
     },
     {
       "id": "c05-wwc-badge38-06",
-      "name": "挽昼·38mm柯印双闪吧唧·06款",
+      "name": "挽昼·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2869,7 +2877,7 @@
     },
     {
       "id": "c05-wwc-badge38-07",
-      "name": "蕾米埃尔·38mm柯印双闪吧唧·07款",
+      "name": "蕾米埃尔·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2891,7 +2899,7 @@
     },
     {
       "id": "c05-wwc-badge38-08",
-      "name": "哲·38mm柯印双闪吧唧·08款",
+      "name": "哲·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2913,7 +2921,7 @@
     },
     {
       "id": "c05-wwc-badge38-09",
-      "name": "浅羽悠真·38mm柯印双闪吧唧·09款",
+      "name": "浅羽悠真·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2935,7 +2943,7 @@
     },
     {
       "id": "c05-wwc-badge38-10",
-      "name": "星见雅·38mm柯印双闪吧唧·10款",
+      "name": "星见雅·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2957,7 +2965,7 @@
     },
     {
       "id": "c05-wwc-badge38-11",
-      "name": "星见雅·38mm柯印双闪吧唧·11款",
+      "name": "星见雅·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -2979,7 +2987,7 @@
     },
     {
       "id": "c05-wwc-badge38-12",
-      "name": "耀嘉音·38mm柯印双闪吧唧·12款",
+      "name": "耀嘉音·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3001,7 +3009,7 @@
     },
     {
       "id": "c05-wwc-badge38-13",
-      "name": "安比·38mm柯印双闪吧唧·13款",
+      "name": "安比·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3023,7 +3031,7 @@
     },
     {
       "id": "c05-wwc-badge38-14",
-      "name": "艾莲·38mm柯印双闪吧唧·14款",
+      "name": "艾莲·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3045,7 +3053,7 @@
     },
     {
       "id": "c05-wwc-badge38-15",
-      "name": "浅羽悠真·38mm柯印双闪吧唧·15款",
+      "name": "浅羽悠真·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3067,7 +3075,7 @@
     },
     {
       "id": "c05-wwc-badge38-16",
-      "name": "爱丽丝·38mm柯印双闪吧唧·16款",
+      "name": "爱丽丝·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3089,7 +3097,7 @@
     },
     {
       "id": "c05-wwc-badge38-17",
-      "name": "浮波柚叶·38mm柯印双闪吧唧·17款",
+      "name": "浮波柚叶·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3111,7 +3119,7 @@
     },
     {
       "id": "c05-wwc-badge38-18",
-      "name": "蕾米埃尔·38mm柯印双闪吧唧·18款",
+      "name": "蕾米埃尔·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3133,7 +3141,7 @@
     },
     {
       "id": "c05-wwc-badge38-19",
-      "name": "哲·38mm柯印双闪吧唧·19款",
+      "name": "哲·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3155,7 +3163,7 @@
     },
     {
       "id": "c05-wwc-badge38-20",
-      "name": "铃·38mm柯印双闪吧唧·20款",
+      "name": "铃·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3177,7 +3185,7 @@
     },
     {
       "id": "c05-wwc-badge38-21",
-      "name": "伊芙琳·38mm柯印双闪吧唧·21款",
+      "name": "伊芙琳·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3199,7 +3207,7 @@
     },
     {
       "id": "c05-wwc-badge38-22",
-      "name": "耀嘉音·38mm柯印双闪吧唧·22款",
+      "name": "耀嘉音·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3221,7 +3229,7 @@
     },
     {
       "id": "c05-wwc-badge38-23",
-      "name": "雨果·38mm柯印双闪吧唧·23款",
+      "name": "雨果·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3243,7 +3251,7 @@
     },
     {
       "id": "c05-wwc-badge38-24",
-      "name": "薇薇安·38mm柯印双闪吧唧·24款",
+      "name": "薇薇安·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3265,7 +3273,7 @@
     },
     {
       "id": "c05-wwc-badge38-25",
-      "name": "薇薇安·38mm柯印双闪吧唧·25款",
+      "name": "薇薇安·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3287,7 +3295,7 @@
     },
     {
       "id": "c05-wwc-badge38-26",
-      "name": "雨果·38mm柯印双闪吧唧·26款",
+      "name": "雨果·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3309,7 +3317,7 @@
     },
     {
       "id": "c05-wwc-badge38-27",
-      "name": "浅羽悠真·38mm柯印双闪吧唧·27款",
+      "name": "浅羽悠真·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3331,7 +3339,7 @@
     },
     {
       "id": "c05-wwc-badge38-28",
-      "name": "维琳娜·38mm柯印双闪吧唧·28款",
+      "name": "维琳娜·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3353,7 +3361,7 @@
     },
     {
       "id": "c05-wwc-badge38-29",
-      "name": "赛维里安·38mm柯印双闪吧唧·29款",
+      "name": "赛维里安·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3375,7 +3383,7 @@
     },
     {
       "id": "c05-wwc-badge38-30",
-      "name": "狛野真斗·38mm柯印双闪吧唧·30款",
+      "name": "狛野真斗·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3397,7 +3405,7 @@
     },
     {
       "id": "c05-wwc-badge38-31",
-      "name": "艾莲·38mm柯印双闪吧唧·31款",
+      "name": "艾莲·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3419,7 +3427,7 @@
     },
     {
       "id": "c05-wwc-badge38-32",
-      "name": "莱卡恩·38mm柯印双闪吧唧·32款",
+      "name": "莱卡恩·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3441,7 +3449,7 @@
     },
     {
       "id": "c05-wwc-badge38-33",
-      "name": "雨果·38mm柯印双闪吧唧·33款",
+      "name": "雨果·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3463,7 +3471,7 @@
     },
     {
       "id": "c05-wwc-badge38-34",
-      "name": "薇薇安·38mm柯印双闪吧唧·34款",
+      "name": "薇薇安·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3485,7 +3493,7 @@
     },
     {
       "id": "c05-wwc-badge38-35",
-      "name": "莱特·38mm柯印双闪吧唧·35款",
+      "name": "莱特·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3507,7 +3515,7 @@
     },
     {
       "id": "c05-wwc-badge38-36",
-      "name": "简·杜·38mm柯印双闪吧唧·36款",
+      "name": "简·杜·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3529,7 +3537,7 @@
     },
     {
       "id": "c05-wwc-badge38-37",
-      "name": "般岳·38mm柯印双闪吧唧·37款",
+      "name": "般岳·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
@@ -3551,13 +3559,13 @@
     },
     {
       "id": "c05-wwc-badge38-38",
-      "name": "莱西莉亚·38mm柯印双闪吧唧·38款",
+      "name": "塞西莉亚·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
       "acquisition": "sale",
       "characters": [
-        "莱西莉亚"
+        "塞西莉亚"
       ],
       "sourceImage": 3,
       "creatorName": "高山娃娃菜",
@@ -3569,6 +3577,11 @@
         "sourceWidth": 98,
         "sourceHeight": 101,
         "sourcePoster": "assets/c05-wawacai/menu-3.webp"
+      },
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "c05-wwc-badge38-38"
       }
     },
     {
@@ -3602,7 +3615,7 @@
         "简·杜",
         "般岳",
         "挽昼",
-        "莱西莉亚"
+        "塞西莉亚"
       ],
       "sourceImage": 3,
       "creatorName": "高山娃娃菜",
@@ -3618,13 +3631,13 @@
       "sourceKey": "c05-wawacai",
       "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-corrections-20261127.json",
         "id": "c05-wwc-badge38-fullset"
       }
     },
     {
       "id": "c05-wwc-gift-bag-01",
-      "name": "全摊满52·纸袋·款01",
+      "name": "全摊满52·纸袋·蕾米埃尔、仪玄、叶瞬光、般岳、星见雅",
       "category": "包袋",
       "price": 0,
       "unit": "份",
@@ -3656,7 +3669,7 @@
     },
     {
       "id": "c05-wwc-gift-bag-02",
-      "name": "全摊满52·纸袋·款02",
+      "name": "全摊满52·纸袋·千夏、南宫羽、爱芮、薇薇安、雨果、克拉蕾、诺姆、维琳娜",
       "category": "包袋",
       "price": 0,
       "unit": "份",
@@ -3866,12 +3879,14 @@
     },
     {
       "id": "c05-wwc-gift-paper-01",
-      "name": "任意消费无料纸片·款01",
+      "name": "任意消费无料纸片·希希芙",
       "category": "拍立得／卡片",
       "price": 0,
       "unit": "份",
       "acquisition": "gift",
-      "characters": [],
+      "characters": [
+        "希希芙"
+      ],
       "sourceImage": "第二弹图1",
       "creatorName": "高山娃娃菜",
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
@@ -3884,15 +3899,15 @@
         "sourcePoster": "assets/c05-wawacai/supplement-gifts.webp"
       },
       "sourceKey": "c05-wawacai",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c05-wwc-gift-paper-01"
       }
     },
     {
       "id": "c05-wwc-gift-paper-02",
-      "name": "任意消费无料纸片·款02",
+      "name": "任意消费无料纸片·哲、铃",
       "category": "拍立得／卡片",
       "price": 0,
       "unit": "份",
@@ -3915,7 +3930,7 @@
     },
     {
       "id": "c05-wwc-gift-paper-03",
-      "name": "任意消费无料纸片·款03",
+      "name": "任意消费无料纸片·莱卡恩、雨果",
       "category": "拍立得／卡片",
       "price": 0,
       "unit": "份",
@@ -3938,7 +3953,7 @@
     },
     {
       "id": "c05-wwc-gift-acrylic-bean-01",
-      "name": "CNC厚亚克力粒粒·款01",
+      "name": "CNC厚亚克力粒粒·耀嘉音",
       "category": "摆件",
       "price": 0,
       "unit": "份",
@@ -3960,7 +3975,7 @@
     },
     {
       "id": "c05-wwc-gift-acrylic-bean-02",
-      "name": "CNC厚亚克力粒粒·款02",
+      "name": "CNC厚亚克力粒粒·雨果",
       "category": "摆件",
       "price": 0,
       "unit": "份",
@@ -3982,7 +3997,7 @@
     },
     {
       "id": "c05-wwc-gift-acrylic-bean-03",
-      "name": "CNC厚亚克力粒粒·款03",
+      "name": "CNC厚亚克力粒粒·千夏",
       "category": "摆件",
       "price": 0,
       "unit": "份",
@@ -4004,7 +4019,7 @@
     },
     {
       "id": "c05-wwc-gift-acrylic-bean-04",
-      "name": "CNC厚亚克力粒粒·款04",
+      "name": "CNC厚亚克力粒粒·浅羽悠真",
       "category": "摆件",
       "price": 0,
       "unit": "份",
@@ -4026,7 +4041,7 @@
     },
     {
       "id": "c05-wwc-gift-acrylic-bean-05",
-      "name": "CNC厚亚克力粒粒·款05",
+      "name": "CNC厚亚克力粒粒·苍角",
       "category": "摆件",
       "price": 0,
       "unit": "份",

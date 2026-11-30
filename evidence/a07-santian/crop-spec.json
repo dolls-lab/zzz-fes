@@ -823,9 +823,7 @@
       "category": "生活用品",
       "price": 6,
       "unit": "",
-      "characters": [
-        "Fairy"
-      ],
+      "characters": [],
       "note": "",
       "acquisition": "sale",
       "sourceImage": 1,
@@ -836,7 +834,12 @@
         1249
       ],
       "sourceFile": "common-menu-4.webp",
-      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user"
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/618c83fb0000000010006ef4/6afed397000000002b0193f6?xsec_token=ABHykVsuqMbR7nC9d_sa_aVZ6-CV3L2knwsOc1CbyW3AM=&xsec_source=pc_user",
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-santian-patch-fairy"
+      }
     },
     {
       "id": "a07-santian-angels-strap-1",

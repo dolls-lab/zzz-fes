@@ -1,0 +1,249 @@
+{
+  "date": "2026-11-27",
+  "basis": "用户纠错及本地原菜单/独立裁图复核",
+  "reviews": [
+    {
+      "id": "a07-hamburger-milk-coaster-2",
+      "oldCharacters": [
+        "可可"
+      ],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "reason": "用户指出可可不是应列入的角色名；原菜单确有可可商品称呼，保留作者命名，不将其当人物或猜测替换人名。",
+      "oldName": "奶茶时间·可可·杯垫",
+      "newName": "奶茶时间·可可·杯垫",
+      "image": "assets/a07-hamburger-part2/products/a07-hamburger-milk-coaster-2.webp",
+      "sourceKey": "a07-hamburger-part2"
+    },
+    {
+      "id": "a07-hamburger-milk-stand-2",
+      "oldCharacters": [
+        "可可"
+      ],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "reason": "用户指出可可不是应列入的角色名；原菜单确有可可商品称呼，保留作者命名，不将其当人物或猜测替换人名。",
+      "oldName": "奶茶时间·可可·彩窗厚立",
+      "newName": "奶茶时间·可可·彩窗厚立",
+      "image": "assets/a07-hamburger-part2/products/a07-hamburger-milk-stand-2.webp",
+      "sourceKey": "a07-hamburger-part2"
+    },
+    {
+      "id": "a07-hamburger-gift-cupsleeve-2",
+      "oldCharacters": [
+        "可可"
+      ],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "reason": "用户指出可可不是应列入的角色名；原菜单确有可可商品称呼，保留作者命名，不将其当人物或猜测替换人名。",
+      "oldName": "麦麦随单附赠·可可杯套",
+      "newName": "麦麦随单附赠·可可杯套",
+      "image": "assets/a07-hamburger-part2/products/a07-hamburger-gift-cupsleeve-2.webp",
+      "sourceKey": "a07-hamburger-part2"
+    },
+    {
+      "id": "a07-hamburger-milk-stamp-set",
+      "oldCharacters": [
+        "蕾米埃尔",
+        "可可"
+      ],
+      "newCharacters": [
+        "蕾米埃尔"
+      ],
+      "status": "partial",
+      "reason": "去除可可错误人物标签；整组保留已确认的蕾米埃尔，不拆售。",
+      "oldName": "奶茶时间·双烫邮票组",
+      "newName": "奶茶时间·双烫邮票组",
+      "image": "assets/a07-hamburger-part2/products/a07-hamburger-milk-stamp-set.webp",
+      "sourceKey": "a07-hamburger-part2"
+    },
+    {
+      "id": "a07-santian-patch-fairy",
+      "oldCharacters": [
+        "Fairy"
+      ],
+      "newCharacters": [],
+      "status": "non-character",
+      "reason": "用户要求Fairy不作为人物分类；保留原商品FAIRY名称与图片。",
+      "oldName": "录像店的好朋友·FAIRY·魔术贴",
+      "newName": "录像店的好朋友·FAIRY·魔术贴",
+      "image": "assets/a07-santian/products/a07-santian-patch-fairy.webp",
+      "sourceKey": "a07-santian"
+    },
+    {
+      "id": "c05-wwc-stamp-05",
+      "oldCharacters": [
+        "维琳娜",
+        "Fairy"
+      ],
+      "newCharacters": [
+        "维琳娜"
+      ],
+      "status": "confirmed",
+      "reason": "用户指出邮票没有Fairy；复核原裁图背景为设计元素，删除误加的人物与名称。",
+      "oldName": "烫色邮票·维琳娜、Fairy",
+      "newName": "烫色邮票·维琳娜",
+      "image": "assets/c05-wawacai/products/c05-wwc-stamp-05.webp",
+      "sourceKey": "c05-wawacai"
+    },
+    {
+      "id": "a04-fp-p4-invite-badge-02",
+      "oldCharacters": [
+        "格莉丝"
+      ],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "reason": "用户指出艾莲；核对A04/menu-4及成年/Q版同套图案，原格莉丝为误识别。套组不拆分。",
+      "oldName": "限时邀约·双闪吧唧·格莉丝",
+      "newName": "限时邀约·双闪吧唧·艾莲",
+      "image": "assets/a04-fangperson/products/a04-fp-p4-invite-badge-02.webp",
+      "sourceKey": "a04-fangperson"
+    },
+    {
+      "id": "a04-fp-p4-invite-polaroid-01",
+      "oldCharacters": [
+        "格莉丝"
+      ],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "reason": "用户指出艾莲；核对A04/menu-4及成年/Q版同套图案，原格莉丝为误识别。套组不拆分。",
+      "oldName": "限时邀约·拍立得·格莉丝",
+      "newName": "限时邀约·拍立得·艾莲",
+      "image": "assets/a04-fangperson/products/a04-fp-p4-invite-polaroid-01.webp",
+      "sourceKey": "a04-fangperson"
+    },
+    {
+      "id": "a04-fp-p4-invite-stand-04",
+      "oldCharacters": [
+        "格莉丝"
+      ],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "reason": "用户指出艾莲；核对A04/menu-4及成年/Q版同套图案，原格莉丝为误识别。套组不拆分。",
+      "oldName": "限时邀约·亚克力立牌·格莉丝",
+      "newName": "限时邀约·亚克力立牌·艾莲",
+      "image": "assets/a04-fangperson/products/a04-fp-p4-invite-stand-04.webp",
+      "sourceKey": "a04-fangperson"
+    },
+    {
+      "id": "a04-fp-p4-invite-qstand-03",
+      "oldCharacters": [
+        "格莉丝"
+      ],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "reason": "用户指出艾莲；核对A04/menu-4及成年/Q版同套图案，原格莉丝为误识别。套组不拆分。",
+      "oldName": "限时邀约·Q版立牌·格莉丝",
+      "newName": "限时邀约·Q版立牌·艾莲",
+      "image": "assets/a04-fangperson/products/a04-fp-p4-invite-qstand-03.webp",
+      "sourceKey": "a04-fangperson"
+    },
+    {
+      "id": "a04-fp-p4-invite-cardset-01",
+      "oldCharacters": [
+        "格莉丝"
+      ],
+      "newCharacters": [
+        "艾莲"
+      ],
+      "status": "confirmed",
+      "reason": "用户指出艾莲；核对A04/menu-4及成年/Q版同套图案，原格莉丝为误识别。套组不拆分。",
+      "oldName": "限时邀约·小卡套组·格莉丝",
+      "newName": "限时邀约·小卡套组·艾莲",
+      "image": "assets/a04-fangperson/products/a04-fp-p4-invite-cardset-01.webp",
+      "sourceKey": "a04-fangperson"
+    },
+    {
+      "id": "c05-wwc-badge38-38",
+      "oldCharacters": [
+        "莱西莉亚"
+      ],
+      "newCharacters": [
+        "塞西莉亚"
+      ],
+      "status": "confirmed",
+      "reason": "对照C05原菜单第3页38号和官方2.6前瞻中的人物；官方妄想天使账号明确称塞西莉亚老师，原菜单莱西莉亚为误写。保持全套不拆售。",
+      "oldName": "莱西莉亚·38mm柯印双闪吧唧",
+      "newName": "塞西莉亚·38mm柯印双闪吧唧",
+      "image": "assets/c05-wawacai/products/c05-wwc-badge38-38.webp",
+      "sourceKey": "c05-wawacai",
+      "sourceUrls": [
+        "https://www.bilibili.com/opus/1166994012214657043",
+        "https://news.17173.com/content/01312026/102649169.shtml"
+      ]
+    },
+    {
+      "id": "c05-wwc-badge38-fullset",
+      "oldCharacters": [
+        "薇薇安",
+        "雨果",
+        "克拉蕾",
+        "维琳娜",
+        "诺姆",
+        "莱卡恩",
+        "蕾米埃尔",
+        "哲",
+        "浅羽悠真",
+        "星见雅",
+        "耀嘉音",
+        "安比",
+        "艾莲",
+        "爱丽丝",
+        "浮波柚叶",
+        "铃",
+        "伊芙琳",
+        "赛维里安",
+        "狛野真斗",
+        "莱特",
+        "简·杜",
+        "般岳",
+        "挽昼",
+        "莱西莉亚"
+      ],
+      "newCharacters": [
+        "薇薇安",
+        "雨果",
+        "克拉蕾",
+        "维琳娜",
+        "诺姆",
+        "莱卡恩",
+        "蕾米埃尔",
+        "哲",
+        "浅羽悠真",
+        "星见雅",
+        "耀嘉音",
+        "安比",
+        "艾莲",
+        "爱丽丝",
+        "浮波柚叶",
+        "铃",
+        "伊芙琳",
+        "赛维里安",
+        "狛野真斗",
+        "莱特",
+        "简·杜",
+        "般岳",
+        "挽昼",
+        "塞西莉亚"
+      ],
+      "status": "confirmed",
+      "reason": "对照C05原菜单第3页38号和官方2.6前瞻中的人物；官方妄想天使账号明确称塞西莉亚老师，原菜单莱西莉亚为误写。保持全套不拆售。",
+      "oldName": "38mm柯印双闪吧唧·38款全套",
+      "newName": "38mm柯印双闪吧唧·38款全套",
+      "image": "assets/c05-wawacai/products/c05-wwc-badge38-fullset.webp",
+      "sourceKey": "c05-wawacai",
+      "sourceUrls": [
+        "https://www.bilibili.com/opus/1166994012214657043",
+        "https://news.17173.com/content/01312026/102649169.shtml"
+      ]
+    }
+  ]
+}

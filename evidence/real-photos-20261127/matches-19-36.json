@@ -1,0 +1,1740 @@
+{
+  "sources": [
+    {
+      "file": "images/20261127-215658.jpeg",
+      "status": "matched",
+      "note": "确认B04猫毛过敏中心：按黑白羽翼立牌、百合粉框、猫猫绿底座、蕾丝卡及套组同画匹配；背景B05招牌不作为摊位依据。"
+    },
+    {
+      "file": "images/20261127-215659.jpeg",
+      "status": "matched",
+      "note": "确认B04挂件、套组和竖卡；左右对照时纠正了窗挂与同图色纸、春之希德矩形卡与椭圆徽章的区分。 薇薇安疑似夏日竖卡受反光影响、画面未能精确核实，未关联。"
+    },
+    {
+      "file": "images/20261127-215701.jpeg",
+      "status": "matched",
+      "note": "A04已对照6项；移除无法可靠区分同图明信片/亚克力的仲夏晴光样品；校园MR立牌未在现有菜单找到相同商品。"
+    },
+    {
+      "file": "images/20261127-215702.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215704.jpeg",
+      "status": "matched",
+      "note": "A04已关联明确相同造型的立牌；有少量前后排遮挡，已在证据逐项注明；移除遮挡过重的南宫羽立牌。"
+    },
+    {
+      "file": "images/20261127-215706.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215708.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215710.jpeg",
+      "status": "skipped",
+      "note": "画面主要为BRILLIANCE校园MR大立牌和中央黑翼蕾米埃尔，已查当前A04及其他摊位预览，没有确认完全相同构图的现有商品；不按角色强配。"
+    },
+    {
+      "file": "images/20261127-215711.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215713.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。 莱特立牌虽可辨认，但有前排遮挡及反光模糊，复核后移除其实拍关联。"
+    },
+    {
+      "file": "images/20261127-215715.jpeg",
+      "status": "matched",
+      "note": "B01慢回弹、挂件和电视样品已按图案与外形匹配；四枚屏幕反光或模糊的电视无法确认具体款（两枚黄蓝框及药剂师/佩罗伊斯疑似款），已排除。"
+    },
+    {
+      "file": "images/20261127-215716.jpeg",
+      "status": "matched",
+      "note": "已按具体画面、商品外形和预览对应；反光、严重遮挡或同图不同材质无法判断的部分不强配。"
+    },
+    {
+      "file": "images/20261127-215718.jpeg",
+      "status": "matched",
+      "note": "C04透明色纸、小卡与白翼坐姿立牌已关联；桌面同画贴纸/厚粒无法仅凭此角度判定，未强配；方卡仅见部分套组，不拆分挂接。"
+    },
+    {
+      "file": "images/20261127-215719.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215721.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215723.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215724.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    },
+    {
+      "file": "images/20261127-215728.jpeg",
+      "status": "duplicate",
+      "note": "C05远景/重复角度；同一批商品已由37–54清晰近景精确关联，本图未提供更清楚且可独立确认的新增单品，保留原JPEG，不重复入库。"
+    }
+  ],
+  "matches": [
+    {
+      "photo": "images/20261127-215701.jpeg",
+      "box": [
+        1155,
+        1808,
+        396,
+        582
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p3-supper-polaroid-01",
+      "evidence": "灰发侧身西装、竖排INVESTIGATION与倾斜Detective字样，蓝紫镭射拍立得边框均与预览一致。"
+    },
+    {
+      "photo": "images/20261127-215701.jpeg",
+      "box": [
+        1529,
+        1810,
+        388,
+        582
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p3-supper-polaroid-02",
+      "evidence": "深蓝发西装青年、黄底竖排INVESTIGATION与倾斜Detective字样，黄色拍立得版式一致。"
+    },
+    {
+      "photo": "images/20261127-215701.jpeg",
+      "box": [
+        2234,
+        1458,
+        393,
+        396
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p3-season-polaroid-01",
+      "evidence": "短卡版式：浅羽悠真坐在向日葵旁，米色底、右上花盘和小幅人物姿势与季隙拍立得预览一致。"
+    },
+    {
+      "photo": "images/20261127-215701.jpeg",
+      "box": [
+        1865,
+        1453,
+        382,
+        399
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p3-season-polaroid-02",
+      "evidence": "棕色背景咖啡场景、人物持杯侧坐和背后大号字样，与季隙棕色拍立得款一致。"
+    },
+    {
+      "photo": "images/20261127-215701.jpeg",
+      "box": [
+        1150,
+        2398,
+        582,
+        421
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p3-drift-polaroid",
+      "evidence": "红紫赛博背景的双人横构图，左人抬臂、右人靠坐及细边框，与游离态拍立得一致。"
+    },
+    {
+      "photo": "images/20261127-215701.jpeg",
+      "box": [
+        2305,
+        2220,
+        440,
+        573
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p3-dream-postcard",
+      "evidence": "深蓝星光背景、紫发人物环抱花束和底部金色英文花体字，与清醒梦明信片预览完全对应。"
+    },
+    {
+      "photo": "images/20261127-215702.jpeg",
+      "box": [
+        2168,
+        1002,
+        407,
+        1068
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-heartbeat-stand-01",
+      "evidence": "千夏绿色长发、粉白外套、红领带、黑裙、粉条长袜和粉色六角底座与心跳立牌一致。"
+    },
+    {
+      "photo": "images/20261127-215702.jpeg",
+      "box": [
+        2370,
+        1382,
+        300,
+        1090
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-coast-stand-05",
+      "evidence": "千夏绿色双马尾、吊带短裙、左右不对称黑粉/绿黑条纹长袜与Coastal Reverie底部字样一致。"
+    },
+    {
+      "photo": "images/20261127-215704.jpeg",
+      "box": [
+        71,
+        1212,
+        1040,
+        2075
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-coast-stand-03",
+      "evidence": "棕发双马尾少女白红泳装，手扶头部，腿部红绑带、红白浪纹与Coastal Reverie底座一致。"
+    },
+    {
+      "photo": "images/20261127-215704.jpeg",
+      "box": [
+        2258,
+        1180,
+        814,
+        1398
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-coast-stand-02",
+      "evidence": "薇薇安右手撑紫伞、白紫比基尼、双马尾和伞轮廓与Coastal Reverie立牌一致；下部被前方立牌少量遮挡。"
+    },
+    {
+      "photo": "images/20261127-215704.jpeg",
+      "box": [
+        1218,
+        1226,
+        849,
+        1996
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-coast-stand-01",
+      "evidence": "艾莲黑色SHARK连体泳装，头顶白框墨镜、手托彩球、左侧鲨鱼尾和红白曲线底版一致。"
+    },
+    {
+      "photo": "images/20261127-215704.jpeg",
+      "box": [
+        1597,
+        1843,
+        1425,
+        1445
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-coast-stand-04",
+      "evidence": "蕾米埃尔粉短发、黑紫泳装、双翼展开和手指抵下颌姿势与Coastal Reverie预览一致。"
+    },
+    {
+      "photo": "images/20261127-215704.jpeg",
+      "box": [
+        1390,
+        603,
+        827,
+        1152
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-heartbeat-stand-03",
+      "evidence": "爱芮粉双马尾、白绿演出服、黄领结、右手抬起和外扩白裙轮廓与心跳立牌一致，底部被前排局部遮挡。"
+    },
+    {
+      "photo": "images/20261127-215702.jpeg",
+      "box": [
+        1393,
+        666,
+        765,
+        745
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-dance-stand",
+      "evidence": "粉发蕾米埃尔俯身、白蓝衣饰与立体蓝色镂空矩形画框底座，和DANCE WITH YOU立牌一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        448,
+        1709,
+        1390,
+        849
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-relax-postcard",
+      "evidence": "粉色电脑窗口边框、三人休闲相拥及右上白色尖耳图案，横版明信片的白框与预览一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        1846,
+        1718,
+        1226,
+        844
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-curtain-postcard",
+      "evidence": "绿黄沙发上的妄想天使三人，右下Silver Screens字样及横版边框，与银幕之间明信片一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        625,
+        1125,
+        765,
+        560
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-heartbeat-clearcard-01",
+      "evidence": "爱芮粉色心形透卡、左上Aria彩色字、右侧小头像和黄星，与爱心透卡预览一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        1188,
+        1040,
+        945,
+        612
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-heartbeat-clearcard-02",
+      "evidence": "南宫羽白色心形透卡、顶部Nangong字样、左侧圆头像和粉绿星形边饰一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        2078,
+        1133,
+        953,
+        535
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-heartbeat-clearcard-03",
+      "evidence": "千夏绿色心形透卡、左上Sunna字样、绿色长发大头像及左侧小圆头像一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        412,
+        2591,
+        560,
+        688
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-heartbeat-card-01",
+      "evidence": "千夏绿色长发、红领带和粉绿几何底纹，圆角对裱小卡的印刷画面与预览一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        969,
+        2591,
+        568,
+        688
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-heartbeat-card-02",
+      "evidence": "爱芮粉双马尾、手抵面颊、黄领结与粉绿几何底纹，圆角小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        1576,
+        2545,
+        590,
+        737
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-heartbeat-card-03",
+      "evidence": "南宫羽黑粉双马尾、绿色星发饰、手指抵唇与白绿演出服，圆角小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215706.jpeg",
+      "box": [
+        2179,
+        2692,
+        644,
+        688
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-hatching-charm-03",
+      "evidence": "粉色蛋形钥匙扣，Angel Hatching字样、蛋窗内睡眼粉发小人、底部三个圆点与预览一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        552,
+        598,
+        674,
+        625
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-invite-badge-05",
+      "evidence": "紫色双马尾薇薇安肖像、左上雪花/星纹和下方Vivian英文，与心动邀请函圆徽章紫款一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        1297,
+        565,
+        658,
+        636
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-invite-badge-02",
+      "evidence": "黑粉发南宫羽肖像、白红演出服、粉绿花饰与心动邀请函圆徽章一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        2010,
+        601,
+        636,
+        628
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-invite-badge-03",
+      "evidence": "星见雅黑长发狐耳、青色围巾、青白几何背景和Miyabi字样一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        931,
+        1120,
+        666,
+        672
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-invite-badge-01",
+      "evidence": "金发双丸子头少女、奶黄衣服、粉色手写名和淡黄圆形背景一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        1649,
+        1111,
+        677,
+        664
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-invite-badge-04",
+      "evidence": "红发柚叶闭一只眼、白领紫衣及红白花纹圆形背景，与心动邀请函柚叶徽章一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        745,
+        1769,
+        724,
+        707
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-sweet-badge-01",
+      "evidence": "薇薇安紫发女仆甜品构图、红丝带和金色边饰，与甜味秘笺圆徽章一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        1488,
+        1759,
+        721,
+        702
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-sweet-badge-02",
+      "evidence": "蓝发异色瞳男角色、浅色女仆装、黄黑甜品和红白饰带，与甜味秘笺另一圆徽章一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        2327,
+        1993,
+        579,
+        530
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-hatching-fridge-02",
+      "evidence": "绿发猫耳小人坐在半颗淡黄色蛋壳中，白边模切轮廓与破壳冰箱贴千夏款一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        1827,
+        2438,
+        606,
+        677
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-hatching-fridge-01",
+      "evidence": "黑粉发小人从紫白蛋壳探出、张嘴抬双手，与破壳冰箱贴南宫羽款一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        2490,
+        2589,
+        464,
+        631
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-hatching-fridge-04",
+      "evidence": "粉色兔耳外壳中的黑发绿眼小人，白边红蝴蝶结，与破壳冰箱贴伊埃斯款一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        2007,
+        3129,
+        617,
+        590
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-hatching-fridge-03",
+      "evidence": "粉发闭眼小人从粉壳中探出，头顶黑色发带、下方红色飘带，与破壳冰箱贴爱芮款一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        371,
+        2324,
+        877,
+        1488
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-call-fridgestand-02",
+      "evidence": "粉色翻盖手机外形、上屏爱芮粉双马尾、下部蓝粉椭圆按键与圆形导航键，和手机支架冰箱贴爱芮款一致。"
+    },
+    {
+      "photo": "images/20261127-215708.jpeg",
+      "box": [
+        1270,
+        2651,
+        601,
+        819
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-a04",
+      "productId": "a04-fp-p4-call-fridgestand-01",
+      "evidence": "蓝色翻盖手机上盖样式、千夏女仆头像、顶上黑白猫耳图案、底部转轴，与手机支架冰箱贴千夏款一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        918,
+        2608,
+        311,
+        431
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-badge-5",
+      "evidence": "椭圆紫底蕾米埃尔、双翼和胸前交握手，底部REMlELLE英文与绳网精选徽章一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1286,
+        2616,
+        336,
+        431
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-badge-1",
+      "evidence": "椭圆紫底持伞薇薇安、白紫发与底部VIVIAN字样，与绳网精选徽章一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1690,
+        2602,
+        300,
+        429
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-badge-3",
+      "evidence": "椭圆暗红底莱特、抬臂黑红衣服与下方LIGHTER字样一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2043,
+        2548,
+        281,
+        448
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-badge-4",
+      "evidence": "椭圆青绿底浅羽悠真、持弓侧站和白绿衣服，与绳网精选徽章一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2422,
+        2534,
+        311,
+        453
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-badge-2",
+      "evidence": "椭圆红白双人持剑构图、叶瞬光长发和橙色底纹，与绳网精选徽章一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        830,
+        2067,
+        259,
+        197
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-tv-magnet-4",
+      "evidence": "青色电视框中黑发狐耳星见雅探头，与PVC小电视冰箱贴预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1087,
+        2073,
+        240,
+        191
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-tv-magnet-5",
+      "evidence": "黄色电视框中蓝发浅羽悠真托腮，与PVC小电视冰箱贴预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1322,
+        2067,
+        243,
+        199
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-tv-magnet-3",
+      "evidence": "粉色电视框中粉发蕾米埃尔趴在边框上，与PVC小电视冰箱贴预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1543,
+        2073,
+        229,
+        199
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-tv-magnet-1",
+      "evidence": "红色电视框中棕发叶瞬光、浅色刘海发饰与PVC小电视预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1764,
+        2059,
+        218,
+        213
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-tv-magnet-2",
+      "evidence": "红色电视框中黑灰发艾莲，白发边和红眼与PVC小电视预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1253,
+        1644,
+        216,
+        279
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-white-acrylic",
+      "evidence": "奶宝石多切面轮廓、狼形白发角色斜持长杆与在白昼到来之前亚克力预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1499,
+        1627,
+        218,
+        300
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-white-badge",
+      "evidence": "圆角长方形徽章、白发狼斜持长杆与蓝黑几何背景，同在白昼到来之前吧唧预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1830,
+        1051,
+        350,
+        330
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-postcard-5",
+      "evidence": "较大竖卡：绿色发千夏、浅绿背景NEW FASHION标题与左侧体态一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2138,
+        1062,
+        339,
+        328
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-postcard-2",
+      "evidence": "较大竖卡：紫发薇薇安黑白领衣饰、浅蓝背景NEW FASHION标题一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1901,
+        1374,
+        322,
+        300
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-postcard-1",
+      "evidence": "较大竖卡：黑发南宫羽红黑服、浅红背景NEW FASHION标题一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2187,
+        1382,
+        330,
+        295
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-postcard-3",
+      "evidence": "较大竖卡：白发赛维里安黑色西装、灰白背景NEW FASHION标题一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        1966,
+        1666,
+        194,
+        319
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-photo-1",
+      "evidence": "较小竖拍立得：南宫羽红黑服和白底下沿英文名，与新风尚透色UV拍立得一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2127,
+        1663,
+        191,
+        311
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-photo-2",
+      "evidence": "较小竖拍立得：薇薇安紫长发、白底下沿英文名，与新风尚透色UV拍立得一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2302,
+        1668,
+        183,
+        298
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-photo-5",
+      "evidence": "较小竖拍立得：千夏绿色发、白底下沿英文名，与新风尚透色UV拍立得一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2466,
+        1658,
+        197,
+        295
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-photo-3",
+      "evidence": "较小竖拍立得：赛维里安黑西装、白底下沿英文名，与新风尚透色UV拍立得一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2635,
+        1652,
+        246,
+        298
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-photo-4",
+      "evidence": "较小竖拍立得：雨果金发黑白领巾、白底下沿英文名，与新风尚透色UV拍立得一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2190,
+        1961,
+        208,
+        218
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-badge-3",
+      "evidence": "紫发薇薇安肖像配NEW FASHION字样的圆徽章，与新风尚吧唧预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2433,
+        1952,
+        248,
+        227
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-badge-5",
+      "evidence": "白发赛维里安肖像配NEW FASHION字样的圆徽章，与新风尚吧唧预览一致。"
+    },
+    {
+      "photo": "images/20261127-215711.jpeg",
+      "box": [
+        2742,
+        1955,
+        240,
+        218
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-fashion-badge-2",
+      "evidence": "黑发南宫羽红黑服肖像的圆徽章，与新风尚吧唧预览一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        298,
+        1133,
+        928,
+        1363
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-stand-1",
+      "evidence": "叶瞬光双人持剑立牌，前景棕发长发、后景白发、橙色矩形底版与竖排姓名完全吻合。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        2228,
+        1161,
+        784,
+        1333
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-stand-2",
+      "evidence": "薇薇安持紫伞立牌、斜撑伞骨、紫色矩形姓名背板与透明底座一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        1169,
+        1305,
+        986,
+        1193
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-stand-3",
+      "evidence": "蕾米埃尔双翼展开站姿、黑紫胸衣长靴、粉色矩形姓名背板与透明底座一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        1019,
+        666,
+        661,
+        1226
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-net-stand-5",
+      "evidence": "浅羽悠真手持长弓、右手抬起的站姿，青黄色矩形姓名背板与预览一致；底部局部被前排遮挡。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        1065,
+        2682,
+        478,
+        705
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-mini-bottom-6",
+      "evidence": "棕色星纹底的Q版叶瞬光持剑、左下倾斜角色英文名，与萌物鉴赏室小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        1535,
+        2657,
+        451,
+        710
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-mini-bottom-4",
+      "evidence": "粉色星纹底Q版蕾米埃尔、白翅膀、下方Remielle字样，与萌物鉴赏室小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        1980,
+        2641,
+        453,
+        715
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-mini-top-2",
+      "evidence": "紫色星纹底Q版金发雨果、蝙蝠翅膀、下方Hugo字样，与萌物鉴赏室小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        2417,
+        2643,
+        440,
+        702
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-mini-top-4",
+      "evidence": "橙红星纹底Q版黑发墨镜莱特、下方Lighter字样，与萌物鉴赏室小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        1024,
+        3389,
+        516,
+        707
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-mini-bottom-5",
+      "evidence": "红色星纹底Q版红发兽耳狛野真斗、下方Manato字样，与萌物鉴赏室小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        1961,
+        3356,
+        440,
+        740
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-mini-bottom-1",
+      "evidence": "灰色星纹底白狼莱卡恩、单眼眼罩和下方Lycaon字样，与萌物鉴赏室小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215713.jpeg",
+      "box": [
+        2392,
+        3329,
+        472,
+        724
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b03",
+      "productId": "b03-ls-mini-top-5",
+      "evidence": "黄色星纹底蓝发铃、帽子及手持小饮料，下方Belle字样，与萌物鉴赏室小卡一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        360,
+        330,
+        614,
+        778
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-acrylic-shikishi-remielle",
+      "evidence": "透明亚克力板：粉色蕾米埃尔半身、白色衣领、REMEMBER TO文字和四周银边与色纸预览一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        1182,
+        328,
+        451,
+        770
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-acrylic-shikishi-white-ears",
+      "evidence": "透明亚克力板：蓝白兽耳赛维里安半身、向右尖耳轮廓、REMEMBER TO字和银边一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        1617,
+        330,
+        434,
+        765
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-acrylic-shikishi-green-glasses",
+      "evidence": "透明亚克力板：绿发墨镜莱特、斜刘海遮一眼、黑领口和银边一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        322,
+        1095,
+        298,
+        396
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-foil-card-white-ears",
+      "evidence": "圆角小卡：白蓝兽耳赛维里安、低头看向左下、下部银色签名字样，与小卡预览一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        603,
+        1087,
+        300,
+        396
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-foil-card-green-glasses",
+      "evidence": "圆角小卡：绿发墨镜莱特、胸前红黑服、银色手写姓名，与小卡预览一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        901,
+        1081,
+        289,
+        388
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-foil-card-green-ears",
+      "evidence": "圆角小卡：凯撒深绿发、红领巾和白衣、银色手写姓名，与小卡预览一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        1180,
+        1090,
+        276,
+        380
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-foil-card-remielle",
+      "evidence": "圆角小卡：粉色蕾米埃尔短发、蓝白衣领和银色手写姓名，与小卡预览一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        1431,
+        1090,
+        254,
+        377
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-foil-card-cissia",
+      "evidence": "圆角小卡：金棕发希希芙、头顶红桃发饰、白黑衣和银色手写姓名，与小卡预览一致。"
+    },
+    {
+      "photo": "images/20261127-215718.jpeg",
+      "box": [
+        1797,
+        1761,
+        1248,
+        967
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c04",
+      "productId": "c04-bc-remielle-seated-stand",
+      "evidence": "大幅蕾米埃尔坐姿立牌，白色羽翼包围、蓝白连衣裙、粉色短发和并腿悬坐轮廓，与预览完全对应。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        857,
+        1343,
+        628,
+        647
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-miyabi-break-stand",
+      "evidence": "蓝绿色矩形满版星见雅立牌包装，黑发狐耳、持刀侧站、旁边独立底座与小字条，和原预览刀锋假日造型一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        1480,
+        1341,
+        666,
+        532
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-seed-butterfly-stand",
+      "evidence": "希德白裙蓝长发坐姿满版立牌、灰绿窗格背板、右侧长方底座结构，与蝶影系列预览一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        2146,
+        1333,
+        530,
+        565
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-night-stand-black",
+      "evidence": "红黑满版蕾米埃尔立牌，巨大黑翼环抱坐姿、粉短发与左上心形部件，和夜之蕾米埃尔黑款一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        2985,
+        1335,
+        475,
+        532
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-oldcity-stand",
+      "evidence": "旧城蕾米埃尔披深蓝大衣站姿、右侧Q版组件和圆形配件，与旧城满版立牌模板一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        3482,
+        1341,
+        475,
+        511
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-night-stand-white",
+      "evidence": "白紫满版蕾米埃尔立牌，白色羽翼环抱坐姿及右侧条形底座，与夜之蕾米埃尔白款一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        2193,
+        1873,
+        464,
+        620
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-lily-stand",
+      "evidence": "粉色倾斜空心菱形相框、粉发蕾米埃尔和粉色矩形底座，与百合系列立牌一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        1510,
+        1871,
+        412,
+        653
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-seed-stars-stand",
+      "evidence": "希德蓝发长辫站姿、白绿机械衣装、深蓝椭圆底座与底部SEED字样，与星河立牌一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        1199,
+        1993,
+        306,
+        543
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-chinatsu-cat-stand",
+      "evidence": "千夏绿双马尾戴猫耳帽、红白大蝴蝶结、黑裙坐姿及绿色椭圆底座，与猫猫系列立牌一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        2586,
+        1862,
+        309,
+        590
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-ju-fufu-spring-stand",
+      "evidence": "橘福福金色长发、橘白裙装、白袖和红色椭圆底座，与迎春系列立牌一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        1895,
+        2124,
+        229,
+        336
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-chibi-standcharm",
+      "evidence": "Q版粉发蕾米埃尔、白蓝裙、白翅膀和下方小底座，与Q版立牌预览一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        1901,
+        587,
+        451,
+        396
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-night-lace-set",
+      "evidence": "悬挂的黑/白两张蕾丝卡并排，均为蕾米埃尔椭圆肖像、REMlELLE字样与繁复蕾丝边，同原商品黑白套组；不拆成单张。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        2534,
+        623,
+        194,
+        336
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-oldcity-lace",
+      "evidence": "黑色花边旧城蕾米埃尔肖像卡，粉发侧低头深色衣裙与椭圆花纹边框一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        2728,
+        644,
+        183,
+        325
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-lily-lace",
+      "evidence": "百合蕾米埃尔白色蕾丝卡，粉发白衣、淡紫外框及底部细字版式一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        2911,
+        647,
+        213,
+        325
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-vivian-summer-lace",
+      "evidence": "薇薇安夏日蕾丝卡，紫长发白帽坐姿、白色镂空花边与底部椭圆名字框一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        3239,
+        653,
+        202,
+        317
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-phoenix-love-lace",
+      "evidence": "菲尼克斯白红礼服肖像、白色花边及红色椭圆底部姓名标，与凤爱恋蕾丝卡一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        3443,
+        658,
+        177,
+        319
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-phoenix-fantasy-lace",
+      "evidence": "菲尼克斯黑红幻想礼服肖像、白色蕾丝轮廓和下部深色字样，与幻想款蕾丝卡一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        3604,
+        655,
+        186,
+        325
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-velina-classic-lace",
+      "evidence": "白发维琳娜黑白礼服肖像、白色花边、黑色椭圆姓名框，与古典蕾丝卡一致。"
+    },
+    {
+      "photo": "images/20261127-215658.jpeg",
+      "box": [
+        1150,
+        541,
+        568,
+        407
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-harumasa-pale-postcard-set",
+      "evidence": "浅蓝白与黑金两幅浅羽悠真并排挂卡，双角色同画与金色裂纹、黑金背景和预览苍白邮差套组一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        631,
+        958,
+        186,
+        257
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-birthday-charm-01",
+      "evidence": "带金属小挂钩的紫发薇薇安Q版，双马尾坐姿、花边下摆与蛋生日挂件预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        795,
+        904,
+        177,
+        213
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-birthday-charm-02",
+      "evidence": "带小金属挂钩的粉发蕾米埃尔Q版、白翅膀抱身坐姿，与蛋生日挂件预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        928,
+        1073,
+        183,
+        235
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-birthday-charm-07",
+      "evidence": "蓝发浅羽悠真Q版侧坐、黄色垫底并带金属小扣，与蛋生日挂件预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        1040,
+        1251,
+        188,
+        240
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-birthday-charm-05",
+      "evidence": "黑发艾莲Q版、红白配色坐姿和金属小扣，与蛋生日挂件预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        1027,
+        1453,
+        183,
+        221
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-birthday-charm-06",
+      "evidence": "金发菲尼克斯Q版、橙黄底色、蓬裙和金属小扣，与蛋生日挂件预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        868,
+        1507,
+        177,
+        213
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-birthday-charm-04",
+      "evidence": "黑发狐耳星见雅Q版侧坐、青绿裙装与金色小扣，和蛋生日挂件预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        617,
+        2067,
+        527,
+        445
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-velina-classic-window-set",
+      "evidence": "两枚菱形金色镂空窗框中维琳娜黑白礼服肖像，悬挂式上下尖角与预览古典窗挂套组完全一致；不作为同图色纸关联。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        1237,
+        2007,
+        281,
+        358
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-chinatsu-cat-polaroid",
+      "evidence": "千夏猫耳绿发、红白蝴蝶结、方形窗格背景的小幅竖卡，与猫猫拍立得预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        1502,
+        1980,
+        221,
+        371
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-lily-polaroid",
+      "evidence": "粉发蕾米埃尔白蓝百合衣装、粉边竖版拍立得与原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        1873,
+        2266,
+        232,
+        421
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-seed-spring-polaroid",
+      "evidence": "浅粉绿色边框竖版拍立得，希德浅青发、露肩白衣和侧头半身构图与春之希德拍立得一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        2321,
+        2228,
+        202,
+        314
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-seed-spring-ovalbadge",
+      "evidence": "白边椭圆徽章中希德浅青发半身、浅色花卉底纹与春之希德椭圆徽章预览一致；下方Q版小方块不计入。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        1576,
+        2318,
+        281,
+        464
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-remiel-oldcity-uv",
+      "evidence": "旧城蕾米埃尔深色高领外套、下方粉色Remielle英文与粉黑竖卡边框一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        2458,
+        2682,
+        218,
+        240
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-gift-fufu",
+      "evidence": "橘色虎纹小卡、Q版橘福福与大号JUEU字样，和满赠橘福福卡预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        786,
+        2884,
+        366,
+        380
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-vivian-night-heart",
+      "evidence": "紫色异形心形徽章、黑夜薇薇安侧身、星辰花环与底部尖角，吻合夜之薇薇安心形章预览。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        1417,
+        2821,
+        325,
+        295
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-phoenix-love-heart",
+      "evidence": "菲尼克斯两种发色头像同置心形徽章，红白衣、头顶星形装饰与预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        806,
+        3310,
+        765,
+        459
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-angels-beat-stamp-set",
+      "evidence": "黑色齿孔边的三张妄想天使邮票卡并排，黑发/绿发/粉发与底部ANGELS标字，与三张邮票套组一致，保持套组关联。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        429,
+        1592,
+        511,
+        306
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-harumasa-letter-postcard",
+      "evidence": "浅羽悠真信件主题横卡，头颈侧侧脸、红色蜡封点缀、浅色碎花背景，与书信明信片预览一致。"
+    },
+    {
+      "photo": "images/20261127-215659.jpeg",
+      "box": [
+        516,
+        1876,
+        404,
+        213
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b04",
+      "productId": "b04-cat-harumasa-letter-polaroid",
+      "evidence": "浅羽悠真书信主题小幅横卡、左大头像右侧小头像及白底，与书信拍立得预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        598,
+        232,
+        284,
+        371
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-magnet-yeshunguang",
+      "evidence": "叶瞬光棕发头型磁吸、红色头饰、白红发缕和脸部结构，与MAG POP立体头像预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        989,
+        177,
+        295,
+        336
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-magnet-hugo",
+      "evidence": "金发雨果立体头像，单束发梢、红色单眼和黑领口，与MAG POP磁吸预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        1376,
+        115,
+        276,
+        358
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-magnet-wanzhou",
+      "evidence": "挽昼白发立体头像、黑白头饰与蓝眼，与MAG POP磁吸预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        1371,
+        923,
+        429,
+        732
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-toy-sunna",
+      "evidence": "千夏方块积木造型、猫耳绿发、异色方眼、黑白裙和绿色尾巴，与拼装玩具预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        1701,
+        887,
+        396,
+        814
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-toy-miyabi",
+      "evidence": "星见雅方块狐耳长发、红色方眼、黑蓝服和黄色腰饰，与拼装玩具预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        2004,
+        1005,
+        437,
+        737
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-toy-yeshunguang",
+      "evidence": "叶瞬光方块棕发、头顶白色发束、红白侧发饰、白衣黑下摆，与拼装玩具预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        2367,
+        1049,
+        557,
+        726
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-toy-aria",
+      "evidence": "爱芮方块粉色短发、白头戴装置、蓝领白衣与紫色鞋，与拼装玩具预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        1450,
+        2026,
+        928,
+        972
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-gk-phaethon",
+      "evidence": "实体透明CD盒中哲铃双人蓝黄半身插画，光盘中心孔、左上FES及RADIO DISC版式均与预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        2318,
+        2201,
+        754,
+        994
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-gk-cissia",
+      "evidence": "实体CD盒中希希芙金棕发回头、白衣黑腰带、橙粉光线，与角色印象CD预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        360,
+        2550,
+        767,
+        1043
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-gk-yeshunguang",
+      "evidence": "CD印刷叶瞬光长发与棕橙配色，左上FES、中央透明圆孔和底部黑条版式，与预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        1076,
+        2761,
+        814,
+        1100
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-gk-rosca-silver",
+      "evidence": "CD图案为蓝发青年与金发少女的橙银组合、圆心孔和黑色底条，与橘银双人CD预览一致。"
+    },
+    {
+      "photo": "images/20261127-215716.jpeg",
+      "box": [
+        1759,
+        2897,
+        1073,
+        1199
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-gk-remielle",
+      "evidence": "CD盒中粉发蕾米埃尔白蓝衣、右侧灰紫翅膀与圆心孔，吻合代理人印象CD预览。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        1535,
+        3290,
+        505,
+        557
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-squishy-eous",
+      "evidence": "蛋形慢回弹实物：橙色头巾黑脸伊埃斯与黄色背景、绿色瞳孔和棕色手臂，和预览一致。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        2242,
+        3413,
+        587,
+        666
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-squishy-wanzhou",
+      "evidence": "蛋形慢回弹实物：黑灰邦布戴白色锯齿围脖、黄色瞳孔和粉条背景，与挽昼款预览一致。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        2548,
+        2018,
+        347,
+        497
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-chain-master",
+      "evidence": "金发橘福福透明挂件、金色星扣、橙黄色背卡和白裙造型，与摆动挂件预览一致。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        661,
+        2089,
+        180,
+        205
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-tv-anby",
+      "evidence": "绿色复古电视机壳、白发安比居中举汉堡与橙色背景，对应ANBY电视挂件预览。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        997,
+        2070,
+        194,
+        240
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-tv-vivian-fes",
+      "evidence": "紫色黑面电视机壳、薇薇安紫发小魔女侧姿及紫背景，对应FES限定电视挂件预览。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        1338,
+        2070,
+        202,
+        229
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-tv-vivian",
+      "evidence": "粉色电视机壳、长紫发薇薇安白衣站姿及暗黄窗格背景，对应普通薇薇安电视挂件预览。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        2133,
+        2103,
+        210,
+        243
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-tv-eous",
+      "evidence": "黑色电视机壳、伊埃斯黑脸橙头带和黄耳的圆形画面，对应伊埃斯电视挂件预览。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        885,
+        2580,
+        251,
+        259
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-tv-butler",
+      "evidence": "红色电视机壳、黑色管家邦布立于红帘前，对应巴特勒电视挂件预览。"
+    },
+    {
+      "photo": "images/20261127-215715.jpeg",
+      "box": [
+        2228,
+        2706,
+        289,
+        279
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-b01",
+      "productId": "b01-qs-tv-miyabi",
+      "evidence": "黑蓝电视机壳、狐耳星见雅坐姿及青蓝背景，对应星见雅电视挂件预览。"
+    }
+  ]
+}

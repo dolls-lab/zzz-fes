@@ -16,7 +16,7 @@
   "products": [
     {
       "id": "b05-tn-secret-1",
-      "name": "TOP SECRET FILE随机杯垫·1号",
+      "name": "TOP SECRET FILE随机杯垫·南宫羽",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -45,7 +45,7 @@
     },
     {
       "id": "b05-tn-secret-2",
-      "name": "TOP SECRET FILE随机杯垫·2号",
+      "name": "TOP SECRET FILE随机杯垫·千夏",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -74,7 +74,7 @@
     },
     {
       "id": "b05-tn-secret-3",
-      "name": "TOP SECRET FILE随机杯垫·3号",
+      "name": "TOP SECRET FILE随机杯垫·爱芮",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -103,7 +103,7 @@
     },
     {
       "id": "b05-tn-secret-4",
-      "name": "TOP SECRET FILE随机杯垫·4号",
+      "name": "TOP SECRET FILE随机杯垫·没认出来",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -124,13 +124,13 @@
       "sourceKey": "b05-tongrennv",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-4"
       }
     },
     {
       "id": "b05-tn-secret-5",
-      "name": "TOP SECRET FILE随机杯垫·5号",
+      "name": "TOP SECRET FILE随机杯垫·薇薇安",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -159,7 +159,7 @@
     },
     {
       "id": "b05-tn-secret-6",
-      "name": "TOP SECRET FILE随机杯垫·6号",
+      "name": "TOP SECRET FILE随机杯垫·没认出来",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -180,13 +180,13 @@
       "sourceKey": "b05-tongrennv",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-6"
       }
     },
     {
       "id": "b05-tn-secret-7",
-      "name": "TOP SECRET FILE随机杯垫·7号",
+      "name": "TOP SECRET FILE随机杯垫·没认出来",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -207,13 +207,13 @@
       "sourceKey": "b05-tongrennv",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-7"
       }
     },
     {
       "id": "b05-tn-secret-8",
-      "name": "TOP SECRET FILE随机杯垫·8号",
+      "name": "TOP SECRET FILE随机杯垫·没认出来",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -234,18 +234,20 @@
       "sourceKey": "b05-tongrennv",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-8"
       }
     },
     {
       "id": "b05-tn-secret-9",
-      "name": "TOP SECRET FILE随机杯垫·9号",
+      "name": "TOP SECRET FILE随机杯垫·赛维里安",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
       "acquisition": "sale",
-      "characters": [],
+      "characters": [
+        "赛维里安"
+      ],
       "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
       "unit": "个",
       "priceLabel": "10元/袋（3张随机）",
@@ -259,15 +261,15 @@
         "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
       },
       "sourceKey": "b05-tongrennv",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-9"
       }
     },
     {
       "id": "b05-tn-secret-10",
-      "name": "TOP SECRET FILE随机杯垫·10号",
+      "name": "TOP SECRET FILE随机杯垫·莱卡恩",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -290,7 +292,7 @@
     },
     {
       "id": "b05-tn-secret-11",
-      "name": "TOP SECRET FILE随机杯垫·11号",
+      "name": "TOP SECRET FILE随机杯垫·星见雅",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -313,7 +315,7 @@
     },
     {
       "id": "b05-tn-secret-12",
-      "name": "TOP SECRET FILE随机杯垫·12号",
+      "name": "TOP SECRET FILE随机杯垫·浅羽悠真",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -336,7 +338,7 @@
     },
     {
       "id": "b05-tn-secret-13",
-      "name": "TOP SECRET FILE随机杯垫·13号",
+      "name": "TOP SECRET FILE随机杯垫·仪玄",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -365,7 +367,7 @@
     },
     {
       "id": "b05-tn-secret-14",
-      "name": "TOP SECRET FILE随机杯垫·14号",
+      "name": "TOP SECRET FILE随机杯垫·叶瞬光",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -394,12 +396,14 @@
     },
     {
       "id": "b05-tn-secret-15",
-      "name": "TOP SECRET FILE随机杯垫·15号",
+      "name": "TOP SECRET FILE随机杯垫·叶瞬光",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
       "acquisition": "sale",
-      "characters": [],
+      "characters": [
+        "叶瞬光"
+      ],
       "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
       "unit": "个",
       "priceLabel": "10元/袋（3张随机）",
@@ -413,15 +417,15 @@
         "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
       },
       "sourceKey": "b05-tongrennv",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-15"
       }
     },
     {
       "id": "b05-tn-secret-16",
-      "name": "TOP SECRET FILE随机杯垫·16号",
+      "name": "TOP SECRET FILE随机杯垫·没认出来",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -442,13 +446,13 @@
       "sourceKey": "b05-tongrennv",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-16"
       }
     },
     {
       "id": "b05-tn-secret-17",
-      "name": "TOP SECRET FILE随机杯垫·17号",
+      "name": "TOP SECRET FILE随机杯垫·没认出来",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -469,13 +473,13 @@
       "sourceKey": "b05-tongrennv",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-17"
       }
     },
     {
       "id": "b05-tn-secret-18",
-      "name": "TOP SECRET FILE随机杯垫·18号",
+      "name": "TOP SECRET FILE随机杯垫·没认出来",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -496,13 +500,13 @@
       "sourceKey": "b05-tongrennv",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-tn-secret-18"
       }
     },
     {
       "id": "b05-tn-secret-19",
-      "name": "TOP SECRET FILE随机杯垫·19号",
+      "name": "TOP SECRET FILE随机杯垫·莱卡恩",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -525,7 +529,7 @@
     },
     {
       "id": "b05-tn-secret-20",
-      "name": "TOP SECRET FILE随机杯垫·20号",
+      "name": "TOP SECRET FILE随机杯垫·铃",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -548,7 +552,7 @@
     },
     {
       "id": "b05-tn-secret-21",
-      "name": "TOP SECRET FILE随机杯垫·21号",
+      "name": "TOP SECRET FILE随机杯垫·哲",
       "sourceImage": 1,
       "price": null,
       "category": "杯垫",
@@ -1048,7 +1052,7 @@
     },
     {
       "id": "b05-tn-bed-badge0",
-      "name": "睡前故事·吧唧·A款",
+      "name": "睡前故事·吧唧·A款·浅羽悠真",
       "sourceImage": 1,
       "price": 12,
       "category": "吧唧",
@@ -1070,7 +1074,7 @@
     },
     {
       "id": "b05-tn-bed-badge1",
-      "name": "睡前故事·吧唧·B款",
+      "name": "睡前故事·吧唧·B款·浅羽悠真",
       "sourceImage": 1,
       "price": 12,
       "category": "吧唧",
@@ -1092,7 +1096,7 @@
     },
     {
       "id": "b05-tn-bed-card0",
-      "name": "睡前故事·卡片·A款",
+      "name": "睡前故事·卡片·A款·浅羽悠真",
       "sourceImage": 1,
       "price": 3,
       "category": "卡片",
@@ -1114,7 +1118,7 @@
     },
     {
       "id": "b05-tn-bed-card1",
-      "name": "睡前故事·卡片·B款",
+      "name": "睡前故事·卡片·B款·浅羽悠真",
       "sourceImage": 1,
       "price": 3,
       "category": "卡片",
@@ -1136,7 +1140,7 @@
     },
     {
       "id": "b05-tn-bed-mahjong0",
-      "name": "睡前故事·麻将·A款",
+      "name": "睡前故事·麻将·A款·浅羽悠真",
       "sourceImage": 1,
       "price": 35,
       "category": "麻将",
@@ -1158,7 +1162,7 @@
     },
     {
       "id": "b05-tn-bed-mahjong1",
-      "name": "睡前故事·麻将·B款",
+      "name": "睡前故事·麻将·B款·浅羽悠真",
       "sourceImage": 1,
       "price": 35,
       "category": "麻将",
@@ -1312,7 +1316,7 @@
     },
     {
       "id": "b05-tn-animal-aria0",
-      "name": "小动物厚切亚克力立牌·爱芮·1款",
+      "name": "小动物厚切亚克力立牌·爱芮",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1334,7 +1338,7 @@
     },
     {
       "id": "b05-tn-animal-aria1",
-      "name": "小动物厚切亚克力立牌·爱芮·2款",
+      "name": "小动物厚切亚克力立牌·爱芮",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1356,7 +1360,7 @@
     },
     {
       "id": "b05-tn-animal-aria2",
-      "name": "小动物厚切亚克力立牌·爱芮·3款",
+      "name": "小动物厚切亚克力立牌·爱芮",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1378,7 +1382,7 @@
     },
     {
       "id": "b05-tn-animal-aria3",
-      "name": "小动物厚切亚克力立牌·爱芮·4款",
+      "name": "小动物厚切亚克力立牌·爱芮",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1400,7 +1404,7 @@
     },
     {
       "id": "b05-tn-animal-aria4",
-      "name": "小动物厚切亚克力立牌·爱芮·5款",
+      "name": "小动物厚切亚克力立牌·爱芮",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1422,7 +1426,7 @@
     },
     {
       "id": "b05-tn-animal-aria5",
-      "name": "小动物厚切亚克力立牌·爱芮·6款",
+      "name": "小动物厚切亚克力立牌·爱芮",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1444,7 +1448,7 @@
     },
     {
       "id": "b05-tn-animal-aria6",
-      "name": "小动物厚切亚克力立牌·爱芮·7款",
+      "name": "小动物厚切亚克力立牌·爱芮",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1466,7 +1470,7 @@
     },
     {
       "id": "b05-tn-animal-aria7",
-      "name": "小动物厚切亚克力立牌·爱芮·8款",
+      "name": "小动物厚切亚克力立牌·爱芮",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1488,7 +1492,7 @@
     },
     {
       "id": "b05-tn-animal-nangong0",
-      "name": "小动物厚切亚克力立牌·南宫羽·1款",
+      "name": "小动物厚切亚克力立牌·南宫羽",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1510,7 +1514,7 @@
     },
     {
       "id": "b05-tn-animal-nangong1",
-      "name": "小动物厚切亚克力立牌·南宫羽·2款",
+      "name": "小动物厚切亚克力立牌·南宫羽",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1532,7 +1536,7 @@
     },
     {
       "id": "b05-tn-animal-nangong2",
-      "name": "小动物厚切亚克力立牌·南宫羽·3款",
+      "name": "小动物厚切亚克力立牌·南宫羽",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1554,7 +1558,7 @@
     },
     {
       "id": "b05-tn-animal-nangong3",
-      "name": "小动物厚切亚克力立牌·南宫羽·4款",
+      "name": "小动物厚切亚克力立牌·南宫羽",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1576,7 +1580,7 @@
     },
     {
       "id": "b05-tn-animal-nangong4",
-      "name": "小动物厚切亚克力立牌·南宫羽·5款",
+      "name": "小动物厚切亚克力立牌·南宫羽",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1598,7 +1602,7 @@
     },
     {
       "id": "b05-tn-animal-nangong5",
-      "name": "小动物厚切亚克力立牌·南宫羽·6款",
+      "name": "小动物厚切亚克力立牌·南宫羽",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1620,7 +1624,7 @@
     },
     {
       "id": "b05-tn-animal-nangong6",
-      "name": "小动物厚切亚克力立牌·南宫羽·7款",
+      "name": "小动物厚切亚克力立牌·南宫羽",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1642,7 +1646,7 @@
     },
     {
       "id": "b05-tn-animal-sunna0",
-      "name": "小动物厚切亚克力立牌·千夏·1款",
+      "name": "小动物厚切亚克力立牌·千夏",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1664,7 +1668,7 @@
     },
     {
       "id": "b05-tn-animal-sunna1",
-      "name": "小动物厚切亚克力立牌·千夏·2款",
+      "name": "小动物厚切亚克力立牌·千夏",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1686,7 +1690,7 @@
     },
     {
       "id": "b05-tn-animal-sunna2",
-      "name": "小动物厚切亚克力立牌·千夏·3款",
+      "name": "小动物厚切亚克力立牌·千夏",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1708,7 +1712,7 @@
     },
     {
       "id": "b05-tn-animal-sunna3",
-      "name": "小动物厚切亚克力立牌·千夏·4款",
+      "name": "小动物厚切亚克力立牌·千夏",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1730,7 +1734,7 @@
     },
     {
       "id": "b05-tn-animal-sunna4",
-      "name": "小动物厚切亚克力立牌·千夏·5款",
+      "name": "小动物厚切亚克力立牌·千夏",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1752,7 +1756,7 @@
     },
     {
       "id": "b05-tn-animal-sunna5",
-      "name": "小动物厚切亚克力立牌·千夏·6款",
+      "name": "小动物厚切亚克力立牌·千夏",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1774,7 +1778,7 @@
     },
     {
       "id": "b05-tn-animal-haru0",
-      "name": "小动物厚切亚克力立牌·浅羽悠真·1款",
+      "name": "小动物厚切亚克力立牌·浅羽悠真",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1796,7 +1800,7 @@
     },
     {
       "id": "b05-tn-animal-haru1",
-      "name": "小动物厚切亚克力立牌·浅羽悠真·2款",
+      "name": "小动物厚切亚克力立牌·浅羽悠真",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1818,7 +1822,7 @@
     },
     {
       "id": "b05-tn-animal-haru2",
-      "name": "小动物厚切亚克力立牌·浅羽悠真·3款",
+      "name": "小动物厚切亚克力立牌·浅羽悠真",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1840,7 +1844,7 @@
     },
     {
       "id": "b05-tn-animal-haru3",
-      "name": "小动物厚切亚克力立牌·浅羽悠真·4款",
+      "name": "小动物厚切亚克力立牌·浅羽悠真",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1862,7 +1866,7 @@
     },
     {
       "id": "b05-tn-animal-haru4",
-      "name": "小动物厚切亚克力立牌·浅羽悠真·5款",
+      "name": "小动物厚切亚克力立牌·浅羽悠真",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",
@@ -1884,7 +1888,7 @@
     },
     {
       "id": "b05-tn-animal-haru5",
-      "name": "小动物厚切亚克力立牌·浅羽悠真·6款",
+      "name": "小动物厚切亚克力立牌·浅羽悠真",
       "sourceImage": 2,
       "price": 7,
       "category": "立牌",

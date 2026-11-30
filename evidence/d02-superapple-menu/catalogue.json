@@ -33,7 +33,7 @@
   "products": [
     {
       "id": "d02-apple-soft-charm-1",
-      "name": "软胶挂件·图示款1",
+      "name": "软胶挂件·没认出来",
       "category": "挂件",
       "price": 25,
       "characters": [],
@@ -54,13 +54,13 @@
       "creatorName": "SuperAppleMan",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "d02-apple-soft-charm-1"
       }
     },
     {
       "id": "d02-apple-soft-charm-2",
-      "name": "软胶挂件·图示款2",
+      "name": "软胶挂件·没认出来",
       "category": "挂件",
       "price": 25,
       "characters": [],
@@ -81,16 +81,18 @@
       "creatorName": "SuperAppleMan",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "d02-apple-soft-charm-2"
       }
     },
     {
       "id": "d02-apple-soft-charm-3",
-      "name": "软胶挂件·图示款3",
+      "name": "软胶挂件·诺姆",
       "category": "挂件",
       "price": 25,
-      "characters": [],
+      "characters": [
+        "诺姆"
+      ],
       "unit": "个",
       "note": "5×5cm；原帖此处未标文字角色名，按左至右编号，不猜填角色。",
       "acquisition": "sale",
@@ -106,15 +108,15 @@
       "sourceKey": "d02-superapple-menu",
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
       "creatorName": "SuperAppleMan",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "d02-apple-soft-charm-3"
       }
     },
     {
       "id": "d02-apple-magnetic-pair-1",
-      "name": "磁吸对挂·图示第1组",
+      "name": "磁吸对挂·哲、丽娜",
       "category": "挂件",
       "price": null,
       "characters": [
@@ -146,7 +148,7 @@
     },
     {
       "id": "d02-apple-magnetic-pair-2",
-      "name": "磁吸对挂·图示第2组",
+      "name": "磁吸对挂·波可娜、柏妮思",
       "category": "挂件",
       "price": null,
       "characters": [
@@ -178,7 +180,7 @@
     },
     {
       "id": "d02-apple-plush-10cm",
-      "name": "毛绒娃娃·10cm图示款",
+      "name": "毛绒娃娃·10cm·柏妮思",
       "category": "毛绒",
       "price": 60,
       "characters": [
@@ -207,7 +209,7 @@
     },
     {
       "id": "d02-apple-plush-15cm",
-      "name": "毛绒娃娃·15cm图示熊耳款",
+      "name": "毛绒娃娃·15cm·橘福福",
       "category": "毛绒",
       "price": 90,
       "characters": [

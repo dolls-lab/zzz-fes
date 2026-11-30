@@ -537,7 +537,7 @@
     },
     {
       "id": "c02-kawaii-f03-velina-postcard",
-      "name": "维琳娜·明信片·左图款（工艺待核）",
+      "name": "维琳娜·明信片（工艺待核）",
       "category": "明信片",
       "price": 10,
       "unit": "",
@@ -1231,7 +1231,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-card-1",
-      "name": "搓脸脸·珠光大方卡·图示款1",
+      "name": "搓脸脸·珠光大方卡·千夏",
       "category": "卡片",
       "price": 6,
       "unit": "张",
@@ -1253,7 +1253,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-card-2",
-      "name": "搓脸脸·珠光大方卡·图示款2",
+      "name": "搓脸脸·珠光大方卡·南宫羽",
       "category": "卡片",
       "price": 6,
       "unit": "张",
@@ -1275,7 +1275,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-card-3",
-      "name": "搓脸脸·珠光大方卡·图示款3",
+      "name": "搓脸脸·珠光大方卡·爱芮",
       "category": "卡片",
       "price": 6,
       "unit": "张",
@@ -1297,7 +1297,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-card-4",
-      "name": "搓脸脸·珠光大方卡·图示款4",
+      "name": "搓脸脸·珠光大方卡·爱芮",
       "category": "卡片",
       "price": 6,
       "unit": "张",
@@ -1343,7 +1343,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-coaster-1",
-      "name": "搓脸脸·皮革杯垫·图示款1",
+      "name": "搓脸脸·皮革杯垫·爱芮",
       "category": "生活用品",
       "price": 12,
       "unit": "",
@@ -1365,7 +1365,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-coaster-2",
-      "name": "搓脸脸·皮革杯垫·图示款2",
+      "name": "搓脸脸·皮革杯垫·爱芮",
       "category": "生活用品",
       "price": 12,
       "unit": "",
@@ -1387,7 +1387,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-coaster-3",
-      "name": "搓脸脸·皮革杯垫·图示款3",
+      "name": "搓脸脸·皮革杯垫·千夏",
       "category": "生活用品",
       "price": 12,
       "unit": "",
@@ -1409,7 +1409,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-coaster-4",
-      "name": "搓脸脸·皮革杯垫·图示款4",
+      "name": "搓脸脸·皮革杯垫·南宫羽",
       "category": "生活用品",
       "price": 12,
       "unit": "",
@@ -1431,7 +1431,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-badge-1",
-      "name": "搓脸脸·毛绒徽章·图示款1",
+      "name": "搓脸脸·毛绒徽章·爱芮",
       "category": "徽章",
       "price": 15,
       "unit": "",
@@ -1453,7 +1453,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-badge-2",
-      "name": "搓脸脸·毛绒徽章·图示款2",
+      "name": "搓脸脸·毛绒徽章·爱芮",
       "category": "徽章",
       "price": 15,
       "unit": "",
@@ -1475,7 +1475,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-badge-3",
-      "name": "搓脸脸·毛绒徽章·图示款3",
+      "name": "搓脸脸·毛绒徽章·千夏",
       "category": "徽章",
       "price": 15,
       "unit": "",
@@ -1497,7 +1497,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-badge-4",
-      "name": "搓脸脸·毛绒徽章·图示款4",
+      "name": "搓脸脸·毛绒徽章·南宫羽",
       "category": "徽章",
       "price": 15,
       "unit": "",
@@ -1519,7 +1519,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-clip-1",
-      "name": "搓脸脸·冰箱贴便签夹·图示款1",
+      "name": "搓脸脸·冰箱贴便签夹·爱芮",
       "category": "生活用品",
       "price": 22,
       "unit": "",
@@ -1541,7 +1541,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-clip-2",
-      "name": "搓脸脸·冰箱贴便签夹·图示款2",
+      "name": "搓脸脸·冰箱贴便签夹·爱芮",
       "category": "生活用品",
       "price": 22,
       "unit": "",
@@ -1563,7 +1563,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-clip-3",
-      "name": "搓脸脸·冰箱贴便签夹·图示款3",
+      "name": "搓脸脸·冰箱贴便签夹·千夏",
       "category": "生活用品",
       "price": 22,
       "unit": "",
@@ -1585,7 +1585,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-clip-4",
-      "name": "搓脸脸·冰箱贴便签夹·图示款4",
+      "name": "搓脸脸·冰箱贴便签夹·南宫羽",
       "category": "生活用品",
       "price": 22,
       "unit": "",
@@ -1607,7 +1607,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-charm-1",
-      "name": "搓脸脸·亚克力挂件串串·图示款1",
+      "name": "搓脸脸·亚克力挂件串串·千夏",
       "category": "挂件",
       "price": 25,
       "unit": "",
@@ -1629,7 +1629,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-charm-2",
-      "name": "搓脸脸·亚克力挂件串串·图示款2",
+      "name": "搓脸脸·亚克力挂件串串·南宫羽",
       "category": "挂件",
       "price": 25,
       "unit": "",
@@ -1651,7 +1651,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-charm-3",
-      "name": "搓脸脸·亚克力挂件串串·图示款3",
+      "name": "搓脸脸·亚克力挂件串串·爱芮",
       "category": "挂件",
       "price": 25,
       "unit": "",
@@ -1673,7 +1673,7 @@
     },
     {
       "id": "c02-kawaii-f05-face-charm-4",
-      "name": "搓脸脸·亚克力挂件串串·图示款4",
+      "name": "搓脸脸·亚克力挂件串串·爱芮",
       "category": "挂件",
       "price": 25,
       "unit": "",
@@ -1728,7 +1728,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-1",
-      "name": "像素系列亚克力冰箱贴·图示款1",
+      "name": "像素系列亚克力冰箱贴·铃",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1750,7 +1750,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-2",
-      "name": "像素系列亚克力冰箱贴·图示款2",
+      "name": "像素系列亚克力冰箱贴·哲",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1772,7 +1772,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-3",
-      "name": "像素系列亚克力冰箱贴·图示款3",
+      "name": "像素系列亚克力冰箱贴·叶瞬光",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1794,7 +1794,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-4",
-      "name": "像素系列亚克力冰箱贴·图示款4",
+      "name": "像素系列亚克力冰箱贴·叶瞬光",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1816,7 +1816,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-5",
-      "name": "像素系列亚克力冰箱贴·图示款5",
+      "name": "像素系列亚克力冰箱贴·仪玄",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1838,7 +1838,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-6",
-      "name": "像素系列亚克力冰箱贴·图示款6",
+      "name": "像素系列亚克力冰箱贴·星见雅",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1860,7 +1860,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-7",
-      "name": "像素系列亚克力冰箱贴·图示款7",
+      "name": "像素系列亚克力冰箱贴·薇薇安",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1882,7 +1882,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-8",
-      "name": "像素系列亚克力冰箱贴·图示款8",
+      "name": "像素系列亚克力冰箱贴·浅羽悠真",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1904,7 +1904,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-9",
-      "name": "像素系列亚克力冰箱贴·图示款9",
+      "name": "像素系列亚克力冰箱贴·月城柳",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1926,7 +1926,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-10",
-      "name": "像素系列亚克力冰箱贴·图示款10",
+      "name": "像素系列亚克力冰箱贴·苍角",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1948,7 +1948,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-11",
-      "name": "像素系列亚克力冰箱贴·图示款11",
+      "name": "像素系列亚克力冰箱贴·莱特",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1970,7 +1970,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-12",
-      "name": "像素系列亚克力冰箱贴·图示款12",
+      "name": "像素系列亚克力冰箱贴·艾莲",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -1992,7 +1992,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-13",
-      "name": "像素系列亚克力冰箱贴·图示款13",
+      "name": "像素系列亚克力冰箱贴·莱卡恩",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -2014,7 +2014,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-14",
-      "name": "像素系列亚克力冰箱贴·图示款14",
+      "name": "像素系列亚克力冰箱贴·可琳",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -2036,7 +2036,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-15",
-      "name": "像素系列亚克力冰箱贴·图示款15",
+      "name": "像素系列亚克力冰箱贴·柏妮思",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -2058,7 +2058,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-16",
-      "name": "像素系列亚克力冰箱贴·图示款16",
+      "name": "像素系列亚克力冰箱贴·简·杜",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -2080,7 +2080,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-17",
-      "name": "像素系列亚克力冰箱贴·图示款17",
+      "name": "像素系列亚克力冰箱贴·妮可",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -2102,7 +2102,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-fridge-18",
-      "name": "像素系列亚克力冰箱贴·图示款18",
+      "name": "像素系列亚克力冰箱贴·安比",
       "category": "生活用品",
       "price": 15,
       "unit": "",
@@ -2124,7 +2124,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-1",
-      "name": "像素系列58mm银葱吧唧·图示款1",
+      "name": "像素系列58mm银葱吧唧·铃",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2146,7 +2146,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-2",
-      "name": "像素系列58mm银葱吧唧·图示款2",
+      "name": "像素系列58mm银葱吧唧·哲",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2168,7 +2168,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-3",
-      "name": "像素系列58mm银葱吧唧·图示款3",
+      "name": "像素系列58mm银葱吧唧·叶瞬光",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2190,7 +2190,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-4",
-      "name": "像素系列58mm银葱吧唧·图示款4",
+      "name": "像素系列58mm银葱吧唧·叶瞬光",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2212,7 +2212,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-5",
-      "name": "像素系列58mm银葱吧唧·图示款5",
+      "name": "像素系列58mm银葱吧唧·仪玄",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2234,7 +2234,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-6",
-      "name": "像素系列58mm银葱吧唧·图示款6",
+      "name": "像素系列58mm银葱吧唧·星见雅",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2256,7 +2256,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-7",
-      "name": "像素系列58mm银葱吧唧·图示款7",
+      "name": "像素系列58mm银葱吧唧·薇薇安",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2278,7 +2278,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-8",
-      "name": "像素系列58mm银葱吧唧·图示款8",
+      "name": "像素系列58mm银葱吧唧·浅羽悠真",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2300,7 +2300,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-9",
-      "name": "像素系列58mm银葱吧唧·图示款9",
+      "name": "像素系列58mm银葱吧唧·蕾米埃尔",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2322,7 +2322,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-10",
-      "name": "像素系列58mm银葱吧唧·图示款10",
+      "name": "像素系列58mm银葱吧唧·苍角",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2344,7 +2344,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-11",
-      "name": "像素系列58mm银葱吧唧·图示款11",
+      "name": "像素系列58mm银葱吧唧·柏妮思",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2366,7 +2366,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-12",
-      "name": "像素系列58mm银葱吧唧·图示款12",
+      "name": "像素系列58mm银葱吧唧·莱特",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2388,7 +2388,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-13",
-      "name": "像素系列58mm银葱吧唧·图示款13",
+      "name": "像素系列58mm银葱吧唧·青衣",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2410,7 +2410,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-14",
-      "name": "像素系列58mm银葱吧唧·图示款14",
+      "name": "像素系列58mm银葱吧唧·赛斯",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2432,7 +2432,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-15",
-      "name": "像素系列58mm银葱吧唧·图示款15",
+      "name": "像素系列58mm银葱吧唧·艾莲",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2454,7 +2454,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-16",
-      "name": "像素系列58mm银葱吧唧·图示款16",
+      "name": "像素系列58mm银葱吧唧·莱卡恩",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2476,7 +2476,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-17",
-      "name": "像素系列58mm银葱吧唧·图示款17",
+      "name": "像素系列58mm银葱吧唧·可琳",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2498,7 +2498,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-18",
-      "name": "像素系列58mm银葱吧唧·图示款18",
+      "name": "像素系列58mm银葱吧唧·丽娜",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2520,7 +2520,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-19",
-      "name": "像素系列58mm银葱吧唧·图示款19",
+      "name": "像素系列58mm银葱吧唧·简·杜",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2542,7 +2542,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-20",
-      "name": "像素系列58mm银葱吧唧·图示款20",
+      "name": "像素系列58mm银葱吧唧·妮可",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2564,7 +2564,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-21",
-      "name": "像素系列58mm银葱吧唧·图示款21",
+      "name": "像素系列58mm银葱吧唧·安比",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2586,7 +2586,7 @@
     },
     {
       "id": "c02-kawaii-f07-pixel-badge-22",
-      "name": "像素系列58mm银葱吧唧·图示款22",
+      "name": "像素系列58mm银葱吧唧·猫又",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -2608,7 +2608,7 @@
     },
     {
       "id": "c02-kawaii-f07-lyra-card-1",
-      "name": "天琴组CP·红金双烫小卡·图示左款",
+      "name": "天琴组CP·红金双烫小卡·耀嘉音、伊芙琳",
       "category": "卡片",
       "price": 6,
       "unit": "张",
@@ -2631,7 +2631,7 @@
     },
     {
       "id": "c02-kawaii-f07-lyra-card-2",
-      "name": "天琴组CP·红金双烫小卡·图示右款",
+      "name": "天琴组CP·红金双烫小卡·耀嘉音、伊芙琳",
       "category": "卡片",
       "price": 6,
       "unit": "张",

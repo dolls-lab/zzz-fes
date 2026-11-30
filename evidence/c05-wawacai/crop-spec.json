@@ -2307,12 +2307,14 @@
     },
     {
       "id": "c05-wwc-stamp-05",
-      "name": "烫色邮票·原图05款",
+      "name": "烫色邮票·维琳娜",
       "category": "拍立得／卡片",
       "price": 4,
       "unit": "款",
       "acquisition": "sale",
-      "characters": [],
+      "characters": [
+        "维琳娜"
+      ],
       "box": [
         297,
         598,
@@ -2323,7 +2325,12 @@
       "sourceFile": "menu-3.webp",
       "creatorName": "高山娃娃菜",
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
-      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。"
+      "note": "背景黑胶唱片是该款设计的一部分。原图标号01–10，每款独立4R。；原摊宣独立裁图，示意图以现场实物为准。",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "c05-wwc-stamp-05"
+      }
     },
     {
       "id": "c05-wwc-stamp-06",
@@ -3371,13 +3378,13 @@
     },
     {
       "id": "c05-wwc-badge38-38",
-      "name": "莱西莉亚·38mm柯印双闪吧唧·38款",
+      "name": "塞西莉亚·38mm柯印双闪吧唧",
       "category": "徽章",
       "price": 6,
       "unit": "款",
       "acquisition": "sale",
       "characters": [
-        "莱西莉亚"
+        "塞西莉亚"
       ],
       "box": [
         751,
@@ -3389,7 +3396,12 @@
       "sourceFile": "menu-3.webp",
       "creatorName": "高山娃娃菜",
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
-      "note": "原摊宣独立裁图，示意图以现场实物为准。"
+      "note": "原摊宣独立裁图，示意图以现场实物为准。",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "c05-wwc-badge38-38"
+      }
     },
     {
       "id": "c05-wwc-badge38-fullset",
@@ -3398,7 +3410,32 @@
       "price": 190,
       "unit": "套",
       "acquisition": "sale",
-      "characters": [],
+      "characters": [
+        "薇薇安",
+        "雨果",
+        "克拉蕾",
+        "维琳娜",
+        "诺姆",
+        "莱卡恩",
+        "蕾米埃尔",
+        "哲",
+        "浅羽悠真",
+        "星见雅",
+        "耀嘉音",
+        "安比",
+        "艾莲",
+        "爱丽丝",
+        "浮波柚叶",
+        "铃",
+        "伊芙琳",
+        "赛维里安",
+        "狛野真斗",
+        "莱特",
+        "简·杜",
+        "般岳",
+        "挽昼",
+        "塞西莉亚"
+      ],
       "box": [
         51,
         947,
@@ -3409,7 +3446,12 @@
       "sourceFile": "menu-3.webp",
       "creatorName": "高山娃娃菜",
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
-      "note": "原图All set 190R，38款全套，不拆单；单款另6R。；原摊宣独立裁图，示意图以现场实物为准。"
+      "note": "原图All set 190R，38款全套，不拆单；单款另6R。；原摊宣独立裁图，示意图以现场实物为准。",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "c05-wwc-badge38-fullset"
+      }
     },
     {
       "id": "c05-wwc-gift-bag-01",

@@ -1,4 +1,4 @@
-import { normalizeCharacter, characterTagsForProduct, matchesCharacterGroup, normalizeSearchText } from './characters.js?v=20261126-catalogue-review';
+import { normalizeCharacter, characterTagsForProduct, matchesCharacterGroup, normalizeSearchText } from './characters.js?v=20261127-character-corrections';
 
 // Affiliation follows the agent attribute field, separate from merged person identities.
 // Hidden choices retain their source affiliation and never get reassigned to another faction.
@@ -141,7 +141,8 @@ export const factionDefinitions = [
       "扳机",
       "席德",
       "奥菲丝",
-      "鬼火"
+      "鬼火",
+      "奥菲丝＆鬼火"
     ],
     "evidence": [
       {
@@ -469,6 +470,21 @@ export const factionDefinitions = [
       {
         "url": "https://zenless.hoyoverse.com/en-us/main?catchSpider=1",
         "detail": "官方英文角色总表提供本阵营英文名称及对应角色。"
+      }
+    ]
+  },
+  {
+    "name": "罗斯凯利法",
+    "aliases": ["Roscaelifer"],
+    "members": ["挽昼", "艾尔妲", "林德薇恩", "德蕾琪娜"],
+    "evidence": [
+      {
+        "url": "https://zzz.mihoyo.com/news/167018",
+        "detail": "2026-10-23官方挽昼代理人档案；2026-11-27复核所属阵营为罗斯凯利法，三形态统一所属。仅适用于挽昼，不合并其他代理人的三个部门阵营。"
+      },
+      {
+        "url": "https://zzz.mihoyo.com/character?id=166978",
+        "detail": "官网代理人卡片对挽昼标罗斯凯利法；其他成员仍分别标注弗林特工坊、空域巡戍局、外务筹策局。"
       }
     ]
   },

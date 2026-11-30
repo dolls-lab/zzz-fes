@@ -212,7 +212,7 @@
     },
     {
       "id": "c03-caisena-p5-badge-1",
-      "name": "蕾米埃尔白羽·双闪烫色吧唧·图示款1",
+      "name": "蕾米埃尔白羽·双闪烫色吧唧",
       "category": "徽章",
       "price": 12,
       "unit": "个",
@@ -233,7 +233,7 @@
     },
     {
       "id": "c03-caisena-p5-badge-2",
-      "name": "蕾米埃尔白羽·双闪烫色吧唧·图示款2",
+      "name": "蕾米埃尔白羽·双闪烫色吧唧",
       "category": "徽章",
       "price": 12,
       "unit": "个",
@@ -254,7 +254,7 @@
     },
     {
       "id": "c03-caisena-p5-gem-1",
-      "name": "蕾米埃尔·亚克力宝石切·图示款1",
+      "name": "蕾米埃尔·亚克力宝石切",
       "category": "摆件",
       "price": 30,
       "unit": "张",
@@ -275,7 +275,7 @@
     },
     {
       "id": "c03-caisena-p5-gem-2",
-      "name": "蕾米埃尔·亚克力宝石切·图示款2",
+      "name": "蕾米埃尔·亚克力宝石切",
       "category": "摆件",
       "price": 30,
       "unit": "张",
@@ -296,7 +296,7 @@
     },
     {
       "id": "c03-caisena-p5-gem-3",
-      "name": "蕾米埃尔·亚克力宝石切·图示款3",
+      "name": "蕾米埃尔·亚克力宝石切",
       "category": "摆件",
       "price": 30,
       "unit": "张",
@@ -569,7 +569,7 @@
     },
     {
       "id": "c03-caisena-p7-badge-1",
-      "name": "星见雅银杏·双闪烫色吧唧·图示款1",
+      "name": "星见雅银杏·双闪烫色吧唧",
       "category": "徽章",
       "price": 12,
       "unit": "个",
@@ -590,7 +590,7 @@
     },
     {
       "id": "c03-caisena-p7-badge-2",
-      "name": "星见雅银杏·双闪烫色吧唧·图示款2",
+      "name": "星见雅银杏·双闪烫色吧唧",
       "category": "徽章",
       "price": 12,
       "unit": "个",
@@ -892,7 +892,7 @@
     },
     {
       "id": "c03-caisena-p11-gift-postcard-1",
-      "name": "明信片·左图款（角色待确认）",
+      "name": "明信片·卡芙卡",
       "category": "明信片",
       "price": null,
       "unit": "张",
@@ -921,12 +921,12 @@
     },
     {
       "id": "c03-caisena-p11-gift-postcard-2",
-      "name": "明信片·中图款（角色待确认）",
+      "name": "明信片·知更鸟",
       "category": "明信片",
       "price": null,
       "unit": "张",
       "characters": [
-        "星期日"
+        "知更鸟"
       ],
       "note": "消费即送任意一款；或关注 @CAISENA 的米游社/B站/抖音/小红书任一平台可领取任意一款。三日均分限量，每日数量有限、送完即止。正反图只算一张。",
       "acquisition": "gift",
@@ -938,6 +938,11 @@
         "sourceWidth": 287,
         "sourceHeight": 192,
         "sourcePoster": "assets/c03-caisena/menu-11.webp"
+      },
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/character-corrections-20261126.json",
+        "id": "c03-caisena-p11-gift-postcard-2"
       }
     },
     {
@@ -969,7 +974,7 @@
       "unit": "张",
       "characters": [
         "卡芙卡",
-        "星期日",
+        "知更鸟",
         "蕾米埃尔"
       ],
       "note": "消费满30元赠明信片一套（3张）；三日均分限量，送完即止。30元是门槛，不是售价。",
@@ -988,7 +993,7 @@
       "creatorName": "CAISENA",
       "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/character-corrections-20261126.json",
         "id": "c03-caisena-p11-gift-postcard-set"
       }
     },

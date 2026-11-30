@@ -13,7 +13,7 @@
   "products": [
     {
       "id": "b07-maguazuo-summer-badge0",
-      "name": "夏夜星语·ROXY·58mm双闪徽章",
+      "name": "夏夜星语·洛克茜·58mm双闪徽章",
       "sourceImage": 1,
       "price": 12,
       "category": "吧唧",
@@ -35,7 +35,7 @@
     },
     {
       "id": "b07-maguazuo-summer-key0",
-      "name": "夏夜星语·ROXY·70mm钥匙扣",
+      "name": "夏夜星语·洛克茜·70mm钥匙扣",
       "sourceImage": 1,
       "price": 18,
       "category": "挂件",
@@ -145,7 +145,7 @@
     },
     {
       "id": "b07-maguazuo-summer-badge3",
-      "name": "夏夜星语·VELINA·58mm双闪徽章",
+      "name": "夏夜星语·维琳娜·58mm双闪徽章",
       "sourceImage": 1,
       "price": 12,
       "category": "吧唧",
@@ -167,7 +167,7 @@
     },
     {
       "id": "b07-maguazuo-summer-key3",
-      "name": "夏夜星语·VELINA·70mm钥匙扣",
+      "name": "夏夜星语·维琳娜·70mm钥匙扣",
       "sourceImage": 1,
       "price": 18,
       "category": "挂件",
@@ -365,7 +365,7 @@
     },
     {
       "id": "b07-maguazuo-summer-stand0",
-      "name": "夏夜星语·ROXY·180mm立牌",
+      "name": "夏夜星语·洛克茜·180mm立牌",
       "sourceImage": 1,
       "price": 38,
       "category": "立牌",
@@ -431,7 +431,7 @@
     },
     {
       "id": "b07-maguazuo-summer-stand3",
-      "name": "夏夜星语·VELINA·180mm立牌",
+      "name": "夏夜星语·维琳娜·180mm立牌",
       "sourceImage": 1,
       "price": 38,
       "category": "立牌",
@@ -617,7 +617,7 @@
     },
     {
       "id": "b07-maguazuo-edge-photo",
-      "name": "锋芒·Eldreda·烫色拍立得",
+      "name": "锋芒·艾尔妲·烫色拍立得",
       "sourceImage": 3,
       "price": 5,
       "category": "拍立得",
@@ -639,7 +639,7 @@
     },
     {
       "id": "b07-maguazuo-edge-badge",
-      "name": "锋芒·Eldreda·58mm双闪徽章",
+      "name": "锋芒·艾尔妲·58mm双闪徽章",
       "sourceImage": 3,
       "price": 12,
       "category": "吧唧",
@@ -661,7 +661,7 @@
     },
     {
       "id": "b07-maguazuo-edge-key",
-      "name": "锋芒·Eldreda·70mm钥匙扣",
+      "name": "锋芒·艾尔妲·70mm钥匙扣",
       "sourceImage": 3,
       "price": 18,
       "category": "挂件",
@@ -683,7 +683,7 @@
     },
     {
       "id": "b07-maguazuo-edge-shikishi",
-      "name": "锋芒·Eldreda·亚克力色纸",
+      "name": "锋芒·艾尔妲·亚克力色纸",
       "sourceImage": 3,
       "price": 38,
       "category": "色纸",
@@ -1086,7 +1086,7 @@
     },
     {
       "id": "b07-maguazuo-card0",
-      "name": "大丰小卡·黑发兽耳款·双面光油浮雕镭射小卡",
+      "name": "大丰小卡·星见雅·双面光油浮雕镭射小卡",
       "sourceImage": 6,
       "price": 9,
       "category": "卡片",
@@ -1108,7 +1108,7 @@
     },
     {
       "id": "b07-maguazuo-card1",
-      "name": "大丰小卡·深绿长发款·双面光油浮雕镭射小卡",
+      "name": "大丰小卡·青衣·双面光油浮雕镭射小卡",
       "sourceImage": 6,
       "price": 9,
       "category": "卡片",
@@ -1136,7 +1136,7 @@
     },
     {
       "id": "b07-maguazuo-card2",
-      "name": "大丰小卡·白发红饰款·双面光油浮雕镭射小卡",
+      "name": "大丰小卡·仪玄·双面光油浮雕镭射小卡",
       "sourceImage": 6,
       "price": 9,
       "category": "卡片",
@@ -1164,7 +1164,7 @@
     },
     {
       "id": "b07-maguazuo-card3",
-      "name": "大丰小卡·金发款·双面光油浮雕镭射小卡",
+      "name": "大丰小卡·爱丽丝·双面光油浮雕镭射小卡",
       "sourceImage": 6,
       "price": 9,
       "category": "卡片",
@@ -1192,7 +1192,7 @@
     },
     {
       "id": "b07-maguazuo-card4",
-      "name": "大丰小卡·白发金饰款·双面光油浮雕镭射小卡",
+      "name": "大丰小卡·赛维里安·双面光油浮雕镭射小卡",
       "sourceImage": 6,
       "price": 9,
       "category": "卡片",
@@ -1214,7 +1214,7 @@
     },
     {
       "id": "b07-maguazuo-card5",
-      "name": "大丰小卡·粉发款·双面光油浮雕镭射小卡",
+      "name": "大丰小卡·蕾米埃尔·双面光油浮雕镭射小卡",
       "sourceImage": 6,
       "price": 9,
       "category": "卡片",
@@ -1482,7 +1482,7 @@
     },
     {
       "id": "b07-maguazuo-badge58-2",
-      "name": "灰发女仆款·58mm双闪徽章",
+      "name": "哲·58mm双闪徽章",
       "sourceImage": 8,
       "price": 12,
       "category": "吧唧",
@@ -1554,7 +1554,7 @@
     },
     {
       "id": "b07-maguazuo-movie-key0",
-      "name": "映画·KRAMPUS·90mm钥匙扣",
+      "name": "映画·KRAMPUS·90mm钥匙扣·普罗米娅",
       "sourceImage": 9,
       "price": 19,
       "category": "挂件",
@@ -1604,7 +1604,7 @@
     },
     {
       "id": "b07-maguazuo-movie-key2",
-      "name": "映画·白发红饰角色·90mm钥匙扣",
+      "name": "映画·仪玄·90mm钥匙扣",
       "sourceImage": 9,
       "price": 19,
       "category": "挂件",
@@ -1632,7 +1632,7 @@
     },
     {
       "id": "b07-maguazuo-movie-key3",
-      "name": "映画·金发角色·90mm钥匙扣",
+      "name": "映画·爱丽丝·90mm钥匙扣",
       "sourceImage": 9,
       "price": 19,
       "category": "挂件",
@@ -1660,7 +1660,7 @@
     },
     {
       "id": "b07-maguazuo-winter-yixuan-card",
-      "name": "冬雪留影·黑发红装角色·65×95mm透卡",
+      "name": "冬雪留影·耀嘉音·65×95mm透卡",
       "sourceImage": 9,
       "price": 12,
       "category": "卡片",
@@ -1688,7 +1688,7 @@
     },
     {
       "id": "b07-maguazuo-winter-yixuan-key",
-      "name": "冬雪留影·黑发红装角色·90mm钥匙扣",
+      "name": "冬雪留影·耀嘉音·90mm钥匙扣",
       "sourceImage": 9,
       "price": 19,
       "category": "挂件",

@@ -196,7 +196,7 @@
     },
     {
       "id": "a09-xm-brick-0",
-      "name": "厚亚克力·A款",
+      "name": "厚亚克力·A款·浅羽悠真",
       "sourceImage": 5,
       "price": 15,
       "category": "亚克力砖",
@@ -218,7 +218,7 @@
     },
     {
       "id": "a09-xm-brick-1",
-      "name": "厚亚克力·B款",
+      "name": "厚亚克力·B款·浅羽悠真",
       "sourceImage": 5,
       "price": 15,
       "category": "亚克力砖",
@@ -240,7 +240,7 @@
     },
     {
       "id": "a09-xm-brick-2",
-      "name": "厚亚克力·C款",
+      "name": "厚亚克力·C款·浅羽悠真",
       "sourceImage": 5,
       "price": 15,
       "category": "亚克力砖",
@@ -262,7 +262,7 @@
     },
     {
       "id": "a09-xm-brick-3",
-      "name": "厚亚克力·D款",
+      "name": "厚亚克力·D款·浅羽悠真",
       "sourceImage": 5,
       "price": 15,
       "category": "亚克力砖",
@@ -284,7 +284,7 @@
     },
     {
       "id": "a09-xm-brick-4",
-      "name": "厚亚克力·E款",
+      "name": "厚亚克力·E款·浅羽悠真",
       "sourceImage": 5,
       "price": 15,
       "category": "亚克力砖",
@@ -438,7 +438,7 @@
     },
     {
       "id": "a09-xm-shikishi-0",
-      "name": "色纸·A款",
+      "name": "色纸·A款·浅羽悠真",
       "sourceImage": 6,
       "price": 8,
       "category": "色纸",
@@ -460,7 +460,7 @@
     },
     {
       "id": "a09-xm-shikishi-1",
-      "name": "色纸·B款",
+      "name": "色纸·B款·浅羽悠真",
       "sourceImage": 6,
       "price": 8,
       "category": "色纸",
@@ -482,7 +482,7 @@
     },
     {
       "id": "a09-xm-shikishi-2",
-      "name": "色纸·C款",
+      "name": "色纸·C款·浅羽悠真",
       "sourceImage": 6,
       "price": 8,
       "category": "色纸",
@@ -504,7 +504,7 @@
     },
     {
       "id": "a09-xm-shikishi-3",
-      "name": "色纸·D款",
+      "name": "色纸·D款·浅羽悠真",
       "sourceImage": 6,
       "price": 8,
       "category": "色纸",
@@ -548,7 +548,7 @@
     },
     {
       "id": "a09-xm-shikishi-e",
-      "name": "色纸E·套组赠品",
+      "name": "色纸E·套组赠品·浅羽悠真",
       "sourceImage": 6,
       "price": null,
       "category": "色纸",
@@ -570,7 +570,7 @@
     },
     {
       "id": "a09-xm-resin-0",
-      "name": "纸夹胶片·A款",
+      "name": "纸夹胶片·浅羽悠真",
       "sourceImage": 6,
       "price": 12,
       "category": "卡片",
@@ -592,7 +592,7 @@
     },
     {
       "id": "a09-xm-resin-1",
-      "name": "纸夹胶片·B款",
+      "name": "纸夹胶片·浅羽悠真",
       "sourceImage": 6,
       "price": 12,
       "category": "卡片",
@@ -680,7 +680,7 @@
     },
     {
       "id": "a09-xm-bookmark-1",
-      "name": "书签·1号",
+      "name": "书签·1号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -702,7 +702,7 @@
     },
     {
       "id": "a09-xm-bookmark-2",
-      "name": "书签·2号",
+      "name": "书签·2号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -724,7 +724,7 @@
     },
     {
       "id": "a09-xm-bookmark-3",
-      "name": "书签·3号",
+      "name": "书签·3号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -746,7 +746,7 @@
     },
     {
       "id": "a09-xm-bookmark-4",
-      "name": "书签·4号",
+      "name": "书签·4号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -768,7 +768,7 @@
     },
     {
       "id": "a09-xm-bookmark-5",
-      "name": "书签·5号",
+      "name": "书签·5号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -790,7 +790,7 @@
     },
     {
       "id": "a09-xm-bookmark-6",
-      "name": "书签·6号",
+      "name": "书签·6号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -812,7 +812,7 @@
     },
     {
       "id": "a09-xm-bookmark-7",
-      "name": "书签·7号",
+      "name": "书签·7号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -834,7 +834,7 @@
     },
     {
       "id": "a09-xm-bookmark-8",
-      "name": "书签·8号",
+      "name": "书签·8号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -856,7 +856,7 @@
     },
     {
       "id": "a09-xm-bookmark-9",
-      "name": "书签·9号",
+      "name": "书签·9号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -878,7 +878,7 @@
     },
     {
       "id": "a09-xm-bookmark-10",
-      "name": "书签·10号",
+      "name": "书签·10号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -900,7 +900,7 @@
     },
     {
       "id": "a09-xm-bookmark-11",
-      "name": "书签·11号",
+      "name": "书签·11号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -922,7 +922,7 @@
     },
     {
       "id": "a09-xm-bookmark-12",
-      "name": "书签·12号",
+      "name": "书签·12号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",
@@ -944,7 +944,7 @@
     },
     {
       "id": "a09-xm-bookmark-13",
-      "name": "书签·13号",
+      "name": "书签·13号·浅羽悠真",
       "sourceImage": 7,
       "price": 2,
       "category": "书签",

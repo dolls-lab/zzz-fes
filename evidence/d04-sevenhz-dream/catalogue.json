@@ -39,7 +39,7 @@
     },
     {
       "id": "d04-dream-badge-1",
-      "name": "循旧时梦·Dracaene·圆形双闪吧唧",
+      "name": "循旧时梦·德蕾琪娜·圆形双闪吧唧",
       "sourceImage": 5,
       "price": 15,
       "category": "吧唧",
@@ -61,7 +61,7 @@
     },
     {
       "id": "d04-dream-badge-2",
-      "name": "循旧时梦·Eldreda·圆形双闪吧唧",
+      "name": "循旧时梦·艾尔妲·圆形双闪吧唧",
       "sourceImage": 5,
       "price": 15,
       "category": "吧唧",
@@ -83,7 +83,7 @@
     },
     {
       "id": "d04-dream-badge-3",
-      "name": "循旧时梦·Lindverne·圆形双闪吧唧",
+      "name": "循旧时梦·林德薇恩·圆形双闪吧唧",
       "sourceImage": 5,
       "price": 15,
       "category": "吧唧",
@@ -177,7 +177,7 @@
     },
     {
       "id": "d04-dream-gem-1",
-      "name": "循旧时梦·Dracaene·亚克力宝石",
+      "name": "循旧时梦·德蕾琪娜·亚克力宝石",
       "sourceImage": 8,
       "price": 25,
       "category": "亚克力摆件",
@@ -199,7 +199,7 @@
     },
     {
       "id": "d04-dream-gem-2",
-      "name": "循旧时梦·Eldreda·亚克力宝石",
+      "name": "循旧时梦·艾尔妲·亚克力宝石",
       "sourceImage": 8,
       "price": 25,
       "category": "亚克力摆件",
@@ -221,7 +221,7 @@
     },
     {
       "id": "d04-dream-gem-3",
-      "name": "循旧时梦·Lindverne·亚克力宝石",
+      "name": "循旧时梦·林德薇恩·亚克力宝石",
       "sourceImage": 8,
       "price": 25,
       "category": "亚克力摆件",

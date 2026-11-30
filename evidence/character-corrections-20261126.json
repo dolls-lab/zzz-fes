@@ -1,0 +1,102 @@
+{
+  "reviewDate": "2026-11-26",
+  "scope": "用户纠正后的最终角色复核；按商品ID覆盖旧视觉审计，保留商品名、ID、原图及销售/领取规则。",
+  "reviews": [
+    {
+      "id": "c03-caisena-p11-gift-postcard-2",
+      "boothNumber": "C03",
+      "oldCharacters": [
+        "星期日"
+      ],
+      "newCharacters": [
+        "知更鸟"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "reason": "用户纠正并复看原图：中图女性为知更鸟，旧审计关于Sunday文字的判断错误。官方3.4公告与角色页确认知更鸟为已官宣绝区零联动代理人；不将星期日与知更鸟设为同人别名。",
+      "evidence": [
+        "user-correction-20261126",
+        "dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-2.webp",
+        "dist/assets/c03-caisena/menu-11.webp",
+        "https://zenless.hoyoverse.com/zh-cn/news/167399",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "id": "c03-caisena-p11-gift-postcard-set",
+      "boothNumber": "C03",
+      "oldCharacters": [
+        "卡芙卡",
+        "星期日",
+        "蕾米埃尔"
+      ],
+      "newCharacters": [
+        "卡芙卡",
+        "知更鸟",
+        "蕾米埃尔"
+      ],
+      "status": "confirmed",
+      "roleScope": "fixed-set",
+      "reason": "用户纠正并复看原图：中图女性为知更鸟，旧审计关于Sunday文字的判断错误。官方3.4公告与角色页确认知更鸟为已官宣绝区零联动代理人；不将星期日与知更鸟设为同人别名。",
+      "evidence": [
+        "user-correction-20261126",
+        "dist/assets/c03-caisena/products/c03-caisena-p11-gift-postcard-set.webp",
+        "dist/assets/c03-caisena/menu-11.webp",
+        "https://zenless.hoyoverse.com/zh-cn/news/167399",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "id": "b03-ls-street-badge-5",
+      "boothNumber": "B03",
+      "oldCharacters": [
+        "莱特"
+      ],
+      "newCharacters": [
+        "狛野真斗"
+      ],
+      "status": "confirmed",
+      "reason": "重新查看B03菜单及徽章底部MANATO字样，对应红发兽耳的狛野真斗；旧审计将字样误读为Lighter。",
+      "evidence": [
+        "dist/assets/b03-lingshan/menu-1.webp",
+        "dist/assets/b03-lingshan/products/b03-ls-street-badge-5.webp",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "productNameUnchanged": true
+    },
+    {
+      "id": "b03-ls-street-photo-5",
+      "boothNumber": "B03",
+      "oldCharacters": [
+        "莱特"
+      ],
+      "newCharacters": [
+        "狛野真斗"
+      ],
+      "status": "confirmed",
+      "reason": "重新查看B03菜单及徽章底部MANATO字样，对应红发兽耳的狛野真斗；旧审计将字样误读为Lighter。",
+      "evidence": [
+        "dist/assets/b03-lingshan/menu-1.webp",
+        "dist/assets/b03-lingshan/products/b03-ls-street-photo-5.webp",
+        "https://zenless.hoyoverse.com/zh-cn/character"
+      ],
+      "productNameUnchanged": true
+    }
+  ],
+  "sourceCharacterScopeAudit": {
+    "currentRawCharacterLabels": 85,
+    "knownIncorrectLabels": [
+      "星期日"
+    ],
+    "confirmedAnnouncedCollaborationAgents": [
+      "知更鸟",
+      "卡芙卡"
+    ],
+    "pendingNpcProvenance": [
+      "莱西莉亚"
+    ],
+    "rule": "新标签须核对绝区零当前官方代理人资料或可追溯的本作NPC/邦布证据；不能以旧游戏归属或未出现在代理人名单单独判断。"
+  }
+}

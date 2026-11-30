@@ -17,7 +17,7 @@
   "products": [
     {
       "id": "c04-bc-thick-acrylic-white-ears",
-      "name": "彩窗厚亚克力·白发兽耳款",
+      "name": "彩窗厚亚克力·赛维里安",
       "category": "立牌",
       "acquisition": "sale",
       "characters": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "c04-bc-foil-card-white-ears",
-      "name": "圆角烫色小卡·白发兽耳款",
+      "name": "圆角烫色小卡·赛维里安",
       "category": "卡片",
       "acquisition": "sale",
       "characters": [
@@ -61,7 +61,7 @@
     },
     {
       "id": "c04-bc-thick-acrylic-green-glasses",
-      "name": "彩窗厚亚克力·绿发墨镜款",
+      "name": "彩窗厚亚克力·莱特",
       "category": "立牌",
       "acquisition": "sale",
       "characters": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "c04-bc-foil-card-green-glasses",
-      "name": "圆角烫色小卡·绿发墨镜款",
+      "name": "圆角烫色小卡·莱特",
       "category": "卡片",
       "acquisition": "sale",
       "characters": [
@@ -193,7 +193,7 @@
     },
     {
       "id": "c04-bc-thick-acrylic-green-ears",
-      "name": "彩窗厚亚克力·绿发兽耳款",
+      "name": "彩窗厚亚克力·凯撒",
       "category": "立牌",
       "acquisition": "sale",
       "characters": [
@@ -215,7 +215,7 @@
     },
     {
       "id": "c04-bc-foil-card-green-ears",
-      "name": "圆角烫色小卡·绿发兽耳款",
+      "name": "圆角烫色小卡·凯撒",
       "category": "卡片",
       "acquisition": "sale",
       "characters": [
@@ -311,7 +311,7 @@
     },
     {
       "id": "c04-bc-acrylic-shikishi-purple-hair",
-      "name": "透明亚克力色纸·紫发侧脸款",
+      "name": "透明亚克力色纸·凯撒",
       "category": "色纸",
       "acquisition": "sale",
       "characters": [
@@ -355,7 +355,7 @@
     },
     {
       "id": "c04-bc-acrylic-shikishi-white-ears",
-      "name": "透明亚克力色纸·白发兽耳款",
+      "name": "透明亚克力色纸·赛维里安",
       "category": "色纸",
       "acquisition": "sale",
       "characters": [
@@ -377,7 +377,7 @@
     },
     {
       "id": "c04-bc-acrylic-shikishi-green-glasses",
-      "name": "透明亚克力色纸·绿发款",
+      "name": "透明亚克力色纸·莱特",
       "category": "色纸",
       "acquisition": "sale",
       "characters": [
@@ -421,7 +421,7 @@
     },
     {
       "id": "c04-bc-pet-sticker-pack",
-      "name": "绿发角色PET贴纸包",
+      "name": "莱特PET贴纸包",
       "category": "贴纸",
       "acquisition": "sale",
       "characters": [
@@ -443,7 +443,7 @@
     },
     {
       "id": "c04-bc-small-card-set",
-      "name": "绿发角色小卡套组（图示4张）",
+      "name": "莱特小卡套组（4张）",
       "category": "卡片",
       "acquisition": "sale",
       "characters": [
@@ -465,7 +465,7 @@
     },
     {
       "id": "c04-bc-instax-set",
-      "name": "绿发角色拍立得套组（图示2张）",
+      "name": "莱特拍立得套组（2张）",
       "category": "卡片",
       "acquisition": "sale",
       "characters": [
@@ -553,7 +553,7 @@
     },
     {
       "id": "c04-bc-clear-card-single",
-      "name": "亚克力透卡·绿发单人款",
+      "name": "亚克力透卡·莱特",
       "category": "卡片",
       "acquisition": "sale",
       "characters": [

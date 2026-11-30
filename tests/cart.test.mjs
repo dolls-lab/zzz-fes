@@ -108,6 +108,21 @@ test('D01 99 yuan alternating cycle is 2 bags and 1 poster at 297',()=>{
   const calc=calculateCart([booth([product('a',297,{sourceKey:'d01-yunmiao'})],{number:'D01'})],{cart:{'a01/a':{quantity:1}}});
   const r=evaluateGiftRules(calc,[base])[0];assert.deepEqual(r.rows.map(x=>x.quantity),[2,1]);assert.equal(r.estimated,3);
 });
+test('D01 alternating gifts measure the first bag at 99 and first poster at 198',()=>{
+  const base=giftPrograms.find(r=>r.id==='d01-ym');
+  for(const [amount,bagMissing,posterMissing,bagQuantity,posterQuantity] of [
+    [98.99,1,9901,0,0],
+    [99,0,9900,1,0],
+    [197.99,0,1,1,0],
+    [198,0,0,1,1]
+  ]){
+    const calc=calculateCart([booth([product('a',amount,{sourceKey:'d01-yunmiao'})],{number:'D01'})],{cart:{'a01/a':{quantity:1}}});
+    const rows=evaluateGiftRules(calc,[base])[0].rows;
+    assert.deepEqual(rows.map(row=>row.missing),[bagMissing,posterMissing],`${amount} yuan shortfalls`);
+    assert.deepEqual(rows.map(row=>row.quantity),[bagQuantity,posterQuantity],`${amount} yuan quantities`);
+    assert.deepEqual(rows.map(row=>row.status),[bagQuantity?'estimate':'unmet',posterQuantity?'estimate':'unmet'],`${amount} yuan eligibility`);
+  }
+});
 test('C02 every 10 gives draw counts and every 100 gives one selected bag, not every pictured bag',()=>{
   const b=booths.find(b=>b.number==='C02'),p=b.products.find(p=>p.sourceKey==='c02-kawaii'&&p.acquisition==='sale'&&p.price>0);
   const {calc,gifts}=realPlan('C02',{[p.id]:20});const r=gifts.find(r=>r.id==='c02-kawaii');assert.equal(r.rows[0].quantity,Math.floor(calc.total/1000));assert.equal(r.rows[1].quantity,1);

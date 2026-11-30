@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { Script, createContext } from 'node:vm';
 import { characterAliasGroups, characterIdentityGroups, normalizeCharacter, normalizeCharacters, characterAliasesFor, characterIdentityFor, characterGroupsFor, characterSearchText, normalizeSearchText, matchesCharacterGroup } from '../dist/characters.js';
 import { charactersMatch } from '../dist/cart.js';
+import { productGroupKeys } from '../dist/product-notes.js';
 import { booths, eventInfo } from '../dist/data.js';
 
 test('explicit Jane aliases resolve to one canonical Chinese label',()=>{
@@ -33,9 +34,9 @@ test('all declared mappings are idempotent, evidence-backed, and have no ambiguo
 });
 
 // Execute actual app functions in a JS-only context. No browser, CDP, or DOM automation is used.
-const modules=await Promise.all(['characters.js','factions.js','product-types.js','product-notes.js','cart.js','gift-rules.js','app.js'].map(file=>readFile(new URL(`../dist/${file}`,import.meta.url),'utf8')));
+const modules=await Promise.all(['characters.js','factions.js','product-types.js','product-notes.js','product-names.js','cart.js','gift-rules.js','app.js'].map(file=>readFile(new URL(`../dist/${file}`,import.meta.url),'utf8')));
 const unmodule=source=>source.replace(/^import[^\n]+\n/gm,'').replace(/export\s+(?=(?:const|function)\s)/g,'');
-const appPrefix=modules.at(-1).split("$('event-status').textContent =")[0];
+const appPrefix=modules.at(-1).split("$('all-view').addEventListener(")[0];
 const context=createContext({booths,eventInfo,localStorage:{getItem:()=>null},queueMicrotask,URL,setTimeout,clearTimeout});
 new Script([...modules.slice(0,-1),appPrefix].map(unmodule).join('\n')+`\n globalThis.aliasTestAPI={
   validate:raw=>JSON.stringify(validateProduct(JSON.parse(raw))),
@@ -139,10 +140,39 @@ test('catalogue browsing merges named Bangboo and keeps human characters separat
   const options = JSON.parse(api.options(JSON.stringify(booths.flatMap(booth=>booth.products))));
   assert.equal(options.filter(value=>value==='邦布').length,1);
   for (const name of named) assert.ok(!options.includes(name),name);
-  for (const name of ['可可','红豆','达米安','鬼火','11号']) assert.ok(options.includes(name),name);
+  for (const name of ['红豆','达米安','奥菲丝＆鬼火','11号']) assert.ok(options.includes(name),name);
+  for (const name of ['可可','Fairy','奥菲丝','鬼火']) assert.ok(!options.includes(name),name);
   assert.deepEqual(JSON.parse(api.characters(JSON.stringify({characters:['伊埃斯','邦布','巴特勒','哲','铃']}))),['邦布','哲','铃']);
   for (const name of named) assert.ok(matchesCharacterGroup({characters:[name]},'邦布'),name);
   assert.ok(!matchesCharacterGroup({characters:['鬼火']},'邦布'));
+});
+
+test('Orphie and Magus share one browsing choice without changing depicted labels or precise gifts',()=>{
+  const product={id:'orphie-magus',name:'双人原商品名',characters:['奥菲丝','鬼火'],category:'徽章',acquisition:'sale',price:15};
+  const before=JSON.stringify(product);
+  assert.equal(normalizeCharacter('奥菲斯'),'奥菲丝');
+  assert.deepEqual(characterGroupsFor(['奥菲斯','鬼火','Orphie','Magus','奥菲丝＆鬼火']),['奥菲丝＆鬼火']);
+  assert.deepEqual(JSON.parse(api.characters(JSON.stringify(product))),['奥菲丝＆鬼火']);
+  assert.deepEqual(productGroupKeys({...product,saleUnit:'set'},'character',characterGroupsFor(product.characters),'徽章'),['奥菲丝＆鬼火']);
+  for(const depicted of ['奥菲丝','鬼火']) {
+    const single={...product,characters:[depicted]};
+    const booth=JSON.stringify({id:'test',name:'测试摊位',number:'Z01',products:[single]});
+    for(const query of ['奥菲斯','奥菲丝','鬼火','Orphie','Magus','奥菲丝＆鬼火','Orphie & Magus']) assert.ok(api.search(booth,query),`${depicted}/${query}`);
+    assert.ok(matchesCharacterGroup(single,'奥菲丝＆鬼火'));
+    assert.ok(charactersMatch(single,depicted));
+    assert.ok(!charactersMatch(single,depicted==='鬼火'?'奥菲丝':'鬼火'));
+  }
+  assert.equal(JSON.stringify(product),before);
+});
+
+test('non-person menu labels do not reappear through old custom-product backups',()=>{
+  for(const label of ['可可','Fairy','FAIRY','ｆａｉｒｙ','  Fairy  ']) assert.equal(normalizeCharacter(label),'',label);
+  const product={id:'wish-symbol',name:'录像店的好朋友·FAIRY·魔术贴',category:'生活用品',acquisition:'sale',characters:['FAIRY','可可','蕾米埃尔'],price:6,note:'保留'};
+  const result=JSON.parse(api.validate(JSON.stringify(product)));
+  assert.deepEqual(result.characters,['蕾米埃尔']);
+  assert.equal(result.name,product.name);
+  assert.equal(result.price,product.price);
+  assert.equal(result.note,product.note);
 });
 
 test('Bangboo category search finds named goods without broadening specific-name searches',()=>{

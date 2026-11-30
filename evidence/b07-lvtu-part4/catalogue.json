@@ -17,7 +17,7 @@
   "products": [
     {
       "id": "b07-noah-angel-badge-sariel",
-      "name": "妄想天使·Sariel大椭圆烫色双闪徽章",
+      "name": "妄想天使·Sariel大椭圆烫色双闪徽章·南宫羽",
       "category": "徽章",
       "acquisition": "sale",
       "characters": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "b07-noah-angel-badge-johiel",
-      "name": "妄想天使·Johiel大椭圆烫色双闪徽章",
+      "name": "妄想天使·Johiel大椭圆烫色双闪徽章·爱芮",
       "category": "徽章",
       "acquisition": "sale",
       "characters": [
@@ -63,7 +63,7 @@
     },
     {
       "id": "b07-noah-angel-badge-remiel",
-      "name": "妄想天使·Remiel大椭圆烫色双闪徽章",
+      "name": "妄想天使·Remiel大椭圆烫色双闪徽章·千夏",
       "category": "徽章",
       "acquisition": "sale",
       "characters": [
@@ -447,7 +447,7 @@
     },
     {
       "id": "b07-noah-obol-badge-seed",
-      "name": "奥波勒斯小队·Seed大椭圆烫色双闪徽章",
+      "name": "奥波勒斯小队·席德大椭圆烫色双闪徽章",
       "category": "徽章",
       "acquisition": "sale",
       "characters": [
@@ -470,7 +470,7 @@
     },
     {
       "id": "b07-noah-obol-badge-trigger",
-      "name": "奥波勒斯小队·Trigger大椭圆烫色双闪徽章",
+      "name": "奥波勒斯小队·扳机大椭圆烫色双闪徽章",
       "category": "徽章",
       "acquisition": "sale",
       "characters": [
@@ -493,7 +493,7 @@
     },
     {
       "id": "b07-noah-obol-badge-orphie",
-      "name": "奥波勒斯小队·Orphie大椭圆烫色双闪徽章",
+      "name": "奥波勒斯小队·奥菲丝大椭圆烫色双闪徽章",
       "category": "徽章",
       "acquisition": "sale",
       "characters": [

@@ -2121,7 +2121,7 @@
     },
     {
       "id": "c09-bw-coaster-0",
-      "name": "黑白主题·亚克力杯垫·粉色上排左款",
+      "name": "黑白主题·亚克力杯垫·艾莲",
       "sourceImage": 1,
       "price": 18,
       "category": "杯垫",
@@ -2149,7 +2149,7 @@
     },
     {
       "id": "c09-bw-coaster-1",
-      "name": "黑白主题·亚克力杯垫·紫色上排中款",
+      "name": "黑白主题·亚克力杯垫·薇薇安",
       "sourceImage": 1,
       "price": 18,
       "category": "杯垫",
@@ -2177,7 +2177,7 @@
     },
     {
       "id": "c09-bw-coaster-2",
-      "name": "黑白主题·亚克力杯垫·黄色上排右款",
+      "name": "黑白主题·亚克力杯垫·仪玄",
       "sourceImage": 1,
       "price": 18,
       "category": "杯垫",
@@ -2199,7 +2199,7 @@
     },
     {
       "id": "c09-bw-coaster-3",
-      "name": "黑白主题·亚克力杯垫·蓝色中排左款",
+      "name": "黑白主题·亚克力杯垫·莱卡恩",
       "sourceImage": 1,
       "price": 18,
       "category": "杯垫",
@@ -2227,7 +2227,7 @@
     },
     {
       "id": "c09-bw-coaster-4",
-      "name": "黑白主题·亚克力杯垫·紫色中排中款",
+      "name": "黑白主题·亚克力杯垫·雨果",
       "sourceImage": 1,
       "price": 18,
       "category": "杯垫",
@@ -2255,7 +2255,7 @@
     },
     {
       "id": "c09-bw-coaster-5",
-      "name": "黑白主题·亚克力杯垫·粉色中排右款",
+      "name": "黑白主题·亚克力杯垫·爱丽丝",
       "sourceImage": 1,
       "price": 18,
       "category": "杯垫",
@@ -2283,7 +2283,7 @@
     },
     {
       "id": "c09-bw-coaster-6",
-      "name": "黑白主题·亚克力杯垫·粉色角色款（待确认）",
+      "name": "黑白主题·亚克力杯垫·浮波柚叶",
       "sourceImage": 1,
       "price": 18,
       "category": "杯垫",
@@ -5140,7 +5140,7 @@
     },
     {
       "id": "c09-film-2-10",
-      "name": "自选菲林摇摇乐·棕发兽耳款（组合选项）",
+      "name": "自选菲林摇摇乐·叶瞬光（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5302,7 +5302,7 @@
     },
     {
       "id": "c09-film-3-6",
-      "name": "自选菲林摇摇乐·金发兽耳眼镜款（组合选项）",
+      "name": "自选菲林摇摇乐·波可娜（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5437,7 +5437,7 @@
     },
     {
       "id": "c09-film-4-1",
-      "name": "自选菲林摇摇乐·蓝发双髻款（组合选项）",
+      "name": "自选菲林摇摇乐·卢西娅（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5464,7 +5464,7 @@
     },
     {
       "id": "c09-film-4-2",
-      "name": "自选菲林摇摇乐·蓝发帽子款（组合选项）",
+      "name": "自选菲林摇摇乐·卢西娅（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5491,7 +5491,7 @@
     },
     {
       "id": "c09-film-4-3",
-      "name": "自选菲林摇摇乐·浅金发眼镜款（组合选项）",
+      "name": "自选菲林摇摇乐·伊德海莉（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5518,7 +5518,7 @@
     },
     {
       "id": "c09-film-4-4",
-      "name": "自选菲林摇摇乐·金发双辫款（组合选项）",
+      "name": "自选菲林摇摇乐·爱丽丝（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5545,7 +5545,7 @@
     },
     {
       "id": "c09-film-4-5",
-      "name": "自选菲林摇摇乐·红发绿眼款（组合选项）",
+      "name": "自选菲林摇摇乐·浮波柚叶（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5572,7 +5572,7 @@
     },
     {
       "id": "c09-film-4-6",
-      "name": "自选菲林摇摇乐·红发兽耳款（组合选项）",
+      "name": "自选菲林摇摇乐·狛野真斗（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5626,7 +5626,7 @@
     },
     {
       "id": "c09-film-4-8",
-      "name": "自选菲林摇摇乐·银发兽耳款（组合选项）",
+      "name": "自选菲林摇摇乐·赛斯（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5707,7 +5707,7 @@
     },
     {
       "id": "c09-film-5-1",
-      "name": "自选菲林摇摇乐·橙发双马尾款（组合选项）",
+      "name": "自选菲林摇摇乐·奥菲丝（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5734,7 +5734,7 @@
     },
     {
       "id": "c09-film-5-2",
-      "name": "自选菲林摇摇乐·白发金饰款（组合选项）",
+      "name": "自选菲林摇摇乐·仪玄（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5788,7 +5788,7 @@
     },
     {
       "id": "c09-film-5-4",
-      "name": "自选菲林摇摇乐·金发眼罩款（组合选项）",
+      "name": "自选菲林摇摇乐·扳机（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5815,7 +5815,7 @@
     },
     {
       "id": "c09-film-5-5",
-      "name": "自选菲林摇摇乐·白发橙镜款（组合选项）",
+      "name": "自选菲林摇摇乐·11号（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5842,7 +5842,7 @@
     },
     {
       "id": "c09-film-5-6",
-      "name": "自选菲林摇摇乐·黑白发双髻款（组合选项）",
+      "name": "自选菲林摇摇乐·琉音（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5869,7 +5869,7 @@
     },
     {
       "id": "c09-film-5-7",
-      "name": "自选菲林摇摇乐·粉发辫子款（组合选项）",
+      "name": "自选菲林摇摇乐·照（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5896,7 +5896,7 @@
     },
     {
       "id": "c09-film-5-8",
-      "name": "自选菲林摇摇乐·橙发团子款（组合选项）",
+      "name": "自选菲林摇摇乐·橘福福（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5923,7 +5923,7 @@
     },
     {
       "id": "c09-film-5-9",
-      "name": "自选菲林摇摇乐·蓝紫发遮眼款（组合选项）",
+      "name": "自选菲林摇摇乐·普罗米娅（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -5950,11 +5950,13 @@
     },
     {
       "id": "c09-film-5-10",
-      "name": "自选菲林摇摇乐·黑发短发款（组合选项）",
+      "name": "自选菲林摇摇乐·简·杜（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
-      "characters": [],
+      "characters": [
+        "简·杜"
+      ],
       "note": "原图第5排第10款；整套35元，外壳约8×7cm，可装5粒，角色粒直径2.5cm/厚约3mm；此项为选粒目标，不是单粒售价。",
       "unit": "选项",
       "acquisition": "sale",
@@ -5972,9 +5974,9 @@
       "sourcePriceLabel": "35元/套（可选5粒）",
       "parentProductId": "c09-film-complete-set",
       "saleUnit": "component",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c09-film-5-10"
       }
     },
@@ -6034,7 +6036,7 @@
     },
     {
       "id": "c09-film-6-3",
-      "name": "自选菲林摇摇乐·金发蓝眼款（组合选项）",
+      "name": "自选菲林摇摇乐·希格莉德（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -6061,7 +6063,7 @@
     },
     {
       "id": "c09-film-6-4",
-      "name": "自选菲林摇摇乐·蓝白发兽耳款（组合选项）",
+      "name": "自选菲林摇摇乐·维琳娜（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -6088,7 +6090,7 @@
     },
     {
       "id": "c09-film-6-5",
-      "name": "自选菲林摇摇乐·金发冠冕款（组合选项）",
+      "name": "自选菲林摇摇乐·诺姆（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -6196,7 +6198,7 @@
     },
     {
       "id": "c09-film-6-9",
-      "name": "自选菲林摇摇乐·金发长发款（组合选项）",
+      "name": "自选菲林摇摇乐·菲欧妮（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -6223,7 +6225,7 @@
     },
     {
       "id": "c09-film-6-10",
-      "name": "自选菲林摇摇乐·红黄金发款（组合选项）",
+      "name": "自选菲林摇摇乐·克拉蕾（组合选项）",
       "sourceImage": 4,
       "price": null,
       "category": "亚克力摇摇乐",
@@ -6587,7 +6589,7 @@
     },
     {
       "id": "c09-free-badge-10",
-      "name": "关注无料·红发角色款·58mm双闪徽章",
+      "name": "关注无料·浮波柚叶·58mm双闪徽章",
       "sourceImage": 5,
       "price": null,
       "category": "吧唧",
@@ -6829,7 +6831,7 @@
     },
     {
       "id": "c09-free-charm-10",
-      "name": "关注无料·红发角色款·7cm彩色挂件",
+      "name": "关注无料·浮波柚叶·7cm彩色挂件",
       "sourceImage": 5,
       "price": null,
       "category": "挂件",
@@ -7093,7 +7095,7 @@
     },
     {
       "id": "c09-buygift-stand-9",
-      "name": "购入无料·橙发角色款·6cm亚克力厚立牌",
+      "name": "购入无料·奥菲丝·6cm亚克力厚立牌",
       "sourceImage": 5,
       "price": null,
       "category": "立牌",

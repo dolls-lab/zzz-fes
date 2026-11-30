@@ -12,7 +12,7 @@
   "products": [
     {
       "id": "b07-lxae-crimson-badge0",
-      "name": "鲜血邀约·CLARET·小椭圆双闪徽章",
+      "name": "鲜血邀约·克拉蕾·小椭圆双闪徽章",
       "sourceImage": 1,
       "price": 12,
       "category": "吧唧",
@@ -34,7 +34,7 @@
     },
     {
       "id": "b07-lxae-crimson-badge1",
-      "name": "鲜血邀约·ROXY·小椭圆双闪徽章",
+      "name": "鲜血邀约·洛克茜·小椭圆双闪徽章",
       "sourceImage": 1,
       "price": 12,
       "category": "吧唧",
@@ -56,7 +56,7 @@
     },
     {
       "id": "b07-lxae-crimson-key0",
-      "name": "鲜血邀约·CLARET·亚克力钥匙扣",
+      "name": "鲜血邀约·克拉蕾·亚克力钥匙扣",
       "sourceImage": 1,
       "price": 18,
       "category": "钥匙扣",
@@ -78,7 +78,7 @@
     },
     {
       "id": "b07-lxae-crimson-key1",
-      "name": "鲜血邀约·ROXY·亚克力钥匙扣",
+      "name": "鲜血邀约·洛克茜·亚克力钥匙扣",
       "sourceImage": 1,
       "price": 18,
       "category": "钥匙扣",
@@ -190,7 +190,7 @@
     },
     {
       "id": "b07-lxae-candy-badge",
-      "name": "糖果系列·KRAMPIS·吧唧",
+      "name": "糖果系列·KRAMPIS·吧唧·照",
       "sourceImage": 3,
       "price": 18,
       "category": "吧唧",
@@ -212,7 +212,7 @@
     },
     {
       "id": "b07-lxae-candy-key",
-      "name": "糖果系列·KRAMPIS·钥匙扣",
+      "name": "糖果系列·KRAMPIS·钥匙扣·照",
       "sourceImage": 3,
       "price": 18,
       "category": "钥匙扣",
@@ -234,7 +234,7 @@
     },
     {
       "id": "b07-lxae-candy-stand",
-      "name": "糖果系列·KRAMPIS·立牌",
+      "name": "糖果系列·KRAMPIS·立牌·照",
       "sourceImage": 3,
       "price": 28,
       "category": "立牌",
@@ -256,7 +256,7 @@
     },
     {
       "id": "b07-lxae-candy-paper",
-      "name": "糖果系列·KRAMPIS·色纸",
+      "name": "糖果系列·KRAMPIS·色纸·照",
       "sourceImage": 3,
       "price": 19,
       "category": "色纸",
@@ -278,7 +278,7 @@
     },
     {
       "id": "b07-lxae-candy-acrylic",
-      "name": "糖果系列·KRAMPIS·色纸",
+      "name": "糖果系列·KRAMPIS·色纸·照",
       "sourceImage": 3,
       "price": 28,
       "category": "色纸",
@@ -413,7 +413,7 @@
     },
     {
       "id": "b07-lxae-q-key1",
-      "name": "软萌Q版亚克力钥匙扣·CLARET",
+      "name": "软萌Q版亚克力钥匙扣·克拉蕾",
       "sourceImage": 5,
       "price": 18,
       "category": "钥匙扣",
@@ -435,7 +435,7 @@
     },
     {
       "id": "b07-lxae-q-key2",
-      "name": "软萌Q版亚克力钥匙扣·ROXY",
+      "name": "软萌Q版亚克力钥匙扣·洛克茜",
       "sourceImage": 5,
       "price": 18,
       "category": "钥匙扣",
@@ -567,7 +567,7 @@
     },
     {
       "id": "b07-lxae-q-key8",
-      "name": "软萌Q版亚克力钥匙扣·Lucia",
+      "name": "软萌Q版亚克力钥匙扣·卢西娅",
       "sourceImage": 5,
       "price": 18,
       "category": "钥匙扣",
@@ -589,7 +589,7 @@
     },
     {
       "id": "b07-lxae-q-key9",
-      "name": "软萌Q版亚克力钥匙扣·Orphie",
+      "name": "软萌Q版亚克力钥匙扣·奥菲丝",
       "sourceImage": 5,
       "price": 18,
       "category": "钥匙扣",
@@ -633,7 +633,7 @@
     },
     {
       "id": "b07-lxae-q-key11",
-      "name": "软萌Q版亚克力钥匙扣·红角长发款",
+      "name": "软萌Q版亚克力钥匙扣·叶瞬光",
       "sourceImage": 5,
       "price": 18,
       "category": "钥匙扣",
@@ -677,7 +677,7 @@
     },
     {
       "id": "b07-lxae-q-key13",
-      "name": "软萌Q版亚克力钥匙扣·Yidhari",
+      "name": "软萌Q版亚克力钥匙扣·伊德海莉",
       "sourceImage": 5,
       "price": 18,
       "category": "钥匙扣",
@@ -699,7 +699,7 @@
     },
     {
       "id": "b07-lxae-q-key14",
-      "name": "软萌Q版亚克力钥匙扣·SEED",
+      "name": "软萌Q版亚克力钥匙扣·席德",
       "sourceImage": 5,
       "price": 18,
       "category": "钥匙扣",
@@ -743,7 +743,7 @@
     },
     {
       "id": "b07-lxae-q-stand1",
-      "name": "软萌Q版厚亚克力立牌·CLARET",
+      "name": "软萌Q版厚亚克力立牌·克拉蕾",
       "sourceImage": 6,
       "price": 18,
       "category": "立牌",
@@ -765,7 +765,7 @@
     },
     {
       "id": "b07-lxae-q-stand2",
-      "name": "软萌Q版厚亚克力立牌·ROXY",
+      "name": "软萌Q版厚亚克力立牌·洛克茜",
       "sourceImage": 6,
       "price": 18,
       "category": "立牌",
@@ -809,7 +809,7 @@
     },
     {
       "id": "b07-lxae-q-brick1",
-      "name": "软萌Q版亚克力砖·Orphie",
+      "name": "软萌Q版亚克力砖·奥菲丝",
       "sourceImage": 6,
       "price": 18,
       "category": "亚克力砖",
@@ -897,7 +897,7 @@
     },
     {
       "id": "b07-lxae-q-brick5",
-      "name": "软萌Q版亚克力砖·SEED",
+      "name": "软萌Q版亚克力砖·席德",
       "sourceImage": 6,
       "price": 18,
       "category": "亚克力砖",
@@ -919,7 +919,7 @@
     },
     {
       "id": "b07-lxae-q-brick6",
-      "name": "软萌Q版亚克力砖·Lucia",
+      "name": "软萌Q版亚克力砖·卢西娅",
       "sourceImage": 6,
       "price": 18,
       "category": "亚克力砖",

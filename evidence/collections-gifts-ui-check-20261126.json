@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-26",
+  "surface": "Codex built-in browser",
+  "url": "http://localhost:4173/",
+  "scope": "Local Web edition; not Xiaohongshu container acceptance",
+  "viewportWidth": 379,
+  "verified": [
+    "Started with zero favorite/wanted/owned/cart records on localhost, separate from the user 127.0.0.1 origin",
+    "C01 favorite summary shows only the selected booth; wanted summary shows only the selected badge; owned summary shows only the selected postcard",
+    "Impossible search shows empty state; refresh and all summary each restore 36 booths, clear query and preserve the three marks",
+    "A03 badge quantity 12 at 10 yuan reaches 120-yuan postcard gift; 240/360-yuan gifts remain separately listed as 120/240 yuan short",
+    "C01 unknown gift conditions appear only in pending section",
+    "Available, remaining and pending sections have disjoint status rows and the mobile page has no horizontal overflow",
+    "Removed only this test cart/wish/owned/favorite records; summary returned to 0/0/0 and cart 0; closed temporary test tab"
+  ],
+  "regressions": {
+    "unit": 133,
+    "artifact": 7,
+    "failed": 0
+  },
+  "pending": [
+    "creator platform simulator",
+    "Android device",
+    "iOS device",
+    "Chrome 61 CSS/device performance"
+  ]
+}

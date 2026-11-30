@@ -908,9 +908,7 @@
       "category": "生活用品",
       "price": 6,
       "unit": "",
-      "characters": [
-        "Fairy"
-      ],
+      "characters": [],
       "note": "",
       "acquisition": "sale",
       "sourceImage": 1,
@@ -922,6 +920,11 @@
         "sourceWidth": 87,
         "sourceHeight": 85,
         "sourcePoster": "assets/a07-santian/common-menu-4.webp"
+      },
+      "characterIdentification": "not-applicable",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-santian-patch-fairy"
       }
     },
     {

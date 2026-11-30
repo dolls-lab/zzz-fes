@@ -48,7 +48,7 @@
     },
     {
       "id": "c06-p2-shikishi-1",
-      "name": "手绘签绘·图示款1",
+      "name": "手绘签绘·没认出来",
       "category": "签绘",
       "acquisition": "sale",
       "characters": [],
@@ -68,13 +68,13 @@
       "creatorName": "-saske-",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c06-p2-shikishi-1"
       }
     },
     {
       "id": "c06-p2-shikishi-2",
-      "name": "手绘签绘·图示款2",
+      "name": "手绘签绘·没认出来",
       "category": "签绘",
       "acquisition": "sale",
       "characters": [],
@@ -94,13 +94,13 @@
       "creatorName": "-saske-",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c06-p2-shikishi-2"
       }
     },
     {
       "id": "c06-p2-shikishi-3",
-      "name": "手绘签绘·图示款3",
+      "name": "手绘签绘·没认出来",
       "category": "签绘",
       "acquisition": "sale",
       "characters": [],
@@ -120,13 +120,13 @@
       "creatorName": "-saske-",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c06-p2-shikishi-3"
       }
     },
     {
       "id": "c06-p2-shikishi-4",
-      "name": "手绘签绘·图示款4",
+      "name": "手绘签绘·耀嘉音、伊芙琳",
       "category": "签绘",
       "acquisition": "sale",
       "characters": [
@@ -147,7 +147,7 @@
     },
     {
       "id": "c06-p2-shikishi-5",
-      "name": "手绘签绘·图示款5",
+      "name": "手绘签绘·伊芙琳",
       "category": "签绘",
       "acquisition": "sale",
       "characters": [
@@ -167,7 +167,7 @@
     },
     {
       "id": "c06-p2-shikishi-6",
-      "name": "手绘签绘·图示款6",
+      "name": "手绘签绘·耀嘉音",
       "category": "签绘",
       "acquisition": "sale",
       "characters": [
@@ -485,7 +485,7 @@
     },
     {
       "id": "c06-p8-suit-badge-3",
-      "name": "西装派对·双闪吧唧·图示银发款（角色待确认）",
+      "name": "西装派对·双闪吧唧·雨果",
       "category": "徽章",
       "acquisition": "sale",
       "characters": [
@@ -936,7 +936,7 @@
     },
     {
       "id": "c06-p10-sunna-bag",
-      "name": "SUNNA 杜邦袋",
+      "name": "千夏 杜邦袋",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
@@ -996,7 +996,7 @@
     },
     {
       "id": "c06-p10-animal-left",
-      "name": "小动物厚立·左图双人款",
+      "name": "小动物厚立·克拉蕾、洛克茜",
       "category": "摆件",
       "acquisition": "sale",
       "characters": [
@@ -1798,7 +1798,7 @@
     },
     {
       "id": "c06-p15-wood-magnet-1",
-      "name": "天琴组木制冰箱贴·图示款1",
+      "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
@@ -1819,7 +1819,7 @@
     },
     {
       "id": "c06-p15-wood-magnet-2",
-      "name": "天琴组木制冰箱贴·图示款2",
+      "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
@@ -1840,7 +1840,7 @@
     },
     {
       "id": "c06-p15-wood-magnet-3",
-      "name": "天琴组木制冰箱贴·图示款3",
+      "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
@@ -1861,7 +1861,7 @@
     },
     {
       "id": "c06-p15-wood-magnet-4",
-      "name": "天琴组木制冰箱贴·图示款4",
+      "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
@@ -1882,7 +1882,7 @@
     },
     {
       "id": "c06-p15-wood-magnet-5",
-      "name": "天琴组木制冰箱贴·图示款5",
+      "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
@@ -1903,7 +1903,7 @@
     },
     {
       "id": "c06-p15-wood-magnet-6",
-      "name": "天琴组木制冰箱贴·图示款6",
+      "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
@@ -1924,7 +1924,7 @@
     },
     {
       "id": "c06-p15-wood-magnet-7",
-      "name": "天琴组木制冰箱贴·图示款7",
+      "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
@@ -1945,7 +1945,7 @@
     },
     {
       "id": "c06-p15-wood-magnet-8",
-      "name": "天琴组木制冰箱贴·图示款8",
+      "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "acquisition": "sale",
       "characters": [
