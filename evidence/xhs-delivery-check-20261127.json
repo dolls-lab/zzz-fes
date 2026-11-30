@@ -1,0 +1,173 @@
+{
+  "bytes": 9878316,
+  "files": 174,
+  "unpackedBytes": 12126646,
+  "sha256": "653e68f036f494dc19abcb13d171764bdd2eead4b4cf7ef4d6b4adce28d5b80c",
+  "zip": "绝区零FES-小红书小工具.zip",
+  "maxFiles": 200,
+  "productImages": 4211,
+  "atlasFiles": 144,
+  "crc": "passed",
+  "entry": "index.html",
+  "syntax": "ES2017 / Chrome 61 (static)",
+  "pending": [
+    "creator platform simulator",
+    "Android device",
+    "iOS device",
+    "Chrome 61 CSS/device performance"
+  ],
+  "date": "2026-11-27",
+  "fix": "Make real photos discoverable with a direct 查看实拍 button on confirmed product rows while preserving the original preview",
+  "skill": "minitool-zip-builder 1.11.1",
+  "skillUrl": "https://fe-static.xhscdn.com/minitool/20261117152455/minitool-zip-builder-1.11.1.skill",
+  "contract": "https://miniapp-sandbox.xiaohongshu.com/minitool/doc",
+  "directoryAudit": {
+    "status": "pass",
+    "warnings": [
+      "catalog.js is 2.24 MiB; review parse and memory cost"
+    ]
+  },
+  "zipAudit": {
+    "status": "pass",
+    "warnings": [
+      "ZIP exceeds recommended 2 MiB; final 9,878,316 bytes is below strict 10,000,000-byte limit",
+      "catalog.js is 2.24 MiB; review parse and memory cost"
+    ]
+  },
+  "tests": {
+    "unit": 163,
+    "artifact": 8,
+    "failed": 0
+  },
+  "fileLimitRegression": [
+    "200 files accepted",
+    "4215-file source directory rejected",
+    "4215-file ZIP rejected",
+    "failed file-count or size validation leaves existing ZIP intact",
+    "no directory entries or temporary ZIP left behind"
+  ],
+  "images": {
+    "logicalImages": 4211,
+    "atlasFiles": 144,
+    "maxAtlasSide": 768,
+    "sourceHashesUnchanged": true,
+    "sourceHashAggregate": "62f76ac2f76b51bc68ce02a5f8fd8df4afce17848663d64955b28e6a66f7a0d9",
+    "allCropsInBoundsAndNonOverlapping": true,
+    "visualSample": "8 crops compared with source thumbnails; passed"
+  },
+  "preview": {
+    "url": "http://127.0.0.1:4173/",
+    "ui": "Verified via built-in browser: latest 20261127-booth-characters entry; A08 Jane alias returns 3 products; grouping retains query; selecting 蕾米埃尔 returns 12 products; real photo loads at 340x640 with original preview available. At 390px viewport, dialog clientWidth and scrollWidth both 366px; temporary viewport reset. No personal test records written. Verified 20261127-photo-entry: product-row 查看实拍 opens A08 black lace card reference directly; pressed state is 实拍参考 and image complete at 340x640. Original preview remains switchable.",
+    "rootCause": "The previous preview server had stopped and the existing tab retained old page-refresh code. Restarted persistent loopback server and opened the latest same-origin page."
+  },
+  "personalData": "Excluded; browser records and container Storage remain local",
+  "originalArtwork": "Full-quality local Web images unchanged",
+  "changes": [
+    "13 product records corrected with a final user review overlay and matching source catalogues; 7 merchandise names corrected",
+    "Remove Coco and Fairy from person choices; keep creator-authored product titles; distinguish non-person designs from unrecognized people",
+    "Correct C05 stamp to Velina only; no Fairy tag or name suffix",
+    "Correct five A04 invitation-series products to Ellen; preserve full-set purchase unit",
+    "Merge Orphie and Magus browsing into 奥菲丝＆鬼火, retaining source-specific gift matching and official squad membership",
+    "Correct Cecilia badge and full-set participant; retain NPC in Other affiliation",
+    "Assign Sunbringer and her three forms to Roscaelifer based on official agent artwork; keep other three departments distinct",
+    "Replace refresh filter-reset with a guarded real page reload, awaiting the newest acknowledged state save; failure retains the page and unsaved state",
+    "Record mandatory latest-package build and validation after each modification in AGENTS.md",
+    "Add 372 reviewed real-photo crops for 12 booths without replacing the 4211 previews",
+    "Product image viewer defaults to preview; real photos are created only when selecting the reference button; no homepage photo loads",
+    "Preserve original JPEGs and original preview assets; compress reference-only upload atlases and enforce a strict 10000000-byte atomic package gate",
+    "Add independent booth-local character search and selection with IME/focus preservation; keep both grouping choices and original purchase units",
+    "Add direct 查看实拍 entry only for products with validated references; open first real photo without loading preview first; preserve normal thumbnail default"
+  ],
+  "names": {
+    "changed": 1174,
+    "evidenceCatalogues": 36,
+    "remainingNameNormalization": 0,
+    "unconfirmedPlaceholderNames": 16,
+    "audit": "evidence/product-name-corrections-20261126.json",
+    "rule": "Replace transcription placeholders in stored names; retain author titles/series and evidenced variant codes; stable IDs and business fields unchanged",
+    "userReviewed": 27,
+    "userIdentified": 11,
+    "unrecognizedLabel": "没认出来",
+    "userReview": "evidence/user-character-review-20261126.json"
+  },
+  "retention": "latest-only",
+  "removedPreviousArchives": [],
+  "roleReview": "evidence/user-character-corrections-20261127.json",
+  "affiliationEvidence": {
+    "officialAnnouncement": "https://zzz.mihoyo.com/news/167018",
+    "inspectedArtwork": "https://img2-tc.tapimg.com/moment/etag/FvsF9jv2MN65wb4J9RwU7bhbYnSL_20261023161255.png/_tap_ugc.jpg",
+    "observation": "Artwork shows 林德薇恩·挽昼 / 罗斯凯利法. Current game-client affiliation panel has not been read."
+  },
+  "ceciliaEvidence": {
+    "officialNameAndTeacher": "https://www.bilibili.com/opus/1166994012214657043",
+    "gameplayVisualReference": "https://news.17173.com/content/01312026/102649169.shtml",
+    "note": "Compared C05 original menu and crop with version-preview gameplay imagery; source menu misspells the name 莱西莉亚."
+  },
+  "refreshValidation": {
+    "tests": 8,
+    "implementation": "actual refreshPage, loadState/saveState and createXhsStorage",
+    "cases": [
+      "local full-state round trip",
+      "wait for native save acknowledgement",
+      "persist changes made during an outstanding save",
+      "repeated clicks reload once",
+      "retry after an unconfirmed save",
+      "write rejection retains records",
+      "timeout and late acknowledgement do not reload",
+      "failed reads and corrupt records are not overwritten",
+      "browser storage quota failure does not reload"
+    ],
+    "browser": "document navigation observed; favorite, wish, shopping quantity and note verified after reload",
+    "containerSimulator": "pending",
+    "android": "pending",
+    "ios": "pending"
+  },
+  "referenceImages": 372,
+  "referenceProducts": 372,
+  "referenceAtlasFiles": 26,
+  "realPhotos": {
+    "supplied": 54,
+    "sourceBytes": 248941585,
+    "usedPhotos": 36,
+    "statuses": {
+      "matched": 36,
+      "skipped": 11,
+      "duplicate": 7
+    },
+    "booths": 12,
+    "products": 372,
+    "crops": 372,
+    "originalPreviews": 4211,
+    "previewAtlasesUnchanged": true,
+    "sourcePhotosUnchanged": true,
+    "webMaxSide": 640,
+    "webQuality": 76,
+    "uploadProfile": {
+      "side": 208,
+      "quality": 38,
+      "maxSide": 768
+    },
+    "uploadAtlasFiles": 26,
+    "uploadImageBytes": 1209471,
+    "visualCompressionCheck": "evidence/real-photos-20261127/compression-check.jpg",
+    "mappingEvidence": [
+      "evidence/real-photos-20261127/matches-01-18.json",
+      "evidence/real-photos-20261127/matches-19-36.json",
+      "evidence/real-photos-20261127/matches-37-54.json"
+    ],
+    "rule": "Visual artwork and product type match required; ambiguous and badly obscured subjects skipped; duplicate views omitted; stable original purchase units and product IDs preserved."
+  },
+  "boothCharacterBrowsing": {
+    "search": "canonical role tags and aliases only",
+    "selection": "booth-local choices; changing role clears the text query",
+    "grouping": [
+      "category",
+      "character"
+    ],
+    "independentFromHomepage": true,
+    "imeCompositionPreserved": true,
+    "controlNodesPreserved": true,
+    "personalRecordsUnchanged": true,
+    "tests": 9
+  }
+}

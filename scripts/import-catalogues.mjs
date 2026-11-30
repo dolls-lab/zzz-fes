@@ -6,6 +6,7 @@ import { booths, eventInfo } from '../dist/data.js';
 import { normalizeCharacters } from '../dist/characters.js';
 import { applyRoleRereview } from './apply-role-rereview.mjs';
 import { applySaleUnitReview } from './apply-sale-unit-review.mjs';
+import { applyProductNames, recordProductNameCorrections } from './apply-product-names.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = async name => JSON.parse(await readFile(path.join(root, name), 'utf8'));
 const excluded = new Set(process.argv.slice(2).filter(a=>a.startsWith('--exclude=')).map(a=>a.slice(10)));
@@ -103,7 +104,7 @@ for (const entry of map.booths.filter(e=>e.verified && e.name)) {
 }
 booths.sort((a,b) => a.number.localeCompare(b.number));
 // Apply reviewed identity corrections separately from the literal source transcription.
-// This preserves the original titles, stable IDs, and audit trail across future imports.
+// Stable IDs and the audit trail remain intact; reviewed name normalization runs last.
 const characterAudit = await read('evidence/character-audit.json');
 const characterPatches = new Map(characterAudit.productPatches.map(p=>[p.id,p]));
 if (characterPatches.size !== characterAudit.productPatches.length) throw new Error('Duplicate character correction ID');
@@ -150,6 +151,7 @@ for (const id of characterPatches.keys()) if (!appliedCharacterPatches.has(id)) 
 for (const id of scopedCorrections.keys()) if (!appliedScopedCorrections.has(id)) throw new Error(`Scoped correction refers to missing product: ${id}`);
 await applyRoleRereview(booths);
 await applySaleUnitReview(booths);
+await recordProductNameCorrections(booths, applyProductNames(booths));
 const verified = booths.filter(b=>b.verification === 'verified');
 delete eventInfo.coverageNote;
 await writeFile(path.join(root,'dist/data.js'), '// 公开摊宣目录；核验状态逐条记录，未知字段不作猜测。\nexport const eventInfo = '+JSON.stringify(eventInfo,null,2)+';\n\nexport const booths = '+JSON.stringify(booths,null,2)+';\n');

@@ -13,7 +13,7 @@
   "products": [
     {
       "id": "b03-ls-net-badge-1",
-      "name": "绳网精选·双闪透色吧唧·紫发款",
+      "name": "绳网精选·双闪透色吧唧·薇薇安",
       "category": "徽章",
       "price": 15,
       "sourceImage": 1,
@@ -35,7 +35,7 @@
     },
     {
       "id": "b03-ls-net-badge-2",
-      "name": "绳网精选·双闪透色吧唧·白发红衣款",
+      "name": "绳网精选·双闪透色吧唧·叶瞬光",
       "category": "徽章",
       "price": 15,
       "sourceImage": 1,
@@ -117,7 +117,7 @@
     },
     {
       "id": "b03-ls-net-photo-1",
-      "name": "绳网精选·透色UV拍立得·白发红衣款",
+      "name": "绳网精选·透色UV拍立得·叶瞬光",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -139,7 +139,7 @@
     },
     {
       "id": "b03-ls-net-photo-2",
-      "name": "绳网精选·透色UV拍立得·紫发款",
+      "name": "绳网精选·透色UV拍立得·薇薇安",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -221,7 +221,7 @@
     },
     {
       "id": "b03-ls-net-postcard-1",
-      "name": "绳网精选·触感银明信片·白发红衣款",
+      "name": "绳网精选·触感银明信片·叶瞬光",
       "category": "明信片",
       "price": 7,
       "sourceImage": 1,
@@ -243,7 +243,7 @@
     },
     {
       "id": "b03-ls-net-postcard-2",
-      "name": "绳网精选·触感银明信片·紫发款",
+      "name": "绳网精选·触感银明信片·薇薇安",
       "category": "明信片",
       "price": 7,
       "sourceImage": 1,
@@ -325,7 +325,7 @@
     },
     {
       "id": "b03-ls-net-stand-1",
-      "name": "绳网精选·亚克力立牌·白发红衣款",
+      "name": "绳网精选·亚克力立牌·叶瞬光",
       "category": "立牌",
       "price": 35,
       "sourceImage": 1,
@@ -347,7 +347,7 @@
     },
     {
       "id": "b03-ls-net-stand-2",
-      "name": "绳网精选·亚克力立牌·紫发款",
+      "name": "绳网精选·亚克力立牌·薇薇安",
       "category": "立牌",
       "price": 35,
       "sourceImage": 1,
@@ -584,7 +584,7 @@
     },
     {
       "id": "b03-ls-fashion-badge-1",
-      "name": "新风尚·双闪吧唧·款01",
+      "name": "新风尚·双闪吧唧·千夏",
       "category": "徽章",
       "price": 12,
       "sourceImage": 1,
@@ -606,7 +606,7 @@
     },
     {
       "id": "b03-ls-fashion-badge-2",
-      "name": "新风尚·双闪吧唧·款02",
+      "name": "新风尚·双闪吧唧·南宫羽",
       "category": "徽章",
       "price": 12,
       "sourceImage": 1,
@@ -628,7 +628,7 @@
     },
     {
       "id": "b03-ls-fashion-badge-3",
-      "name": "新风尚·双闪吧唧·款03",
+      "name": "新风尚·双闪吧唧·薇薇安",
       "category": "徽章",
       "price": 12,
       "sourceImage": 1,
@@ -650,7 +650,7 @@
     },
     {
       "id": "b03-ls-fashion-badge-4",
-      "name": "新风尚·双闪吧唧·款04",
+      "name": "新风尚·双闪吧唧·雨果",
       "category": "徽章",
       "price": 12,
       "sourceImage": 1,
@@ -672,7 +672,7 @@
     },
     {
       "id": "b03-ls-fashion-badge-5",
-      "name": "新风尚·双闪吧唧·款05",
+      "name": "新风尚·双闪吧唧·赛维里安",
       "category": "徽章",
       "price": 12,
       "sourceImage": 1,
@@ -694,7 +694,7 @@
     },
     {
       "id": "b03-ls-fashion-postcard-1",
-      "name": "新风尚·触感银明信片·款01",
+      "name": "新风尚·触感银明信片·南宫羽",
       "category": "明信片",
       "price": 7,
       "sourceImage": 1,
@@ -716,7 +716,7 @@
     },
     {
       "id": "b03-ls-fashion-postcard-2",
-      "name": "新风尚·触感银明信片·款02",
+      "name": "新风尚·触感银明信片·薇薇安",
       "category": "明信片",
       "price": 7,
       "sourceImage": 1,
@@ -738,7 +738,7 @@
     },
     {
       "id": "b03-ls-fashion-postcard-3",
-      "name": "新风尚·触感银明信片·款03",
+      "name": "新风尚·触感银明信片·赛维里安",
       "category": "明信片",
       "price": 7,
       "sourceImage": 1,
@@ -760,7 +760,7 @@
     },
     {
       "id": "b03-ls-fashion-postcard-4",
-      "name": "新风尚·触感银明信片·款04",
+      "name": "新风尚·触感银明信片·雨果",
       "category": "明信片",
       "price": 7,
       "sourceImage": 1,
@@ -782,7 +782,7 @@
     },
     {
       "id": "b03-ls-fashion-postcard-5",
-      "name": "新风尚·触感银明信片·款05",
+      "name": "新风尚·触感银明信片·千夏",
       "category": "明信片",
       "price": 7,
       "sourceImage": 1,
@@ -804,7 +804,7 @@
     },
     {
       "id": "b03-ls-fashion-photo-1",
-      "name": "新风尚·透色UV拍立得·款01",
+      "name": "新风尚·透色UV拍立得·南宫羽",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -826,7 +826,7 @@
     },
     {
       "id": "b03-ls-fashion-photo-2",
-      "name": "新风尚·透色UV拍立得·款02",
+      "name": "新风尚·透色UV拍立得·薇薇安",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -848,7 +848,7 @@
     },
     {
       "id": "b03-ls-fashion-photo-3",
-      "name": "新风尚·透色UV拍立得·款03",
+      "name": "新风尚·透色UV拍立得·赛维里安",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -870,7 +870,7 @@
     },
     {
       "id": "b03-ls-fashion-photo-4",
-      "name": "新风尚·透色UV拍立得·款04",
+      "name": "新风尚·透色UV拍立得·雨果",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -892,7 +892,7 @@
     },
     {
       "id": "b03-ls-fashion-photo-5",
-      "name": "新风尚·透色UV拍立得·款05",
+      "name": "新风尚·透色UV拍立得·千夏",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -914,7 +914,7 @@
     },
     {
       "id": "b03-ls-street-badge-1",
-      "name": "街角与空洞之间·双闪吧唧·款01",
+      "name": "街角与空洞之间·双闪吧唧·艾莲",
       "category": "徽章",
       "price": 13,
       "sourceImage": 1,
@@ -936,7 +936,7 @@
     },
     {
       "id": "b03-ls-street-badge-2",
-      "name": "街角与空洞之间·双闪吧唧·款02",
+      "name": "街角与空洞之间·双闪吧唧·星见雅",
       "category": "徽章",
       "price": 13,
       "sourceImage": 1,
@@ -958,7 +958,7 @@
     },
     {
       "id": "b03-ls-street-badge-3",
-      "name": "街角与空洞之间·双闪吧唧·款03",
+      "name": "街角与空洞之间·双闪吧唧·莱卡恩",
       "category": "徽章",
       "price": 13,
       "sourceImage": 1,
@@ -980,7 +980,7 @@
     },
     {
       "id": "b03-ls-street-badge-4",
-      "name": "街角与空洞之间·双闪吧唧·款04",
+      "name": "街角与空洞之间·双闪吧唧·雨果",
       "category": "徽章",
       "price": 13,
       "sourceImage": 1,
@@ -1002,7 +1002,7 @@
     },
     {
       "id": "b03-ls-street-badge-5",
-      "name": "街角与空洞之间·双闪吧唧·款05",
+      "name": "街角与空洞之间·双闪吧唧·狛野真斗",
       "category": "徽章",
       "price": 13,
       "sourceImage": 1,
@@ -1018,13 +1018,18 @@
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
       "creatorName": "翎山重工",
       "characters": [
-        "莱特"
+        "狛野真斗"
       ],
-      "note": ""
+      "note": "",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/character-corrections-20261126.json",
+        "id": "b03-ls-street-badge-5"
+      }
     },
     {
       "id": "b03-ls-street-photo-1",
-      "name": "街角与空洞之间·透色UV拍立得·款01",
+      "name": "街角与空洞之间·透色UV拍立得·艾莲",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -1046,7 +1051,7 @@
     },
     {
       "id": "b03-ls-street-photo-2",
-      "name": "街角与空洞之间·透色UV拍立得·款02",
+      "name": "街角与空洞之间·透色UV拍立得·星见雅",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -1068,7 +1073,7 @@
     },
     {
       "id": "b03-ls-street-photo-3",
-      "name": "街角与空洞之间·透色UV拍立得·款03",
+      "name": "街角与空洞之间·透色UV拍立得·莱卡恩",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -1090,7 +1095,7 @@
     },
     {
       "id": "b03-ls-street-photo-4",
-      "name": "街角与空洞之间·透色UV拍立得·款04",
+      "name": "街角与空洞之间·透色UV拍立得·雨果",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -1112,7 +1117,7 @@
     },
     {
       "id": "b03-ls-street-photo-5",
-      "name": "街角与空洞之间·透色UV拍立得·款05",
+      "name": "街角与空洞之间·透色UV拍立得·狛野真斗",
       "category": "拍立得／卡片",
       "price": 5,
       "sourceImage": 1,
@@ -1128,13 +1133,18 @@
       "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
       "creatorName": "翎山重工",
       "characters": [
-        "莱特"
+        "狛野真斗"
       ],
-      "note": ""
+      "note": "",
+      "characterIdentification": "confirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/character-corrections-20261126.json",
+        "id": "b03-ls-street-photo-5"
+      }
     },
     {
       "id": "b03-ls-tv-magnet-1",
-      "name": "小电视的独家频道·PVC软胶冰箱贴·款01",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·叶瞬光",
       "category": "生活用品",
       "price": 40,
       "sourceImage": 1,
@@ -1156,7 +1166,7 @@
     },
     {
       "id": "b03-ls-tv-magnet-2",
-      "name": "小电视的独家频道·PVC软胶冰箱贴·款02",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·艾莲",
       "category": "生活用品",
       "price": 40,
       "sourceImage": 1,
@@ -1178,7 +1188,7 @@
     },
     {
       "id": "b03-ls-tv-magnet-3",
-      "name": "小电视的独家频道·PVC软胶冰箱贴·款03",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·蕾米埃尔",
       "category": "生活用品",
       "price": 40,
       "sourceImage": 1,
@@ -1200,7 +1210,7 @@
     },
     {
       "id": "b03-ls-tv-magnet-4",
-      "name": "小电视的独家频道·PVC软胶冰箱贴·款04",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·星见雅",
       "category": "生活用品",
       "price": 40,
       "sourceImage": 1,
@@ -1222,7 +1232,7 @@
     },
     {
       "id": "b03-ls-tv-magnet-5",
-      "name": "小电视的独家频道·PVC软胶冰箱贴·款05",
+      "name": "小电视的独家频道·PVC软胶冰箱贴·浅羽悠真",
       "category": "生活用品",
       "price": 40,
       "sourceImage": 1,

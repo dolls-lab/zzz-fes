@@ -1,10 +1,12 @@
 {
+  "bytes": 8661886,
+  "files": 148,
+  "unpackedBytes": 10848941,
+  "sha256": "a7931592943cd6f3d451bf955fd81feed97e0637ea1d08b2560e409c84e7db90",
   "zip": "绝区零FES-小红书小工具.zip",
-  "bytes": 9640152,
-  "files": 4215,
+  "maxFiles": 200,
   "productImages": 4211,
-  "unpackedBytes": 10606297,
-  "sha256": "90145b4a4ecdd422ba5d2eada1c35b99c6ead8fcff91311469baf6b66db7aa95",
+  "atlasFiles": 144,
   "crc": "passed",
   "entry": "index.html",
   "syntax": "ES2017 / Chrome 61 (static)",
@@ -15,38 +17,87 @@
     "Chrome 61 CSS/device performance"
   ],
   "date": "2026-11-26",
+  "fix": "Make collection summary shortcuts work, fully reset home filters, separate available/remaining/pending gifts and correct alternating gift shortfalls",
   "skill": "minitool-zip-builder 1.11.1",
   "skillUrl": "https://fe-static.xhscdn.com/minitool/20261117152455/minitool-zip-builder-1.11.1.skill",
   "contract": "https://miniapp-sandbox.xiaohongshu.com/minitool/doc",
   "directoryAudit": {
     "status": "pass",
-    "warnings": 0
+    "warnings": [
+      "catalog.js is 2.17 MiB; review parse and memory cost"
+    ]
   },
   "zipAudit": {
     "status": "pass",
     "warnings": [
-      "ZIP exceeds recommended 2 MiB, below hard 10 MiB limit"
+      "ZIP exceeds recommended 2 MiB, below hard 10 MiB limit",
+      "catalog.js is 2.17 MiB; review parse and memory cost"
     ]
   },
   "tests": {
-    "unit": 101,
-    "artifact": 5,
+    "unit": 133,
+    "artifact": 7,
     "failed": 0
   },
-  "web": {
+  "fileLimitRegression": [
+    "200 files accepted",
+    "4215-file source directory rejected",
+    "4215-file ZIP rejected",
+    "failed file-count or size validation leaves existing ZIP intact",
+    "no directory entries or temporary ZIP left behind"
+  ],
+  "images": {
+    "logicalImages": 4211,
+    "atlasFiles": 144,
+    "maxAtlasSide": 768,
+    "sourceHashesUnchanged": true,
+    "sourceHashAggregate": "62f76ac2f76b51bc68ce02a5f8fd8df4afce17848663d64955b28e6a66f7a0d9",
+    "allCropsInBoundsAndNonOverlapping": true,
+    "visualSample": "8 crops compared with source thumbnails; passed"
+  },
+  "preview": {
     "url": "http://127.0.0.1:4173/",
-    "navigation": [
-      "摊位图鉴",
-      "购物清单"
-    ],
-    "checks": [
-      "HTTP 200",
-      "Chrome search and detail",
-      "shopping dialog opens",
-      "removed My List entry",
-      "no console errors observed"
-    ]
+    "ui": "Local Web collection shortcuts, refresh from empty results and separate gift sections verified through Codex built-in browser at localhost:4173; test records removed. Not container acceptance.",
+    "report": "evidence/collections-gifts-ui-check-20261126.json",
+    "characterReviewUrl": "http://127.0.0.1:4175/",
+    "characterReviewUI": "Verified 27 numbered cards show matching new names/tags and all 27 images load"
   },
   "personalData": "Excluded; browser records and container Storage remain local",
-  "originalArtwork": "Preserved locally; unchanged source hashes; not included in public repository except required product crops"
+  "originalArtwork": "Full-quality local Web images unchanged",
+  "changes": [
+    "Correct C03 Robin and B03 Manato tags with durable source/import corrections",
+    "Persist 1174 corrected merchandise names in data and 36 source catalogue files; import normalization is idempotent",
+    "Use normalized names consistently for thumbnails, details, shopping, gifts, search and text exports",
+    "Wish and cart quantity actions update existing controls without rebuilding the detail page",
+    "Booths append automatically while scrolling in the Xiaohongshu edition; ordinary Web exposes all booths",
+    "Move Xiaohongshu modal close controls to the left and keep them sticky",
+    "Remove hero marketing copy, long shopping explanations, partial-role suffixes and add-product form",
+    "Keep fixed booth favorites; preserve legacy personal records and backups",
+    "Retain 148-file atlas package with unchanged 4211 source images",
+    "Applied numbered user review: 11 Chinese character tags and names, 16 unrecognized items; tentative Alice was not converted into a confirmed tag",
+    "Clickable favorite/wanted/owned summary shortcuts render actual selected booths or products, including set components, with in-place controls",
+    "Home refresh, all summary, atlas navigation and all-area selection clear filters, search timer and pagination while retaining personal records",
+    "Gift UI and exports separate available, unmet and pending rewards; superseded lower tiers are excluded while highest-only labels remain",
+    "Correct D01 alternating poster first-entitlement shortfall at 99 / 197.99 / 198 yuan"
+  ],
+  "names": {
+    "changed": 1174,
+    "evidenceCatalogues": 36,
+    "remainingNameNormalization": 0,
+    "unconfirmedPlaceholderNames": 16,
+    "audit": "evidence/product-name-corrections-20261126.json",
+    "rule": "Replace transcription placeholders in stored names; retain author titles/series and evidenced variant codes; stable IDs and business fields unchanged",
+    "userReviewed": 27,
+    "userIdentified": 11,
+    "unrecognizedLabel": "没认出来",
+    "userReview": "evidence/user-character-review-20261126.json"
+  },
+  "retention": "latest-only",
+  "removedPreviousArchives": [
+    "zzz-fes-minitool.zip",
+    "绝区零FES-小红书小工具-148文件修正版.zip",
+    "绝区零FES-小红书小工具-名称与交互修正版.zip",
+    "绝区零FES-小红书小工具-固定摊位版.zip",
+    "绝区零FES-小红书小工具-角色核对版.zip"
+  ]
 }

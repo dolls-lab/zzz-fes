@@ -3,6 +3,7 @@
 import { readFile, mkdir, writeFile, realpath, stat, copyFile, readdir, unlink } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = path.join(root, 'dist');
@@ -68,8 +69,9 @@ async function pruneGeneratedImages(directory, keep) {
   }
 }
 
-const [html, css, app, data, cartModule, giftModule, charactersModule, factionsModule, productTypesModule, productNotesModule] = await Promise.all(
-  ['index.html', 'style.css', 'app.js', 'data.js', 'cart.js', 'gift-rules.js', 'characters.js', 'factions.js', 'product-types.js', 'product-notes.js'].map(name => readFile(path.join(dist, name), 'utf8')),
+execFileSync('python3', ['scripts/build-photo-references.py', '--from-crops', '--web-only'], { cwd: root, stdio: 'inherit' });
+const [html, css, app, data, cartModule, giftModule, charactersModule, factionsModule, productTypesModule, productNotesModule, productNamesModule, photoReferencesModule] = await Promise.all(
+  ['index.html', 'style.css', 'app.js', 'data.js', 'cart.js', 'gift-rules.js', 'characters.js', 'factions.js', 'product-types.js', 'product-notes.js', 'product-names.js', 'photo-references.js'].map(name => readFile(path.join(dist, name), 'utf8')),
 );
 const importLine = /import\s*\{\s*eventInfo\s*,\s*booths\s*\}\s*from\s*['"]\.\/data\.js(?:\?v=[\w-]+)?['"];?/;
 if (!importLine.test(app)) throw new Error('未找到数据模块导入，停止打包以免产生不可用的离线文件。');
@@ -79,6 +81,8 @@ const { booths, eventInfo } = await import(pathToFileURL(path.join(dist, 'data.j
 if (!Array.isArray(booths)) throw new Error('data.js 必须导出摊位数组 booths。');
 if (await readFile(path.join(dist, 'data.js'), 'utf8') !== data) throw new Error('构建期间 data.js 已改变，请保存数据后重新构建。');
 const sources = new Set();
+const { photoReferences } = await import(pathToFileURL(path.join(dist, 'photo-references.js')).href);
+for (const [key, photos] of Object.entries(photoReferences)) for (const image of photos) sources.add(productImagePath(image, key));
 for (const booth of booths) {
   if (booth.products === undefined) continue;
   if (!Array.isArray(booth.products)) throw new Error(`摊位 ${booth.id || booth.name || '未知'} 的 products 必须是数组。`);
@@ -142,10 +146,10 @@ if (sources.size) {
   }
 }
 
-let bundledApp = app.replace(importLine, '').replace(/import\s*\{[^}]+\}\s*from\s*['"]\.\/(?:cart|gift-rules|characters|factions|product-types|product-notes)\.js(?:\?v=[\w-]+)?['"];?/g, '');
+let bundledApp = app.replace(importLine, '').replace(/import\s*\{[^}]+\}\s*from\s*['"]\.\/(?:cart|gift-rules|characters|factions|product-types|product-notes|product-names|photo-references)\.js(?:\?v=[\w-]+)?['"];?/g, '');
 if (/^import\s/m.test(bundledApp)) throw new Error('仍有未打包模块导入，停止生成离线文件。');
 if (declarationCount) bundledApp = bundledApp.replace(POSTER_DECLARATION, () => `const BUNDLED_POSTER_IMAGES = Object.freeze(${JSON.stringify(bundledPosters)});`);
-const localModules = [offlineData, charactersModule, factionsModule, productTypesModule, productNotesModule, cartModule, giftModule].map(source => source.replace(/import\s*\{[^}]+\}\s*from\s*['"]\.\/characters\.js(?:\?v=[\w-]+)?['"];?/g, '').replace(/export\s+(?=(?:const|function)\s)/g, '')).join('\n');
+const localModules = [offlineData, charactersModule, factionsModule, productTypesModule, productNotesModule, productNamesModule, cartModule, giftModule, photoReferencesModule].map(source => source.replace(/import\s*\{[^}]+\}\s*from\s*['"]\.\/characters\.js(?:\?v=[\w-]+)?['"];?/g, '').replace(/export\s+(?=(?:const|function)\s)/g, '')).join('\n');
 if (/^import\s/m.test(localModules)) throw new Error('本地模块仍有未打包依赖，停止生成离线文件。');
 const js = localModules + '\n' + bundledApp;
 const result = html

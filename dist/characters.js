@@ -2,6 +2,15 @@
 // Display names / product titles are not rewritten by this module.
 export const characterAliasGroups = [
   {
+    canonical: '塞西莉亚',
+    aliases: ['塞西莉亚', '莱西莉亚'],
+    scope: 'zzz-character-exact-label',
+    evidence: [{
+      url: 'https://www.bilibili.com/opus/1166994012214657043',
+      detail: '妄想天使官方账号称塞西莉亚老师；对照前瞻画面与C05原图38号，莱西莉亚是该菜单的误写。仅统一这一人物名称，不猜测其他相似音译。'
+    }]
+  },
+  {
     "canonical": "安比",
     "aliases": ["安比", "安比·德玛拉", "Anby", "Anby Demara"],
     "scope": "zzz-character-exact-label",
@@ -520,6 +529,7 @@ export const characterAliasGroups = [
     "canonical": "奥菲丝",
     "aliases": [
       "奥菲丝",
+      "奥菲斯",
       "Orphie"
     ],
     "scope": "zzz-character-exact-label",
@@ -529,7 +539,25 @@ export const characterAliasGroups = [
         "detail": "官方角色名奥菲丝&「鬼火」与Orphie & Magus并列；角色对白分别指称奥菲丝和鬼火。"
       }
     ],
-    "ambiguity": "仅将单独Orphie归奥菲丝。组合Orphie & Magus须作为多人角色拆分为奥菲丝、鬼火；本组不自动补鬼火。"
+    "ambiguity": "保留奥菲丝与鬼火各自的来源标签，按用户要求在浏览层合为一个角色选项；不为单人图补上另一位来源标签。"
+  },
+  {
+    "canonical": "鬼火",
+    "aliases": ["鬼火", "Magus"],
+    "scope": "zzz-character-exact-label",
+    "evidence": [{
+      "url": "https://zenless.hoyoverse.com/zh-cn/character",
+      "detail": "官方角色名奥菲丝&「鬼火」与Orphie & Magus并列；鬼火对应Magus。"
+    }]
+  },
+  {
+    "canonical": "奥菲丝＆鬼火",
+    "aliases": ["奥菲丝＆鬼火", "奥菲丝&鬼火", "奥菲丝&「鬼火」", "奥菲斯&鬼火", "Orphie & Magus"],
+    "scope": "zzz-agent-browsing-group",
+    "evidence": [{
+      "source": "user-request-20261127",
+      "detail": "用户要求鬼火与奥菲斯合并为同一角色选项；使用奥菲丝＆鬼火作为合并后的浏览名称，保留来源标签及精确商品规则。"
+    }]
   },
   {
     "canonical": "维琳娜",
@@ -740,7 +768,9 @@ for (const group of characterAliasGroups) {
 export function normalizeCharacter(value) {
   if (typeof value !== 'string') return '';
   const trimmed = value.normalize('NFKC').trim();
-  if (!trimmed) return '';
+  // Menu wording and a known AI symbol must not become person choices, including
+  // in legacy backups. This does not rewrite the author-provided product title.
+  if (!trimmed || ['没认出来', '可可', 'fairy'].includes(normalizeSearchText(trimmed))) return '';
   return characterAliasIndex.get(normalizeSearchText(trimmed))?.canonical || trimmed;
 }
 export function normalizeCharacters(values) {
@@ -784,6 +814,14 @@ export const characterIdentityGroups = [
     evidence: [{
       source: 'user-request-20261126',
       detail: '用户要求挽昼三个形态按同一个角色浏览；筛选、分组、角色显示与搜索统一为挽昼，具体商品款式仍保留来源标签。'
+    }]
+  },
+  {
+    identity: '奥菲丝＆鬼火',
+    forms: ['奥菲丝', '鬼火', '奥菲丝＆鬼火'],
+    evidence: [{
+      source: 'user-request-20261127',
+      detail: '按用户要求将奥菲丝与鬼火合为一个浏览选项；同图只显示一次，来源人物标签与精确满赠条件不合并。'
     }]
   }
 ];

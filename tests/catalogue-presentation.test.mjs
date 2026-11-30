@@ -6,6 +6,35 @@ import { calculateCart, randomOffer, charactersMatch } from '../dist/cart.js';
 import { matchesFactionCharacter } from '../dist/factions.js';
 import { readFile } from 'node:fs/promises';
 import { characterGroupsFor, matchesCharacterGroup } from '../dist/characters.js';
+import { applyRoleRereview } from '../scripts/apply-role-rereview.mjs';
+
+test('reviewed character corrections survive historical imports without renaming or splitting merchandise', async () => {
+  const expected = new Map([
+    ['c03-caisena-p11-gift-postcard-2', ['知更鸟']],
+    ['c03-caisena-p11-gift-postcard-set', ['卡芙卡', '知更鸟', '蕾米埃尔']],
+    ['b03-ls-street-badge-5', ['狛野真斗']],
+    ['b03-ls-street-photo-5', ['狛野真斗']],
+  ]);
+  const products = booths.flatMap(booth => booth.products);
+  assert.ok(products.every(product => ![...(product.characters || []), ...(product.optionsCharacters || [])].includes('星期日')));
+  const replay = structuredClone(booths);
+  for (const product of replay.flatMap(booth => booth.products)) if (expected.has(product.id)) product.characters = product.characters.map(name => name === '知更鸟' ? '星期日' : name);
+  await applyRoleRereview(replay);
+  const replayed = replay.flatMap(booth => booth.products);
+  for (const [id, names] of expected) {
+    const product = products.find(item => item.id === id);
+    const source = JSON.parse(await readFile(new URL(`../evidence/${product.sourceKey}/catalogue.json`, import.meta.url), 'utf8'));
+    const restored = replayed.find(item => item.id === id);
+    assert.deepEqual(product.characters, names);
+    assert.deepEqual(source.products.find(item => item.id === id).characters, names);
+    assert.deepEqual(restored.characters, names);
+    for (const field of ['id', 'name', 'price', 'unit', 'acquisition', 'image', 'note', 'componentIds']) assert.deepEqual(restored[field], product[field]);
+    assert.equal(matchesCharacterGroup(product, names[0]), true);
+    assert.equal(matchesCharacterGroup(product, '星期日'), false);
+    if (names.includes('知更鸟')) assert.equal(matchesFactionCharacter(product, '未明界域', '知更鸟'), true);
+  }
+  assert.deepEqual(characterGroupsFor(['星期日', '知更鸟']), ['星期日', '知更鸟'], 'Distinct people must not become global aliases');
+});
 
 test('recognition explanations are removed while useful conditions and personal notes remain', () => {
   const process = '原帖两件圆形制品作为兄妹 set 标价，未分别定价；不拆成两份售卖。照片可见圆形软面外观，未明示具体品类。定价见 menu-3。 原帖计价文字为丁尼，人民币售价及换算未经核实，不纳入人民币预算。';

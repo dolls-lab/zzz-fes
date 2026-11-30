@@ -23,7 +23,7 @@
   "products": [
     {
       "id": "c02-thoya-p00-free-card-1",
-      "name": "摊位活动·无料方卡·图示款1",
+      "name": "摊位活动·无料方卡·薇薇安、雨果、克拉蕾、诺姆、维琳娜",
       "category": "卡片",
       "price": null,
       "unit": "",
@@ -49,7 +49,7 @@
     },
     {
       "id": "c02-thoya-p00-free-card-2",
-      "name": "摊位活动·无料方卡·图示款2",
+      "name": "摊位活动·无料方卡·薇薇安",
       "category": "卡片",
       "price": null,
       "unit": "",
@@ -71,7 +71,7 @@
     },
     {
       "id": "c02-thoya-p00-free-card-3",
-      "name": "摊位活动·无料方卡·图示款3",
+      "name": "摊位活动·无料方卡·雨果",
       "category": "卡片",
       "price": null,
       "unit": "",
@@ -93,7 +93,7 @@
     },
     {
       "id": "c02-thoya-p00-free-card-4",
-      "name": "摊位活动·无料方卡·图示款4",
+      "name": "摊位活动·无料方卡·克拉蕾",
       "category": "卡片",
       "price": null,
       "unit": "",
@@ -115,7 +115,7 @@
     },
     {
       "id": "c02-thoya-p00-free-card-5",
-      "name": "摊位活动·无料方卡·图示款5",
+      "name": "摊位活动·无料方卡·诺姆",
       "category": "卡片",
       "price": null,
       "unit": "",
@@ -137,7 +137,7 @@
     },
     {
       "id": "c02-thoya-p00-free-card-6",
-      "name": "摊位活动·无料方卡·图示款6",
+      "name": "摊位活动·无料方卡·维琳娜",
       "category": "卡片",
       "price": null,
       "unit": "",
@@ -323,7 +323,7 @@
     },
     {
       "id": "c02-thoya-p02-clip-1",
-      "name": "茶杯邦布·PP夹·图示款1",
+      "name": "茶杯邦布·PP夹",
       "category": "生活用品",
       "price": 5,
       "unit": "",
@@ -345,7 +345,7 @@
     },
     {
       "id": "c02-thoya-p02-clip-2",
-      "name": "茶杯邦布·PP夹·图示款2",
+      "name": "茶杯邦布·PP夹",
       "category": "生活用品",
       "price": 5,
       "unit": "",
@@ -367,7 +367,7 @@
     },
     {
       "id": "c02-thoya-p02-clip-3",
-      "name": "茶杯邦布·PP夹·图示款3",
+      "name": "茶杯邦布·PP夹",
       "category": "生活用品",
       "price": 5,
       "unit": "",
@@ -389,7 +389,7 @@
     },
     {
       "id": "c02-thoya-p02-clip-4",
-      "name": "茶杯邦布·PP夹·图示款4",
+      "name": "茶杯邦布·PP夹",
       "category": "生活用品",
       "price": 5,
       "unit": "",
@@ -411,7 +411,7 @@
     },
     {
       "id": "c02-thoya-p02-clip-5",
-      "name": "茶杯邦布·PP夹·图示款5",
+      "name": "茶杯邦布·PP夹",
       "category": "生活用品",
       "price": 5,
       "unit": "",
@@ -433,7 +433,7 @@
     },
     {
       "id": "c02-thoya-p02-clip-6",
-      "name": "茶杯邦布·PP夹·图示款6",
+      "name": "茶杯邦布·PP夹",
       "category": "生活用品",
       "price": 5,
       "unit": "",
@@ -1214,7 +1214,7 @@
     },
     {
       "id": "c02-thoya-p10-badge-1",
-      "name": "虚狩系列·线稿烫色吧唧·图示款1",
+      "name": "虚狩系列·线稿烫色吧唧·星见雅",
       "category": "徽章",
       "price": 10,
       "unit": "",
@@ -1236,7 +1236,7 @@
     },
     {
       "id": "c02-thoya-p10-badge-2",
-      "name": "虚狩系列·线稿烫色吧唧·图示款2",
+      "name": "虚狩系列·线稿烫色吧唧·仪玄",
       "category": "徽章",
       "price": 10,
       "unit": "",
@@ -1258,7 +1258,7 @@
     },
     {
       "id": "c02-thoya-p10-badge-3",
-      "name": "虚狩系列·线稿烫色吧唧·图示款3",
+      "name": "虚狩系列·线稿烫色吧唧·叶瞬光",
       "category": "徽章",
       "price": 10,
       "unit": "",
@@ -1280,7 +1280,7 @@
     },
     {
       "id": "c02-thoya-p10-badge-4",
-      "name": "虚狩系列·线稿烫色吧唧·图示款4",
+      "name": "虚狩系列·线稿烫色吧唧·蕾米埃尔",
       "category": "徽章",
       "price": 10,
       "unit": "",
@@ -1409,7 +1409,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-1",
-      "name": "QQ人系列·QQ人立牌·图示款1",
+      "name": "QQ人系列·QQ人立牌·叶瞬光",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1432,7 +1432,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-2",
-      "name": "QQ人系列·QQ人立牌·图示款2",
+      "name": "QQ人系列·QQ人立牌·蕾米埃尔",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1455,7 +1455,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-3",
-      "name": "QQ人系列·QQ人立牌·图示款3",
+      "name": "QQ人系列·QQ人立牌·薇薇安",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1478,7 +1478,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-4",
-      "name": "QQ人系列·QQ人立牌·图示款4",
+      "name": "QQ人系列·QQ人立牌·青衣",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1501,7 +1501,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-5",
-      "name": "QQ人系列·QQ人立牌·图示款5",
+      "name": "QQ人系列·QQ人立牌·雨果",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1524,7 +1524,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-6",
-      "name": "QQ人系列·QQ人立牌·图示款6",
+      "name": "QQ人系列·QQ人立牌·比利",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1547,7 +1547,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-7",
-      "name": "QQ人系列·QQ人立牌·图示款7",
+      "name": "QQ人系列·QQ人立牌·浅羽悠真",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1570,7 +1570,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-8",
-      "name": "QQ人系列·QQ人立牌·图示款8",
+      "name": "QQ人系列·QQ人立牌·星见雅",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1593,7 +1593,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-9",
-      "name": "QQ人系列·QQ人立牌·图示款9",
+      "name": "QQ人系列·QQ人立牌·莱卡恩",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1616,7 +1616,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-10",
-      "name": "QQ人系列·QQ人立牌·图示款10",
+      "name": "QQ人系列·QQ人立牌·仪玄",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1639,7 +1639,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-11",
-      "name": "QQ人系列·QQ人立牌·图示款11",
+      "name": "QQ人系列·QQ人立牌·艾莲",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1662,7 +1662,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-12",
-      "name": "QQ人系列·QQ人立牌·图示款12",
+      "name": "QQ人系列·QQ人立牌·简·杜",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1685,7 +1685,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-13",
-      "name": "QQ人系列·QQ人立牌·图示款13",
+      "name": "QQ人系列·QQ人立牌·可琳",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1708,7 +1708,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-14",
-      "name": "QQ人系列·QQ人立牌·图示款14",
+      "name": "QQ人系列·QQ人立牌·蕾米埃尔",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1731,7 +1731,7 @@
     },
     {
       "id": "c02-thoya-p11-stand-15",
-      "name": "QQ人系列·QQ人立牌·图示款15",
+      "name": "QQ人系列·QQ人立牌·丽娜",
       "category": "摆件",
       "price": null,
       "unit": "",
@@ -1754,7 +1754,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-1",
-      "name": "QQ人系列·合影透卡·图示款1",
+      "name": "QQ人系列·合影透卡·薇薇安",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1776,7 +1776,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-2",
-      "name": "QQ人系列·合影透卡·图示款2",
+      "name": "QQ人系列·合影透卡·蕾米埃尔",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1798,7 +1798,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-3",
-      "name": "QQ人系列·合影透卡·图示款3",
+      "name": "QQ人系列·合影透卡·蕾米埃尔",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1820,7 +1820,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-4",
-      "name": "QQ人系列·合影透卡·图示款4",
+      "name": "QQ人系列·合影透卡·莱卡恩",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1842,7 +1842,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-5",
-      "name": "QQ人系列·合影透卡·图示款5",
+      "name": "QQ人系列·合影透卡·仪玄",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1864,7 +1864,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-6",
-      "name": "QQ人系列·合影透卡·图示款6",
+      "name": "QQ人系列·合影透卡·叶瞬光",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1886,7 +1886,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-7",
-      "name": "QQ人系列·合影透卡·图示款7",
+      "name": "QQ人系列·合影透卡·雨果",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1908,7 +1908,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-8",
-      "name": "QQ人系列·合影透卡·图示款8",
+      "name": "QQ人系列·合影透卡·比利",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1930,7 +1930,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-9",
-      "name": "QQ人系列·合影透卡·图示款9",
+      "name": "QQ人系列·合影透卡·青衣",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1952,7 +1952,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-10",
-      "name": "QQ人系列·合影透卡·图示款10",
+      "name": "QQ人系列·合影透卡·艾莲",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1974,7 +1974,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-11",
-      "name": "QQ人系列·合影透卡·图示款11",
+      "name": "QQ人系列·合影透卡·丽娜",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -1996,7 +1996,7 @@
     },
     {
       "id": "c02-thoya-p11-clear-card-12",
-      "name": "QQ人系列·合影透卡·图示款12",
+      "name": "QQ人系列·合影透卡·可琳",
       "category": "卡片",
       "price": 5,
       "unit": "",
@@ -3902,7 +3902,7 @@
     },
     {
       "id": "c02-thoya-p21-stand",
-      "name": "图21双人组（系列名待核）·立牌",
+      "name": "叶瞬光双人组·立牌",
       "category": "摆件",
       "price": 28,
       "unit": "",
@@ -3924,7 +3924,7 @@
     },
     {
       "id": "c02-thoya-p21-postcard",
-      "name": "图21双人组（系列名待核）·明信片",
+      "name": "叶瞬光双人组·明信片",
       "category": "明信片",
       "price": 5,
       "unit": "",
@@ -3946,7 +3946,7 @@
     },
     {
       "id": "c02-thoya-p21-badge",
-      "name": "图21双人组（系列名待核）·吧唧",
+      "name": "叶瞬光双人组·吧唧",
       "category": "徽章",
       "price": 12,
       "unit": "",
@@ -3968,7 +3968,7 @@
     },
     {
       "id": "c02-thoya-p21-set",
-      "name": "图21双人组（系列名待核）·SET",
+      "name": "叶瞬光双人组·SET",
       "category": "套装",
       "price": 40,
       "unit": "套",
@@ -4276,7 +4276,7 @@
     },
     {
       "id": "c02-thoya-p24-mini-1",
-      "name": "邦布群·小立牌·图示款1",
+      "name": "邦布群·小立牌",
       "category": "摆件",
       "price": 5,
       "unit": "",
@@ -4298,7 +4298,7 @@
     },
     {
       "id": "c02-thoya-p24-mini-2",
-      "name": "邦布群·小立牌·图示款2",
+      "name": "邦布群·小立牌",
       "category": "摆件",
       "price": 5,
       "unit": "",
@@ -4320,7 +4320,7 @@
     },
     {
       "id": "c02-thoya-p24-mini-3",
-      "name": "邦布群·小立牌·图示款3",
+      "name": "邦布群·小立牌",
       "category": "摆件",
       "price": 5,
       "unit": "",
@@ -4342,7 +4342,7 @@
     },
     {
       "id": "c02-thoya-p24-mini-4",
-      "name": "邦布群·小立牌·图示款4",
+      "name": "邦布群·小立牌",
       "category": "摆件",
       "price": 5,
       "unit": "",
@@ -4364,7 +4364,7 @@
     },
     {
       "id": "c02-thoya-p24-mini-5",
-      "name": "邦布群·小立牌·图示款5",
+      "name": "邦布群·小立牌",
       "category": "摆件",
       "price": 5,
       "unit": "",
@@ -4386,7 +4386,7 @@
     },
     {
       "id": "c02-thoya-p24-mini-6",
-      "name": "邦布群·小立牌·图示款6",
+      "name": "邦布群·小立牌",
       "category": "摆件",
       "price": 5,
       "unit": "",

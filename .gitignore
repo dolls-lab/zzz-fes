@@ -13,6 +13,11 @@ __pycache__/
 dist/assets/**/*
 !dist/assets/**/
 !dist/assets/**/products/**
+!dist/assets/reference-photos/*.webp
+# Original camera photos and local review/generation outputs stay on this workstation.
+images/
+output/
+evidence/real-photos-20261127/tmp-*/
 evidence/**/*.png
 evidence/**/*.jpg
 evidence/**/*.jpeg

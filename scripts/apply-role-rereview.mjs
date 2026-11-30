@@ -4,8 +4,8 @@ import { normalizeCharacters } from '../dist/characters.js';
 export async function applyRoleRereview(booths) {
   const products=new Map(booths.flatMap(booth=>booth.products).map(product=>[product.id,product]));
   let changed=0, reviewed=0;
-  for (const region of ['ab','cd']) {
-    const file=`evidence/role-rereview-${region}-20261126.json`;
+  // Later, explicitly reviewed corrections override the historical visual audit.
+  for (const file of ['evidence/role-rereview-ab-20261126.json', 'evidence/role-rereview-cd-20261126.json', 'evidence/character-corrections-20261126.json', 'evidence/user-character-review-20261126.json', 'evidence/user-character-corrections-20261127.json']) {
     const review=JSON.parse(await readFile(new URL(`../${file}`,import.meta.url),'utf8'));
     for (const entry of review.reviews) {
       const id=entry.id || entry.reviewedId;
@@ -21,6 +21,9 @@ export async function applyRoleRereview(booths) {
       } else product.characters=characters;
       product.characterIdentification=['non-character','no-character-image'].includes(entry.status) ? 'not-applicable' : entry.status==='not-shown' ? 'not-shown' : entry.status==='partial' ? 'partial' : ['confirmed','confirmed-selectable'].includes(entry.status) ? 'confirmed' : 'unconfirmed';
       product.characterReviewEvidence={file,id};
+      // A user's numbered review also replaces the earlier transcription title.
+      // Keep unresolved text out of characters: it is a label, not a person.
+      if (typeof entry.newName === 'string' && entry.newName) product.name=entry.newName;
       reviewed++;
     }
   }

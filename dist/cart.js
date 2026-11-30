@@ -125,7 +125,8 @@ export function evaluateGiftRules(cart, rules) {
       }
       let quantity = times * (reward.quantity || 1);
       if (Number.isInteger(reward.cap)) quantity = Math.min(quantity, reward.cap);
-      return { ...reward, amount, quantity, qualified: quantity > 0, missing: typeof reward.threshold === 'number' ? Math.max(0, toCents(reward.threshold) - amount) : null, unpriced: lines.filter(line => line.subtotal === null).length, priceConditional: bundleHintsForLines(lines).length > 0, pending: Boolean(rule.pending || reward.pending || bundleHintsForLines(lines).length), status: 'unmet' };
+      const firstThreshold = typeof reward.threshold === 'number' ? toCents(reward.threshold) * (reward.alternate === 'even' ? 2 : 1) : null;
+      return { ...reward, amount, quantity, qualified: quantity > 0, missing: firstThreshold === null ? null : Math.max(0, firstThreshold - amount), unpriced: lines.filter(line => line.subtotal === null).length, priceConditional: bundleHintsForLines(lines).length > 0, pending: Boolean(rule.pending || reward.pending || bundleHintsForLines(lines).length), status: 'unmet' };
     });
     let selected = rows.filter(row => row.qualified);
     if (rule.policy === 'highest' && selected.length) selected = [selected.at(-1)];

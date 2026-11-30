@@ -1,4 +1,4 @@
-// 公开摊宣目录；商品原名与角色标签分别保留。
+// 公开摊宣目录；商品名按已核实角色与作者系列整理。
 export const eventInfo = {
   "title": "绝区零 FES",
   "edition": "2026 · 布梦嘉年华",
@@ -1709,7 +1709,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-puppet-dark-blue-yellow",
-        "name": "丽都STYLE·甩甩人偶挂件·深蓝发黄眼款",
+        "name": "丽都STYLE·甩甩人偶挂件·浅羽悠真",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -1732,7 +1732,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-magnet-dark-blue-yellow",
-        "name": "丽都STYLE·亚克力冰箱贴·深蓝发黄眼款",
+        "name": "丽都STYLE·亚克力冰箱贴·浅羽悠真",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -1755,7 +1755,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-puppet-blue-green",
-        "name": "丽都STYLE·甩甩人偶挂件·蓝发绿眼款",
+        "name": "丽都STYLE·甩甩人偶挂件·铃",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -1778,7 +1778,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-magnet-blue-green",
-        "name": "丽都STYLE·亚克力冰箱贴·蓝发绿眼款",
+        "name": "丽都STYLE·亚克力冰箱贴·铃",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -1847,7 +1847,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-puppet-green-gold",
-        "name": "丽都STYLE·甩甩人偶挂件·绿发金眼款",
+        "name": "丽都STYLE·甩甩人偶挂件·莱特",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -1870,7 +1870,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-magnet-green-gold",
-        "name": "丽都STYLE·亚克力冰箱贴·绿发金眼款",
+        "name": "丽都STYLE·亚克力冰箱贴·莱特",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -1893,7 +1893,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-puppet-red-robot",
-        "name": "丽都STYLE·甩甩人偶挂件·红衣机器人款",
+        "name": "丽都STYLE·甩甩人偶挂件·比利",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -1916,7 +1916,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-magnet-red-robot",
-        "name": "丽都STYLE·亚克力冰箱贴·红衣机器人款",
+        "name": "丽都STYLE·亚克力冰箱贴·比利",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -1939,7 +1939,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-puppet-blond-heterochromia",
-        "name": "丽都STYLE·甩甩人偶挂件·金发异色瞳款",
+        "name": "丽都STYLE·甩甩人偶挂件·雨果",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -1962,7 +1962,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-magnet-blond-heterochromia",
-        "name": "丽都STYLE·亚克力冰箱贴·金发异色瞳款",
+        "name": "丽都STYLE·亚克力冰箱贴·雨果",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -1985,7 +1985,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-felt-board-dark-blue-yellow",
-        "name": "丽都STYLE·大毛毡板·深蓝发黄眼款（场限）",
+        "name": "丽都STYLE·大毛毡板·浅羽悠真（场限）",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -2008,7 +2008,7 @@ export const booths = [
       },
       {
         "id": "a01-p3-felt-board-blue-green",
-        "name": "丽都STYLE·大毛毡板·蓝发绿眼款（场限）",
+        "name": "丽都STYLE·大毛毡板·铃（场限）",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -2056,7 +2056,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-01",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款01",
+        "name": "迷你绝Q零·激推小吧唧·妮可",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2080,7 +2080,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-02",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款02",
+        "name": "迷你绝Q零·激推小吧唧·零号·安比",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2104,7 +2104,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-03",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款03",
+        "name": "迷你绝Q零·激推小吧唧·安比",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2128,7 +2128,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-04",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款04",
+        "name": "迷你绝Q零·激推小吧唧·星徽·比利",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2152,7 +2152,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-05",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款05",
+        "name": "迷你绝Q零·激推小吧唧·比利",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2176,7 +2176,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-06",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款06",
+        "name": "迷你绝Q零·激推小吧唧·猫又",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2200,7 +2200,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-07",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款07",
+        "name": "迷你绝Q零·激推小吧唧·莱卡恩",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2224,7 +2224,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-08",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款08",
+        "name": "迷你绝Q零·激推小吧唧·丽娜",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2248,7 +2248,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-09",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款09",
+        "name": "迷你绝Q零·激推小吧唧·艾莲",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2272,7 +2272,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-10",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款10",
+        "name": "迷你绝Q零·激推小吧唧·可琳",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2296,7 +2296,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-11",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款11",
+        "name": "迷你绝Q零·激推小吧唧·珂蕾妲",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2320,7 +2320,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-12",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款12",
+        "name": "迷你绝Q零·激推小吧唧·格莉丝",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2344,7 +2344,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-13",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款13",
+        "name": "迷你绝Q零·激推小吧唧·安东",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2368,7 +2368,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-14",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款14",
+        "name": "迷你绝Q零·激推小吧唧·本",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2392,7 +2392,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-15",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款15",
+        "name": "迷你绝Q零·激推小吧唧·浅羽悠真",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2416,7 +2416,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-16",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款16",
+        "name": "迷你绝Q零·激推小吧唧·星见雅",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2440,7 +2440,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-17",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款17",
+        "name": "迷你绝Q零·激推小吧唧·月城柳",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2464,7 +2464,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-18",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款18",
+        "name": "迷你绝Q零·激推小吧唧·苍角",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2488,7 +2488,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-19",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款19",
+        "name": "迷你绝Q零·激推小吧唧·朱鸢",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2512,7 +2512,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-20",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款20",
+        "name": "迷你绝Q零·激推小吧唧·青衣",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2536,7 +2536,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-21",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款21",
+        "name": "迷你绝Q零·激推小吧唧·赛斯",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2560,7 +2560,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-22",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款22",
+        "name": "迷你绝Q零·激推小吧唧·简·杜",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2584,7 +2584,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-23",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款23",
+        "name": "迷你绝Q零·激推小吧唧·哲",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2608,7 +2608,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-24",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款24",
+        "name": "迷你绝Q零·激推小吧唧·佩洛伊斯",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2637,7 +2637,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-25",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款25",
+        "name": "迷你绝Q零·激推小吧唧·铃",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2661,7 +2661,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-26",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款26",
+        "name": "迷你绝Q零·激推小吧唧·雨果",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2685,7 +2685,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-27",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款27",
+        "name": "迷你绝Q零·激推小吧唧·薇薇安",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2709,7 +2709,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-28",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款28",
+        "name": "迷你绝Q零·激推小吧唧·凯撒",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2733,7 +2733,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-29",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款29",
+        "name": "迷你绝Q零·激推小吧唧·派派",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2757,7 +2757,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-30",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款30",
+        "name": "迷你绝Q零·激推小吧唧·露西",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2781,7 +2781,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-31",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款31",
+        "name": "迷你绝Q零·激推小吧唧·柏妮思",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2805,7 +2805,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-32",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款32",
+        "name": "迷你绝Q零·激推小吧唧·波可娜",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2829,7 +2829,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-33",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款33",
+        "name": "迷你绝Q零·激推小吧唧·莱特",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2853,7 +2853,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-34",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款34",
+        "name": "迷你绝Q零·激推小吧唧·耀嘉音",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2877,7 +2877,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-35",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款35",
+        "name": "迷你绝Q零·激推小吧唧·伊芙琳",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2901,7 +2901,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-36",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款36",
+        "name": "迷你绝Q零·激推小吧唧·11号",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2925,7 +2925,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-37",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款37",
+        "name": "迷你绝Q零·激推小吧唧·奥菲丝",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2949,7 +2949,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-38",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款38",
+        "name": "迷你绝Q零·激推小吧唧·席德",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2973,7 +2973,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-39",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款39",
+        "name": "迷你绝Q零·激推小吧唧·扳机",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -2997,7 +2997,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-40",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款40",
+        "name": "迷你绝Q零·激推小吧唧·仪玄",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3021,7 +3021,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-41",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款41",
+        "name": "迷你绝Q零·激推小吧唧·叶瞬光",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3045,7 +3045,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-42",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款42",
+        "name": "迷你绝Q零·激推小吧唧·橘福福",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3069,7 +3069,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-43",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款43",
+        "name": "迷你绝Q零·激推小吧唧·潘引壶",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3093,7 +3093,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-44",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款44",
+        "name": "迷你绝Q零·激推小吧唧·浮波柚叶",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3117,7 +3117,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-45",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款45",
+        "name": "迷你绝Q零·激推小吧唧·爱丽丝",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3141,7 +3141,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-46",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款46",
+        "name": "迷你绝Q零·激推小吧唧·卢西娅",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3165,7 +3165,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-47",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款47",
+        "name": "迷你绝Q零·激推小吧唧·伊德海莉",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3189,7 +3189,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-48",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款48",
+        "name": "迷你绝Q零·激推小吧唧·狛野真斗",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3213,7 +3213,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-49",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款49",
+        "name": "迷你绝Q零·激推小吧唧·南宫羽",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3237,7 +3237,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-50",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款50",
+        "name": "迷你绝Q零·激推小吧唧·爱芮",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3261,7 +3261,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-51",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款51",
+        "name": "迷你绝Q零·激推小吧唧·爱芮",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3285,7 +3285,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-52",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款52",
+        "name": "迷你绝Q零·激推小吧唧·千夏",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3309,7 +3309,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-53",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款53",
+        "name": "迷你绝Q零·激推小吧唧·照",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3333,7 +3333,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-54",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款54",
+        "name": "迷你绝Q零·激推小吧唧·琉音",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3357,7 +3357,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-55",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款55",
+        "name": "迷你绝Q零·激推小吧唧·般岳",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3381,7 +3381,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-56",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款56",
+        "name": "迷你绝Q零·激推小吧唧·普罗米娅",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3405,7 +3405,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-57",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款57",
+        "name": "迷你绝Q零·激推小吧唧·菲欧妮",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3429,7 +3429,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-58",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款58",
+        "name": "迷你绝Q零·激推小吧唧·维琳娜",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3453,7 +3453,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-59",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款59",
+        "name": "迷你绝Q零·激推小吧唧·诺姆",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3477,7 +3477,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-60",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款60",
+        "name": "迷你绝Q零·激推小吧唧·希格莉德",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3501,7 +3501,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-61",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款61",
+        "name": "迷你绝Q零·激推小吧唧·蕾米埃尔",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3525,7 +3525,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-62",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款62",
+        "name": "迷你绝Q零·激推小吧唧·克拉蕾",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3549,7 +3549,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-63",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款63",
+        "name": "迷你绝Q零·激推小吧唧·洛克茜",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3573,7 +3573,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-64",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款64",
+        "name": "迷你绝Q零·激推小吧唧·挽昼",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3597,7 +3597,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-65",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款65",
+        "name": "迷你绝Q零·激推小吧唧·林德薇恩",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3621,7 +3621,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-66",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款66",
+        "name": "迷你绝Q零·激推小吧唧·德蕾琪娜",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3645,7 +3645,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-67",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款67",
+        "name": "迷你绝Q零·激推小吧唧·赛维里安",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3669,7 +3669,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-badge-68",
-        "name": "迷你绝Q零·激推小吧唧 · 原图款68",
+        "name": "迷你绝Q零·激推小吧唧·希希芙",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -3883,7 +3883,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-01",
-        "name": "迷你绝Q零·筹码币 · 原图款01",
+        "name": "迷你绝Q零·筹码币·铃",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -3907,7 +3907,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-02",
-        "name": "迷你绝Q零·筹码币 · 原图款02",
+        "name": "迷你绝Q零·筹码币·星见雅",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -3931,7 +3931,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-03",
-        "name": "迷你绝Q零·筹码币 · 原图款03",
+        "name": "迷你绝Q零·筹码币·月城柳",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -3955,7 +3955,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-04",
-        "name": "迷你绝Q零·筹码币 · 原图款04",
+        "name": "迷你绝Q零·筹码币·浅羽悠真",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -3979,7 +3979,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-05",
-        "name": "迷你绝Q零·筹码币 · 原图款05",
+        "name": "迷你绝Q零·筹码币·简·杜",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4003,7 +4003,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-06",
-        "name": "迷你绝Q零·筹码币 · 原图款06",
+        "name": "迷你绝Q零·筹码币·莱卡恩",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4027,7 +4027,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-07",
-        "name": "迷你绝Q零·筹码币 · 原图款07",
+        "name": "迷你绝Q零·筹码币·艾莲",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4051,7 +4051,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-08",
-        "name": "迷你绝Q零·筹码币 · 原图款08",
+        "name": "迷你绝Q零·筹码币·雨果",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4075,7 +4075,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-09",
-        "name": "迷你绝Q零·筹码币 · 原图款09",
+        "name": "迷你绝Q零·筹码币·薇薇安",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4099,7 +4099,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-10",
-        "name": "迷你绝Q零·筹码币 · 原图款10",
+        "name": "迷你绝Q零·筹码币·莱特",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4123,7 +4123,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-11",
-        "name": "迷你绝Q零·筹码币 · 原图款11",
+        "name": "迷你绝Q零·筹码币·仪玄",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4147,7 +4147,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-12",
-        "name": "迷你绝Q零·筹码币 · 原图款12",
+        "name": "迷你绝Q零·筹码币·叶瞬光",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4171,7 +4171,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-13",
-        "name": "迷你绝Q零·筹码币 · 原图款13",
+        "name": "迷你绝Q零·筹码币·浮波柚叶",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4195,7 +4195,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-14",
-        "name": "迷你绝Q零·筹码币 · 原图款14",
+        "name": "迷你绝Q零·筹码币·爱丽丝",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4219,7 +4219,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-15",
-        "name": "迷你绝Q零·筹码币 · 原图款15",
+        "name": "迷你绝Q零·筹码币·照",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4243,7 +4243,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-16",
-        "name": "迷你绝Q零·筹码币 · 原图款16",
+        "name": "迷你绝Q零·筹码币·耀嘉音",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4267,7 +4267,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-17",
-        "name": "迷你绝Q零·筹码币 · 原图款17",
+        "name": "迷你绝Q零·筹码币·伊芙琳",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4291,7 +4291,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-18",
-        "name": "迷你绝Q零·筹码币 · 原图款18",
+        "name": "迷你绝Q零·筹码币·千夏",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4315,7 +4315,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-19",
-        "name": "迷你绝Q零·筹码币 · 原图款19",
+        "name": "迷你绝Q零·筹码币·南宫羽",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4339,7 +4339,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-20",
-        "name": "迷你绝Q零·筹码币 · 原图款20",
+        "name": "迷你绝Q零·筹码币·爱芮",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4363,7 +4363,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-21",
-        "name": "迷你绝Q零·筹码币 · 原图款21",
+        "name": "迷你绝Q零·筹码币·维琳娜",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4387,7 +4387,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-22",
-        "name": "迷你绝Q零·筹码币 · 原图款22",
+        "name": "迷你绝Q零·筹码币·诺姆",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4411,7 +4411,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-23",
-        "name": "迷你绝Q零·筹码币 · 原图款23",
+        "name": "迷你绝Q零·筹码币·蕾米埃尔",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4435,7 +4435,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-24",
-        "name": "迷你绝Q零·筹码币 · 原图款24",
+        "name": "迷你绝Q零·筹码币·克拉蕾",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4459,7 +4459,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-25",
-        "name": "迷你绝Q零·筹码币 · 原图款25",
+        "name": "迷你绝Q零·筹码币·洛克茜",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4483,7 +4483,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-26",
-        "name": "迷你绝Q零·筹码币 · 原图款26",
+        "name": "迷你绝Q零·筹码币·菲欧妮",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4507,7 +4507,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-27",
-        "name": "迷你绝Q零·筹码币 · 原图款27",
+        "name": "迷你绝Q零·筹码币·赛维里安",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4531,7 +4531,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-28",
-        "name": "迷你绝Q零·筹码币 · 原图款28",
+        "name": "迷你绝Q零·筹码币·德蕾琪娜",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4555,7 +4555,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-29",
-        "name": "迷你绝Q零·筹码币 · 原图款29",
+        "name": "迷你绝Q零·筹码币·林德薇恩",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4579,7 +4579,7 @@ export const booths = [
       },
       {
         "id": "a01-p4-chip-30",
-        "name": "迷你绝Q零·筹码币 · 原图款30",
+        "name": "迷你绝Q零·筹码币·挽昼",
         "category": "筹码",
         "acquisition": "sale",
         "characters": [
@@ -4924,7 +4924,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-eye-badge-01",
-        "name": "明暗目·眼睛长条吧唧 · 原图款01",
+        "name": "明暗目·眼睛长条吧唧·蕾米埃尔",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -4948,7 +4948,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-eye-badge-02",
-        "name": "明暗目·眼睛长条吧唧 · 原图款02",
+        "name": "明暗目·眼睛长条吧唧·千夏",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -4972,7 +4972,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-eye-badge-03",
-        "name": "明暗目·眼睛长条吧唧 · 原图款03",
+        "name": "明暗目·眼睛长条吧唧·薇薇安",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -4996,7 +4996,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-eye-badge-04",
-        "name": "明暗目·眼睛长条吧唧 · 原图款04",
+        "name": "明暗目·眼睛长条吧唧·爱芮",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -5020,7 +5020,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-eye-badge-05",
-        "name": "明暗目·眼睛长条吧唧 · 原图款05",
+        "name": "明暗目·眼睛长条吧唧·雨果",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -5044,7 +5044,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-eye-badge-06",
-        "name": "明暗目·眼睛长条吧唧 · 原图款06",
+        "name": "明暗目·眼睛长条吧唧·南宫羽",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -5068,7 +5068,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-17-01",
-        "name": "明暗目·三变光栅卡（7×17cm） · 原图款01",
+        "name": "明暗目·三变光栅卡（7×17cm）·南宫羽",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5092,7 +5092,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-17-02",
-        "name": "明暗目·三变光栅卡（7×17cm） · 原图款02",
+        "name": "明暗目·三变光栅卡（7×17cm）·爱芮",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5116,7 +5116,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-17-03",
-        "name": "明暗目·三变光栅卡（7×17cm） · 原图款03",
+        "name": "明暗目·三变光栅卡（7×17cm）·千夏",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5140,7 +5140,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-17-04",
-        "name": "明暗目·三变光栅卡（7×17cm） · 原图款04",
+        "name": "明暗目·三变光栅卡（7×17cm）·蕾米埃尔",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5164,7 +5164,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-17-05",
-        "name": "明暗目·三变光栅卡（7×17cm） · 原图款05",
+        "name": "明暗目·三变光栅卡（7×17cm）·薇薇安",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5188,7 +5188,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-17-06",
-        "name": "明暗目·三变光栅卡（7×17cm） · 原图款06",
+        "name": "明暗目·三变光栅卡（7×17cm）·雨果",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5212,7 +5212,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-tear-card-set-01",
-        "name": "明暗目·撕拉小卡套组 · 原图款01",
+        "name": "明暗目·撕拉小卡套组·蕾米埃尔",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5236,7 +5236,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-tear-card-set-02",
-        "name": "明暗目·撕拉小卡套组 · 原图款02",
+        "name": "明暗目·撕拉小卡套组·千夏",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5260,7 +5260,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-tear-card-set-03",
-        "name": "明暗目·撕拉小卡套组 · 原图款03",
+        "name": "明暗目·撕拉小卡套组·薇薇安",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5284,7 +5284,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-tear-card-set-04",
-        "name": "明暗目·撕拉小卡套组 · 原图款04",
+        "name": "明暗目·撕拉小卡套组·爱芮",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5308,7 +5308,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-tear-card-set-05",
-        "name": "明暗目·撕拉小卡套组 · 原图款05",
+        "name": "明暗目·撕拉小卡套组·雨果",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5332,7 +5332,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-tear-card-set-06",
-        "name": "明暗目·撕拉小卡套组 · 原图款06",
+        "name": "明暗目·撕拉小卡套组·南宫羽",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5356,7 +5356,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-01",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款01",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·哲",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5380,7 +5380,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-02",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款02",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·铃",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5404,7 +5404,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-03",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款03",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·妮可",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5428,7 +5428,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-04",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款04",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·猫又",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5452,7 +5452,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-05",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款05",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·简·杜",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5476,7 +5476,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-06",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款06",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·丽娜",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5500,7 +5500,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-07",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款07",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·艾莲",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5524,7 +5524,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-08",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款08",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·莱卡恩",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5548,7 +5548,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-09",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款09",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·可琳",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -5572,7 +5572,7 @@ export const booths = [
       },
       {
         "id": "a01-p5-lenticular-175-10",
-        "name": "明暗目·三变光栅卡（7×17.5cm） · 原图款10",
+        "name": "明暗目·三变光栅卡（7×17.5cm）·青衣",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -10564,7 +10564,7 @@ export const booths = [
       },
       {
         "id": "a03-ch-band-1",
-        "name": "妄想结使小立牌·黑衣款",
+        "name": "妄想结使小立牌·挽昼",
         "sourceImage": 1,
         "price": 17.9,
         "category": "立牌",
@@ -11867,7 +11867,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-midsummer-badge-01",
-        "name": "仲夏晴光·双闪吧唧·款01",
+        "name": "仲夏晴光·双闪吧唧·赛维里安",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -11891,7 +11891,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-midsummer-badge-02",
-        "name": "仲夏晴光·双闪吧唧·款02",
+        "name": "仲夏晴光·双闪吧唧·浅羽悠真",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -11915,7 +11915,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-midsummer-acrylic-01",
-        "name": "仲夏晴光·亚克力立牌·款01",
+        "name": "仲夏晴光·亚克力立牌·赛维里安",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -11939,7 +11939,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-midsummer-acrylic-02",
-        "name": "仲夏晴光·亚克力立牌·款02",
+        "name": "仲夏晴光·亚克力立牌·浅羽悠真",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -11963,7 +11963,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-midsummer-postcard-01",
-        "name": "仲夏晴光·触感银明信片·款01",
+        "name": "仲夏晴光·触感银明信片·赛维里安",
         "category": "明信片",
         "acquisition": "sale",
         "characters": [
@@ -11987,7 +11987,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-midsummer-postcard-02",
-        "name": "仲夏晴光·触感银明信片·款02",
+        "name": "仲夏晴光·触感银明信片·浅羽悠真",
         "category": "明信片",
         "acquisition": "sale",
         "characters": [
@@ -12011,7 +12011,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-midsummer-wallart-01",
-        "name": "仲夏晴光·白画布挂画·款01",
+        "name": "仲夏晴光·白画布挂画·赛维里安",
         "category": "海报／挂画",
         "acquisition": "sale",
         "characters": [
@@ -12035,7 +12035,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-midsummer-wallart-02",
-        "name": "仲夏晴光·白画布挂画·款02",
+        "name": "仲夏晴光·白画布挂画·浅羽悠真",
         "category": "海报／挂画",
         "acquisition": "sale",
         "characters": [
@@ -12059,7 +12059,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-supper-badge-01",
-        "name": "最后的晚宴·双闪吧唧·款01",
+        "name": "最后的晚宴·双闪吧唧·赛维里安",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -12083,7 +12083,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-supper-badge-02",
-        "name": "最后的晚宴·双闪吧唧·款02",
+        "name": "最后的晚宴·双闪吧唧·浅羽悠真",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -12107,7 +12107,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-supper-polaroid-01",
-        "name": "最后的晚宴·逆向镭射拍立得·款01",
+        "name": "最后的晚宴·逆向镭射拍立得·赛维里安",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12131,7 +12131,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-supper-polaroid-02",
-        "name": "最后的晚宴·逆向镭射拍立得·款02",
+        "name": "最后的晚宴·逆向镭射拍立得·浅羽悠真",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12155,7 +12155,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-supper-clearcard-01",
-        "name": "最后的晚宴·亚克力透卡·款01",
+        "name": "最后的晚宴·亚克力透卡·赛维里安",
         "category": "透卡",
         "acquisition": "sale",
         "characters": [
@@ -12179,7 +12179,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-supper-clearcard-02",
-        "name": "最后的晚宴·亚克力透卡·款02",
+        "name": "最后的晚宴·亚克力透卡·浅羽悠真",
         "category": "透卡",
         "acquisition": "sale",
         "characters": [
@@ -12203,7 +12203,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-season-polaroid-01",
-        "name": "季隙·拍立得·款01",
+        "name": "季隙·拍立得·浅羽悠真",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12227,7 +12227,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-season-polaroid-02",
-        "name": "季隙·拍立得·款02",
+        "name": "季隙·拍立得·浅羽悠真",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12251,7 +12251,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-season-postcard-01",
-        "name": "季隙·触感银明信片·款01",
+        "name": "季隙·触感银明信片·浅羽悠真",
         "category": "明信片",
         "acquisition": "sale",
         "characters": [
@@ -12275,7 +12275,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-season-postcard-02",
-        "name": "季隙·触感银明信片·款02",
+        "name": "季隙·触感银明信片·浅羽悠真",
         "category": "明信片",
         "acquisition": "sale",
         "characters": [
@@ -12299,7 +12299,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-season-fridge-01",
-        "name": "季隙·冰箱贴摆件·款01",
+        "name": "季隙·冰箱贴摆件·浅羽悠真",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -12323,7 +12323,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-season-fridge-02",
-        "name": "季隙·冰箱贴摆件·款02",
+        "name": "季隙·冰箱贴摆件·浅羽悠真",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -12558,7 +12558,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-wonder-card-01",
-        "name": "Wonder·方卡·款01",
+        "name": "Wonder·方卡·雨果",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12582,7 +12582,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-wonder-card-02",
-        "name": "Wonder·方卡·款02",
+        "name": "Wonder·方卡·莱特",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12606,7 +12606,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-wonder-card-03",
-        "name": "Wonder·方卡·款03",
+        "name": "Wonder·方卡·浅羽悠真",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12630,7 +12630,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-wonder-card-04",
-        "name": "Wonder·方卡·款04",
+        "name": "Wonder·方卡·莱卡恩",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12654,7 +12654,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-one-badge-01",
-        "name": "the One·双闪吧唧·款01",
+        "name": "the One·双闪吧唧·星见雅",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -12678,7 +12678,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-one-badge-02",
-        "name": "the One·双闪吧唧·款02",
+        "name": "the One·双闪吧唧·艾莲",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -12702,7 +12702,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-one-polaroid-01",
-        "name": "the One·触感银拍立得·款01",
+        "name": "the One·触感银拍立得·赛维里安",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12726,10 +12726,12 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-one-polaroid-02",
-        "name": "the One·触感银拍立得·款02",
+        "name": "the One·触感银拍立得·浅羽悠真",
         "category": "拍立得／卡片",
         "acquisition": "sale",
-        "characters": [],
+        "characters": [
+          "浅羽悠真"
+        ],
         "price": 6,
         "unit": "张",
         "note": "原摊宣图3；图片为原图实际裁切，宣图示意以实物为准。原图未提供清晰可核对的中文角色名，按图示款号记录，角色待确认。",
@@ -12745,15 +12747,15 @@ export const booths = [
         "sourceKey": "a04-fangperson",
         "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
         "creatorName": "方person也",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "a04-fp-p3-one-polaroid-02"
         }
       },
       {
         "id": "a04-fp-p3-one-polaroid-03",
-        "name": "the One·触感银拍立得·款03",
+        "name": "the One·触感银拍立得·艾莲",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12777,7 +12779,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-one-polaroid-04",
-        "name": "the One·触感银拍立得·款04",
+        "name": "the One·触感银拍立得·星见雅",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -12801,7 +12803,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-01",
-        "name": "PVC摆件·普通款·款01",
+        "name": "PVC摆件·普通款·星见雅",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -12825,7 +12827,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-02",
-        "name": "PVC摆件·普通款·款02",
+        "name": "PVC摆件·普通款·浅羽悠真",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -12849,7 +12851,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-03",
-        "name": "PVC摆件·普通款·款03",
+        "name": "PVC摆件·普通款·哲",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -12873,7 +12875,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-04",
-        "name": "PVC摆件·普通款·款04",
+        "name": "PVC摆件·普通款·铃",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -12897,7 +12899,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-05",
-        "name": "PVC摆件·普通款·款05",
+        "name": "PVC摆件·普通款·莱特",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -12921,7 +12923,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-06",
-        "name": "PVC摆件·普通款·款06",
+        "name": "PVC摆件·普通款·简·杜",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -12945,7 +12947,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-07",
-        "name": "PVC摆件·普通款·款07",
+        "name": "PVC摆件·普通款·艾莲",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -12969,7 +12971,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-08",
-        "name": "PVC摆件·普通款·款08",
+        "name": "PVC摆件·普通款·莱卡恩",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -12993,7 +12995,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-09",
-        "name": "PVC摆件·普通款·款09",
+        "name": "PVC摆件·普通款·薇薇安",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13017,7 +13019,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-10",
-        "name": "PVC摆件·普通款·款10",
+        "name": "PVC摆件·普通款·雨果",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13041,7 +13043,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-11",
-        "name": "PVC摆件·普通款·款11",
+        "name": "PVC摆件·普通款·照",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13065,7 +13067,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-12",
-        "name": "PVC摆件·普通款·款12",
+        "name": "PVC摆件·普通款·浮波柚叶",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13089,7 +13091,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-pvc-13",
-        "name": "PVC摆件·普通款·款13",
+        "name": "PVC摆件·普通款·爱丽丝",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13137,7 +13139,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-summer-box-01",
-        "name": "悠悠夏日·亚克力盒子（单人）·款01",
+        "name": "悠悠夏日·亚克力盒子（单人）·浅羽悠真",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13161,7 +13163,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-summer-box-02",
-        "name": "悠悠夏日·亚克力盒子（单人）·款02",
+        "name": "悠悠夏日·亚克力盒子（单人）·雨果",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13185,7 +13187,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-summer-box-03",
-        "name": "悠悠夏日·亚克力盒子（单人）·款03",
+        "name": "悠悠夏日·亚克力盒子（单人）·莱卡恩",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13209,7 +13211,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-summer-box-04",
-        "name": "悠悠夏日·亚克力盒子（单人）·款04",
+        "name": "悠悠夏日·亚克力盒子（单人）·莱特",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -13317,7 +13319,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-gift-bag-01",
-        "name": "满38·白卡纸袋·款01",
+        "name": "满38·白卡纸袋·南宫羽、爱芮、千夏",
         "category": "生活用品",
         "acquisition": "gift",
         "characters": [
@@ -13343,7 +13345,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p3-gift-bag-02",
-        "name": "满38·白卡纸袋·款02",
+        "name": "满38·白卡纸袋·赛维里安、浅羽悠真",
         "category": "生活用品",
         "acquisition": "gift",
         "characters": [
@@ -13600,7 +13602,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-hatching-fridge-01",
-        "name": "天使孵化中·亚克力冰箱贴·款01",
+        "name": "天使孵化中·亚克力冰箱贴·南宫羽",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -13624,7 +13626,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-hatching-fridge-02",
-        "name": "天使孵化中·亚克力冰箱贴·款02",
+        "name": "天使孵化中·亚克力冰箱贴·千夏",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -13648,7 +13650,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-hatching-fridge-03",
-        "name": "天使孵化中·亚克力冰箱贴·款03",
+        "name": "天使孵化中·亚克力冰箱贴·爱芮",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -13672,7 +13674,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-hatching-fridge-04",
-        "name": "天使孵化中·亚克力冰箱贴·款04",
+        "name": "天使孵化中·亚克力冰箱贴·爱芮",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -13696,7 +13698,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-hatching-charm-01",
-        "name": "天使孵化中·仿拓麻歌子挂件·款01",
+        "name": "天使孵化中·仿拓麻歌子挂件·南宫羽",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -13720,7 +13722,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-hatching-charm-02",
-        "name": "天使孵化中·仿拓麻歌子挂件·款02",
+        "name": "天使孵化中·仿拓麻歌子挂件·千夏",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -13744,7 +13746,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-hatching-charm-03",
-        "name": "天使孵化中·仿拓麻歌子挂件·款03",
+        "name": "天使孵化中·仿拓麻歌子挂件·爱芮",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -13768,7 +13770,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-card-01",
-        "name": "妄想色心跳·对裱小卡·款01",
+        "name": "妄想色心跳·对裱小卡·千夏",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -13792,7 +13794,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-card-02",
-        "name": "妄想色心跳·对裱小卡·款02",
+        "name": "妄想色心跳·对裱小卡·爱芮",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -13816,7 +13818,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-card-03",
-        "name": "妄想色心跳·对裱小卡·款03",
+        "name": "妄想色心跳·对裱小卡·南宫羽",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -13840,7 +13842,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-clearcard-01",
-        "name": "妄想色心跳·爱心透卡·款01",
+        "name": "妄想色心跳·爱心透卡·爱芮",
         "category": "透卡",
         "acquisition": "sale",
         "characters": [
@@ -13864,7 +13866,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-clearcard-02",
-        "name": "妄想色心跳·爱心透卡·款02",
+        "name": "妄想色心跳·爱心透卡·南宫羽",
         "category": "透卡",
         "acquisition": "sale",
         "characters": [
@@ -13888,7 +13890,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-clearcard-03",
-        "name": "妄想色心跳·爱心透卡·款03",
+        "name": "妄想色心跳·爱心透卡·千夏",
         "category": "透卡",
         "acquisition": "sale",
         "characters": [
@@ -13912,7 +13914,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-stand-01",
-        "name": "妄想色心跳·亚克力立牌·款01",
+        "name": "妄想色心跳·亚克力立牌·千夏",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -13936,7 +13938,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-stand-02",
-        "name": "妄想色心跳·亚克力立牌·款02",
+        "name": "妄想色心跳·亚克力立牌·南宫羽",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -13960,7 +13962,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-stand-03",
-        "name": "妄想色心跳·亚克力立牌·款03",
+        "name": "妄想色心跳·亚克力立牌·爱芮",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14010,7 +14012,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-photostick-01",
-        "name": "妄想色心跳·Q版打卡棒·款01",
+        "name": "妄想色心跳·Q版打卡棒·千夏",
         "category": "拍照道具",
         "acquisition": "sale",
         "characters": [
@@ -14034,7 +14036,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-photostick-02",
-        "name": "妄想色心跳·Q版打卡棒·款02",
+        "name": "妄想色心跳·Q版打卡棒·爱芮",
         "category": "拍照道具",
         "acquisition": "sale",
         "characters": [
@@ -14058,7 +14060,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-heartbeat-photostick-03",
-        "name": "妄想色心跳·Q版打卡棒·款03",
+        "name": "妄想色心跳·Q版打卡棒·南宫羽",
         "category": "拍照道具",
         "acquisition": "sale",
         "characters": [
@@ -14082,7 +14084,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-badge-01",
-        "name": "限时邀约·双闪吧唧·款01",
+        "name": "限时邀约·双闪吧唧·爱丽丝",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -14106,11 +14108,11 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-badge-02",
-        "name": "限时邀约·双闪吧唧·款02",
+        "name": "限时邀约·双闪吧唧·艾莲",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
-          "格莉丝"
+          "艾莲"
         ],
         "price": 16,
         "unit": "枚",
@@ -14126,11 +14128,16 @@ export const booths = [
         },
         "sourceKey": "a04-fangperson",
         "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
-        "creatorName": "方person也"
+        "creatorName": "方person也",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a04-fp-p4-invite-badge-02"
+        }
       },
       {
         "id": "a04-fp-p4-invite-badge-03",
-        "name": "限时邀约·双闪吧唧·款03",
+        "name": "限时邀约·双闪吧唧·星见雅",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -14154,7 +14161,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-badge-04",
-        "name": "限时邀约·双闪吧唧·款04",
+        "name": "限时邀约·双闪吧唧·浮波柚叶",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -14178,7 +14185,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-badge-05",
-        "name": "限时邀约·双闪吧唧·款05",
+        "name": "限时邀约·双闪吧唧·薇薇安",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -14202,11 +14209,11 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-polaroid-01",
-        "name": "限时邀约·拍立得·款01",
+        "name": "限时邀约·拍立得·艾莲",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
-          "格莉丝"
+          "艾莲"
         ],
         "price": 6,
         "unit": "张",
@@ -14222,11 +14229,16 @@ export const booths = [
         },
         "sourceKey": "a04-fangperson",
         "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
-        "creatorName": "方person也"
+        "creatorName": "方person也",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a04-fp-p4-invite-polaroid-01"
+        }
       },
       {
         "id": "a04-fp-p4-invite-polaroid-02",
-        "name": "限时邀约·拍立得·款02",
+        "name": "限时邀约·拍立得·爱丽丝",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14250,7 +14262,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-polaroid-03",
-        "name": "限时邀约·拍立得·款03",
+        "name": "限时邀约·拍立得·薇薇安",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14274,7 +14286,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-polaroid-04",
-        "name": "限时邀约·拍立得·款04",
+        "name": "限时邀约·拍立得·浮波柚叶",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14298,7 +14310,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-polaroid-05",
-        "name": "限时邀约·拍立得·款05",
+        "name": "限时邀约·拍立得·星见雅",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14322,7 +14334,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-stand-01",
-        "name": "限时邀约·亚克力立牌·款01",
+        "name": "限时邀约·亚克力立牌·薇薇安",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14346,7 +14358,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-stand-02",
-        "name": "限时邀约·亚克力立牌·款02",
+        "name": "限时邀约·亚克力立牌·爱丽丝",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14370,7 +14382,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-stand-03",
-        "name": "限时邀约·亚克力立牌·款03",
+        "name": "限时邀约·亚克力立牌·浮波柚叶",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14394,11 +14406,11 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-stand-04",
-        "name": "限时邀约·亚克力立牌·款04",
+        "name": "限时邀约·亚克力立牌·艾莲",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
-          "格莉丝"
+          "艾莲"
         ],
         "price": 25,
         "unit": "个",
@@ -14414,11 +14426,16 @@ export const booths = [
         },
         "sourceKey": "a04-fangperson",
         "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
-        "creatorName": "方person也"
+        "creatorName": "方person也",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a04-fp-p4-invite-stand-04"
+        }
       },
       {
         "id": "a04-fp-p4-invite-stand-05",
-        "name": "限时邀约·亚克力立牌·款05",
+        "name": "限时邀约·亚克力立牌·星见雅",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14442,7 +14459,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-qstand-01",
-        "name": "限时邀约·Q版立牌·款01",
+        "name": "限时邀约·Q版立牌·星见雅",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14466,7 +14483,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-qstand-02",
-        "name": "限时邀约·Q版立牌·款02",
+        "name": "限时邀约·Q版立牌·浮波柚叶",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14490,11 +14507,11 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-qstand-03",
-        "name": "限时邀约·Q版立牌·款03",
+        "name": "限时邀约·Q版立牌·艾莲",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
-          "格莉丝"
+          "艾莲"
         ],
         "price": 10,
         "unit": "个",
@@ -14510,11 +14527,16 @@ export const booths = [
         },
         "sourceKey": "a04-fangperson",
         "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
-        "creatorName": "方person也"
+        "creatorName": "方person也",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a04-fp-p4-invite-qstand-03"
+        }
       },
       {
         "id": "a04-fp-p4-invite-qstand-04",
-        "name": "限时邀约·Q版立牌·款04",
+        "name": "限时邀约·Q版立牌·爱丽丝",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14538,7 +14560,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-qstand-05",
-        "name": "限时邀约·Q版立牌·款05",
+        "name": "限时邀约·Q版立牌·薇薇安",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14562,11 +14584,11 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-cardset-01",
-        "name": "限时邀约·小卡套组·款01",
+        "name": "限时邀约·小卡套组·艾莲",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
-          "格莉丝"
+          "艾莲"
         ],
         "price": 8,
         "unit": "套",
@@ -14582,11 +14604,16 @@ export const booths = [
         },
         "sourceKey": "a04-fangperson",
         "sourceUrl": "https://www.xiaohongshu.com/search_result/6b056287000000002203a3e6?xsec_token=ABh82yexlFrddlVJ3BR-su2j04RPCZJRqgOZqoWTSWL8E=&xsec_source=",
-        "creatorName": "方person也"
+        "creatorName": "方person也",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a04-fp-p4-invite-cardset-01"
+        }
       },
       {
         "id": "a04-fp-p4-invite-cardset-02",
-        "name": "限时邀约·小卡套组·款02",
+        "name": "限时邀约·小卡套组·浮波柚叶",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14610,7 +14637,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-cardset-03",
-        "name": "限时邀约·小卡套组·款03",
+        "name": "限时邀约·小卡套组·星见雅",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14634,7 +14661,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-cardset-04",
-        "name": "限时邀约·小卡套组·款04",
+        "name": "限时邀约·小卡套组·爱丽丝",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14658,7 +14685,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-invite-cardset-05",
-        "name": "限时邀约·小卡套组·款05",
+        "name": "限时邀约·小卡套组·薇薇安",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14682,7 +14709,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-card-01",
-        "name": "海岸绮梦·逆镭小卡·款01",
+        "name": "海岸绮梦·逆镭小卡·格莉丝",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14706,7 +14733,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-card-02",
-        "name": "海岸绮梦·逆镭小卡·款02",
+        "name": "海岸绮梦·逆镭小卡·薇薇安",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14730,7 +14757,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-card-03",
-        "name": "海岸绮梦·逆镭小卡·款03",
+        "name": "海岸绮梦·逆镭小卡·蕾米埃尔",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14754,7 +14781,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-card-04",
-        "name": "海岸绮梦·逆镭小卡·款04",
+        "name": "海岸绮梦·逆镭小卡·千夏",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14778,7 +14805,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-card-05",
-        "name": "海岸绮梦·逆镭小卡·款05",
+        "name": "海岸绮梦·逆镭小卡·叶瞬光",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -14802,7 +14829,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-stand-01",
-        "name": "海岸绮梦·满版立牌·款01",
+        "name": "海岸绮梦·满版立牌·格莉丝",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14826,7 +14853,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-stand-02",
-        "name": "海岸绮梦·满版立牌·款02",
+        "name": "海岸绮梦·满版立牌·薇薇安",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14850,7 +14877,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-stand-03",
-        "name": "海岸绮梦·满版立牌·款03",
+        "name": "海岸绮梦·满版立牌·叶瞬光",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14874,7 +14901,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-stand-04",
-        "name": "海岸绮梦·满版立牌·款04",
+        "name": "海岸绮梦·满版立牌·蕾米埃尔",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -14898,7 +14925,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-coast-stand-05",
-        "name": "海岸绮梦·满版立牌·款05",
+        "name": "海岸绮梦·满版立牌·千夏",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -15234,7 +15261,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-card-01",
-        "name": "天使来电·逆镭小卡·款01",
+        "name": "天使来电·逆镭小卡·南宫羽",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -15258,7 +15285,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-card-02",
-        "name": "天使来电·逆镭小卡·款02",
+        "name": "天使来电·逆镭小卡·爱芮",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -15282,7 +15309,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-card-03",
-        "name": "天使来电·逆镭小卡·款03",
+        "name": "天使来电·逆镭小卡·千夏",
         "category": "拍立得／卡片",
         "acquisition": "sale",
         "characters": [
@@ -15306,7 +15333,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-bag-01",
-        "name": "天使来电·果冻包·款01",
+        "name": "天使来电·果冻包·南宫羽",
         "category": "包袋",
         "acquisition": "sale",
         "characters": [
@@ -15330,7 +15357,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-bag-02",
-        "name": "天使来电·果冻包·款02",
+        "name": "天使来电·果冻包·千夏",
         "category": "包袋",
         "acquisition": "sale",
         "characters": [
@@ -15354,7 +15381,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-bag-03",
-        "name": "天使来电·果冻包·款03",
+        "name": "天使来电·果冻包·爱芮",
         "category": "包袋",
         "acquisition": "sale",
         "characters": [
@@ -15378,7 +15405,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-fridgestand-01",
-        "name": "天使来电·手机支架冰箱贴·款01",
+        "name": "天使来电·手机支架冰箱贴·千夏",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -15402,7 +15429,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-fridgestand-02",
-        "name": "天使来电·手机支架冰箱贴·款02",
+        "name": "天使来电·手机支架冰箱贴·爱芮",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -15426,7 +15453,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-fridgestand-03",
-        "name": "天使来电·手机支架冰箱贴·款03",
+        "name": "天使来电·手机支架冰箱贴·南宫羽",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -15474,7 +15501,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-charm-01",
-        "name": "天使来电·拓麻歌子挂件·款01",
+        "name": "天使来电·拓麻歌子挂件·千夏",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -15498,7 +15525,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-charm-02",
-        "name": "天使来电·拓麻歌子挂件·款02",
+        "name": "天使来电·拓麻歌子挂件·爱芮",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -15522,7 +15549,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-call-charm-03",
-        "name": "天使来电·拓麻歌子挂件·款03",
+        "name": "天使来电·拓麻歌子挂件·南宫羽",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -15546,7 +15573,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-free-arrival-01",
-        "name": "到摊无料·图示款01",
+        "name": "到摊无料·浅羽悠真",
         "category": "拍立得／卡片",
         "acquisition": "free",
         "characters": [
@@ -15570,7 +15597,7 @@ export const booths = [
       },
       {
         "id": "a04-fp-p4-free-arrival-02",
-        "name": "到摊无料·图示款02",
+        "name": "到摊无料·薇薇安",
         "category": "拍立得／卡片",
         "acquisition": "free",
         "characters": [
@@ -15972,7 +15999,7 @@ export const booths = [
       },
       {
         "id": "a05-yuya-p4-transfer-sheet-1",
-        "name": "妄想日常系列转印贴·图示左款",
+        "name": "妄想日常系列转印贴·爱芮、千夏、南宫羽",
         "category": "贴纸",
         "acquisition": "sale",
         "characters": [
@@ -15998,7 +16025,7 @@ export const booths = [
       },
       {
         "id": "a05-yuya-p4-transfer-sheet-2",
-        "name": "妄想日常系列转印贴·图示右款",
+        "name": "妄想日常系列转印贴·爱芮、千夏、南宫羽",
         "category": "贴纸",
         "acquisition": "sale",
         "characters": [
@@ -18385,7 +18412,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-1-1",
-        "name": "18 ON WORK·1.0迷你吧唧·图示款1",
+        "name": "18 ON WORK·1.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18410,7 +18437,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-1-2",
-        "name": "18 ON WORK·1.0迷你吧唧·图示款2",
+        "name": "18 ON WORK·1.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18435,7 +18462,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-1-3",
-        "name": "18 ON WORK·1.0迷你吧唧·图示款3",
+        "name": "18 ON WORK·1.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18460,7 +18487,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-1-4",
-        "name": "18 ON WORK·1.0迷你吧唧·图示款4",
+        "name": "18 ON WORK·1.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18485,7 +18512,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-1-5",
-        "name": "18 ON WORK·1.0迷你吧唧·图示款5",
+        "name": "18 ON WORK·1.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18510,7 +18537,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-1-6",
-        "name": "18 ON WORK·1.0迷你吧唧·图示款6",
+        "name": "18 ON WORK·1.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18559,7 +18586,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-2-1",
-        "name": "18 ON WORK·2.0迷你吧唧·图示款1",
+        "name": "18 ON WORK·2.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18584,7 +18611,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-2-2",
-        "name": "18 ON WORK·2.0迷你吧唧·图示款2",
+        "name": "18 ON WORK·2.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18609,7 +18636,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-2-3",
-        "name": "18 ON WORK·2.0迷你吧唧·图示款3",
+        "name": "18 ON WORK·2.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18634,7 +18661,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-2-4",
-        "name": "18 ON WORK·2.0迷你吧唧·图示款4",
+        "name": "18 ON WORK·2.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18659,7 +18686,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-2-5",
-        "name": "18 ON WORK·2.0迷你吧唧·图示款5",
+        "name": "18 ON WORK·2.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18684,7 +18711,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-2-6",
-        "name": "18 ON WORK·2.0迷你吧唧·图示款6",
+        "name": "18 ON WORK·2.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18709,7 +18736,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-2-7",
-        "name": "18 ON WORK·2.0迷你吧唧·图示款7",
+        "name": "18 ON WORK·2.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18758,7 +18785,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-3-1",
-        "name": "18 ON WORK·3.0迷你吧唧·图示款1",
+        "name": "18 ON WORK·3.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18783,7 +18810,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-3-2",
-        "name": "18 ON WORK·3.0迷你吧唧·图示款2",
+        "name": "18 ON WORK·3.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18808,7 +18835,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-3-3",
-        "name": "18 ON WORK·3.0迷你吧唧·图示款3",
+        "name": "18 ON WORK·3.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18833,7 +18860,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-3-4",
-        "name": "18 ON WORK·3.0迷你吧唧·图示款4",
+        "name": "18 ON WORK·3.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18858,7 +18885,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-3-5",
-        "name": "18 ON WORK·3.0迷你吧唧·图示款5",
+        "name": "18 ON WORK·3.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18883,7 +18910,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-boo-random-3-6",
-        "name": "18 ON WORK·3.0迷你吧唧·图示款6",
+        "name": "18 ON WORK·3.0迷你吧唧·邦布",
         "category": "徽章",
         "price": null,
         "unit": "抽",
@@ -18908,7 +18935,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-work-single-1",
-        "name": "18 ON WORK·2.0单布立牌·图示款1",
+        "name": "18 ON WORK·2.0单布立牌·邦布",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -18932,7 +18959,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-work-single-2",
-        "name": "18 ON WORK·2.0单布立牌·图示款2",
+        "name": "18 ON WORK·2.0单布立牌·邦布",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -18956,7 +18983,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-work-single-3",
-        "name": "18 ON WORK·2.0单布立牌·图示款3",
+        "name": "18 ON WORK·2.0单布立牌·邦布",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -18980,7 +19007,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-work-single-4",
-        "name": "18 ON WORK·2.0单布立牌·图示款4",
+        "name": "18 ON WORK·2.0单布立牌·邦布",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -19004,7 +19031,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-work-single-5",
-        "name": "18 ON WORK·2.0单布立牌·图示款5",
+        "name": "18 ON WORK·2.0单布立牌·邦布",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -19028,7 +19055,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-lowdps-single-1",
-        "name": "18 ON WORK·3.0单布立牌·图示款1",
+        "name": "18 ON WORK·3.0单布立牌·邦布",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -19052,7 +19079,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-lowdps-single-2",
-        "name": "18 ON WORK·3.0单布立牌·图示款2",
+        "name": "18 ON WORK·3.0单布立牌·邦布",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -19076,7 +19103,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-lowdps-single-3",
-        "name": "18 ON WORK·3.0单布立牌·图示款3",
+        "name": "18 ON WORK·3.0单布立牌·邦布",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -19100,7 +19127,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-sweet-stamp-1",
-        "name": "六分甜水果店·烫色邮票·图示款1",
+        "name": "六分甜水果店·烫色邮票·星见雅",
         "category": "卡片",
         "price": 3,
         "unit": "张",
@@ -19124,7 +19151,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-sweet-stamp-2",
-        "name": "六分甜水果店·烫色邮票·图示款2",
+        "name": "六分甜水果店·烫色邮票·艾莲",
         "category": "卡片",
         "price": 3,
         "unit": "张",
@@ -19148,7 +19175,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-sweet-stamp-3",
-        "name": "六分甜水果店·烫色邮票·图示款3",
+        "name": "六分甜水果店·烫色邮票·丽娜",
         "category": "卡片",
         "price": 3,
         "unit": "张",
@@ -19172,7 +19199,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p4-sweet-stamp-4",
-        "name": "六分甜水果店·烫色邮票·图示款4",
+        "name": "六分甜水果店·烫色邮票·柏妮思",
         "category": "卡片",
         "price": 3,
         "unit": "张",
@@ -19304,7 +19331,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-badge-1",
-        "name": "壳·双人图示款1·58亮银吧唧",
+        "name": "壳·耀嘉音、伊芙琳·58亮银吧唧",
         "category": "徽章",
         "price": 8,
         "unit": "",
@@ -19329,7 +19356,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-stamp-1",
-        "name": "壳·双人图示款1·烫色邮票",
+        "name": "壳·耀嘉音、伊芙琳·烫色邮票",
         "category": "卡片",
         "price": 3,
         "unit": "",
@@ -19354,7 +19381,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-charm-1",
-        "name": "壳·双人图示款1·实色板挂件",
+        "name": "壳·耀嘉音、伊芙琳·实色板挂件",
         "category": "挂件",
         "price": 15,
         "unit": "",
@@ -19379,7 +19406,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-badge-2",
-        "name": "壳·双人图示款2·58亮银吧唧",
+        "name": "壳·爱丽丝、浮波柚叶·58亮银吧唧",
         "category": "徽章",
         "price": 8,
         "unit": "",
@@ -19404,7 +19431,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-stamp-2",
-        "name": "壳·双人图示款2·烫色邮票",
+        "name": "壳·爱丽丝、浮波柚叶·烫色邮票",
         "category": "卡片",
         "price": 3,
         "unit": "",
@@ -19429,7 +19456,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-charm-2",
-        "name": "壳·双人图示款2·实色板挂件",
+        "name": "壳·爱丽丝、浮波柚叶·实色板挂件",
         "category": "挂件",
         "price": 15,
         "unit": "",
@@ -19454,7 +19481,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-badge-3",
-        "name": "壳·双人图示款3·58亮银吧唧",
+        "name": "壳·莱卡恩、雨果·58亮银吧唧",
         "category": "徽章",
         "price": 8,
         "unit": "",
@@ -19479,7 +19506,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-stamp-3",
-        "name": "壳·双人图示款3·烫色邮票",
+        "name": "壳·莱卡恩、雨果·烫色邮票",
         "category": "卡片",
         "price": 3,
         "unit": "",
@@ -19504,7 +19531,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-charm-3",
-        "name": "壳·双人图示款3·实色板挂件",
+        "name": "壳·莱卡恩、雨果·实色板挂件",
         "category": "挂件",
         "price": 15,
         "unit": "",
@@ -19529,7 +19556,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-badge-4",
-        "name": "壳·双人图示款4·58亮银吧唧",
+        "name": "壳·克拉蕾、洛克茜·58亮银吧唧",
         "category": "徽章",
         "price": 8,
         "unit": "",
@@ -19554,7 +19581,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-stamp-4",
-        "name": "壳·双人图示款4·烫色邮票",
+        "name": "壳·克拉蕾、洛克茜·烫色邮票",
         "category": "卡片",
         "price": 3,
         "unit": "",
@@ -19579,7 +19606,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-shell-charm-4",
-        "name": "壳·双人图示款4·实色板挂件",
+        "name": "壳·克拉蕾、洛克茜·实色板挂件",
         "category": "挂件",
         "price": 15,
         "unit": "",
@@ -19729,7 +19756,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p5-black-boo",
-        "name": "雪景系列·黑色邦布图示款",
+        "name": "雪景系列·黑色邦布",
         "category": "挂件",
         "price": 5,
         "unit": "",
@@ -20097,7 +20124,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-01-stand",
-        "name": "全员盲抽系列·哲（图示01）·拼图立牌（指定）",
+        "name": "全员盲抽系列·哲·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20121,7 +20148,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-01-badge",
-        "name": "全员盲抽系列·哲（图示01）·迷你吧唧",
+        "name": "全员盲抽系列·哲·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20146,7 +20173,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-01-card",
-        "name": "全员盲抽系列·哲（图示01）·镭射小卡（指定）",
+        "name": "全员盲抽系列·哲·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20170,7 +20197,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-02-stand",
-        "name": "全员盲抽系列·铃（图示02）·拼图立牌（指定）",
+        "name": "全员盲抽系列·铃·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20194,7 +20221,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-02-badge",
-        "name": "全员盲抽系列·铃（图示02）·迷你吧唧",
+        "name": "全员盲抽系列·铃·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20219,7 +20246,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-02-card",
-        "name": "全员盲抽系列·铃（图示02）·镭射小卡（指定）",
+        "name": "全员盲抽系列·铃·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20243,7 +20270,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-03-stand",
-        "name": "全员盲抽系列·妮可（图示03）·拼图立牌（指定）",
+        "name": "全员盲抽系列·妮可·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20267,7 +20294,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-03-badge",
-        "name": "全员盲抽系列·妮可（图示03）·迷你吧唧",
+        "name": "全员盲抽系列·妮可·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20292,7 +20319,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-03-card",
-        "name": "全员盲抽系列·妮可（图示03）·镭射小卡（指定）",
+        "name": "全员盲抽系列·妮可·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20316,7 +20343,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-04-stand",
-        "name": "全员盲抽系列·猫又（图示04）·拼图立牌（指定）",
+        "name": "全员盲抽系列·猫又·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20340,7 +20367,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-04-badge",
-        "name": "全员盲抽系列·猫又（图示04）·迷你吧唧",
+        "name": "全员盲抽系列·猫又·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20365,7 +20392,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-04-card",
-        "name": "全员盲抽系列·猫又（图示04）·镭射小卡（指定）",
+        "name": "全员盲抽系列·猫又·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20389,7 +20416,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-05-stand",
-        "name": "全员盲抽系列·比利（图示05）·拼图立牌（指定）",
+        "name": "全员盲抽系列·比利·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20413,7 +20440,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-05-badge",
-        "name": "全员盲抽系列·比利（图示05）·迷你吧唧",
+        "name": "全员盲抽系列·比利·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20438,7 +20465,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-05-card",
-        "name": "全员盲抽系列·比利（图示05）·镭射小卡（指定）",
+        "name": "全员盲抽系列·比利·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20462,7 +20489,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-06-stand",
-        "name": "全员盲抽系列·安比（图示06）·拼图立牌（指定）",
+        "name": "全员盲抽系列·安比·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20486,7 +20513,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-06-badge",
-        "name": "全员盲抽系列·安比（图示06）·迷你吧唧",
+        "name": "全员盲抽系列·安比·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20511,7 +20538,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-06-card",
-        "name": "全员盲抽系列·安比（图示06）·镭射小卡（指定）",
+        "name": "全员盲抽系列·安比·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20535,7 +20562,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-07-stand",
-        "name": "全员盲抽系列·莱卡恩（图示07）·拼图立牌（指定）",
+        "name": "全员盲抽系列·莱卡恩·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20559,7 +20586,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-07-badge",
-        "name": "全员盲抽系列·莱卡恩（图示07）·迷你吧唧",
+        "name": "全员盲抽系列·莱卡恩·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20584,7 +20611,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-07-card",
-        "name": "全员盲抽系列·莱卡恩（图示07）·镭射小卡（指定）",
+        "name": "全员盲抽系列·莱卡恩·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20608,7 +20635,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-08-stand",
-        "name": "全员盲抽系列·艾莲（图示08）·拼图立牌（指定）",
+        "name": "全员盲抽系列·艾莲·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20632,7 +20659,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-08-badge",
-        "name": "全员盲抽系列·艾莲（图示08）·迷你吧唧",
+        "name": "全员盲抽系列·艾莲·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20657,7 +20684,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-08-card",
-        "name": "全员盲抽系列·艾莲（图示08）·镭射小卡（指定）",
+        "name": "全员盲抽系列·艾莲·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20681,7 +20708,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-09-stand",
-        "name": "全员盲抽系列·丽娜（图示09）·拼图立牌（指定）",
+        "name": "全员盲抽系列·丽娜·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20705,7 +20732,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-09-badge",
-        "name": "全员盲抽系列·丽娜（图示09）·迷你吧唧",
+        "name": "全员盲抽系列·丽娜·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20730,7 +20757,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-09-card",
-        "name": "全员盲抽系列·丽娜（图示09）·镭射小卡（指定）",
+        "name": "全员盲抽系列·丽娜·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20754,7 +20781,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-10-stand",
-        "name": "全员盲抽系列·可琳（图示10）·拼图立牌（指定）",
+        "name": "全员盲抽系列·可琳·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20778,7 +20805,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-10-badge",
-        "name": "全员盲抽系列·可琳（图示10）·迷你吧唧",
+        "name": "全员盲抽系列·可琳·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20803,7 +20830,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-10-card",
-        "name": "全员盲抽系列·可琳（图示10）·镭射小卡（指定）",
+        "name": "全员盲抽系列·可琳·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20827,7 +20854,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-11-stand",
-        "name": "全员盲抽系列·珂蕾妲（图示11）·拼图立牌（指定）",
+        "name": "全员盲抽系列·珂蕾妲·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20851,7 +20878,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-11-badge",
-        "name": "全员盲抽系列·珂蕾妲（图示11）·迷你吧唧",
+        "name": "全员盲抽系列·珂蕾妲·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20876,7 +20903,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-11-card",
-        "name": "全员盲抽系列·珂蕾妲（图示11）·镭射小卡（指定）",
+        "name": "全员盲抽系列·珂蕾妲·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20900,7 +20927,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-12-stand",
-        "name": "全员盲抽系列·格莉丝（图示12）·拼图立牌（指定）",
+        "name": "全员盲抽系列·格莉丝·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20924,7 +20951,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-12-badge",
-        "name": "全员盲抽系列·格莉丝（图示12）·迷你吧唧",
+        "name": "全员盲抽系列·格莉丝·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -20949,7 +20976,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-12-card",
-        "name": "全员盲抽系列·格莉丝（图示12）·镭射小卡（指定）",
+        "name": "全员盲抽系列·格莉丝·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -20973,7 +21000,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-13-stand",
-        "name": "全员盲抽系列·本（图示13）·拼图立牌（指定）",
+        "name": "全员盲抽系列·本·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -20997,7 +21024,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-13-badge",
-        "name": "全员盲抽系列·本（图示13）·迷你吧唧",
+        "name": "全员盲抽系列·本·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21022,7 +21049,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-13-card",
-        "name": "全员盲抽系列·本（图示13）·镭射小卡（指定）",
+        "name": "全员盲抽系列·本·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21046,7 +21073,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-14-stand",
-        "name": "全员盲抽系列·安东（图示14）·拼图立牌（指定）",
+        "name": "全员盲抽系列·安东·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21070,7 +21097,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-14-badge",
-        "name": "全员盲抽系列·安东（图示14）·迷你吧唧",
+        "name": "全员盲抽系列·安东·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21095,7 +21122,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-14-card",
-        "name": "全员盲抽系列·安东（图示14）·镭射小卡（指定）",
+        "name": "全员盲抽系列·安东·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21119,7 +21146,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-15-stand",
-        "name": "全员盲抽系列·朱鸢（图示15）·拼图立牌（指定）",
+        "name": "全员盲抽系列·朱鸢·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21143,7 +21170,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-15-badge",
-        "name": "全员盲抽系列·朱鸢（图示15）·迷你吧唧",
+        "name": "全员盲抽系列·朱鸢·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21168,7 +21195,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-15-card",
-        "name": "全员盲抽系列·朱鸢（图示15）·镭射小卡（指定）",
+        "name": "全员盲抽系列·朱鸢·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21192,7 +21219,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-16-stand",
-        "name": "全员盲抽系列·青衣（图示16）·拼图立牌（指定）",
+        "name": "全员盲抽系列·青衣·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21216,7 +21243,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-16-badge",
-        "name": "全员盲抽系列·青衣（图示16）·迷你吧唧",
+        "name": "全员盲抽系列·青衣·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21241,7 +21268,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-16-card",
-        "name": "全员盲抽系列·青衣（图示16）·镭射小卡（指定）",
+        "name": "全员盲抽系列·青衣·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21265,7 +21292,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-17-stand",
-        "name": "全员盲抽系列·简（图示17）·拼图立牌（指定）",
+        "name": "全员盲抽系列·赛斯·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21304,7 +21331,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-17-badge",
-        "name": "全员盲抽系列·简（图示17）·迷你吧唧",
+        "name": "全员盲抽系列·赛斯·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21344,7 +21371,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-17-card",
-        "name": "全员盲抽系列·简（图示17）·镭射小卡（指定）",
+        "name": "全员盲抽系列·赛斯·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21383,7 +21410,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-18-stand",
-        "name": "全员盲抽系列·赛斯（图示18）·拼图立牌（指定）",
+        "name": "全员盲抽系列·简·杜·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21407,7 +21434,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-18-badge",
-        "name": "全员盲抽系列·赛斯（图示18）·迷你吧唧",
+        "name": "全员盲抽系列·简·杜·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21432,7 +21459,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-18-card",
-        "name": "全员盲抽系列·赛斯（图示18）·镭射小卡（指定）",
+        "name": "全员盲抽系列·简·杜·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21456,7 +21483,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-19-stand",
-        "name": "全员盲抽系列·凯撒（图示19）·拼图立牌（指定）",
+        "name": "全员盲抽系列·凯撒·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21480,7 +21507,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-19-badge",
-        "name": "全员盲抽系列·凯撒（图示19）·迷你吧唧",
+        "name": "全员盲抽系列·凯撒·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21505,7 +21532,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-19-card",
-        "name": "全员盲抽系列·凯撒（图示19）·镭射小卡（指定）",
+        "name": "全员盲抽系列·凯撒·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21529,7 +21556,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-20-stand",
-        "name": "全员盲抽系列·露西（图示20）·拼图立牌（指定）",
+        "name": "全员盲抽系列·露西·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21553,7 +21580,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-20-badge",
-        "name": "全员盲抽系列·露西（图示20）·迷你吧唧",
+        "name": "全员盲抽系列·露西·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21578,7 +21605,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-20-card",
-        "name": "全员盲抽系列·露西（图示20）·镭射小卡（指定）",
+        "name": "全员盲抽系列·露西·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21602,7 +21629,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-21-stand",
-        "name": "全员盲抽系列·派派（图示21）·拼图立牌（指定）",
+        "name": "全员盲抽系列·派派·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21626,7 +21653,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-21-badge",
-        "name": "全员盲抽系列·派派（图示21）·迷你吧唧",
+        "name": "全员盲抽系列·派派·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21651,7 +21678,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-21-card",
-        "name": "全员盲抽系列·派派（图示21）·镭射小卡（指定）",
+        "name": "全员盲抽系列·派派·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21675,7 +21702,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-22-stand",
-        "name": "全员盲抽系列·莱特（图示22）·拼图立牌（指定）",
+        "name": "全员盲抽系列·莱特·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21699,7 +21726,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-22-badge",
-        "name": "全员盲抽系列·莱特（图示22）·迷你吧唧",
+        "name": "全员盲抽系列·莱特·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21724,7 +21751,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-22-card",
-        "name": "全员盲抽系列·莱特（图示22）·镭射小卡（指定）",
+        "name": "全员盲抽系列·莱特·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21748,7 +21775,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-23-stand",
-        "name": "全员盲抽系列·柏妮思（图示23）·拼图立牌（指定）",
+        "name": "全员盲抽系列·柏妮思·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21772,7 +21799,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-23-badge",
-        "name": "全员盲抽系列·柏妮思（图示23）·迷你吧唧",
+        "name": "全员盲抽系列·柏妮思·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21797,7 +21824,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-23-card",
-        "name": "全员盲抽系列·柏妮思（图示23）·镭射小卡（指定）",
+        "name": "全员盲抽系列·柏妮思·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21821,7 +21848,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-24-stand",
-        "name": "全员盲抽系列·波可娜（图示24）·拼图立牌（指定）",
+        "name": "全员盲抽系列·波可娜·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21845,7 +21872,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-24-badge",
-        "name": "全员盲抽系列·波可娜（图示24）·迷你吧唧",
+        "name": "全员盲抽系列·波可娜·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21870,7 +21897,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-24-card",
-        "name": "全员盲抽系列·波可娜（图示24）·镭射小卡（指定）",
+        "name": "全员盲抽系列·波可娜·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21894,7 +21921,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-25-stand",
-        "name": "全员盲抽系列·星见雅（图示25）·拼图立牌（指定）",
+        "name": "全员盲抽系列·星见雅·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21918,7 +21945,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-25-badge",
-        "name": "全员盲抽系列·星见雅（图示25）·迷你吧唧",
+        "name": "全员盲抽系列·星见雅·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -21943,7 +21970,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-25-card",
-        "name": "全员盲抽系列·星见雅（图示25）·镭射小卡（指定）",
+        "name": "全员盲抽系列·星见雅·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -21967,7 +21994,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-26-stand",
-        "name": "全员盲抽系列·浅羽悠真（图示26）·拼图立牌（指定）",
+        "name": "全员盲抽系列·浅羽悠真·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -21991,7 +22018,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-26-badge",
-        "name": "全员盲抽系列·浅羽悠真（图示26）·迷你吧唧",
+        "name": "全员盲抽系列·浅羽悠真·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22016,7 +22043,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-26-card",
-        "name": "全员盲抽系列·浅羽悠真（图示26）·镭射小卡（指定）",
+        "name": "全员盲抽系列·浅羽悠真·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22040,7 +22067,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-27-stand",
-        "name": "全员盲抽系列·月城柳（图示27）·拼图立牌（指定）",
+        "name": "全员盲抽系列·月城柳·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22064,7 +22091,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-27-badge",
-        "name": "全员盲抽系列·月城柳（图示27）·迷你吧唧",
+        "name": "全员盲抽系列·月城柳·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22089,7 +22116,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-27-card",
-        "name": "全员盲抽系列·月城柳（图示27）·镭射小卡（指定）",
+        "name": "全员盲抽系列·月城柳·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22113,7 +22140,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-28-stand",
-        "name": "全员盲抽系列·苍角（图示28）·拼图立牌（指定）",
+        "name": "全员盲抽系列·苍角·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22137,7 +22164,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-28-badge",
-        "name": "全员盲抽系列·苍角（图示28）·迷你吧唧",
+        "name": "全员盲抽系列·苍角·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22162,7 +22189,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-28-card",
-        "name": "全员盲抽系列·苍角（图示28）·镭射小卡（指定）",
+        "name": "全员盲抽系列·苍角·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22186,7 +22213,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-29-stand",
-        "name": "全员盲抽系列·11号（图示29）·拼图立牌（指定）",
+        "name": "全员盲抽系列·11号·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22210,7 +22237,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-29-badge",
-        "name": "全员盲抽系列·11号（图示29）·迷你吧唧",
+        "name": "全员盲抽系列·11号·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22235,7 +22262,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-29-card",
-        "name": "全员盲抽系列·11号（图示29）·镭射小卡（指定）",
+        "name": "全员盲抽系列·11号·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22259,7 +22286,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-30-stand",
-        "name": "全员盲抽系列·零号·安比（图示30）·拼图立牌（指定）",
+        "name": "全员盲抽系列·零号·安比·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22283,7 +22310,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-30-badge",
-        "name": "全员盲抽系列·零号·安比（图示30）·迷你吧唧",
+        "name": "全员盲抽系列·零号·安比·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22308,7 +22335,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-30-card",
-        "name": "全员盲抽系列·零号·安比（图示30）·镭射小卡（指定）",
+        "name": "全员盲抽系列·零号·安比·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22332,7 +22359,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-31-stand",
-        "name": "全员盲抽系列·扳机（图示31）·拼图立牌（指定）",
+        "name": "全员盲抽系列·扳机·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22356,7 +22383,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-31-badge",
-        "name": "全员盲抽系列·扳机（图示31）·迷你吧唧",
+        "name": "全员盲抽系列·扳机·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22381,7 +22408,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-31-card",
-        "name": "全员盲抽系列·扳机（图示31）·镭射小卡（指定）",
+        "name": "全员盲抽系列·扳机·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22405,7 +22432,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-32-stand",
-        "name": "全员盲抽系列·伊芙琳（图示32）·拼图立牌（指定）",
+        "name": "全员盲抽系列·伊芙琳·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22429,7 +22456,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-32-badge",
-        "name": "全员盲抽系列·伊芙琳（图示32）·迷你吧唧",
+        "name": "全员盲抽系列·伊芙琳·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22454,7 +22481,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-32-card",
-        "name": "全员盲抽系列·伊芙琳（图示32）·镭射小卡（指定）",
+        "name": "全员盲抽系列·伊芙琳·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22478,7 +22505,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-33-stand",
-        "name": "全员盲抽系列·耀嘉音（图示33）·拼图立牌（指定）",
+        "name": "全员盲抽系列·耀嘉音·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22502,7 +22529,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-33-badge",
-        "name": "全员盲抽系列·耀嘉音（图示33）·迷你吧唧",
+        "name": "全员盲抽系列·耀嘉音·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22527,7 +22554,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-33-card",
-        "name": "全员盲抽系列·耀嘉音（图示33）·镭射小卡（指定）",
+        "name": "全员盲抽系列·耀嘉音·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22551,7 +22578,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-34-stand",
-        "name": "全员盲抽系列·雨果（图示34）·拼图立牌（指定）",
+        "name": "全员盲抽系列·雨果·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22575,7 +22602,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-34-badge",
-        "name": "全员盲抽系列·雨果（图示34）·迷你吧唧",
+        "name": "全员盲抽系列·雨果·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22600,7 +22627,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-34-card",
-        "name": "全员盲抽系列·雨果（图示34）·镭射小卡（指定）",
+        "name": "全员盲抽系列·雨果·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22624,7 +22651,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-35-stand",
-        "name": "全员盲抽系列·薇薇安（图示35）·拼图立牌（指定）",
+        "name": "全员盲抽系列·薇薇安·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22648,7 +22675,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-35-badge",
-        "name": "全员盲抽系列·薇薇安（图示35）·迷你吧唧",
+        "name": "全员盲抽系列·薇薇安·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22673,7 +22700,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-35-card",
-        "name": "全员盲抽系列·薇薇安（图示35）·镭射小卡（指定）",
+        "name": "全员盲抽系列·薇薇安·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22697,7 +22724,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-36-stand",
-        "name": "全员盲抽系列·哲（图示36）·拼图立牌（指定）",
+        "name": "全员盲抽系列·哲·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22721,7 +22748,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-36-badge",
-        "name": "全员盲抽系列·哲（图示36）·迷你吧唧",
+        "name": "全员盲抽系列·哲·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22746,7 +22773,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-36-card",
-        "name": "全员盲抽系列·哲（图示36）·镭射小卡（指定）",
+        "name": "全员盲抽系列·哲·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22770,7 +22797,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-37-stand",
-        "name": "全员盲抽系列·铃（图示37）·拼图立牌（指定）",
+        "name": "全员盲抽系列·铃·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22794,7 +22821,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-37-badge",
-        "name": "全员盲抽系列·铃（图示37）·迷你吧唧",
+        "name": "全员盲抽系列·铃·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22819,7 +22846,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-37-card",
-        "name": "全员盲抽系列·铃（图示37）·镭射小卡（指定）",
+        "name": "全员盲抽系列·铃·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22843,7 +22870,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-38-stand",
-        "name": "全员盲抽系列·仪玄（图示38）·拼图立牌（指定）",
+        "name": "全员盲抽系列·仪玄·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22867,7 +22894,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-38-badge",
-        "name": "全员盲抽系列·仪玄（图示38）·迷你吧唧",
+        "name": "全员盲抽系列·仪玄·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22892,7 +22919,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-38-card",
-        "name": "全员盲抽系列·仪玄（图示38）·镭射小卡（指定）",
+        "name": "全员盲抽系列·仪玄·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22916,7 +22943,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-39-stand",
-        "name": "全员盲抽系列·潘引壶（图示39）·拼图立牌（指定）",
+        "name": "全员盲抽系列·潘引壶·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -22940,7 +22967,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-39-badge",
-        "name": "全员盲抽系列·潘引壶（图示39）·迷你吧唧",
+        "name": "全员盲抽系列·潘引壶·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -22965,7 +22992,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-39-card",
-        "name": "全员盲抽系列·潘引壶（图示39）·镭射小卡（指定）",
+        "name": "全员盲抽系列·潘引壶·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -22989,7 +23016,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-40-stand",
-        "name": "全员盲抽系列·橘福福（图示40）·拼图立牌（指定）",
+        "name": "全员盲抽系列·橘福福·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23013,7 +23040,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-40-badge",
-        "name": "全员盲抽系列·橘福福（图示40）·迷你吧唧",
+        "name": "全员盲抽系列·橘福福·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23038,7 +23065,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-40-card",
-        "name": "全员盲抽系列·橘福福（图示40）·镭射小卡（指定）",
+        "name": "全员盲抽系列·橘福福·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23062,7 +23089,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-41-stand",
-        "name": "全员盲抽系列·叶瞬光（图示41）·拼图立牌（指定）",
+        "name": "全员盲抽系列·叶瞬光·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23086,7 +23113,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-41-badge",
-        "name": "全员盲抽系列·叶瞬光（图示41）·迷你吧唧",
+        "name": "全员盲抽系列·叶瞬光·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23111,7 +23138,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-41-card",
-        "name": "全员盲抽系列·叶瞬光（图示41）·镭射小卡（指定）",
+        "name": "全员盲抽系列·叶瞬光·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23135,7 +23162,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-42-stand",
-        "name": "全员盲抽系列·席德（图示42）·拼图立牌（指定）",
+        "name": "全员盲抽系列·席德·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23159,7 +23186,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-42-badge",
-        "name": "全员盲抽系列·席德（图示42）·迷你吧唧",
+        "name": "全员盲抽系列·席德·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23184,7 +23211,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-42-card",
-        "name": "全员盲抽系列·席德（图示42）·镭射小卡（指定）",
+        "name": "全员盲抽系列·席德·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23208,7 +23235,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-43-stand",
-        "name": "全员盲抽系列·奥菲丝（图示43）·拼图立牌（指定）",
+        "name": "全员盲抽系列·奥菲丝·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23232,7 +23259,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-43-badge",
-        "name": "全员盲抽系列·奥菲丝（图示43）·迷你吧唧",
+        "name": "全员盲抽系列·奥菲丝·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23257,7 +23284,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-43-card",
-        "name": "全员盲抽系列·奥菲丝（图示43）·镭射小卡（指定）",
+        "name": "全员盲抽系列·奥菲丝·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23281,7 +23308,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-44-stand",
-        "name": "全员盲抽系列·浮波柚叶（图示44）·拼图立牌（指定）",
+        "name": "全员盲抽系列·浮波柚叶·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23305,7 +23332,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-44-badge",
-        "name": "全员盲抽系列·浮波柚叶（图示44）·迷你吧唧",
+        "name": "全员盲抽系列·浮波柚叶·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23330,7 +23357,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-44-card",
-        "name": "全员盲抽系列·浮波柚叶（图示44）·镭射小卡（指定）",
+        "name": "全员盲抽系列·浮波柚叶·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23354,7 +23381,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-45-stand",
-        "name": "全员盲抽系列·爱丽丝（图示45）·拼图立牌（指定）",
+        "name": "全员盲抽系列·爱丽丝·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23378,7 +23405,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-45-badge",
-        "name": "全员盲抽系列·爱丽丝（图示45）·迷你吧唧",
+        "name": "全员盲抽系列·爱丽丝·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23403,7 +23430,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-45-card",
-        "name": "全员盲抽系列·爱丽丝（图示45）·镭射小卡（指定）",
+        "name": "全员盲抽系列·爱丽丝·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23427,7 +23454,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-46-stand",
-        "name": "全员盲抽系列·真斗（图示46）·拼图立牌（指定）",
+        "name": "全员盲抽系列·真斗·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23454,7 +23481,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-46-badge",
-        "name": "全员盲抽系列·真斗（图示46）·迷你吧唧",
+        "name": "全员盲抽系列·真斗·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23482,7 +23509,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-46-card",
-        "name": "全员盲抽系列·真斗（图示46）·镭射小卡（指定）",
+        "name": "全员盲抽系列·真斗·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23509,7 +23536,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-47-stand",
-        "name": "全员盲抽系列·伊德海莉（图示47）·拼图立牌（指定）",
+        "name": "全员盲抽系列·伊德海莉·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23533,7 +23560,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-47-badge",
-        "name": "全员盲抽系列·伊德海莉（图示47）·迷你吧唧",
+        "name": "全员盲抽系列·伊德海莉·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23558,7 +23585,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-47-card",
-        "name": "全员盲抽系列·伊德海莉（图示47）·镭射小卡（指定）",
+        "name": "全员盲抽系列·伊德海莉·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23582,7 +23609,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-48-stand",
-        "name": "全员盲抽系列·卢西娅（图示48）·拼图立牌（指定）",
+        "name": "全员盲抽系列·卢西娅·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23606,7 +23633,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-48-badge",
-        "name": "全员盲抽系列·卢西娅（图示48）·迷你吧唧",
+        "name": "全员盲抽系列·卢西娅·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23631,7 +23658,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-48-card",
-        "name": "全员盲抽系列·卢西娅（图示48）·镭射小卡（指定）",
+        "name": "全员盲抽系列·卢西娅·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23655,7 +23682,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-49-stand",
-        "name": "全员盲抽系列·照（图示49）·拼图立牌（指定）",
+        "name": "全员盲抽系列·照·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23679,7 +23706,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-49-badge",
-        "name": "全员盲抽系列·照（图示49）·迷你吧唧",
+        "name": "全员盲抽系列·照·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23704,7 +23731,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-49-card",
-        "name": "全员盲抽系列·照（图示49）·镭射小卡（指定）",
+        "name": "全员盲抽系列·照·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23728,7 +23755,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-50-stand",
-        "name": "全员盲抽系列·琉音（图示50）·拼图立牌（指定）",
+        "name": "全员盲抽系列·琉音·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23752,7 +23779,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-50-badge",
-        "name": "全员盲抽系列·琉音（图示50）·迷你吧唧",
+        "name": "全员盲抽系列·琉音·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23777,7 +23804,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-50-card",
-        "name": "全员盲抽系列·琉音（图示50）·镭射小卡（指定）",
+        "name": "全员盲抽系列·琉音·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23801,7 +23828,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-51-stand",
-        "name": "全员盲抽系列·般岳（图示51）·拼图立牌（指定）",
+        "name": "全员盲抽系列·般岳·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23825,7 +23852,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-51-badge",
-        "name": "全员盲抽系列·般岳（图示51）·迷你吧唧",
+        "name": "全员盲抽系列·般岳·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23850,7 +23877,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-51-card",
-        "name": "全员盲抽系列·般岳（图示51）·镭射小卡（指定）",
+        "name": "全员盲抽系列·般岳·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23874,7 +23901,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-52-stand",
-        "name": "全员盲抽系列·爱芮（图示52）·拼图立牌（指定）",
+        "name": "全员盲抽系列·爱芮·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23898,7 +23925,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-52-badge",
-        "name": "全员盲抽系列·爱芮（图示52）·迷你吧唧",
+        "name": "全员盲抽系列·爱芮·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23923,7 +23950,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-52-card",
-        "name": "全员盲抽系列·爱芮（图示52）·镭射小卡（指定）",
+        "name": "全员盲抽系列·爱芮·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -23947,7 +23974,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-53-stand",
-        "name": "全员盲抽系列·千夏（图示53）·拼图立牌（指定）",
+        "name": "全员盲抽系列·千夏·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -23971,7 +23998,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-53-badge",
-        "name": "全员盲抽系列·千夏（图示53）·迷你吧唧",
+        "name": "全员盲抽系列·千夏·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -23996,7 +24023,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-53-card",
-        "name": "全员盲抽系列·千夏（图示53）·镭射小卡（指定）",
+        "name": "全员盲抽系列·千夏·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24020,7 +24047,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-54-stand",
-        "name": "全员盲抽系列·南宫羽（图示54）·拼图立牌（指定）",
+        "name": "全员盲抽系列·南宫羽·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24044,7 +24071,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-54-badge",
-        "name": "全员盲抽系列·南宫羽（图示54）·迷你吧唧",
+        "name": "全员盲抽系列·南宫羽·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24069,7 +24096,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p6-all-54-card",
-        "name": "全员盲抽系列·南宫羽（图示54）·镭射小卡（指定）",
+        "name": "全员盲抽系列·南宫羽·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24093,7 +24120,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-55-stand",
-        "name": "全员盲抽系列·普罗米娅（图示55）·拼图立牌（指定）",
+        "name": "全员盲抽系列·普罗米娅·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24117,7 +24144,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-55-badge",
-        "name": "全员盲抽系列·普罗米娅（图示55）·迷你吧唧",
+        "name": "全员盲抽系列·普罗米娅·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24142,7 +24169,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-55-card",
-        "name": "全员盲抽系列·普罗米娅（图示55）·镭射小卡（指定）",
+        "name": "全员盲抽系列·普罗米娅·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24166,7 +24193,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-56-stand",
-        "name": "全员盲抽系列·角色待核·图示56·拼图立牌（指定）",
+        "name": "全员盲抽系列·希希芙·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24190,7 +24217,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-56-badge",
-        "name": "全员盲抽系列·角色待核·图示56·迷你吧唧",
+        "name": "全员盲抽系列·希希芙·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24215,7 +24242,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-56-card",
-        "name": "全员盲抽系列·角色待核·图示56·镭射小卡（指定）",
+        "name": "全员盲抽系列·希希芙·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24239,7 +24266,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-57-stand",
-        "name": "全员盲抽系列·星辉·比利（图示57）·拼图立牌（指定）",
+        "name": "全员盲抽系列·星辉·比利·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24266,7 +24293,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-57-badge",
-        "name": "全员盲抽系列·星辉·比利（图示57）·迷你吧唧",
+        "name": "全员盲抽系列·星辉·比利·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24294,7 +24321,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-57-card",
-        "name": "全员盲抽系列·星辉·比利（图示57）·镭射小卡（指定）",
+        "name": "全员盲抽系列·星辉·比利·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24321,7 +24348,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-58-stand",
-        "name": "全员盲抽系列·诺姆（图示58）·拼图立牌（指定）",
+        "name": "全员盲抽系列·诺姆·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24345,7 +24372,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-58-badge",
-        "name": "全员盲抽系列·诺姆（图示58）·迷你吧唧",
+        "name": "全员盲抽系列·诺姆·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24370,7 +24397,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-58-card",
-        "name": "全员盲抽系列·诺姆（图示58）·镭射小卡（指定）",
+        "name": "全员盲抽系列·诺姆·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24394,7 +24421,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-59-stand",
-        "name": "全员盲抽系列·维琳娜（图示59）·拼图立牌（指定）",
+        "name": "全员盲抽系列·维琳娜·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24418,7 +24445,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-59-badge",
-        "name": "全员盲抽系列·维琳娜（图示59）·迷你吧唧",
+        "name": "全员盲抽系列·维琳娜·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24443,7 +24470,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-59-card",
-        "name": "全员盲抽系列·维琳娜（图示59）·镭射小卡（指定）",
+        "name": "全员盲抽系列·维琳娜·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24467,7 +24494,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-60-stand",
-        "name": "全员盲抽系列·角色待核·图示60·拼图立牌（指定）",
+        "name": "全员盲抽系列·蕾米埃尔·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24491,7 +24518,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-60-badge",
-        "name": "全员盲抽系列·角色待核·图示60·迷你吧唧",
+        "name": "全员盲抽系列·蕾米埃尔·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24516,7 +24543,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-60-card",
-        "name": "全员盲抽系列·角色待核·图示60·镭射小卡（指定）",
+        "name": "全员盲抽系列·蕾米埃尔·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24540,7 +24567,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-61-stand",
-        "name": "全员盲抽系列·蕾米埃尔（图示61）·拼图立牌（指定）",
+        "name": "全员盲抽系列·蕾米埃尔·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24564,7 +24591,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-61-badge",
-        "name": "全员盲抽系列·蕾米埃尔（图示61）·迷你吧唧",
+        "name": "全员盲抽系列·蕾米埃尔·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24589,7 +24616,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-61-card",
-        "name": "全员盲抽系列·蕾米埃尔（图示61）·镭射小卡（指定）",
+        "name": "全员盲抽系列·蕾米埃尔·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24613,7 +24640,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-62-stand",
-        "name": "全员盲抽系列·希希芙（图示62）·拼图立牌（指定）",
+        "name": "全员盲抽系列·希希芙·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24637,7 +24664,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-62-badge",
-        "name": "全员盲抽系列·希希芙（图示62）·迷你吧唧",
+        "name": "全员盲抽系列·希希芙·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24662,7 +24689,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-62-card",
-        "name": "全员盲抽系列·希希芙（图示62）·镭射小卡（指定）",
+        "name": "全员盲抽系列·希希芙·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24686,7 +24713,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-63-stand",
-        "name": "全员盲抽系列·哲（图示63）·拼图立牌（指定）",
+        "name": "全员盲抽系列·哲·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24710,7 +24737,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-63-badge",
-        "name": "全员盲抽系列·哲（图示63）·迷你吧唧",
+        "name": "全员盲抽系列·哲·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24735,7 +24762,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-63-card",
-        "name": "全员盲抽系列·哲（图示63）·镭射小卡（指定）",
+        "name": "全员盲抽系列·哲·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24759,7 +24786,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-64-stand",
-        "name": "全员盲抽系列·铃（图示64）·拼图立牌（指定）",
+        "name": "全员盲抽系列·铃·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24783,7 +24810,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-64-badge",
-        "name": "全员盲抽系列·铃（图示64）·迷你吧唧",
+        "name": "全员盲抽系列·铃·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24808,7 +24835,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-64-card",
-        "name": "全员盲抽系列·铃（图示64）·镭射小卡（指定）",
+        "name": "全员盲抽系列·铃·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24832,7 +24859,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-65-stand",
-        "name": "全员盲抽系列·佩洛伊斯（图示65）·拼图立牌（指定）",
+        "name": "全员盲抽系列·佩洛伊斯·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24856,7 +24883,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-65-badge",
-        "name": "全员盲抽系列·佩洛伊斯（图示65）·迷你吧唧",
+        "name": "全员盲抽系列·佩洛伊斯·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24881,7 +24908,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-65-card",
-        "name": "全员盲抽系列·佩洛伊斯（图示65）·镭射小卡（指定）",
+        "name": "全员盲抽系列·佩洛伊斯·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24905,7 +24932,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-66-stand",
-        "name": "全员盲抽系列·洛克茜（图示66）·拼图立牌（指定）",
+        "name": "全员盲抽系列·洛克茜·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -24929,7 +24956,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-66-badge",
-        "name": "全员盲抽系列·洛克茜（图示66）·迷你吧唧",
+        "name": "全员盲抽系列·洛克茜·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -24954,7 +24981,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-66-card",
-        "name": "全员盲抽系列·洛克茜（图示66）·镭射小卡（指定）",
+        "name": "全员盲抽系列·洛克茜·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -24978,7 +25005,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-67-stand",
-        "name": "全员盲抽系列·克拉蕾（图示67）·拼图立牌（指定）",
+        "name": "全员盲抽系列·克拉蕾·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -25002,7 +25029,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-67-badge",
-        "name": "全员盲抽系列·克拉蕾（图示67）·迷你吧唧",
+        "name": "全员盲抽系列·克拉蕾·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -25027,7 +25054,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-67-card",
-        "name": "全员盲抽系列·克拉蕾（图示67）·镭射小卡（指定）",
+        "name": "全员盲抽系列·克拉蕾·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -25051,7 +25078,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-68-stand",
-        "name": "全员盲抽系列·菲欧妮（图示68）·拼图立牌（指定）",
+        "name": "全员盲抽系列·菲欧妮·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -25075,7 +25102,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-68-badge",
-        "name": "全员盲抽系列·菲欧妮（图示68）·迷你吧唧",
+        "name": "全员盲抽系列·菲欧妮·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -25100,7 +25127,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-68-card",
-        "name": "全员盲抽系列·菲欧妮（图示68）·镭射小卡（指定）",
+        "name": "全员盲抽系列·菲欧妮·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -25124,7 +25151,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-69-stand",
-        "name": "全员盲抽系列·赛维里安（图示69）·拼图立牌（指定）",
+        "name": "全员盲抽系列·赛维里安·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -25148,7 +25175,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-69-badge",
-        "name": "全员盲抽系列·赛维里安（图示69）·迷你吧唧",
+        "name": "全员盲抽系列·赛维里安·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -25173,7 +25200,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-69-card",
-        "name": "全员盲抽系列·赛维里安（图示69）·镭射小卡（指定）",
+        "name": "全员盲抽系列·赛维里安·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -25197,7 +25224,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-70-stand",
-        "name": "全员盲抽系列·艾尔妲（图示70）·拼图立牌（指定）",
+        "name": "全员盲抽系列·艾尔妲·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -25221,7 +25248,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-70-badge",
-        "name": "全员盲抽系列·艾尔妲（图示70）·迷你吧唧",
+        "name": "全员盲抽系列·艾尔妲·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -25246,7 +25273,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-70-card",
-        "name": "全员盲抽系列·艾尔妲（图示70）·镭射小卡（指定）",
+        "name": "全员盲抽系列·艾尔妲·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -25270,7 +25297,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-71-stand",
-        "name": "全员盲抽系列·林德薇恩（图示71）·拼图立牌（指定）",
+        "name": "全员盲抽系列·林德薇恩·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -25294,7 +25321,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-71-badge",
-        "name": "全员盲抽系列·林德薇恩（图示71）·迷你吧唧",
+        "name": "全员盲抽系列·林德薇恩·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -25319,7 +25346,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-71-card",
-        "name": "全员盲抽系列·林德薇恩（图示71）·镭射小卡（指定）",
+        "name": "全员盲抽系列·林德薇恩·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -25343,7 +25370,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-72-stand",
-        "name": "全员盲抽系列·德蕾琪娜（图示72）·拼图立牌（指定）",
+        "name": "全员盲抽系列·德蕾琪娜·拼图立牌（指定）",
         "category": "摆件",
         "price": 8,
         "unit": "",
@@ -25367,7 +25394,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-72-badge",
-        "name": "全员盲抽系列·德蕾琪娜（图示72）·迷你吧唧",
+        "name": "全员盲抽系列·德蕾琪娜·迷你吧唧",
         "category": "徽章",
         "price": null,
         "unit": "",
@@ -25392,7 +25419,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-all-72-card",
-        "name": "全员盲抽系列·德蕾琪娜（图示72）·镭射小卡（指定）",
+        "name": "全员盲抽系列·德蕾琪娜·镭射小卡（指定）",
         "category": "卡片",
         "price": 4,
         "unit": "",
@@ -25416,7 +25443,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-tea-flat-1",
-        "name": "喫茶TIME·星见雅·平面图示款（工艺名称待核）",
+        "name": "喫茶TIME·星见雅·平面款（工艺名称待核）",
         "category": "其他",
         "price": 10,
         "unit": "",
@@ -25560,7 +25587,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-tea-flat-2",
-        "name": "喫茶TIME·浅羽悠真·平面图示款（工艺名称待核）",
+        "name": "喫茶TIME·浅羽悠真·平面款（工艺名称待核）",
         "category": "其他",
         "price": 10,
         "unit": "",
@@ -25704,7 +25731,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-tea-flat-3",
-        "name": "喫茶TIME·莱卡恩·平面图示款（工艺名称待核）",
+        "name": "喫茶TIME·莱卡恩·平面款（工艺名称待核）",
         "category": "其他",
         "price": 10,
         "unit": "",
@@ -25848,7 +25875,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-tea-flat-4",
-        "name": "喫茶TIME·雨果·平面图示款（工艺名称待核）",
+        "name": "喫茶TIME·雨果·平面款（工艺名称待核）",
         "category": "其他",
         "price": 10,
         "unit": "",
@@ -25992,7 +26019,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-tea-flat-5",
-        "name": "喫茶TIME·艾莲·平面图示款（工艺名称待核）",
+        "name": "喫茶TIME·艾莲·平面款（工艺名称待核）",
         "category": "其他",
         "price": 10,
         "unit": "",
@@ -26136,7 +26163,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-city-card-1",
-        "name": "新艾利都画册·明信片·图示款1",
+        "name": "新艾利都画册·明信片·可琳、丽娜",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26161,7 +26188,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-city-card-2",
-        "name": "新艾利都画册·明信片·图示款2",
+        "name": "新艾利都画册·明信片·艾莲",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26185,7 +26212,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-city-card-3",
-        "name": "新艾利都画册·明信片·图示款3",
+        "name": "新艾利都画册·明信片·千夏、爱芮、南宫羽",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26211,11 +26238,13 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-city-card-4",
-        "name": "新艾利都画册·明信片·图示款4",
+        "name": "新艾利都画册·明信片·星见雅",
         "category": "明信片",
         "price": 4,
         "unit": "",
-        "characters": [],
+        "characters": [
+          "星见雅"
+        ],
         "note": "菜单列PVC镂空明信片、珠光明信片均4元；未逐图标明所属工艺，暂按图案一项保留，不凭相同主图重复建立两种库存。",
         "acquisition": "sale",
         "sourceImage": 1,
@@ -26230,15 +26259,15 @@ export const booths = [
           "sourcePoster": "assets/a06-maomaotou/frame-07.webp"
         },
         "sourceKey": "a06-maomaotou",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "a06-maomaotou-p7-city-card-4"
         }
       },
       {
         "id": "a06-maomaotou-p7-city-card-5",
-        "name": "新艾利都画册·明信片·图示款5",
+        "name": "新艾利都画册·明信片·哲、铃",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26263,7 +26292,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-city-card-6",
-        "name": "新艾利都画册·明信片·图示款6",
+        "name": "新艾利都画册·明信片·安比",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26287,7 +26316,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-city-card-7",
-        "name": "新艾利都画册·明信片·图示款7",
+        "name": "新艾利都画册·明信片·简·杜、赛斯",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26312,7 +26341,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-city-card-8",
-        "name": "新艾利都画册·明信片·图示款8",
+        "name": "新艾利都画册·明信片·朱鸢、青衣",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26337,7 +26366,7 @@ export const booths = [
       },
       {
         "id": "a06-maomaotou-p7-city-card-9",
-        "name": "新艾利都画册·明信片·图示款9",
+        "name": "新艾利都画册·明信片·没认出来",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26358,13 +26387,13 @@ export const booths = [
         "sourceKey": "a06-maomaotou",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "a06-maomaotou-p7-city-card-9"
         }
       },
       {
         "id": "a06-maomaotou-p7-city-card-10",
-        "name": "新艾利都画册·明信片·图示款10",
+        "name": "新艾利都画册·明信片·雨果、薇薇安",
         "category": "明信片",
         "price": 4,
         "unit": "",
@@ -26972,9 +27001,7 @@ export const booths = [
         "category": "生活用品",
         "price": 16,
         "unit": "",
-        "characters": [
-          "可可"
-        ],
+        "characters": [],
         "note": "",
         "acquisition": "sale",
         "sourceImage": 2,
@@ -26987,7 +27014,12 @@ export const booths = [
           "sourceHeight": 79,
           "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
         },
-        "sourceKey": "a07-hamburger-part2"
+        "sourceKey": "a07-hamburger-part2",
+        "characterIdentification": "unconfirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a07-hamburger-milk-coaster-2"
+        }
       },
       {
         "id": "a07-hamburger-milk-stand-2",
@@ -26995,9 +27027,7 @@ export const booths = [
         "category": "摆件",
         "price": 15,
         "unit": "",
-        "characters": [
-          "可可"
-        ],
+        "characters": [],
         "note": "",
         "acquisition": "sale",
         "sourceImage": 2,
@@ -27010,7 +27040,12 @@ export const booths = [
           "sourceHeight": 70,
           "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
         },
-        "sourceKey": "a07-hamburger-part2"
+        "sourceKey": "a07-hamburger-part2",
+        "characterIdentification": "unconfirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a07-hamburger-milk-stand-2"
+        }
       },
       {
         "id": "a07-hamburger-milk-stamp-set",
@@ -27019,8 +27054,7 @@ export const booths = [
         "price": 8,
         "unit": "套",
         "characters": [
-          "蕾米埃尔",
-          "可可"
+          "蕾米埃尔"
         ],
         "note": "两张一套。",
         "acquisition": "sale",
@@ -27034,7 +27068,12 @@ export const booths = [
           "sourceHeight": 103,
           "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
         },
-        "sourceKey": "a07-hamburger-part2"
+        "sourceKey": "a07-hamburger-part2",
+        "characterIdentification": "partial",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a07-hamburger-milk-stamp-set"
+        }
       },
       {
         "id": "a07-hamburger-vampire-cd-card",
@@ -27164,7 +27203,7 @@ export const booths = [
       },
       {
         "id": "a07-hamburger-green-mini-badge",
-        "name": "绿色角色图示款·双闪迷你徽章",
+        "name": "可琳·双闪迷你徽章",
         "category": "徽章",
         "price": 6,
         "unit": "",
@@ -27233,7 +27272,7 @@ export const booths = [
       },
       {
         "id": "a07-hamburger-phaethon-thick-1",
-        "name": "法厄同·彩窗厚亚克力立牌·图示款1",
+        "name": "法厄同·彩窗厚亚克力立牌·哲、铃",
         "category": "摆件",
         "price": 15,
         "unit": "",
@@ -27257,7 +27296,7 @@ export const booths = [
       },
       {
         "id": "a07-hamburger-phaethon-thick-2",
-        "name": "法厄同·彩窗厚亚克力立牌·图示款2",
+        "name": "法厄同·彩窗厚亚克力立牌·哲、铃",
         "category": "摆件",
         "price": 15,
         "unit": "",
@@ -27553,9 +27592,7 @@ export const booths = [
         "category": "满赠",
         "price": null,
         "unit": "",
-        "characters": [
-          "可可"
-        ],
+        "characters": [],
         "note": "随单附赠；原图写蕾米、可可杯套各×1。",
         "acquisition": "gift",
         "sourceImage": 2,
@@ -27572,7 +27609,12 @@ export const booths = [
           "sourceHeight": 62,
           "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
         },
-        "sourceKey": "a07-hamburger-part2"
+        "sourceKey": "a07-hamburger-part2",
+        "characterIdentification": "unconfirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a07-hamburger-gift-cupsleeve-2"
+        }
       },
       {
         "id": "a07-hamburger-gift-cards-1",
@@ -28681,9 +28723,7 @@ export const booths = [
         "category": "生活用品",
         "price": 6,
         "unit": "",
-        "characters": [
-          "Fairy"
-        ],
+        "characters": [],
         "note": "",
         "acquisition": "sale",
         "sourceImage": 1,
@@ -28696,7 +28736,12 @@ export const booths = [
           "sourceHeight": 85,
           "sourcePoster": "assets/a07-santian/common-menu-4.webp"
         },
-        "sourceKey": "a07-santian"
+        "sourceKey": "a07-santian",
+        "characterIdentification": "not-applicable",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "a07-santian-patch-fairy"
+        }
       },
       {
         "id": "a07-santian-angels-strap-1",
@@ -35706,7 +35751,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-brick-0",
-        "name": "厚亚克力·A款",
+        "name": "厚亚克力·A款·浅羽悠真",
         "sourceImage": 5,
         "price": 15,
         "category": "亚克力砖",
@@ -35729,7 +35774,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-brick-1",
-        "name": "厚亚克力·B款",
+        "name": "厚亚克力·B款·浅羽悠真",
         "sourceImage": 5,
         "price": 15,
         "category": "亚克力砖",
@@ -35752,7 +35797,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-brick-2",
-        "name": "厚亚克力·C款",
+        "name": "厚亚克力·C款·浅羽悠真",
         "sourceImage": 5,
         "price": 15,
         "category": "亚克力砖",
@@ -35775,7 +35820,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-brick-3",
-        "name": "厚亚克力·D款",
+        "name": "厚亚克力·D款·浅羽悠真",
         "sourceImage": 5,
         "price": 15,
         "category": "亚克力砖",
@@ -35798,7 +35843,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-brick-4",
-        "name": "厚亚克力·E款",
+        "name": "厚亚克力·E款·浅羽悠真",
         "sourceImage": 5,
         "price": 15,
         "category": "亚克力砖",
@@ -35959,7 +36004,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-shikishi-0",
-        "name": "色纸·A款",
+        "name": "色纸·A款·浅羽悠真",
         "sourceImage": 6,
         "price": 8,
         "category": "色纸",
@@ -35982,7 +36027,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-shikishi-1",
-        "name": "色纸·B款",
+        "name": "色纸·B款·浅羽悠真",
         "sourceImage": 6,
         "price": 8,
         "category": "色纸",
@@ -36005,7 +36050,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-shikishi-2",
-        "name": "色纸·C款",
+        "name": "色纸·C款·浅羽悠真",
         "sourceImage": 6,
         "price": 8,
         "category": "色纸",
@@ -36028,7 +36073,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-shikishi-3",
-        "name": "色纸·D款",
+        "name": "色纸·D款·浅羽悠真",
         "sourceImage": 6,
         "price": 8,
         "category": "色纸",
@@ -36074,7 +36119,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-shikishi-e",
-        "name": "色纸E·套组赠品",
+        "name": "色纸E·套组赠品·浅羽悠真",
         "sourceImage": 6,
         "price": null,
         "category": "色纸",
@@ -36097,7 +36142,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-resin-0",
-        "name": "纸夹胶片·A款",
+        "name": "纸夹胶片·浅羽悠真",
         "sourceImage": 6,
         "price": 12,
         "category": "卡片",
@@ -36120,7 +36165,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-resin-1",
-        "name": "纸夹胶片·B款",
+        "name": "纸夹胶片·浅羽悠真",
         "sourceImage": 6,
         "price": 12,
         "category": "卡片",
@@ -36212,7 +36257,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-1",
-        "name": "书签·1号",
+        "name": "书签·1号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36235,7 +36280,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-2",
-        "name": "书签·2号",
+        "name": "书签·2号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36258,7 +36303,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-3",
-        "name": "书签·3号",
+        "name": "书签·3号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36281,7 +36326,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-4",
-        "name": "书签·4号",
+        "name": "书签·4号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36304,7 +36349,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-5",
-        "name": "书签·5号",
+        "name": "书签·5号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36327,7 +36372,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-6",
-        "name": "书签·6号",
+        "name": "书签·6号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36350,7 +36395,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-7",
-        "name": "书签·7号",
+        "name": "书签·7号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36373,7 +36418,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-8",
-        "name": "书签·8号",
+        "name": "书签·8号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36396,7 +36441,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-9",
-        "name": "书签·9号",
+        "name": "书签·9号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36419,7 +36464,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-10",
-        "name": "书签·10号",
+        "name": "书签·10号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36442,7 +36487,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-11",
-        "name": "书签·11号",
+        "name": "书签·11号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36465,7 +36510,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-12",
-        "name": "书签·12号",
+        "name": "书签·12号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36488,7 +36533,7 @@ export const booths = [
       },
       {
         "id": "a09-xm-bookmark-13",
-        "name": "书签·13号",
+        "name": "书签·13号·浅羽悠真",
         "sourceImage": 7,
         "price": 2,
         "category": "书签",
@@ -36757,7 +36802,7 @@ export const booths = [
       },
       {
         "id": "a09-yl-exchange-key-0",
-        "name": "互换亚克力钥匙扣·1款",
+        "name": "互换亚克力钥匙扣·浅羽悠真",
         "sourceImage": 4,
         "price": null,
         "category": "钥匙扣",
@@ -36780,7 +36825,7 @@ export const booths = [
       },
       {
         "id": "a09-yl-exchange-key-1",
-        "name": "互换亚克力钥匙扣·2款",
+        "name": "互换亚克力钥匙扣·浅羽悠真",
         "sourceImage": 4,
         "price": null,
         "category": "钥匙扣",
@@ -36803,7 +36848,7 @@ export const booths = [
       },
       {
         "id": "a09-yl-exchange-key-2",
-        "name": "互换亚克力钥匙扣·3款",
+        "name": "互换亚克力钥匙扣·浅羽悠真",
         "sourceImage": 4,
         "price": null,
         "category": "钥匙扣",
@@ -36826,7 +36871,7 @@ export const booths = [
       },
       {
         "id": "a09-yl-exchange-key-3",
-        "name": "互换亚克力钥匙扣·4款",
+        "name": "互换亚克力钥匙扣·浅羽悠真",
         "sourceImage": 4,
         "price": null,
         "category": "钥匙扣",
@@ -36895,7 +36940,7 @@ export const booths = [
       },
       {
         "id": "a09-yl-free-card-0",
-        "name": "无料纸片·1款",
+        "name": "无料纸片·浅羽悠真",
         "sourceImage": 4,
         "price": null,
         "category": "卡片",
@@ -36918,7 +36963,7 @@ export const booths = [
       },
       {
         "id": "a09-yl-free-card-1",
-        "name": "无料纸片·2款",
+        "name": "无料纸片·浅羽悠真",
         "sourceImage": 4,
         "price": null,
         "category": "卡片",
@@ -36941,7 +36986,7 @@ export const booths = [
       },
       {
         "id": "a09-yl-free-card-2",
-        "name": "无料纸片·3款",
+        "name": "无料纸片·浅羽悠真",
         "sourceImage": 4,
         "price": null,
         "category": "卡片",
@@ -36964,7 +37009,7 @@ export const booths = [
       },
       {
         "id": "a09-yl-free-card-3",
-        "name": "无料纸片·4款",
+        "name": "无料纸片·浅羽悠真",
         "sourceImage": 4,
         "price": null,
         "category": "卡片",
@@ -38012,7 +38057,7 @@ export const booths = [
       },
       {
         "id": "b01-gk-rosca-orange",
-        "name": "代理人印象CD·罗斯凯利法·橙发款",
+        "name": "代理人印象CD·罗斯凯利法·菲欧妮",
         "category": "摆件",
         "acquisition": "sale",
         "price": null,
@@ -38113,7 +38158,7 @@ export const booths = [
       },
       {
         "id": "b01-gk-rosca-silver",
-        "name": "代理人印象CD·罗斯凯利法·银发合影款",
+        "name": "代理人印象CD·罗斯凯利法·维琳娜、诺姆",
         "category": "摆件",
         "acquisition": "sale",
         "price": null,
@@ -39721,7 +39766,7 @@ export const booths = [
     "products": [
       {
         "id": "b03-ls-net-badge-1",
-        "name": "绳网精选·双闪透色吧唧·紫发款",
+        "name": "绳网精选·双闪透色吧唧·薇薇安",
         "category": "徽章",
         "price": 15,
         "sourceImage": 1,
@@ -39744,7 +39789,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-net-badge-2",
-        "name": "绳网精选·双闪透色吧唧·白发红衣款",
+        "name": "绳网精选·双闪透色吧唧·叶瞬光",
         "category": "徽章",
         "price": 15,
         "sourceImage": 1,
@@ -39875,7 +39920,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-net-photo-1",
-        "name": "绳网精选·透色UV拍立得·白发红衣款",
+        "name": "绳网精选·透色UV拍立得·叶瞬光",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -39898,7 +39943,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-net-photo-2",
-        "name": "绳网精选·透色UV拍立得·紫发款",
+        "name": "绳网精选·透色UV拍立得·薇薇安",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -40029,7 +40074,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-net-postcard-1",
-        "name": "绳网精选·触感银明信片·白发红衣款",
+        "name": "绳网精选·触感银明信片·叶瞬光",
         "category": "明信片",
         "price": 7,
         "sourceImage": 1,
@@ -40052,7 +40097,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-net-postcard-2",
-        "name": "绳网精选·触感银明信片·紫发款",
+        "name": "绳网精选·触感银明信片·薇薇安",
         "category": "明信片",
         "price": 7,
         "sourceImage": 1,
@@ -40183,7 +40228,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-net-stand-1",
-        "name": "绳网精选·亚克力立牌·白发红衣款",
+        "name": "绳网精选·亚克力立牌·叶瞬光",
         "category": "立牌",
         "price": 35,
         "sourceImage": 1,
@@ -40206,7 +40251,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-net-stand-2",
-        "name": "绳网精选·亚克力立牌·紫发款",
+        "name": "绳网精选·亚克力立牌·薇薇安",
         "category": "立牌",
         "price": 35,
         "sourceImage": 1,
@@ -40499,7 +40544,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-badge-1",
-        "name": "新风尚·双闪吧唧·款01",
+        "name": "新风尚·双闪吧唧·千夏",
         "category": "徽章",
         "price": 12,
         "sourceImage": 1,
@@ -40522,7 +40567,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-badge-2",
-        "name": "新风尚·双闪吧唧·款02",
+        "name": "新风尚·双闪吧唧·南宫羽",
         "category": "徽章",
         "price": 12,
         "sourceImage": 1,
@@ -40545,7 +40590,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-badge-3",
-        "name": "新风尚·双闪吧唧·款03",
+        "name": "新风尚·双闪吧唧·薇薇安",
         "category": "徽章",
         "price": 12,
         "sourceImage": 1,
@@ -40568,7 +40613,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-badge-4",
-        "name": "新风尚·双闪吧唧·款04",
+        "name": "新风尚·双闪吧唧·雨果",
         "category": "徽章",
         "price": 12,
         "sourceImage": 1,
@@ -40591,7 +40636,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-badge-5",
-        "name": "新风尚·双闪吧唧·款05",
+        "name": "新风尚·双闪吧唧·赛维里安",
         "category": "徽章",
         "price": 12,
         "sourceImage": 1,
@@ -40614,7 +40659,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-postcard-1",
-        "name": "新风尚·触感银明信片·款01",
+        "name": "新风尚·触感银明信片·南宫羽",
         "category": "明信片",
         "price": 7,
         "sourceImage": 1,
@@ -40637,7 +40682,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-postcard-2",
-        "name": "新风尚·触感银明信片·款02",
+        "name": "新风尚·触感银明信片·薇薇安",
         "category": "明信片",
         "price": 7,
         "sourceImage": 1,
@@ -40660,7 +40705,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-postcard-3",
-        "name": "新风尚·触感银明信片·款03",
+        "name": "新风尚·触感银明信片·赛维里安",
         "category": "明信片",
         "price": 7,
         "sourceImage": 1,
@@ -40683,7 +40728,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-postcard-4",
-        "name": "新风尚·触感银明信片·款04",
+        "name": "新风尚·触感银明信片·雨果",
         "category": "明信片",
         "price": 7,
         "sourceImage": 1,
@@ -40706,7 +40751,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-postcard-5",
-        "name": "新风尚·触感银明信片·款05",
+        "name": "新风尚·触感银明信片·千夏",
         "category": "明信片",
         "price": 7,
         "sourceImage": 1,
@@ -40729,7 +40774,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-photo-1",
-        "name": "新风尚·透色UV拍立得·款01",
+        "name": "新风尚·透色UV拍立得·南宫羽",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -40752,7 +40797,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-photo-2",
-        "name": "新风尚·透色UV拍立得·款02",
+        "name": "新风尚·透色UV拍立得·薇薇安",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -40775,7 +40820,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-photo-3",
-        "name": "新风尚·透色UV拍立得·款03",
+        "name": "新风尚·透色UV拍立得·赛维里安",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -40798,7 +40843,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-photo-4",
-        "name": "新风尚·透色UV拍立得·款04",
+        "name": "新风尚·透色UV拍立得·雨果",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -40821,7 +40866,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-fashion-photo-5",
-        "name": "新风尚·透色UV拍立得·款05",
+        "name": "新风尚·透色UV拍立得·千夏",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -40844,7 +40889,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-badge-1",
-        "name": "街角与空洞之间·双闪吧唧·款01",
+        "name": "街角与空洞之间·双闪吧唧·艾莲",
         "category": "徽章",
         "price": 13,
         "sourceImage": 1,
@@ -40867,7 +40912,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-badge-2",
-        "name": "街角与空洞之间·双闪吧唧·款02",
+        "name": "街角与空洞之间·双闪吧唧·星见雅",
         "category": "徽章",
         "price": 13,
         "sourceImage": 1,
@@ -40890,7 +40935,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-badge-3",
-        "name": "街角与空洞之间·双闪吧唧·款03",
+        "name": "街角与空洞之间·双闪吧唧·莱卡恩",
         "category": "徽章",
         "price": 13,
         "sourceImage": 1,
@@ -40913,7 +40958,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-badge-4",
-        "name": "街角与空洞之间·双闪吧唧·款04",
+        "name": "街角与空洞之间·双闪吧唧·雨果",
         "category": "徽章",
         "price": 13,
         "sourceImage": 1,
@@ -40936,7 +40981,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-badge-5",
-        "name": "街角与空洞之间·双闪吧唧·款05",
+        "name": "街角与空洞之间·双闪吧唧·狛野真斗",
         "category": "徽章",
         "price": 13,
         "sourceImage": 1,
@@ -40952,14 +40997,19 @@ export const booths = [
         "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
         "creatorName": "翎山重工",
         "characters": [
-          "莱特"
+          "狛野真斗"
         ],
         "note": "",
-        "sourceKey": "b03-lingshan"
+        "sourceKey": "b03-lingshan",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/character-corrections-20261126.json",
+          "id": "b03-ls-street-badge-5"
+        }
       },
       {
         "id": "b03-ls-street-photo-1",
-        "name": "街角与空洞之间·透色UV拍立得·款01",
+        "name": "街角与空洞之间·透色UV拍立得·艾莲",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -40982,7 +41032,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-photo-2",
-        "name": "街角与空洞之间·透色UV拍立得·款02",
+        "name": "街角与空洞之间·透色UV拍立得·星见雅",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -41005,7 +41055,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-photo-3",
-        "name": "街角与空洞之间·透色UV拍立得·款03",
+        "name": "街角与空洞之间·透色UV拍立得·莱卡恩",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -41028,7 +41078,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-photo-4",
-        "name": "街角与空洞之间·透色UV拍立得·款04",
+        "name": "街角与空洞之间·透色UV拍立得·雨果",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -41051,7 +41101,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-street-photo-5",
-        "name": "街角与空洞之间·透色UV拍立得·款05",
+        "name": "街角与空洞之间·透色UV拍立得·狛野真斗",
         "category": "拍立得／卡片",
         "price": 5,
         "sourceImage": 1,
@@ -41067,14 +41117,19 @@ export const booths = [
         "sourceUrl": "https://www.xiaohongshu.com/user/profile/63e392c80000000027037314/6b02529c000000001803beae?xsec_token=ABiARdW8TY_KwFxv4o6tmLg6184sV_Ekbyja_S-I4H7rE=&xsec_source=pc_user",
         "creatorName": "翎山重工",
         "characters": [
-          "莱特"
+          "狛野真斗"
         ],
         "note": "",
-        "sourceKey": "b03-lingshan"
+        "sourceKey": "b03-lingshan",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/character-corrections-20261126.json",
+          "id": "b03-ls-street-photo-5"
+        }
       },
       {
         "id": "b03-ls-tv-magnet-1",
-        "name": "小电视的独家频道·PVC软胶冰箱贴·款01",
+        "name": "小电视的独家频道·PVC软胶冰箱贴·叶瞬光",
         "category": "生活用品",
         "price": 40,
         "sourceImage": 1,
@@ -41097,7 +41152,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-tv-magnet-2",
-        "name": "小电视的独家频道·PVC软胶冰箱贴·款02",
+        "name": "小电视的独家频道·PVC软胶冰箱贴·艾莲",
         "category": "生活用品",
         "price": 40,
         "sourceImage": 1,
@@ -41120,7 +41175,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-tv-magnet-3",
-        "name": "小电视的独家频道·PVC软胶冰箱贴·款03",
+        "name": "小电视的独家频道·PVC软胶冰箱贴·蕾米埃尔",
         "category": "生活用品",
         "price": 40,
         "sourceImage": 1,
@@ -41143,7 +41198,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-tv-magnet-4",
-        "name": "小电视的独家频道·PVC软胶冰箱贴·款04",
+        "name": "小电视的独家频道·PVC软胶冰箱贴·星见雅",
         "category": "生活用品",
         "price": 40,
         "sourceImage": 1,
@@ -41166,7 +41221,7 @@ export const booths = [
       },
       {
         "id": "b03-ls-tv-magnet-5",
-        "name": "小电视的独家频道·PVC软胶冰箱贴·款05",
+        "name": "小电视的独家频道·PVC软胶冰箱贴·浅羽悠真",
         "category": "生活用品",
         "price": 40,
         "sourceImage": 1,
@@ -42323,7 +42378,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-cable-01",
-        "name": "蛋生日·数据线扣·款01",
+        "name": "蛋生日·数据线扣·蕾米埃尔",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -42346,7 +42401,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-cable-02",
-        "name": "蛋生日·数据线扣·款02",
+        "name": "蛋生日·数据线扣·薇薇安",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -42369,7 +42424,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-cable-03",
-        "name": "蛋生日·数据线扣·款03",
+        "name": "蛋生日·数据线扣·星见雅",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -42392,7 +42447,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-cable-04",
-        "name": "蛋生日·数据线扣·款04",
+        "name": "蛋生日·数据线扣·叶瞬光",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -42415,7 +42470,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-cable-05",
-        "name": "蛋生日·数据线扣·款05",
+        "name": "蛋生日·数据线扣·菲欧妮",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -42438,7 +42493,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-cable-06",
-        "name": "蛋生日·数据线扣·款06",
+        "name": "蛋生日·数据线扣·艾莲",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -42461,7 +42516,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-cable-07",
-        "name": "蛋生日·数据线扣·款07",
+        "name": "蛋生日·数据线扣·赛维里安",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -42484,7 +42539,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-cable-08",
-        "name": "蛋生日·数据线扣·款08",
+        "name": "蛋生日·数据线扣·浅羽悠真",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -42507,7 +42562,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-charm-01",
-        "name": "蛋生日·挂件·款01",
+        "name": "蛋生日·挂件·薇薇安",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -42530,7 +42585,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-charm-02",
-        "name": "蛋生日·挂件·款02",
+        "name": "蛋生日·挂件·蕾米埃尔",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -42553,7 +42608,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-charm-03",
-        "name": "蛋生日·挂件·款03",
+        "name": "蛋生日·挂件·叶瞬光",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -42576,7 +42631,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-charm-04",
-        "name": "蛋生日·挂件·款04",
+        "name": "蛋生日·挂件·星见雅",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -42599,7 +42654,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-charm-05",
-        "name": "蛋生日·挂件·款05",
+        "name": "蛋生日·挂件·艾莲",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -42622,7 +42677,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-charm-06",
-        "name": "蛋生日·挂件·款06",
+        "name": "蛋生日·挂件·菲欧妮",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -42645,7 +42700,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-charm-07",
-        "name": "蛋生日·挂件·款07",
+        "name": "蛋生日·挂件·浅羽悠真",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -42668,7 +42723,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-birthday-charm-08",
-        "name": "蛋生日·挂件·款08",
+        "name": "蛋生日·挂件·赛维里安",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -43336,7 +43391,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-duo-dream-charm-01",
-        "name": "菲欧妮＆普罗米娅·枝语童梦·亚克力挂件·款01",
+        "name": "菲欧妮＆普罗米娅·枝语童梦·亚克力挂件",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -43360,7 +43415,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-duo-dream-charm-02",
-        "name": "菲欧妮＆普罗米娅·枝语童梦·亚克力挂件·款02",
+        "name": "菲欧妮＆普罗米娅·枝语童梦·亚克力挂件",
         "category": "挂件",
         "acquisition": "sale",
         "characters": [
@@ -43384,7 +43439,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-duo-dream-badge-01",
-        "name": "菲欧妮＆普罗米娅·枝语童梦·双闪徽章·款01",
+        "name": "菲欧妮＆普罗米娅·枝语童梦·双闪徽章",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -43408,7 +43463,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-duo-dream-badge-02",
-        "name": "菲欧妮＆普罗米娅·枝语童梦·双闪徽章·款02",
+        "name": "菲欧妮＆普罗米娅·枝语童梦·双闪徽章",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -44582,7 +44637,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-angels-sky-clearcard-01",
-        "name": "妄想天使·Angels·亚克力透卡·款01",
+        "name": "妄想天使·Angels·亚克力透卡·千夏",
         "category": "透卡",
         "acquisition": "sale",
         "characters": [
@@ -44620,7 +44675,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-angels-sky-clearcard-02",
-        "name": "妄想天使·Angels·亚克力透卡·款02",
+        "name": "妄想天使·Angels·亚克力透卡·爱芮",
         "category": "透卡",
         "acquisition": "sale",
         "characters": [
@@ -44658,7 +44713,7 @@ export const booths = [
       },
       {
         "id": "b04-cat-angels-sky-clearcard-03",
-        "name": "妄想天使·Angels·亚克力透卡·款03",
+        "name": "妄想天使·Angels·亚克力透卡·南宫羽",
         "category": "透卡",
         "acquisition": "sale",
         "characters": [
@@ -46192,7 +46247,7 @@ export const booths = [
     "products": [
       {
         "id": "b05-tn-secret-1",
-        "name": "TOP SECRET FILE随机杯垫·1号",
+        "name": "TOP SECRET FILE随机杯垫·南宫羽",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46221,7 +46276,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-2",
-        "name": "TOP SECRET FILE随机杯垫·2号",
+        "name": "TOP SECRET FILE随机杯垫·千夏",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46250,7 +46305,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-3",
-        "name": "TOP SECRET FILE随机杯垫·3号",
+        "name": "TOP SECRET FILE随机杯垫·爱芮",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46279,7 +46334,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-4",
-        "name": "TOP SECRET FILE随机杯垫·4号",
+        "name": "TOP SECRET FILE随机杯垫·没认出来",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46300,13 +46355,13 @@ export const booths = [
         "sourceKey": "b05-tongrennv",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-4"
         }
       },
       {
         "id": "b05-tn-secret-5",
-        "name": "TOP SECRET FILE随机杯垫·5号",
+        "name": "TOP SECRET FILE随机杯垫·薇薇安",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46335,7 +46390,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-6",
-        "name": "TOP SECRET FILE随机杯垫·6号",
+        "name": "TOP SECRET FILE随机杯垫·没认出来",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46356,13 +46411,13 @@ export const booths = [
         "sourceKey": "b05-tongrennv",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-6"
         }
       },
       {
         "id": "b05-tn-secret-7",
-        "name": "TOP SECRET FILE随机杯垫·7号",
+        "name": "TOP SECRET FILE随机杯垫·没认出来",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46383,13 +46438,13 @@ export const booths = [
         "sourceKey": "b05-tongrennv",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-7"
         }
       },
       {
         "id": "b05-tn-secret-8",
-        "name": "TOP SECRET FILE随机杯垫·8号",
+        "name": "TOP SECRET FILE随机杯垫·没认出来",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46410,18 +46465,20 @@ export const booths = [
         "sourceKey": "b05-tongrennv",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-8"
         }
       },
       {
         "id": "b05-tn-secret-9",
-        "name": "TOP SECRET FILE随机杯垫·9号",
+        "name": "TOP SECRET FILE随机杯垫·赛维里安",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
         "acquisition": "sale",
-        "characters": [],
+        "characters": [
+          "赛维里安"
+        ],
         "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
         "unit": "个",
         "priceLabel": "10元/袋（3张随机）",
@@ -46435,15 +46492,15 @@ export const booths = [
           "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
         },
         "sourceKey": "b05-tongrennv",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-9"
         }
       },
       {
         "id": "b05-tn-secret-10",
-        "name": "TOP SECRET FILE随机杯垫·10号",
+        "name": "TOP SECRET FILE随机杯垫·莱卡恩",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46467,7 +46524,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-11",
-        "name": "TOP SECRET FILE随机杯垫·11号",
+        "name": "TOP SECRET FILE随机杯垫·星见雅",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46491,7 +46548,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-12",
-        "name": "TOP SECRET FILE随机杯垫·12号",
+        "name": "TOP SECRET FILE随机杯垫·浅羽悠真",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46515,7 +46572,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-13",
-        "name": "TOP SECRET FILE随机杯垫·13号",
+        "name": "TOP SECRET FILE随机杯垫·仪玄",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46544,7 +46601,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-14",
-        "name": "TOP SECRET FILE随机杯垫·14号",
+        "name": "TOP SECRET FILE随机杯垫·叶瞬光",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46573,12 +46630,14 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-15",
-        "name": "TOP SECRET FILE随机杯垫·15号",
+        "name": "TOP SECRET FILE随机杯垫·叶瞬光",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
         "acquisition": "sale",
-        "characters": [],
+        "characters": [
+          "叶瞬光"
+        ],
         "note": "10元/袋，内含3张，随机；21款全套70元。目标图案记录不代表保证抽中。",
         "unit": "个",
         "priceLabel": "10元/袋（3张随机）",
@@ -46592,15 +46651,15 @@ export const booths = [
           "sourcePoster": "assets/b05-tongrennv/menu-1.webp"
         },
         "sourceKey": "b05-tongrennv",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-15"
         }
       },
       {
         "id": "b05-tn-secret-16",
-        "name": "TOP SECRET FILE随机杯垫·16号",
+        "name": "TOP SECRET FILE随机杯垫·没认出来",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46621,13 +46680,13 @@ export const booths = [
         "sourceKey": "b05-tongrennv",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-16"
         }
       },
       {
         "id": "b05-tn-secret-17",
-        "name": "TOP SECRET FILE随机杯垫·17号",
+        "name": "TOP SECRET FILE随机杯垫·没认出来",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46648,13 +46707,13 @@ export const booths = [
         "sourceKey": "b05-tongrennv",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-17"
         }
       },
       {
         "id": "b05-tn-secret-18",
-        "name": "TOP SECRET FILE随机杯垫·18号",
+        "name": "TOP SECRET FILE随机杯垫·没认出来",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46675,13 +46734,13 @@ export const booths = [
         "sourceKey": "b05-tongrennv",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-tn-secret-18"
         }
       },
       {
         "id": "b05-tn-secret-19",
-        "name": "TOP SECRET FILE随机杯垫·19号",
+        "name": "TOP SECRET FILE随机杯垫·莱卡恩",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46705,7 +46764,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-20",
-        "name": "TOP SECRET FILE随机杯垫·20号",
+        "name": "TOP SECRET FILE随机杯垫·铃",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -46729,7 +46788,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-secret-21",
-        "name": "TOP SECRET FILE随机杯垫·21号",
+        "name": "TOP SECRET FILE随机杯垫·哲",
         "sourceImage": 1,
         "price": null,
         "category": "杯垫",
@@ -47249,7 +47308,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-bed-badge0",
-        "name": "睡前故事·吧唧·A款",
+        "name": "睡前故事·吧唧·A款·浅羽悠真",
         "sourceImage": 1,
         "price": 12,
         "category": "吧唧",
@@ -47272,7 +47331,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-bed-badge1",
-        "name": "睡前故事·吧唧·B款",
+        "name": "睡前故事·吧唧·B款·浅羽悠真",
         "sourceImage": 1,
         "price": 12,
         "category": "吧唧",
@@ -47295,7 +47354,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-bed-card0",
-        "name": "睡前故事·卡片·A款",
+        "name": "睡前故事·卡片·A款·浅羽悠真",
         "sourceImage": 1,
         "price": 3,
         "category": "卡片",
@@ -47318,7 +47377,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-bed-card1",
-        "name": "睡前故事·卡片·B款",
+        "name": "睡前故事·卡片·B款·浅羽悠真",
         "sourceImage": 1,
         "price": 3,
         "category": "卡片",
@@ -47341,7 +47400,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-bed-mahjong0",
-        "name": "睡前故事·麻将·A款",
+        "name": "睡前故事·麻将·A款·浅羽悠真",
         "sourceImage": 1,
         "price": 35,
         "category": "麻将",
@@ -47364,7 +47423,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-bed-mahjong1",
-        "name": "睡前故事·麻将·B款",
+        "name": "睡前故事·麻将·B款·浅羽悠真",
         "sourceImage": 1,
         "price": 35,
         "category": "麻将",
@@ -47525,7 +47584,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-aria0",
-        "name": "小动物厚切亚克力立牌·爱芮·1款",
+        "name": "小动物厚切亚克力立牌·爱芮",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47548,7 +47607,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-aria1",
-        "name": "小动物厚切亚克力立牌·爱芮·2款",
+        "name": "小动物厚切亚克力立牌·爱芮",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47571,7 +47630,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-aria2",
-        "name": "小动物厚切亚克力立牌·爱芮·3款",
+        "name": "小动物厚切亚克力立牌·爱芮",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47594,7 +47653,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-aria3",
-        "name": "小动物厚切亚克力立牌·爱芮·4款",
+        "name": "小动物厚切亚克力立牌·爱芮",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47617,7 +47676,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-aria4",
-        "name": "小动物厚切亚克力立牌·爱芮·5款",
+        "name": "小动物厚切亚克力立牌·爱芮",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47640,7 +47699,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-aria5",
-        "name": "小动物厚切亚克力立牌·爱芮·6款",
+        "name": "小动物厚切亚克力立牌·爱芮",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47663,7 +47722,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-aria6",
-        "name": "小动物厚切亚克力立牌·爱芮·7款",
+        "name": "小动物厚切亚克力立牌·爱芮",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47686,7 +47745,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-aria7",
-        "name": "小动物厚切亚克力立牌·爱芮·8款",
+        "name": "小动物厚切亚克力立牌·爱芮",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47709,7 +47768,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-nangong0",
-        "name": "小动物厚切亚克力立牌·南宫羽·1款",
+        "name": "小动物厚切亚克力立牌·南宫羽",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47732,7 +47791,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-nangong1",
-        "name": "小动物厚切亚克力立牌·南宫羽·2款",
+        "name": "小动物厚切亚克力立牌·南宫羽",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47755,7 +47814,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-nangong2",
-        "name": "小动物厚切亚克力立牌·南宫羽·3款",
+        "name": "小动物厚切亚克力立牌·南宫羽",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47778,7 +47837,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-nangong3",
-        "name": "小动物厚切亚克力立牌·南宫羽·4款",
+        "name": "小动物厚切亚克力立牌·南宫羽",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47801,7 +47860,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-nangong4",
-        "name": "小动物厚切亚克力立牌·南宫羽·5款",
+        "name": "小动物厚切亚克力立牌·南宫羽",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47824,7 +47883,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-nangong5",
-        "name": "小动物厚切亚克力立牌·南宫羽·6款",
+        "name": "小动物厚切亚克力立牌·南宫羽",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47847,7 +47906,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-nangong6",
-        "name": "小动物厚切亚克力立牌·南宫羽·7款",
+        "name": "小动物厚切亚克力立牌·南宫羽",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47870,7 +47929,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-sunna0",
-        "name": "小动物厚切亚克力立牌·千夏·1款",
+        "name": "小动物厚切亚克力立牌·千夏",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47893,7 +47952,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-sunna1",
-        "name": "小动物厚切亚克力立牌·千夏·2款",
+        "name": "小动物厚切亚克力立牌·千夏",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47916,7 +47975,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-sunna2",
-        "name": "小动物厚切亚克力立牌·千夏·3款",
+        "name": "小动物厚切亚克力立牌·千夏",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47939,7 +47998,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-sunna3",
-        "name": "小动物厚切亚克力立牌·千夏·4款",
+        "name": "小动物厚切亚克力立牌·千夏",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47962,7 +48021,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-sunna4",
-        "name": "小动物厚切亚克力立牌·千夏·5款",
+        "name": "小动物厚切亚克力立牌·千夏",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -47985,7 +48044,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-sunna5",
-        "name": "小动物厚切亚克力立牌·千夏·6款",
+        "name": "小动物厚切亚克力立牌·千夏",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -48008,7 +48067,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-haru0",
-        "name": "小动物厚切亚克力立牌·浅羽悠真·1款",
+        "name": "小动物厚切亚克力立牌·浅羽悠真",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -48031,7 +48090,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-haru1",
-        "name": "小动物厚切亚克力立牌·浅羽悠真·2款",
+        "name": "小动物厚切亚克力立牌·浅羽悠真",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -48054,7 +48113,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-haru2",
-        "name": "小动物厚切亚克力立牌·浅羽悠真·3款",
+        "name": "小动物厚切亚克力立牌·浅羽悠真",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -48077,7 +48136,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-haru3",
-        "name": "小动物厚切亚克力立牌·浅羽悠真·4款",
+        "name": "小动物厚切亚克力立牌·浅羽悠真",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -48100,7 +48159,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-haru4",
-        "name": "小动物厚切亚克力立牌·浅羽悠真·5款",
+        "name": "小动物厚切亚克力立牌·浅羽悠真",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -48123,7 +48182,7 @@ export const booths = [
       },
       {
         "id": "b05-tn-animal-haru5",
-        "name": "小动物厚切亚克力立牌·浅羽悠真·6款",
+        "name": "小动物厚切亚克力立牌·浅羽悠真",
         "sourceImage": 2,
         "price": 7,
         "category": "立牌",
@@ -48526,7 +48585,7 @@ export const booths = [
       },
       {
         "id": "b05-55-cotton-0-0",
-        "name": "掌心棉花糖·浅金发款·吧唧",
+        "name": "掌心棉花糖·菲欧妮·吧唧",
         "sourceImage": 1,
         "price": 12,
         "category": "吧唧",
@@ -48549,7 +48608,7 @@ export const booths = [
       },
       {
         "id": "b05-55-cotton-0-1",
-        "name": "掌心棉花糖·浅金发款·拍立得",
+        "name": "掌心棉花糖·菲欧妮·拍立得",
         "sourceImage": 1,
         "price": 5,
         "category": "拍立得",
@@ -48572,7 +48631,7 @@ export const booths = [
       },
       {
         "id": "b05-55-cotton-0-2",
-        "name": "掌心棉花糖·浅金发款·色纸",
+        "name": "掌心棉花糖·菲欧妮·色纸",
         "sourceImage": 1,
         "price": 22,
         "category": "色纸",
@@ -48595,7 +48654,7 @@ export const booths = [
       },
       {
         "id": "b05-55-cotton-1-0",
-        "name": "掌心棉花糖·绿发眼镜款·吧唧",
+        "name": "掌心棉花糖·洛克茜·吧唧",
         "sourceImage": 1,
         "price": 12,
         "category": "吧唧",
@@ -48618,7 +48677,7 @@ export const booths = [
       },
       {
         "id": "b05-55-cotton-1-1",
-        "name": "掌心棉花糖·绿发眼镜款·拍立得",
+        "name": "掌心棉花糖·洛克茜·拍立得",
         "sourceImage": 1,
         "price": 5,
         "category": "拍立得",
@@ -48641,7 +48700,7 @@ export const booths = [
       },
       {
         "id": "b05-55-cotton-1-2",
-        "name": "掌心棉花糖·绿发眼镜款·色纸",
+        "name": "掌心棉花糖·洛克茜·色纸",
         "sourceImage": 1,
         "price": 22,
         "category": "色纸",
@@ -49634,7 +49693,7 @@ export const booths = [
       },
       {
         "id": "b05-55-click0",
-        "name": "CLICK!!逆向拍立得·A",
+        "name": "CLICK!!逆向拍立得·浅羽悠真",
         "sourceImage": 1,
         "price": 5,
         "category": "拍立得",
@@ -49657,7 +49716,7 @@ export const booths = [
       },
       {
         "id": "b05-55-click1",
-        "name": "CLICK!!逆向拍立得·B",
+        "name": "CLICK!!逆向拍立得·浅羽悠真",
         "sourceImage": 1,
         "price": 5,
         "category": "拍立得",
@@ -49680,7 +49739,7 @@ export const booths = [
       },
       {
         "id": "b05-55-click2",
-        "name": "CLICK!!逆向拍立得·C",
+        "name": "CLICK!!逆向拍立得·浅羽悠真",
         "sourceImage": 1,
         "price": 5,
         "category": "拍立得",
@@ -49703,7 +49762,7 @@ export const booths = [
       },
       {
         "id": "b05-55-click3",
-        "name": "CLICK!!逆向拍立得·D",
+        "name": "CLICK!!逆向拍立得·浅羽悠真",
         "sourceImage": 1,
         "price": 5,
         "category": "拍立得",
@@ -49799,7 +49858,7 @@ export const booths = [
       },
       {
         "id": "b05-55-gift99-0",
-        "name": "满99随机角色哑膜色纸·1款",
+        "name": "满99随机角色哑膜色纸·南宫羽、爱芮、千夏",
         "sourceImage": 1,
         "price": null,
         "category": "色纸",
@@ -49824,7 +49883,7 @@ export const booths = [
       },
       {
         "id": "b05-55-gift99-1",
-        "name": "满99随机角色哑膜色纸·2款",
+        "name": "满99随机角色哑膜色纸·蕾米埃尔",
         "sourceImage": 1,
         "price": null,
         "category": "色纸",
@@ -49847,7 +49906,7 @@ export const booths = [
       },
       {
         "id": "b05-55-gift99-2",
-        "name": "满99随机角色哑膜色纸·3款",
+        "name": "满99随机角色哑膜色纸·赛维里安",
         "sourceImage": 1,
         "price": null,
         "category": "色纸",
@@ -49870,7 +49929,7 @@ export const booths = [
       },
       {
         "id": "b05-55-gift99-3",
-        "name": "满99随机角色哑膜色纸·4款",
+        "name": "满99随机角色哑膜色纸·浅羽悠真",
         "sourceImage": 1,
         "price": null,
         "category": "色纸",
@@ -49893,7 +49952,7 @@ export const booths = [
       },
       {
         "id": "b05-55-free-polaroid-0",
-        "name": "到摊无料珠光仿拍立得·1款",
+        "name": "到摊无料珠光仿拍立得·浅羽悠真",
         "sourceImage": 1,
         "price": null,
         "category": "拍立得",
@@ -49916,7 +49975,7 @@ export const booths = [
       },
       {
         "id": "b05-55-free-polaroid-1",
-        "name": "到摊无料珠光仿拍立得·2款",
+        "name": "到摊无料珠光仿拍立得·洛克茜",
         "sourceImage": 1,
         "price": null,
         "category": "拍立得",
@@ -49939,7 +49998,7 @@ export const booths = [
       },
       {
         "id": "b05-55-activity-card-0",
-        "name": "关注与收藏礼·触感膜对裱小卡·1款",
+        "name": "关注与收藏礼·触感膜对裱小卡·蕾米埃尔",
         "sourceImage": 1,
         "price": null,
         "category": "卡片",
@@ -49962,7 +50021,7 @@ export const booths = [
       },
       {
         "id": "b05-55-activity-card-1",
-        "name": "关注与收藏礼·触感膜对裱小卡·2款",
+        "name": "关注与收藏礼·触感膜对裱小卡·没认出来",
         "sourceImage": 1,
         "price": null,
         "category": "卡片",
@@ -49982,7 +50041,7 @@ export const booths = [
         "sourceKey": "b05-wuwanwu",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-ab-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "b05-55-activity-card-1"
         }
       }
@@ -50850,7 +50909,7 @@ export const booths = [
       },
       {
         "id": "b06-rs-ex-shikishi-aria",
-        "name": "滚边色纸·Aria爱芮款（EX）",
+        "name": "滚边色纸·爱芮款（EX）",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -52275,7 +52334,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-summer-badge0",
-        "name": "夏夜星语·ROXY·58mm双闪徽章",
+        "name": "夏夜星语·洛克茜·58mm双闪徽章",
         "sourceImage": 1,
         "price": 12,
         "category": "吧唧",
@@ -52313,7 +52372,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-summer-key0",
-        "name": "夏夜星语·ROXY·70mm钥匙扣",
+        "name": "夏夜星语·洛克茜·70mm钥匙扣",
         "sourceImage": 1,
         "price": 18,
         "category": "挂件",
@@ -52443,7 +52502,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-summer-badge3",
-        "name": "夏夜星语·VELINA·58mm双闪徽章",
+        "name": "夏夜星语·维琳娜·58mm双闪徽章",
         "sourceImage": 1,
         "price": 12,
         "category": "吧唧",
@@ -52469,7 +52528,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-summer-key3",
-        "name": "夏夜星语·VELINA·70mm钥匙扣",
+        "name": "夏夜星语·维琳娜·70mm钥匙扣",
         "sourceImage": 1,
         "price": 18,
         "category": "挂件",
@@ -52709,7 +52768,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-summer-stand0",
-        "name": "夏夜星语·ROXY·180mm立牌",
+        "name": "夏夜星语·洛克茜·180mm立牌",
         "sourceImage": 1,
         "price": 38,
         "category": "立牌",
@@ -52793,7 +52852,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-summer-stand3",
-        "name": "夏夜星语·VELINA·180mm立牌",
+        "name": "夏夜星语·维琳娜·180mm立牌",
         "sourceImage": 1,
         "price": 38,
         "category": "立牌",
@@ -53045,7 +53104,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-edge-photo",
-        "name": "锋芒·Eldreda·烫色拍立得",
+        "name": "锋芒·艾尔妲·烫色拍立得",
         "sourceImage": 3,
         "price": 5,
         "category": "拍立得",
@@ -53083,7 +53142,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-edge-badge",
-        "name": "锋芒·Eldreda·58mm双闪徽章",
+        "name": "锋芒·艾尔妲·58mm双闪徽章",
         "sourceImage": 3,
         "price": 12,
         "category": "吧唧",
@@ -53121,7 +53180,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-edge-key",
-        "name": "锋芒·Eldreda·70mm钥匙扣",
+        "name": "锋芒·艾尔妲·70mm钥匙扣",
         "sourceImage": 3,
         "price": 18,
         "category": "挂件",
@@ -53159,7 +53218,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-edge-shikishi",
-        "name": "锋芒·Eldreda·亚克力色纸",
+        "name": "锋芒·艾尔妲·亚克力色纸",
         "sourceImage": 3,
         "price": 38,
         "category": "色纸",
@@ -53673,7 +53732,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-card0",
-        "name": "大丰小卡·黑发兽耳款·双面光油浮雕镭射小卡",
+        "name": "大丰小卡·星见雅·双面光油浮雕镭射小卡",
         "sourceImage": 6,
         "price": 9,
         "category": "卡片",
@@ -53696,7 +53755,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-card1",
-        "name": "大丰小卡·深绿长发款·双面光油浮雕镭射小卡",
+        "name": "大丰小卡·青衣·双面光油浮雕镭射小卡",
         "sourceImage": 6,
         "price": 9,
         "category": "卡片",
@@ -53724,7 +53783,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-card2",
-        "name": "大丰小卡·白发红饰款·双面光油浮雕镭射小卡",
+        "name": "大丰小卡·仪玄·双面光油浮雕镭射小卡",
         "sourceImage": 6,
         "price": 9,
         "category": "卡片",
@@ -53752,7 +53811,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-card3",
-        "name": "大丰小卡·金发款·双面光油浮雕镭射小卡",
+        "name": "大丰小卡·爱丽丝·双面光油浮雕镭射小卡",
         "sourceImage": 6,
         "price": 9,
         "category": "卡片",
@@ -53780,7 +53839,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-card4",
-        "name": "大丰小卡·白发金饰款·双面光油浮雕镭射小卡",
+        "name": "大丰小卡·赛维里安·双面光油浮雕镭射小卡",
         "sourceImage": 6,
         "price": 9,
         "category": "卡片",
@@ -53803,7 +53862,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-card5",
-        "name": "大丰小卡·粉发款·双面光油浮雕镭射小卡",
+        "name": "大丰小卡·蕾米埃尔·双面光油浮雕镭射小卡",
         "sourceImage": 6,
         "price": 9,
         "category": "卡片",
@@ -54107,7 +54166,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-badge58-2",
-        "name": "灰发女仆款·58mm双闪徽章",
+        "name": "哲·58mm双闪徽章",
         "sourceImage": 8,
         "price": 12,
         "category": "吧唧",
@@ -54181,7 +54240,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-movie-key0",
-        "name": "映画·KRAMPUS·90mm钥匙扣",
+        "name": "映画·KRAMPUS·90mm钥匙扣·普罗米娅",
         "sourceImage": 9,
         "price": 19,
         "category": "挂件",
@@ -54232,7 +54291,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-movie-key2",
-        "name": "映画·白发红饰角色·90mm钥匙扣",
+        "name": "映画·仪玄·90mm钥匙扣",
         "sourceImage": 9,
         "price": 19,
         "category": "挂件",
@@ -54260,7 +54319,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-movie-key3",
-        "name": "映画·金发角色·90mm钥匙扣",
+        "name": "映画·爱丽丝·90mm钥匙扣",
         "sourceImage": 9,
         "price": 19,
         "category": "挂件",
@@ -54288,7 +54347,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-winter-yixuan-card",
-        "name": "冬雪留影·黑发红装角色·65×95mm透卡",
+        "name": "冬雪留影·耀嘉音·65×95mm透卡",
         "sourceImage": 9,
         "price": 12,
         "category": "卡片",
@@ -54316,7 +54375,7 @@ export const booths = [
       },
       {
         "id": "b07-maguazuo-winter-yixuan-key",
-        "name": "冬雪留影·黑发红装角色·90mm钥匙扣",
+        "name": "冬雪留影·耀嘉音·90mm钥匙扣",
         "sourceImage": 9,
         "price": 19,
         "category": "挂件",
@@ -54464,7 +54523,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-crimson-badge0",
-        "name": "鲜血邀约·CLARET·小椭圆双闪徽章",
+        "name": "鲜血邀约·克拉蕾·小椭圆双闪徽章",
         "sourceImage": 1,
         "price": 12,
         "category": "吧唧",
@@ -54502,7 +54561,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-crimson-badge1",
-        "name": "鲜血邀约·ROXY·小椭圆双闪徽章",
+        "name": "鲜血邀约·洛克茜·小椭圆双闪徽章",
         "sourceImage": 1,
         "price": 12,
         "category": "吧唧",
@@ -54540,7 +54599,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-crimson-key0",
-        "name": "鲜血邀约·CLARET·亚克力钥匙扣",
+        "name": "鲜血邀约·克拉蕾·亚克力钥匙扣",
         "sourceImage": 1,
         "price": 18,
         "category": "钥匙扣",
@@ -54578,7 +54637,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-crimson-key1",
-        "name": "鲜血邀约·ROXY·亚克力钥匙扣",
+        "name": "鲜血邀约·洛克茜·亚克力钥匙扣",
         "sourceImage": 1,
         "price": 18,
         "category": "钥匙扣",
@@ -54726,7 +54785,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-candy-badge",
-        "name": "糖果系列·KRAMPIS·吧唧",
+        "name": "糖果系列·KRAMPIS·吧唧·照",
         "sourceImage": 3,
         "price": 18,
         "category": "吧唧",
@@ -54770,7 +54829,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-candy-key",
-        "name": "糖果系列·KRAMPIS·钥匙扣",
+        "name": "糖果系列·KRAMPIS·钥匙扣·照",
         "sourceImage": 3,
         "price": 18,
         "category": "钥匙扣",
@@ -54814,7 +54873,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-candy-stand",
-        "name": "糖果系列·KRAMPIS·立牌",
+        "name": "糖果系列·KRAMPIS·立牌·照",
         "sourceImage": 3,
         "price": 28,
         "category": "立牌",
@@ -54858,7 +54917,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-candy-paper",
-        "name": "糖果系列·KRAMPIS·色纸",
+        "name": "糖果系列·KRAMPIS·色纸·照",
         "sourceImage": 3,
         "price": 19,
         "category": "色纸",
@@ -54902,7 +54961,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-candy-acrylic",
-        "name": "糖果系列·KRAMPIS·色纸",
+        "name": "糖果系列·KRAMPIS·色纸·照",
         "sourceImage": 3,
         "price": 28,
         "category": "色纸",
@@ -55064,7 +55123,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-key1",
-        "name": "软萌Q版亚克力钥匙扣·CLARET",
+        "name": "软萌Q版亚克力钥匙扣·克拉蕾",
         "sourceImage": 5,
         "price": 18,
         "category": "钥匙扣",
@@ -55102,7 +55161,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-key2",
-        "name": "软萌Q版亚克力钥匙扣·ROXY",
+        "name": "软萌Q版亚克力钥匙扣·洛克茜",
         "sourceImage": 5,
         "price": 18,
         "category": "钥匙扣",
@@ -55255,7 +55314,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-key8",
-        "name": "软萌Q版亚克力钥匙扣·Lucia",
+        "name": "软萌Q版亚克力钥匙扣·卢西娅",
         "sourceImage": 5,
         "price": 18,
         "category": "钥匙扣",
@@ -55281,7 +55340,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-key9",
-        "name": "软萌Q版亚克力钥匙扣·Orphie",
+        "name": "软萌Q版亚克力钥匙扣·奥菲丝",
         "sourceImage": 5,
         "price": 18,
         "category": "钥匙扣",
@@ -55330,7 +55389,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-key11",
-        "name": "软萌Q版亚克力钥匙扣·红角长发款",
+        "name": "软萌Q版亚克力钥匙扣·叶瞬光",
         "sourceImage": 5,
         "price": 18,
         "category": "钥匙扣",
@@ -55376,7 +55435,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-key13",
-        "name": "软萌Q版亚克力钥匙扣·Yidhari",
+        "name": "软萌Q版亚克力钥匙扣·伊德海莉",
         "sourceImage": 5,
         "price": 18,
         "category": "钥匙扣",
@@ -55402,7 +55461,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-key14",
-        "name": "软萌Q版亚克力钥匙扣·SEED",
+        "name": "软萌Q版亚克力钥匙扣·席德",
         "sourceImage": 5,
         "price": 18,
         "category": "钥匙扣",
@@ -55451,7 +55510,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-stand1",
-        "name": "软萌Q版厚亚克力立牌·CLARET",
+        "name": "软萌Q版厚亚克力立牌·克拉蕾",
         "sourceImage": 6,
         "price": 18,
         "category": "立牌",
@@ -55489,7 +55548,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-stand2",
-        "name": "软萌Q版厚亚克力立牌·ROXY",
+        "name": "软萌Q版厚亚克力立牌·洛克茜",
         "sourceImage": 6,
         "price": 18,
         "category": "立牌",
@@ -55550,7 +55609,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-brick1",
-        "name": "软萌Q版亚克力砖·Orphie",
+        "name": "软萌Q版亚克力砖·奥菲丝",
         "sourceImage": 6,
         "price": 18,
         "category": "亚克力砖",
@@ -55645,7 +55704,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-brick5",
-        "name": "软萌Q版亚克力砖·SEED",
+        "name": "软萌Q版亚克力砖·席德",
         "sourceImage": 6,
         "price": 18,
         "category": "亚克力砖",
@@ -55671,7 +55730,7 @@ export const booths = [
       },
       {
         "id": "b07-lxae-q-brick6",
-        "name": "软萌Q版亚克力砖·Lucia",
+        "name": "软萌Q版亚克力砖·卢西娅",
         "sourceImage": 6,
         "price": 18,
         "category": "亚克力砖",
@@ -55697,7 +55756,7 @@ export const booths = [
       },
       {
         "id": "b07-noah-angel-badge-sariel",
-        "name": "妄想天使·Sariel大椭圆烫色双闪徽章",
+        "name": "妄想天使·Sariel大椭圆烫色双闪徽章·南宫羽",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -55737,7 +55796,7 @@ export const booths = [
       },
       {
         "id": "b07-noah-angel-badge-johiel",
-        "name": "妄想天使·Johiel大椭圆烫色双闪徽章",
+        "name": "妄想天使·Johiel大椭圆烫色双闪徽章·爱芮",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -55777,7 +55836,7 @@ export const booths = [
       },
       {
         "id": "b07-noah-angel-badge-remiel",
-        "name": "妄想天使·Remiel大椭圆烫色双闪徽章",
+        "name": "妄想天使·Remiel大椭圆烫色双闪徽章·千夏",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -56391,7 +56450,7 @@ export const booths = [
       },
       {
         "id": "b07-noah-obol-badge-seed",
-        "name": "奥波勒斯小队·Seed大椭圆烫色双闪徽章",
+        "name": "奥波勒斯小队·席德大椭圆烫色双闪徽章",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -56418,7 +56477,7 @@ export const booths = [
       },
       {
         "id": "b07-noah-obol-badge-trigger",
-        "name": "奥波勒斯小队·Trigger大椭圆烫色双闪徽章",
+        "name": "奥波勒斯小队·扳机大椭圆烫色双闪徽章",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -56445,7 +56504,7 @@ export const booths = [
       },
       {
         "id": "b07-noah-obol-badge-orphie",
-        "name": "奥波勒斯小队·Orphie大椭圆烫色双闪徽章",
+        "name": "奥波勒斯小队·奥菲丝大椭圆烫色双闪徽章",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -57654,7 +57713,7 @@ export const booths = [
     "products": [
       {
         "id": "b08-yuyi-gem-badge-0",
-        "name": "宝石系列第二弹·Eldreda·烫色水滴双闪徽章·左款",
+        "name": "宝石系列第二弹·艾尔妲·烫色水滴双闪徽章·左款",
         "sourceImage": 1,
         "price": 18,
         "category": "吧唧",
@@ -57692,7 +57751,7 @@ export const booths = [
       },
       {
         "id": "b08-yuyi-gem-badge-1",
-        "name": "宝石系列第二弹·Eldreda·烫色水滴双闪徽章·右款",
+        "name": "宝石系列第二弹·艾尔妲·烫色水滴双闪徽章·右款",
         "sourceImage": 1,
         "price": 18,
         "category": "吧唧",
@@ -57730,7 +57789,7 @@ export const booths = [
       },
       {
         "id": "b08-yuyi-gem-charm-0",
-        "name": "宝石系列第二弹·Eldreda·亚克力钥匙扣·左款",
+        "name": "宝石系列第二弹·艾尔妲·亚克力钥匙扣·左款",
         "sourceImage": 1,
         "price": 18,
         "category": "挂件",
@@ -57768,7 +57827,7 @@ export const booths = [
       },
       {
         "id": "b08-yuyi-gem-charm-1",
-        "name": "宝石系列第二弹·Eldreda·亚克力钥匙扣·右款",
+        "name": "宝石系列第二弹·艾尔妲·亚克力钥匙扣·右款",
         "sourceImage": 1,
         "price": 18,
         "category": "挂件",
@@ -58790,7 +58849,7 @@ export const booths = [
       },
       {
         "id": "b08-yuyi-theatre-badge-0",
-        "name": "赤焰剧场·Rosemary·烫色双闪徽章",
+        "name": "赤焰剧场·Rosemary·烫色双闪徽章·洛克茜",
         "sourceImage": 5,
         "price": 15,
         "category": "吧唧",
@@ -58818,7 +58877,7 @@ export const booths = [
       },
       {
         "id": "b08-yuyi-theatre-badge-1",
-        "name": "赤焰剧场·Claret·烫色双闪徽章",
+        "name": "赤焰剧场·克拉蕾·烫色双闪徽章",
         "sourceImage": 5,
         "price": 15,
         "category": "吧唧",
@@ -58856,7 +58915,7 @@ export const booths = [
       },
       {
         "id": "b08-yuyi-theatre-charm-0",
-        "name": "赤焰剧场·Rosemary·亚克力钥匙扣",
+        "name": "赤焰剧场·Rosemary·亚克力钥匙扣·洛克茜",
         "sourceImage": 5,
         "price": 18,
         "category": "挂件",
@@ -58884,7 +58943,7 @@ export const booths = [
       },
       {
         "id": "b08-yuyi-theatre-charm-1",
-        "name": "赤焰剧场·Claret·亚克力钥匙扣",
+        "name": "赤焰剧场·克拉蕾·亚克力钥匙扣",
         "sourceImage": 5,
         "price": 18,
         "category": "挂件",
@@ -58922,7 +58981,7 @@ export const booths = [
       },
       {
         "id": "b08-yuyi-theatre-shikishi",
-        "name": "赤焰剧场·Rosemary&Claret·亚克力色纸",
+        "name": "赤焰剧场·Rosemary&克拉蕾·亚克力色纸·洛克茜",
         "sourceImage": 5,
         "price": 32,
         "category": "色纸",
@@ -60396,7 +60455,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-stand8",
-        "name": "绝区零宝宝·90mm双面亚克力立牌·浅金发白衣角色（待核）",
+        "name": "绝区零宝宝·90mm双面亚克力立牌·菲欧妮",
         "sourceImage": 2,
         "price": 15,
         "category": "立牌",
@@ -60512,7 +60571,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-stand12",
-        "name": "绝区零宝宝·90mm双面亚克力立牌·红发双马尾角色（待核）",
+        "name": "绝区零宝宝·90mm双面亚克力立牌·浮波柚叶",
         "sourceImage": 2,
         "price": 15,
         "category": "立牌",
@@ -60720,7 +60779,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-stand19",
-        "name": "绝区零宝宝·90mm双面亚克力立牌·金发短发角色（待核）",
+        "name": "绝区零宝宝·90mm双面亚克力立牌·伊芙琳",
         "sourceImage": 2,
         "price": 15,
         "category": "立牌",
@@ -61344,7 +61403,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-key8",
-        "name": "绝区零宝宝·90mm双面亚克力挂件·金发短发角色（待核）",
+        "name": "绝区零宝宝·90mm双面亚克力挂件·伊芙琳",
         "sourceImage": 2,
         "price": 15,
         "category": "挂件",
@@ -61547,7 +61606,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-key15",
-        "name": "绝区零宝宝·90mm双面亚克力挂件·红发双马尾角色（待核）",
+        "name": "绝区零宝宝·90mm双面亚克力挂件·浮波柚叶",
         "sourceImage": 2,
         "price": 15,
         "category": "挂件",
@@ -61905,7 +61964,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-badge584",
-        "name": "绝区零宝宝·58mm双闪徽章·红发双马尾角色（待核）",
+        "name": "绝区零宝宝·58mm双闪徽章·浮波柚叶",
         "sourceImage": 2,
         "price": 6,
         "category": "吧唧",
@@ -62002,7 +62061,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-badge588",
-        "name": "绝区零宝宝·58mm双闪徽章·浅金发白衣角色（待核）",
+        "name": "绝区零宝宝·58mm双闪徽章·菲欧妮",
         "sourceImage": 2,
         "price": 6,
         "category": "吧唧",
@@ -62117,7 +62176,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-badge5813",
-        "name": "绝区零宝宝·58mm双闪徽章·金发短发角色（待核）",
+        "name": "绝区零宝宝·58mm双闪徽章·伊芙琳",
         "sourceImage": 2,
         "price": 6,
         "category": "吧唧",
@@ -62772,7 +62831,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-paper107",
-        "name": "绝区零宝宝·10cm磨砂色纸·金发短发角色（待核）",
+        "name": "绝区零宝宝·10cm磨砂色纸·伊芙琳",
         "sourceImage": 2,
         "price": 10,
         "category": "色纸",
@@ -62801,7 +62860,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-paper108",
-        "name": "绝区零宝宝·10cm磨砂色纸·浅金发白衣角色（待核）",
+        "name": "绝区零宝宝·10cm磨砂色纸·菲欧妮",
         "sourceImage": 2,
         "price": 10,
         "category": "色纸",
@@ -62917,7 +62976,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-paper1012",
-        "name": "绝区零宝宝·10cm磨砂色纸·红发双马尾角色（待核）",
+        "name": "绝区零宝宝·10cm磨砂色纸·浮波柚叶",
         "sourceImage": 2,
         "price": 10,
         "category": "色纸",
@@ -64217,7 +64276,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-badge75-2",
-        "name": "75mm马口铁双闪徽章·红发双马尾角色（待核）",
+        "name": "75mm马口铁双闪徽章·浮波柚叶",
         "sourceImage": 2,
         "price": 9,
         "category": "吧唧",
@@ -64540,7 +64599,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-soft7",
-        "name": "5cm人造革PU皮软徽章·蓝发角色（待核）",
+        "name": "5cm人造革PU皮软徽章·普罗米娅",
         "sourceImage": 2,
         "price": 8,
         "category": "吧唧",
@@ -64574,7 +64633,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-soft8",
-        "name": "5cm人造革PU皮软徽章·银发红饰角色（待核）",
+        "name": "5cm人造革PU皮软徽章·艾尔妲",
         "sourceImage": 2,
         "price": 8,
         "category": "吧唧",
@@ -64608,7 +64667,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-soft9",
-        "name": "5cm人造革PU皮软徽章·银发双角角色（待核）",
+        "name": "5cm人造革PU皮软徽章·林德薇恩",
         "sourceImage": 2,
         "price": 8,
         "category": "吧唧",
@@ -64642,7 +64701,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-soft10",
-        "name": "5cm人造革PU皮软徽章·银发黑领角色（待核）",
+        "name": "5cm人造革PU皮软徽章·德蕾琪娜",
         "sourceImage": 2,
         "price": 8,
         "category": "吧唧",
@@ -64734,7 +64793,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-soft13",
-        "name": "5cm人造革PU皮软徽章·白发长发角色（待核）",
+        "name": "5cm人造革PU皮软徽章·维琳娜",
         "sourceImage": 2,
         "price": 8,
         "category": "吧唧",
@@ -65798,7 +65857,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-paper21-4",
-        "name": "14×21cm双闪色纸·深发黄衫角色（待核）",
+        "name": "14×21cm双闪色纸·哲",
         "sourceImage": 2,
         "price": 25,
         "category": "色纸",
@@ -65911,7 +65970,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-paper21-8",
-        "name": "14×21cm双闪色纸·红发双马尾角色（待核）",
+        "name": "14×21cm双闪色纸·浮波柚叶",
         "sourceImage": 2,
         "price": 25,
         "category": "色纸",
@@ -66119,7 +66178,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-clear7",
-        "name": "10×14cm PVC绳网透卡·银发红饰角色（待核）",
+        "name": "10×14cm PVC绳网透卡·艾尔妲",
         "sourceImage": 2,
         "price": 5,
         "category": "卡片",
@@ -66147,7 +66206,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-clear8",
-        "name": "10×14cm PVC绳网透卡·银发双角角色（待核）",
+        "name": "10×14cm PVC绳网透卡·林德薇恩",
         "sourceImage": 2,
         "price": 5,
         "category": "卡片",
@@ -66175,7 +66234,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-clear9",
-        "name": "10×14cm PVC绳网透卡·银发黑领角色（待核）",
+        "name": "10×14cm PVC绳网透卡·德蕾琪娜",
         "sourceImage": 2,
         "price": 5,
         "category": "卡片",
@@ -66249,7 +66308,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-clear12",
-        "name": "10×14cm PVC绳网透卡·白发长发角色（待核）",
+        "name": "10×14cm PVC绳网透卡·维琳娜",
         "sourceImage": 2,
         "price": 5,
         "category": "卡片",
@@ -66346,7 +66405,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-clear16",
-        "name": "10×14cm PVC绳网透卡·红发双马尾角色（待核）",
+        "name": "10×14cm PVC绳网透卡·浮波柚叶",
         "sourceImage": 2,
         "price": 5,
         "category": "卡片",
@@ -66443,7 +66502,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-clear20",
-        "name": "10×14cm PVC绳网透卡·蓝发角色（待核）",
+        "name": "10×14cm PVC绳网透卡·普罗米娅",
         "sourceImage": 2,
         "price": 5,
         "category": "卡片",
@@ -66935,7 +66994,7 @@ export const booths = [
       },
       {
         "id": "b09-xmm-free-badge4",
-        "name": "58mm磨砂细闪无料徽章·红发双马尾角色（待核）",
+        "name": "58mm磨砂细闪无料徽章·浮波柚叶",
         "sourceImage": 5,
         "price": null,
         "category": "吧唧",
@@ -68588,7 +68647,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f03-velina-postcard",
-        "name": "维琳娜·明信片·左图款（工艺待核）",
+        "name": "维琳娜·明信片（工艺待核）",
         "category": "明信片",
         "price": 10,
         "unit": "",
@@ -69344,7 +69403,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-card-1",
-        "name": "搓脸脸·珠光大方卡·图示款1",
+        "name": "搓脸脸·珠光大方卡·千夏",
         "category": "卡片",
         "price": 6,
         "unit": "张",
@@ -69368,7 +69427,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-card-2",
-        "name": "搓脸脸·珠光大方卡·图示款2",
+        "name": "搓脸脸·珠光大方卡·南宫羽",
         "category": "卡片",
         "price": 6,
         "unit": "张",
@@ -69392,7 +69451,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-card-3",
-        "name": "搓脸脸·珠光大方卡·图示款3",
+        "name": "搓脸脸·珠光大方卡·爱芮",
         "category": "卡片",
         "price": 6,
         "unit": "张",
@@ -69416,7 +69475,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-card-4",
-        "name": "搓脸脸·珠光大方卡·图示款4",
+        "name": "搓脸脸·珠光大方卡·爱芮",
         "category": "卡片",
         "price": 6,
         "unit": "张",
@@ -69466,7 +69525,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-coaster-1",
-        "name": "搓脸脸·皮革杯垫·图示款1",
+        "name": "搓脸脸·皮革杯垫·爱芮",
         "category": "生活用品",
         "price": 12,
         "unit": "",
@@ -69490,7 +69549,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-coaster-2",
-        "name": "搓脸脸·皮革杯垫·图示款2",
+        "name": "搓脸脸·皮革杯垫·爱芮",
         "category": "生活用品",
         "price": 12,
         "unit": "",
@@ -69514,7 +69573,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-coaster-3",
-        "name": "搓脸脸·皮革杯垫·图示款3",
+        "name": "搓脸脸·皮革杯垫·千夏",
         "category": "生活用品",
         "price": 12,
         "unit": "",
@@ -69538,7 +69597,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-coaster-4",
-        "name": "搓脸脸·皮革杯垫·图示款4",
+        "name": "搓脸脸·皮革杯垫·南宫羽",
         "category": "生活用品",
         "price": 12,
         "unit": "",
@@ -69562,7 +69621,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-badge-1",
-        "name": "搓脸脸·毛绒徽章·图示款1",
+        "name": "搓脸脸·毛绒徽章·爱芮",
         "category": "徽章",
         "price": 15,
         "unit": "",
@@ -69586,7 +69645,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-badge-2",
-        "name": "搓脸脸·毛绒徽章·图示款2",
+        "name": "搓脸脸·毛绒徽章·爱芮",
         "category": "徽章",
         "price": 15,
         "unit": "",
@@ -69610,7 +69669,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-badge-3",
-        "name": "搓脸脸·毛绒徽章·图示款3",
+        "name": "搓脸脸·毛绒徽章·千夏",
         "category": "徽章",
         "price": 15,
         "unit": "",
@@ -69634,7 +69693,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-badge-4",
-        "name": "搓脸脸·毛绒徽章·图示款4",
+        "name": "搓脸脸·毛绒徽章·南宫羽",
         "category": "徽章",
         "price": 15,
         "unit": "",
@@ -69658,7 +69717,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-clip-1",
-        "name": "搓脸脸·冰箱贴便签夹·图示款1",
+        "name": "搓脸脸·冰箱贴便签夹·爱芮",
         "category": "生活用品",
         "price": 22,
         "unit": "",
@@ -69682,7 +69741,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-clip-2",
-        "name": "搓脸脸·冰箱贴便签夹·图示款2",
+        "name": "搓脸脸·冰箱贴便签夹·爱芮",
         "category": "生活用品",
         "price": 22,
         "unit": "",
@@ -69706,7 +69765,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-clip-3",
-        "name": "搓脸脸·冰箱贴便签夹·图示款3",
+        "name": "搓脸脸·冰箱贴便签夹·千夏",
         "category": "生活用品",
         "price": 22,
         "unit": "",
@@ -69730,7 +69789,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-clip-4",
-        "name": "搓脸脸·冰箱贴便签夹·图示款4",
+        "name": "搓脸脸·冰箱贴便签夹·南宫羽",
         "category": "生活用品",
         "price": 22,
         "unit": "",
@@ -69754,7 +69813,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-charm-1",
-        "name": "搓脸脸·亚克力挂件串串·图示款1",
+        "name": "搓脸脸·亚克力挂件串串·千夏",
         "category": "挂件",
         "price": 25,
         "unit": "",
@@ -69778,7 +69837,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-charm-2",
-        "name": "搓脸脸·亚克力挂件串串·图示款2",
+        "name": "搓脸脸·亚克力挂件串串·南宫羽",
         "category": "挂件",
         "price": 25,
         "unit": "",
@@ -69802,7 +69861,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-charm-3",
-        "name": "搓脸脸·亚克力挂件串串·图示款3",
+        "name": "搓脸脸·亚克力挂件串串·爱芮",
         "category": "挂件",
         "price": 25,
         "unit": "",
@@ -69826,7 +69885,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f05-face-charm-4",
-        "name": "搓脸脸·亚克力挂件串串·图示款4",
+        "name": "搓脸脸·亚克力挂件串串·爱芮",
         "category": "挂件",
         "price": 25,
         "unit": "",
@@ -69883,7 +69942,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-1",
-        "name": "像素系列亚克力冰箱贴·图示款1",
+        "name": "像素系列亚克力冰箱贴·铃",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -69907,7 +69966,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-2",
-        "name": "像素系列亚克力冰箱贴·图示款2",
+        "name": "像素系列亚克力冰箱贴·哲",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -69931,7 +69990,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-3",
-        "name": "像素系列亚克力冰箱贴·图示款3",
+        "name": "像素系列亚克力冰箱贴·叶瞬光",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -69955,7 +70014,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-4",
-        "name": "像素系列亚克力冰箱贴·图示款4",
+        "name": "像素系列亚克力冰箱贴·叶瞬光",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -69979,7 +70038,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-5",
-        "name": "像素系列亚克力冰箱贴·图示款5",
+        "name": "像素系列亚克力冰箱贴·仪玄",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70003,7 +70062,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-6",
-        "name": "像素系列亚克力冰箱贴·图示款6",
+        "name": "像素系列亚克力冰箱贴·星见雅",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70027,7 +70086,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-7",
-        "name": "像素系列亚克力冰箱贴·图示款7",
+        "name": "像素系列亚克力冰箱贴·薇薇安",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70051,7 +70110,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-8",
-        "name": "像素系列亚克力冰箱贴·图示款8",
+        "name": "像素系列亚克力冰箱贴·浅羽悠真",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70075,7 +70134,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-9",
-        "name": "像素系列亚克力冰箱贴·图示款9",
+        "name": "像素系列亚克力冰箱贴·月城柳",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70099,7 +70158,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-10",
-        "name": "像素系列亚克力冰箱贴·图示款10",
+        "name": "像素系列亚克力冰箱贴·苍角",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70123,7 +70182,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-11",
-        "name": "像素系列亚克力冰箱贴·图示款11",
+        "name": "像素系列亚克力冰箱贴·莱特",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70147,7 +70206,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-12",
-        "name": "像素系列亚克力冰箱贴·图示款12",
+        "name": "像素系列亚克力冰箱贴·艾莲",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70171,7 +70230,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-13",
-        "name": "像素系列亚克力冰箱贴·图示款13",
+        "name": "像素系列亚克力冰箱贴·莱卡恩",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70195,7 +70254,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-14",
-        "name": "像素系列亚克力冰箱贴·图示款14",
+        "name": "像素系列亚克力冰箱贴·可琳",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70219,7 +70278,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-15",
-        "name": "像素系列亚克力冰箱贴·图示款15",
+        "name": "像素系列亚克力冰箱贴·柏妮思",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70243,7 +70302,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-16",
-        "name": "像素系列亚克力冰箱贴·图示款16",
+        "name": "像素系列亚克力冰箱贴·简·杜",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70267,7 +70326,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-17",
-        "name": "像素系列亚克力冰箱贴·图示款17",
+        "name": "像素系列亚克力冰箱贴·妮可",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70291,7 +70350,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-fridge-18",
-        "name": "像素系列亚克力冰箱贴·图示款18",
+        "name": "像素系列亚克力冰箱贴·安比",
         "category": "生活用品",
         "price": 15,
         "unit": "",
@@ -70315,7 +70374,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-1",
-        "name": "像素系列58mm银葱吧唧·图示款1",
+        "name": "像素系列58mm银葱吧唧·铃",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70339,7 +70398,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-2",
-        "name": "像素系列58mm银葱吧唧·图示款2",
+        "name": "像素系列58mm银葱吧唧·哲",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70363,7 +70422,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-3",
-        "name": "像素系列58mm银葱吧唧·图示款3",
+        "name": "像素系列58mm银葱吧唧·叶瞬光",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70387,7 +70446,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-4",
-        "name": "像素系列58mm银葱吧唧·图示款4",
+        "name": "像素系列58mm银葱吧唧·叶瞬光",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70411,7 +70470,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-5",
-        "name": "像素系列58mm银葱吧唧·图示款5",
+        "name": "像素系列58mm银葱吧唧·仪玄",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70435,7 +70494,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-6",
-        "name": "像素系列58mm银葱吧唧·图示款6",
+        "name": "像素系列58mm银葱吧唧·星见雅",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70459,7 +70518,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-7",
-        "name": "像素系列58mm银葱吧唧·图示款7",
+        "name": "像素系列58mm银葱吧唧·薇薇安",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70483,7 +70542,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-8",
-        "name": "像素系列58mm银葱吧唧·图示款8",
+        "name": "像素系列58mm银葱吧唧·浅羽悠真",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70507,7 +70566,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-9",
-        "name": "像素系列58mm银葱吧唧·图示款9",
+        "name": "像素系列58mm银葱吧唧·蕾米埃尔",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70531,7 +70590,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-10",
-        "name": "像素系列58mm银葱吧唧·图示款10",
+        "name": "像素系列58mm银葱吧唧·苍角",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70555,7 +70614,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-11",
-        "name": "像素系列58mm银葱吧唧·图示款11",
+        "name": "像素系列58mm银葱吧唧·柏妮思",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70579,7 +70638,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-12",
-        "name": "像素系列58mm银葱吧唧·图示款12",
+        "name": "像素系列58mm银葱吧唧·莱特",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70603,7 +70662,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-13",
-        "name": "像素系列58mm银葱吧唧·图示款13",
+        "name": "像素系列58mm银葱吧唧·青衣",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70627,7 +70686,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-14",
-        "name": "像素系列58mm银葱吧唧·图示款14",
+        "name": "像素系列58mm银葱吧唧·赛斯",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70651,7 +70710,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-15",
-        "name": "像素系列58mm银葱吧唧·图示款15",
+        "name": "像素系列58mm银葱吧唧·艾莲",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70675,7 +70734,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-16",
-        "name": "像素系列58mm银葱吧唧·图示款16",
+        "name": "像素系列58mm银葱吧唧·莱卡恩",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70699,7 +70758,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-17",
-        "name": "像素系列58mm银葱吧唧·图示款17",
+        "name": "像素系列58mm银葱吧唧·可琳",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70723,7 +70782,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-18",
-        "name": "像素系列58mm银葱吧唧·图示款18",
+        "name": "像素系列58mm银葱吧唧·丽娜",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70747,7 +70806,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-19",
-        "name": "像素系列58mm银葱吧唧·图示款19",
+        "name": "像素系列58mm银葱吧唧·简·杜",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70771,7 +70830,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-20",
-        "name": "像素系列58mm银葱吧唧·图示款20",
+        "name": "像素系列58mm银葱吧唧·妮可",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70795,7 +70854,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-21",
-        "name": "像素系列58mm银葱吧唧·图示款21",
+        "name": "像素系列58mm银葱吧唧·安比",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70819,7 +70878,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-pixel-badge-22",
-        "name": "像素系列58mm银葱吧唧·图示款22",
+        "name": "像素系列58mm银葱吧唧·猫又",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -70843,7 +70902,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-lyra-card-1",
-        "name": "天琴组CP·红金双烫小卡·图示左款",
+        "name": "天琴组CP·红金双烫小卡·耀嘉音、伊芙琳",
         "category": "卡片",
         "price": 6,
         "unit": "张",
@@ -70868,7 +70927,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-f07-lyra-card-2",
-        "name": "天琴组CP·红金双烫小卡·图示右款",
+        "name": "天琴组CP·红金双烫小卡·耀嘉音、伊芙琳",
         "category": "卡片",
         "price": 6,
         "unit": "张",
@@ -71891,7 +71950,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-act-related-card-2",
-        "name": "对应柄图明信片/小卡·上方图示款1",
+        "name": "对应柄图明信片/小卡·铃",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -71915,7 +71974,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-act-related-card-3",
-        "name": "对应柄图明信片/小卡·上方图示款2",
+        "name": "对应柄图明信片/小卡·铃",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -71939,7 +71998,7 @@ export const booths = [
       },
       {
         "id": "c02-kawaii-act-related-card-4",
-        "name": "对应柄图明信片/小卡·上方图示款3",
+        "name": "对应柄图明信片/小卡·简·杜",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -72201,7 +72260,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p00-free-card-1",
-        "name": "摊位活动·无料方卡·图示款1",
+        "name": "摊位活动·无料方卡·薇薇安、雨果、克拉蕾、诺姆、维琳娜",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -72229,7 +72288,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p00-free-card-2",
-        "name": "摊位活动·无料方卡·图示款2",
+        "name": "摊位活动·无料方卡·薇薇安",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -72253,7 +72312,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p00-free-card-3",
-        "name": "摊位活动·无料方卡·图示款3",
+        "name": "摊位活动·无料方卡·雨果",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -72277,7 +72336,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p00-free-card-4",
-        "name": "摊位活动·无料方卡·图示款4",
+        "name": "摊位活动·无料方卡·克拉蕾",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -72301,7 +72360,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p00-free-card-5",
-        "name": "摊位活动·无料方卡·图示款5",
+        "name": "摊位活动·无料方卡·诺姆",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -72328,7 +72387,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p00-free-card-6",
-        "name": "摊位活动·无料方卡·图示款6",
+        "name": "摊位活动·无料方卡·维琳娜",
         "category": "卡片",
         "price": null,
         "unit": "",
@@ -72526,7 +72585,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p02-clip-1",
-        "name": "茶杯邦布·PP夹·图示款1",
+        "name": "茶杯邦布·PP夹",
         "category": "生活用品",
         "price": 5,
         "unit": "",
@@ -72550,7 +72609,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p02-clip-2",
-        "name": "茶杯邦布·PP夹·图示款2",
+        "name": "茶杯邦布·PP夹",
         "category": "生活用品",
         "price": 5,
         "unit": "",
@@ -72574,7 +72633,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p02-clip-3",
-        "name": "茶杯邦布·PP夹·图示款3",
+        "name": "茶杯邦布·PP夹",
         "category": "生活用品",
         "price": 5,
         "unit": "",
@@ -72598,7 +72657,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p02-clip-4",
-        "name": "茶杯邦布·PP夹·图示款4",
+        "name": "茶杯邦布·PP夹",
         "category": "生活用品",
         "price": 5,
         "unit": "",
@@ -72622,7 +72681,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p02-clip-5",
-        "name": "茶杯邦布·PP夹·图示款5",
+        "name": "茶杯邦布·PP夹",
         "category": "生活用品",
         "price": 5,
         "unit": "",
@@ -72646,7 +72705,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p02-clip-6",
-        "name": "茶杯邦布·PP夹·图示款6",
+        "name": "茶杯邦布·PP夹",
         "category": "生活用品",
         "price": 5,
         "unit": "",
@@ -73507,7 +73566,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p10-badge-1",
-        "name": "虚狩系列·线稿烫色吧唧·图示款1",
+        "name": "虚狩系列·线稿烫色吧唧·星见雅",
         "category": "徽章",
         "price": 10,
         "unit": "",
@@ -73531,7 +73590,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p10-badge-2",
-        "name": "虚狩系列·线稿烫色吧唧·图示款2",
+        "name": "虚狩系列·线稿烫色吧唧·仪玄",
         "category": "徽章",
         "price": 10,
         "unit": "",
@@ -73555,7 +73614,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p10-badge-3",
-        "name": "虚狩系列·线稿烫色吧唧·图示款3",
+        "name": "虚狩系列·线稿烫色吧唧·叶瞬光",
         "category": "徽章",
         "price": 10,
         "unit": "",
@@ -73579,7 +73638,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p10-badge-4",
-        "name": "虚狩系列·线稿烫色吧唧·图示款4",
+        "name": "虚狩系列·线稿烫色吧唧·蕾米埃尔",
         "category": "徽章",
         "price": 10,
         "unit": "",
@@ -73712,7 +73771,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-1",
-        "name": "QQ人系列·QQ人立牌·图示款1",
+        "name": "QQ人系列·QQ人立牌·叶瞬光",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73737,7 +73796,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-2",
-        "name": "QQ人系列·QQ人立牌·图示款2",
+        "name": "QQ人系列·QQ人立牌·蕾米埃尔",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73762,7 +73821,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-3",
-        "name": "QQ人系列·QQ人立牌·图示款3",
+        "name": "QQ人系列·QQ人立牌·薇薇安",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73787,7 +73846,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-4",
-        "name": "QQ人系列·QQ人立牌·图示款4",
+        "name": "QQ人系列·QQ人立牌·青衣",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73812,7 +73871,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-5",
-        "name": "QQ人系列·QQ人立牌·图示款5",
+        "name": "QQ人系列·QQ人立牌·雨果",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73837,7 +73896,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-6",
-        "name": "QQ人系列·QQ人立牌·图示款6",
+        "name": "QQ人系列·QQ人立牌·比利",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73862,7 +73921,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-7",
-        "name": "QQ人系列·QQ人立牌·图示款7",
+        "name": "QQ人系列·QQ人立牌·浅羽悠真",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73887,7 +73946,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-8",
-        "name": "QQ人系列·QQ人立牌·图示款8",
+        "name": "QQ人系列·QQ人立牌·星见雅",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73912,7 +73971,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-9",
-        "name": "QQ人系列·QQ人立牌·图示款9",
+        "name": "QQ人系列·QQ人立牌·莱卡恩",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73937,7 +73996,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-10",
-        "name": "QQ人系列·QQ人立牌·图示款10",
+        "name": "QQ人系列·QQ人立牌·仪玄",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73962,7 +74021,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-11",
-        "name": "QQ人系列·QQ人立牌·图示款11",
+        "name": "QQ人系列·QQ人立牌·艾莲",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -73987,7 +74046,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-12",
-        "name": "QQ人系列·QQ人立牌·图示款12",
+        "name": "QQ人系列·QQ人立牌·简·杜",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -74012,7 +74071,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-13",
-        "name": "QQ人系列·QQ人立牌·图示款13",
+        "name": "QQ人系列·QQ人立牌·可琳",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -74037,7 +74096,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-14",
-        "name": "QQ人系列·QQ人立牌·图示款14",
+        "name": "QQ人系列·QQ人立牌·蕾米埃尔",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -74062,7 +74121,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-stand-15",
-        "name": "QQ人系列·QQ人立牌·图示款15",
+        "name": "QQ人系列·QQ人立牌·丽娜",
         "category": "摆件",
         "price": null,
         "unit": "",
@@ -74087,7 +74146,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-1",
-        "name": "QQ人系列·合影透卡·图示款1",
+        "name": "QQ人系列·合影透卡·薇薇安",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74111,7 +74170,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-2",
-        "name": "QQ人系列·合影透卡·图示款2",
+        "name": "QQ人系列·合影透卡·蕾米埃尔",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74135,7 +74194,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-3",
-        "name": "QQ人系列·合影透卡·图示款3",
+        "name": "QQ人系列·合影透卡·蕾米埃尔",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74159,7 +74218,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-4",
-        "name": "QQ人系列·合影透卡·图示款4",
+        "name": "QQ人系列·合影透卡·莱卡恩",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74183,7 +74242,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-5",
-        "name": "QQ人系列·合影透卡·图示款5",
+        "name": "QQ人系列·合影透卡·仪玄",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74207,7 +74266,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-6",
-        "name": "QQ人系列·合影透卡·图示款6",
+        "name": "QQ人系列·合影透卡·叶瞬光",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74231,7 +74290,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-7",
-        "name": "QQ人系列·合影透卡·图示款7",
+        "name": "QQ人系列·合影透卡·雨果",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74255,7 +74314,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-8",
-        "name": "QQ人系列·合影透卡·图示款8",
+        "name": "QQ人系列·合影透卡·比利",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74279,7 +74338,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-9",
-        "name": "QQ人系列·合影透卡·图示款9",
+        "name": "QQ人系列·合影透卡·青衣",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74303,7 +74362,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-10",
-        "name": "QQ人系列·合影透卡·图示款10",
+        "name": "QQ人系列·合影透卡·艾莲",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74327,7 +74386,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-11",
-        "name": "QQ人系列·合影透卡·图示款11",
+        "name": "QQ人系列·合影透卡·丽娜",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -74351,7 +74410,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p11-clear-card-12",
-        "name": "QQ人系列·合影透卡·图示款12",
+        "name": "QQ人系列·合影透卡·可琳",
         "category": "卡片",
         "price": 5,
         "unit": "",
@@ -76423,7 +76482,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p21-stand",
-        "name": "图21双人组（系列名待核）·立牌",
+        "name": "叶瞬光双人组·立牌",
         "category": "摆件",
         "price": 28,
         "unit": "",
@@ -76447,7 +76506,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p21-postcard",
-        "name": "图21双人组（系列名待核）·明信片",
+        "name": "叶瞬光双人组·明信片",
         "category": "明信片",
         "price": 5,
         "unit": "",
@@ -76471,7 +76530,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p21-badge",
-        "name": "图21双人组（系列名待核）·吧唧",
+        "name": "叶瞬光双人组·吧唧",
         "category": "徽章",
         "price": 12,
         "unit": "",
@@ -76495,7 +76554,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p21-set",
-        "name": "图21双人组（系列名待核）·SET",
+        "name": "叶瞬光双人组·SET",
         "category": "套装",
         "price": 40,
         "unit": "套",
@@ -76831,7 +76890,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p24-mini-1",
-        "name": "邦布群·小立牌·图示款1",
+        "name": "邦布群·小立牌",
         "category": "摆件",
         "price": 5,
         "unit": "",
@@ -76855,7 +76914,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p24-mini-2",
-        "name": "邦布群·小立牌·图示款2",
+        "name": "邦布群·小立牌",
         "category": "摆件",
         "price": 5,
         "unit": "",
@@ -76879,7 +76938,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p24-mini-3",
-        "name": "邦布群·小立牌·图示款3",
+        "name": "邦布群·小立牌",
         "category": "摆件",
         "price": 5,
         "unit": "",
@@ -76903,7 +76962,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p24-mini-4",
-        "name": "邦布群·小立牌·图示款4",
+        "name": "邦布群·小立牌",
         "category": "摆件",
         "price": 5,
         "unit": "",
@@ -76927,7 +76986,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p24-mini-5",
-        "name": "邦布群·小立牌·图示款5",
+        "name": "邦布群·小立牌",
         "category": "摆件",
         "price": 5,
         "unit": "",
@@ -76951,7 +77010,7 @@ export const booths = [
       },
       {
         "id": "c02-thoya-p24-mini-6",
-        "name": "邦布群·小立牌·图示款6",
+        "name": "邦布群·小立牌",
         "category": "摆件",
         "price": 5,
         "unit": "",
@@ -77442,7 +77501,7 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p5-badge-1",
-        "name": "蕾米埃尔白羽·双闪烫色吧唧·图示款1",
+        "name": "蕾米埃尔白羽·双闪烫色吧唧",
         "category": "徽章",
         "price": 12,
         "unit": "个",
@@ -77466,7 +77525,7 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p5-badge-2",
-        "name": "蕾米埃尔白羽·双闪烫色吧唧·图示款2",
+        "name": "蕾米埃尔白羽·双闪烫色吧唧",
         "category": "徽章",
         "price": 12,
         "unit": "个",
@@ -77490,7 +77549,7 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p5-gem-1",
-        "name": "蕾米埃尔·亚克力宝石切·图示款1",
+        "name": "蕾米埃尔·亚克力宝石切",
         "category": "摆件",
         "price": 30,
         "unit": "张",
@@ -77514,7 +77573,7 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p5-gem-2",
-        "name": "蕾米埃尔·亚克力宝石切·图示款2",
+        "name": "蕾米埃尔·亚克力宝石切",
         "category": "摆件",
         "price": 30,
         "unit": "张",
@@ -77538,7 +77597,7 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p5-gem-3",
-        "name": "蕾米埃尔·亚克力宝石切·图示款3",
+        "name": "蕾米埃尔·亚克力宝石切",
         "category": "摆件",
         "price": 30,
         "unit": "张",
@@ -77850,7 +77909,7 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p7-badge-1",
-        "name": "星见雅银杏·双闪烫色吧唧·图示款1",
+        "name": "星见雅银杏·双闪烫色吧唧",
         "category": "徽章",
         "price": 12,
         "unit": "个",
@@ -77874,7 +77933,7 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p7-badge-2",
-        "name": "星见雅银杏·双闪烫色吧唧·图示款2",
+        "name": "星见雅银杏·双闪烫色吧唧",
         "category": "徽章",
         "price": 12,
         "unit": "个",
@@ -78282,7 +78341,7 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p11-gift-postcard-1",
-        "name": "明信片·左图款（角色待确认）",
+        "name": "明信片·卡芙卡",
         "category": "明信片",
         "price": null,
         "unit": "张",
@@ -78311,12 +78370,12 @@ export const booths = [
       },
       {
         "id": "c03-caisena-p11-gift-postcard-2",
-        "name": "明信片·中图款（角色待确认）",
+        "name": "明信片·知更鸟",
         "category": "明信片",
         "price": null,
         "unit": "张",
         "characters": [
-          "星期日"
+          "知更鸟"
         ],
         "note": "消费即送任意一款；或关注 @CAISENA 的米游社/B站/抖音/小红书任一平台可领取任意一款。三日均分限量，每日数量有限、送完即止。正反图只算一张。",
         "acquisition": "gift",
@@ -78331,7 +78390,12 @@ export const booths = [
         },
         "sourceKey": "c03-caisena",
         "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ef84d30000000004027a9b/6b011b480000000016031e89?xsec_token=ABJM6fmdH93Smv3Cm_CVr5TFLEVqRYYEy8bFQJY-29k6c=&xsec_source=pc_user",
-        "creatorName": "CAISENA"
+        "creatorName": "CAISENA",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/character-corrections-20261126.json",
+          "id": "c03-caisena-p11-gift-postcard-2"
+        }
       },
       {
         "id": "c03-caisena-p11-gift-postcard-3",
@@ -78365,7 +78429,7 @@ export const booths = [
         "unit": "张",
         "characters": [
           "卡芙卡",
-          "星期日",
+          "知更鸟",
           "蕾米埃尔"
         ],
         "note": "消费满30元赠明信片一套（3张）；三日均分限量，送完即止。30元是门槛，不是售价。",
@@ -78384,7 +78448,7 @@ export const booths = [
         "creatorName": "CAISENA",
         "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/character-corrections-20261126.json",
           "id": "c03-caisena-p11-gift-postcard-set"
         }
       },
@@ -78527,7 +78591,7 @@ export const booths = [
     "products": [
       {
         "id": "c04-bc-thick-acrylic-white-ears",
-        "name": "彩窗厚亚克力·白发兽耳款",
+        "name": "彩窗厚亚克力·赛维里安",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -78550,7 +78614,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-foil-card-white-ears",
-        "name": "圆角烫色小卡·白发兽耳款",
+        "name": "圆角烫色小卡·赛维里安",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -78573,7 +78637,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-thick-acrylic-green-glasses",
-        "name": "彩窗厚亚克力·绿发墨镜款",
+        "name": "彩窗厚亚克力·莱特",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -78596,7 +78660,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-foil-card-green-glasses",
-        "name": "圆角烫色小卡·绿发墨镜款",
+        "name": "圆角烫色小卡·莱特",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -78711,7 +78775,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-thick-acrylic-green-ears",
-        "name": "彩窗厚亚克力·绿发兽耳款",
+        "name": "彩窗厚亚克力·凯撒",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -78734,7 +78798,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-foil-card-green-ears",
-        "name": "圆角烫色小卡·绿发兽耳款",
+        "name": "圆角烫色小卡·凯撒",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -78834,7 +78898,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-acrylic-shikishi-purple-hair",
-        "name": "透明亚克力色纸·紫发侧脸款",
+        "name": "透明亚克力色纸·凯撒",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -78880,7 +78944,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-acrylic-shikishi-white-ears",
-        "name": "透明亚克力色纸·白发兽耳款",
+        "name": "透明亚克力色纸·赛维里安",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -78903,7 +78967,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-acrylic-shikishi-green-glasses",
-        "name": "透明亚克力色纸·绿发款",
+        "name": "透明亚克力色纸·莱特",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -78949,7 +79013,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-pet-sticker-pack",
-        "name": "绿发角色PET贴纸包",
+        "name": "莱特PET贴纸包",
         "category": "贴纸",
         "acquisition": "sale",
         "characters": [
@@ -78972,7 +79036,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-small-card-set",
-        "name": "绿发角色小卡套组（图示4张）",
+        "name": "莱特小卡套组（4张）",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -78995,7 +79059,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-instax-set",
-        "name": "绿发角色拍立得套组（图示2张）",
+        "name": "莱特拍立得套组（2张）",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -79087,7 +79151,7 @@ export const booths = [
       },
       {
         "id": "c04-bc-clear-card-single",
-        "name": "亚克力透卡·绿发单人款",
+        "name": "亚克力透卡·莱特",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -81080,7 +81144,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-pet-sticker-01",
-        "name": "A6尺寸PET满版贴纸·款01",
+        "name": "A6尺寸PET满版贴纸·艾莲、莱卡恩、雨果",
         "category": "贴纸",
         "price": 8,
         "unit": "张",
@@ -81105,7 +81169,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-pet-sticker-02",
-        "name": "A6尺寸PET满版贴纸·款02",
+        "name": "A6尺寸PET满版贴纸·雨果、薇薇安、赛斯、简·杜、浅羽悠真",
         "category": "贴纸",
         "price": 8,
         "unit": "张",
@@ -81132,7 +81196,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-pet-sticker-03",
-        "name": "A6尺寸PET满版贴纸·款03",
+        "name": "A6尺寸PET满版贴纸·莱特、星见雅、浅羽悠真、维琳娜",
         "category": "贴纸",
         "price": 8,
         "unit": "张",
@@ -81158,7 +81222,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-pet-sticker-04",
-        "name": "A6尺寸PET满版贴纸·款04",
+        "name": "A6尺寸PET满版贴纸·莱特、薇薇安、哲、浅羽悠真",
         "category": "贴纸",
         "price": 8,
         "unit": "张",
@@ -81226,7 +81290,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-human-01",
-        "name": "4cm厚亚克力小立牌·人物款01",
+        "name": "4cm厚亚克力小立牌·千夏",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81249,7 +81313,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-human-02",
-        "name": "4cm厚亚克力小立牌·人物款02",
+        "name": "4cm厚亚克力小立牌·南宫羽",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81272,7 +81336,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-human-03",
-        "name": "4cm厚亚克力小立牌·人物款03",
+        "name": "4cm厚亚克力小立牌·耀嘉音",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81295,12 +81359,14 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-human-04",
-        "name": "4cm厚亚克力小立牌·人物款04",
+        "name": "4cm厚亚克力小立牌·照",
         "category": "立牌",
         "price": 10,
         "unit": "款",
         "acquisition": "sale",
-        "characters": [],
+        "characters": [
+          "照"
+        ],
         "sourceImage": 3,
         "creatorName": "高山娃娃菜",
         "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
@@ -81313,15 +81379,15 @@ export const booths = [
           "sourcePoster": "assets/c05-wawacai/menu-3.webp"
         },
         "sourceKey": "c05-wawacai",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c05-wwc-mini-human-04"
         }
       },
       {
         "id": "c05-wwc-mini-human-05",
-        "name": "4cm厚亚克力小立牌·人物款05",
+        "name": "4cm厚亚克力小立牌·爱芮",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81344,7 +81410,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-human-06",
-        "name": "4cm厚亚克力小立牌·人物款06",
+        "name": "4cm厚亚克力小立牌·爱芮",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81367,7 +81433,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-human-07",
-        "name": "4cm厚亚克力小立牌·人物款07",
+        "name": "4cm厚亚克力小立牌·艾莲",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81473,7 +81539,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-bangboo-01",
-        "name": "4cm厚亚克力小立牌·邦布款01",
+        "name": "4cm厚亚克力小立牌·邦布",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81496,7 +81562,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-bangboo-02",
-        "name": "4cm厚亚克力小立牌·邦布款02",
+        "name": "4cm厚亚克力小立牌·邦布",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81519,7 +81585,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-bangboo-03",
-        "name": "4cm厚亚克力小立牌·邦布款03",
+        "name": "4cm厚亚克力小立牌·邦布",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81542,7 +81608,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-bangboo-04",
-        "name": "4cm厚亚克力小立牌·邦布款04",
+        "name": "4cm厚亚克力小立牌·邦布",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81565,7 +81631,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-bangboo-05",
-        "name": "4cm厚亚克力小立牌·邦布款05",
+        "name": "4cm厚亚克力小立牌·邦布",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81588,7 +81654,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-mini-bangboo-06",
-        "name": "4cm厚亚克力小立牌·邦布款06",
+        "name": "4cm厚亚克力小立牌·邦布",
         "category": "立牌",
         "price": 10,
         "unit": "款",
@@ -81611,7 +81677,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-large-clearcard-01",
-        "name": "大尺寸透卡明信片·款01",
+        "name": "大尺寸透卡明信片·艾莲、莱卡恩、雨果",
         "category": "透卡",
         "price": 6,
         "unit": "款",
@@ -81641,7 +81707,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-large-clearcard-02",
-        "name": "大尺寸透卡明信片·款02",
+        "name": "大尺寸透卡明信片·艾莲、莱卡恩、雨果",
         "category": "透卡",
         "price": 6,
         "unit": "款",
@@ -81694,7 +81760,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-stamp-01",
-        "name": "烫色邮票·原图01款",
+        "name": "烫色邮票·莱卡恩、雨果",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
@@ -81718,7 +81784,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-stamp-02",
-        "name": "烫色邮票·原图02款",
+        "name": "烫色邮票·雨果",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
@@ -81741,7 +81807,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-stamp-03",
-        "name": "烫色邮票·原图03款",
+        "name": "烫色邮票·薇薇安",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
@@ -81764,12 +81830,14 @@ export const booths = [
       },
       {
         "id": "c05-wwc-stamp-04",
-        "name": "烫色邮票·原图04款",
+        "name": "烫色邮票·诺姆",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
         "acquisition": "sale",
-        "characters": [],
+        "characters": [
+          "诺姆"
+        ],
         "sourceImage": 3,
         "creatorName": "高山娃娃菜",
         "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6afea4e4000000002b019748?xsec_token=ABHykVsuqMbR7nC9d_sa_aVahpHUd1Cso-JAfibleE4d0=&xsec_source=pc_user",
@@ -81782,22 +81850,21 @@ export const booths = [
           "sourcePoster": "assets/c05-wawacai/menu-3.webp"
         },
         "sourceKey": "c05-wawacai",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c05-wwc-stamp-04"
         }
       },
       {
         "id": "c05-wwc-stamp-05",
-        "name": "烫色邮票·原图05款",
+        "name": "烫色邮票·维琳娜",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
         "acquisition": "sale",
         "characters": [
-          "维琳娜",
-          "Fairy"
+          "维琳娜"
         ],
         "sourceImage": 3,
         "creatorName": "高山娃娃菜",
@@ -81810,11 +81877,16 @@ export const booths = [
           "sourceHeight": 81,
           "sourcePoster": "assets/c05-wawacai/menu-3.webp"
         },
-        "sourceKey": "c05-wawacai"
+        "sourceKey": "c05-wawacai",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "c05-wwc-stamp-05"
+        }
       },
       {
         "id": "c05-wwc-stamp-06",
-        "name": "烫色邮票·原图06款",
+        "name": "烫色邮票·千夏",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
@@ -81837,7 +81909,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-stamp-07",
-        "name": "烫色邮票·原图07款",
+        "name": "烫色邮票·爱芮",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
@@ -81860,7 +81932,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-stamp-08",
-        "name": "烫色邮票·原图08款",
+        "name": "烫色邮票·南宫羽",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
@@ -81883,7 +81955,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-stamp-09",
-        "name": "烫色邮票·原图09款",
+        "name": "烫色邮票·千夏、南宫羽、爱芮",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
@@ -81908,7 +81980,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-stamp-10",
-        "name": "烫色邮票·原图10款",
+        "name": "烫色邮票·洛克茜、克拉蕾",
         "category": "拍立得／卡片",
         "price": 4,
         "unit": "款",
@@ -82073,7 +82145,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-01",
-        "name": "薇薇安·38mm柯印双闪吧唧·01款",
+        "name": "薇薇安·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82096,7 +82168,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-02",
-        "name": "雨果·38mm柯印双闪吧唧·02款",
+        "name": "雨果·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82119,7 +82191,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-03",
-        "name": "克拉蕾·38mm柯印双闪吧唧·03款",
+        "name": "克拉蕾·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82142,7 +82214,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-04",
-        "name": "维琳娜·38mm柯印双闪吧唧·04款",
+        "name": "维琳娜·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82165,7 +82237,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-05",
-        "name": "诺姆·38mm柯印双闪吧唧·05款",
+        "name": "诺姆·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82188,7 +82260,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-06",
-        "name": "挽昼·38mm柯印双闪吧唧·06款",
+        "name": "挽昼·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82211,7 +82283,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-07",
-        "name": "蕾米埃尔·38mm柯印双闪吧唧·07款",
+        "name": "蕾米埃尔·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82234,7 +82306,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-08",
-        "name": "哲·38mm柯印双闪吧唧·08款",
+        "name": "哲·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82257,7 +82329,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-09",
-        "name": "浅羽悠真·38mm柯印双闪吧唧·09款",
+        "name": "浅羽悠真·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82280,7 +82352,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-10",
-        "name": "星见雅·38mm柯印双闪吧唧·10款",
+        "name": "星见雅·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82303,7 +82375,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-11",
-        "name": "星见雅·38mm柯印双闪吧唧·11款",
+        "name": "星见雅·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82326,7 +82398,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-12",
-        "name": "耀嘉音·38mm柯印双闪吧唧·12款",
+        "name": "耀嘉音·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82349,7 +82421,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-13",
-        "name": "安比·38mm柯印双闪吧唧·13款",
+        "name": "安比·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82372,7 +82444,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-14",
-        "name": "艾莲·38mm柯印双闪吧唧·14款",
+        "name": "艾莲·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82395,7 +82467,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-15",
-        "name": "浅羽悠真·38mm柯印双闪吧唧·15款",
+        "name": "浅羽悠真·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82418,7 +82490,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-16",
-        "name": "爱丽丝·38mm柯印双闪吧唧·16款",
+        "name": "爱丽丝·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82441,7 +82513,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-17",
-        "name": "浮波柚叶·38mm柯印双闪吧唧·17款",
+        "name": "浮波柚叶·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82464,7 +82536,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-18",
-        "name": "蕾米埃尔·38mm柯印双闪吧唧·18款",
+        "name": "蕾米埃尔·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82487,7 +82559,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-19",
-        "name": "哲·38mm柯印双闪吧唧·19款",
+        "name": "哲·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82510,7 +82582,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-20",
-        "name": "铃·38mm柯印双闪吧唧·20款",
+        "name": "铃·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82533,7 +82605,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-21",
-        "name": "伊芙琳·38mm柯印双闪吧唧·21款",
+        "name": "伊芙琳·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82556,7 +82628,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-22",
-        "name": "耀嘉音·38mm柯印双闪吧唧·22款",
+        "name": "耀嘉音·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82579,7 +82651,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-23",
-        "name": "雨果·38mm柯印双闪吧唧·23款",
+        "name": "雨果·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82602,7 +82674,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-24",
-        "name": "薇薇安·38mm柯印双闪吧唧·24款",
+        "name": "薇薇安·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82625,7 +82697,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-25",
-        "name": "薇薇安·38mm柯印双闪吧唧·25款",
+        "name": "薇薇安·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82648,7 +82720,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-26",
-        "name": "雨果·38mm柯印双闪吧唧·26款",
+        "name": "雨果·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82671,7 +82743,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-27",
-        "name": "浅羽悠真·38mm柯印双闪吧唧·27款",
+        "name": "浅羽悠真·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82694,7 +82766,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-28",
-        "name": "维琳娜·38mm柯印双闪吧唧·28款",
+        "name": "维琳娜·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82717,7 +82789,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-29",
-        "name": "赛维里安·38mm柯印双闪吧唧·29款",
+        "name": "赛维里安·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82740,7 +82812,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-30",
-        "name": "狛野真斗·38mm柯印双闪吧唧·30款",
+        "name": "狛野真斗·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82763,7 +82835,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-31",
-        "name": "艾莲·38mm柯印双闪吧唧·31款",
+        "name": "艾莲·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82786,7 +82858,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-32",
-        "name": "莱卡恩·38mm柯印双闪吧唧·32款",
+        "name": "莱卡恩·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82809,7 +82881,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-33",
-        "name": "雨果·38mm柯印双闪吧唧·33款",
+        "name": "雨果·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82832,7 +82904,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-34",
-        "name": "薇薇安·38mm柯印双闪吧唧·34款",
+        "name": "薇薇安·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82855,7 +82927,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-35",
-        "name": "莱特·38mm柯印双闪吧唧·35款",
+        "name": "莱特·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82878,7 +82950,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-36",
-        "name": "简·杜·38mm柯印双闪吧唧·36款",
+        "name": "简·杜·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82901,7 +82973,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-37",
-        "name": "般岳·38mm柯印双闪吧唧·37款",
+        "name": "般岳·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
@@ -82924,13 +82996,13 @@ export const booths = [
       },
       {
         "id": "c05-wwc-badge38-38",
-        "name": "莱西莉亚·38mm柯印双闪吧唧·38款",
+        "name": "塞西莉亚·38mm柯印双闪吧唧",
         "category": "徽章",
         "price": 6,
         "unit": "款",
         "acquisition": "sale",
         "characters": [
-          "莱西莉亚"
+          "塞西莉亚"
         ],
         "sourceImage": 3,
         "creatorName": "高山娃娃菜",
@@ -82943,7 +83015,12 @@ export const booths = [
           "sourceHeight": 101,
           "sourcePoster": "assets/c05-wawacai/menu-3.webp"
         },
-        "sourceKey": "c05-wawacai"
+        "sourceKey": "c05-wawacai",
+        "characterIdentification": "confirmed",
+        "characterReviewEvidence": {
+          "file": "evidence/user-character-corrections-20261127.json",
+          "id": "c05-wwc-badge38-38"
+        }
       },
       {
         "id": "c05-wwc-badge38-fullset",
@@ -82976,7 +83053,7 @@ export const booths = [
           "简·杜",
           "般岳",
           "挽昼",
-          "莱西莉亚"
+          "塞西莉亚"
         ],
         "sourceImage": 3,
         "creatorName": "高山娃娃菜",
@@ -82992,13 +83069,13 @@ export const booths = [
         "sourceKey": "c05-wawacai",
         "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-corrections-20261127.json",
           "id": "c05-wwc-badge38-fullset"
         }
       },
       {
         "id": "c05-wwc-gift-bag-01",
-        "name": "全摊满52·纸袋·款01",
+        "name": "全摊满52·纸袋·蕾米埃尔、仪玄、叶瞬光、般岳、星见雅",
         "category": "包袋",
         "price": 0,
         "unit": "份",
@@ -83030,7 +83107,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-gift-bag-02",
-        "name": "全摊满52·纸袋·款02",
+        "name": "全摊满52·纸袋·千夏、南宫羽、爱芮、薇薇安、雨果、克拉蕾、诺姆、维琳娜",
         "category": "包袋",
         "price": 0,
         "unit": "份",
@@ -83249,12 +83326,14 @@ export const booths = [
       },
       {
         "id": "c05-wwc-gift-paper-01",
-        "name": "任意消费无料纸片·款01",
+        "name": "任意消费无料纸片·希希芙",
         "category": "拍立得／卡片",
         "price": 0,
         "unit": "份",
         "acquisition": "gift",
-        "characters": [],
+        "characters": [
+          "希希芙"
+        ],
         "sourceImage": "第二弹图1",
         "creatorName": "高山娃娃菜",
         "sourceUrl": "https://www.xiaohongshu.com/user/profile/60d835d70000000001004cb1/6b03d52a000000002a00c855?xsec_token=ABYP4jEZ8SQRDSDdC7VYb-gQZ2c1C8cjGV3GXOX_-gdKM=&xsec_source=pc_user",
@@ -83267,15 +83346,15 @@ export const booths = [
           "sourcePoster": "assets/c05-wawacai/supplement-gifts.webp"
         },
         "sourceKey": "c05-wawacai",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c05-wwc-gift-paper-01"
         }
       },
       {
         "id": "c05-wwc-gift-paper-02",
-        "name": "任意消费无料纸片·款02",
+        "name": "任意消费无料纸片·哲、铃",
         "category": "拍立得／卡片",
         "price": 0,
         "unit": "份",
@@ -83299,7 +83378,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-gift-paper-03",
-        "name": "任意消费无料纸片·款03",
+        "name": "任意消费无料纸片·莱卡恩、雨果",
         "category": "拍立得／卡片",
         "price": 0,
         "unit": "份",
@@ -83323,7 +83402,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-gift-acrylic-bean-01",
-        "name": "CNC厚亚克力粒粒·款01",
+        "name": "CNC厚亚克力粒粒·耀嘉音",
         "category": "摆件",
         "price": 0,
         "unit": "份",
@@ -83346,7 +83425,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-gift-acrylic-bean-02",
-        "name": "CNC厚亚克力粒粒·款02",
+        "name": "CNC厚亚克力粒粒·雨果",
         "category": "摆件",
         "price": 0,
         "unit": "份",
@@ -83369,7 +83448,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-gift-acrylic-bean-03",
-        "name": "CNC厚亚克力粒粒·款03",
+        "name": "CNC厚亚克力粒粒·千夏",
         "category": "摆件",
         "price": 0,
         "unit": "份",
@@ -83392,7 +83471,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-gift-acrylic-bean-04",
-        "name": "CNC厚亚克力粒粒·款04",
+        "name": "CNC厚亚克力粒粒·浅羽悠真",
         "category": "摆件",
         "price": 0,
         "unit": "份",
@@ -83415,7 +83494,7 @@ export const booths = [
       },
       {
         "id": "c05-wwc-gift-acrylic-bean-05",
-        "name": "CNC厚亚克力粒粒·款05",
+        "name": "CNC厚亚克力粒粒·苍角",
         "category": "摆件",
         "price": 0,
         "unit": "份",
@@ -86038,7 +86117,7 @@ export const booths = [
       },
       {
         "id": "c06-p2-shikishi-1",
-        "name": "手绘签绘·图示款1",
+        "name": "手绘签绘·没认出来",
         "category": "签绘",
         "acquisition": "sale",
         "characters": [],
@@ -86058,13 +86137,13 @@ export const booths = [
         "creatorName": "-saske-",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c06-p2-shikishi-1"
         }
       },
       {
         "id": "c06-p2-shikishi-2",
-        "name": "手绘签绘·图示款2",
+        "name": "手绘签绘·没认出来",
         "category": "签绘",
         "acquisition": "sale",
         "characters": [],
@@ -86084,13 +86163,13 @@ export const booths = [
         "creatorName": "-saske-",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c06-p2-shikishi-2"
         }
       },
       {
         "id": "c06-p2-shikishi-3",
-        "name": "手绘签绘·图示款3",
+        "name": "手绘签绘·没认出来",
         "category": "签绘",
         "acquisition": "sale",
         "characters": [],
@@ -86110,13 +86189,13 @@ export const booths = [
         "creatorName": "-saske-",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c06-p2-shikishi-3"
         }
       },
       {
         "id": "c06-p2-shikishi-4",
-        "name": "手绘签绘·图示款4",
+        "name": "手绘签绘·耀嘉音、伊芙琳",
         "category": "签绘",
         "acquisition": "sale",
         "characters": [
@@ -86140,7 +86219,7 @@ export const booths = [
       },
       {
         "id": "c06-p2-shikishi-5",
-        "name": "手绘签绘·图示款5",
+        "name": "手绘签绘·伊芙琳",
         "category": "签绘",
         "acquisition": "sale",
         "characters": [
@@ -86163,7 +86242,7 @@ export const booths = [
       },
       {
         "id": "c06-p2-shikishi-6",
-        "name": "手绘签绘·图示款6",
+        "name": "手绘签绘·耀嘉音",
         "category": "签绘",
         "acquisition": "sale",
         "characters": [
@@ -86508,7 +86587,7 @@ export const booths = [
       },
       {
         "id": "c06-p8-suit-badge-3",
-        "name": "西装派对·双闪吧唧·图示银发款（角色待确认）",
+        "name": "西装派对·双闪吧唧·雨果",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -87025,7 +87104,7 @@ export const booths = [
       },
       {
         "id": "c06-p10-sunna-bag",
-        "name": "SUNNA 杜邦袋",
+        "name": "千夏 杜邦袋",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -87094,7 +87173,7 @@ export const booths = [
       },
       {
         "id": "c06-p10-animal-left",
-        "name": "小动物厚立·左图双人款",
+        "name": "小动物厚立·克拉蕾、洛克茜",
         "category": "摆件",
         "acquisition": "sale",
         "characters": [
@@ -88001,7 +88080,7 @@ export const booths = [
       },
       {
         "id": "c06-p15-wood-magnet-1",
-        "name": "天琴组木制冰箱贴·图示款1",
+        "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -88025,7 +88104,7 @@ export const booths = [
       },
       {
         "id": "c06-p15-wood-magnet-2",
-        "name": "天琴组木制冰箱贴·图示款2",
+        "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -88049,7 +88128,7 @@ export const booths = [
       },
       {
         "id": "c06-p15-wood-magnet-3",
-        "name": "天琴组木制冰箱贴·图示款3",
+        "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -88073,7 +88152,7 @@ export const booths = [
       },
       {
         "id": "c06-p15-wood-magnet-4",
-        "name": "天琴组木制冰箱贴·图示款4",
+        "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -88097,7 +88176,7 @@ export const booths = [
       },
       {
         "id": "c06-p15-wood-magnet-5",
-        "name": "天琴组木制冰箱贴·图示款5",
+        "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -88121,7 +88200,7 @@ export const booths = [
       },
       {
         "id": "c06-p15-wood-magnet-6",
-        "name": "天琴组木制冰箱贴·图示款6",
+        "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -88145,7 +88224,7 @@ export const booths = [
       },
       {
         "id": "c06-p15-wood-magnet-7",
-        "name": "天琴组木制冰箱贴·图示款7",
+        "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -88169,7 +88248,7 @@ export const booths = [
       },
       {
         "id": "c06-p15-wood-magnet-8",
-        "name": "天琴组木制冰箱贴·图示款8",
+        "name": "天琴组木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "acquisition": "sale",
         "characters": [
@@ -88408,11 +88487,13 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p1-bagel-gacha-1",
-        "name": "贝果计划·实色板挂件扭蛋·图示款1",
+        "name": "贝果计划·实色板挂件扭蛋·赛维里安",
         "category": "挂件",
         "price": null,
         "unit": "抽",
-        "characters": [],
+        "characters": [
+          "赛维里安"
+        ],
         "note": "6元/抽，随机扭蛋；图示款可用于心愿标记，不代表可单独指定购买。",
         "acquisition": "sale",
         "sourceImage": 1,
@@ -88428,15 +88509,15 @@ export const booths = [
         },
         "sourceKey": "c06-electronic",
         "creatorName": "电子罐头",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c06-electronic-p1-bagel-gacha-1"
         }
       },
       {
         "id": "c06-electronic-p1-bagel-gacha-2",
-        "name": "贝果计划·实色板挂件扭蛋·图示款2",
+        "name": "贝果计划·实色板挂件扭蛋·艾尔妲、林德薇恩、德蕾琪娜",
         "category": "挂件",
         "price": null,
         "unit": "抽",
@@ -88463,7 +88544,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p1-bagel-gacha-3",
-        "name": "贝果计划·实色板挂件扭蛋·图示款3",
+        "name": "贝果计划·实色板挂件扭蛋·千夏、南宫羽、爱芮",
         "category": "挂件",
         "price": null,
         "unit": "抽",
@@ -88490,7 +88571,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p1-bagel-gacha-4",
-        "name": "贝果计划·实色板挂件扭蛋·图示款4",
+        "name": "贝果计划·实色板挂件扭蛋·哲、铃",
         "category": "挂件",
         "price": null,
         "unit": "抽",
@@ -88516,7 +88597,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p1-bagel-gacha-5",
-        "name": "贝果计划·实色板挂件扭蛋·图示款5",
+        "name": "贝果计划·实色板挂件扭蛋·没认出来",
         "category": "挂件",
         "price": null,
         "unit": "抽",
@@ -88538,13 +88619,13 @@ export const booths = [
         "creatorName": "电子罐头",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c06-electronic-p1-bagel-gacha-5"
         }
       },
       {
         "id": "c06-electronic-p1-bagel-gacha-6",
-        "name": "贝果计划·实色板挂件扭蛋·图示款6",
+        "name": "贝果计划·实色板挂件扭蛋·没认出来",
         "category": "挂件",
         "price": null,
         "unit": "抽",
@@ -88566,7 +88647,7 @@ export const booths = [
         "creatorName": "电子罐头",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c06-electronic-p1-bagel-gacha-6"
         }
       },
@@ -88783,7 +88864,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-sunna-bag",
-        "name": "SUNNA·杜邦袋",
+        "name": "千夏·杜邦袋",
         "category": "生活用品",
         "price": 36,
         "unit": "个",
@@ -88807,7 +88888,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-sunna-stamps",
-        "name": "SUNNA·四联印章",
+        "name": "千夏·四联印章",
         "category": "生活用品",
         "price": 25,
         "unit": "套",
@@ -88831,7 +88912,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-sunna-felt",
-        "name": "SUNNA·毛毡垫",
+        "name": "千夏·毛毡垫",
         "category": "生活用品",
         "price": 18,
         "unit": "套",
@@ -89001,7 +89082,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-badge-1",
-        "name": "西装派对·双闪徽章·图示款1",
+        "name": "西装派对·双闪徽章·哲、铃",
         "category": "徽章",
         "price": 16,
         "unit": "个",
@@ -89026,7 +89107,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-badge-2",
-        "name": "西装派对·双闪徽章·图示款2",
+        "name": "西装派对·双闪徽章·简·杜",
         "category": "徽章",
         "price": 16,
         "unit": "个",
@@ -89050,7 +89131,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-badge-3",
-        "name": "西装派对·双闪徽章·图示款3",
+        "name": "西装派对·双闪徽章·莱卡恩",
         "category": "徽章",
         "price": 16,
         "unit": "个",
@@ -89074,7 +89155,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-badge-4",
-        "name": "西装派对·双闪徽章·图示款4",
+        "name": "西装派对·双闪徽章·浅羽悠真",
         "category": "徽章",
         "price": 16,
         "unit": "个",
@@ -89098,7 +89179,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-badge-5",
-        "name": "西装派对·双闪徽章·图示款5",
+        "name": "西装派对·双闪徽章·浅羽悠真",
         "category": "徽章",
         "price": 16,
         "unit": "个",
@@ -89122,7 +89203,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-card-1",
-        "name": "西装派对·逆向方卡·图示款1",
+        "name": "西装派对·逆向方卡·哲、铃",
         "category": "卡片",
         "price": 5,
         "unit": "张",
@@ -89147,7 +89228,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-card-2",
-        "name": "西装派对·逆向方卡·图示款2",
+        "name": "西装派对·逆向方卡·浅羽悠真",
         "category": "卡片",
         "price": 5,
         "unit": "张",
@@ -89171,7 +89252,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-charm-1",
-        "name": "西装派对·彩窗挂件·图示款1",
+        "name": "西装派对·彩窗挂件·浅羽悠真",
         "category": "挂件",
         "price": 15,
         "unit": "个",
@@ -89195,7 +89276,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-charm-2",
-        "name": "西装派对·彩窗挂件·图示款2",
+        "name": "西装派对·彩窗挂件·浅羽悠真",
         "category": "挂件",
         "price": 15,
         "unit": "个",
@@ -89219,7 +89300,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p2-suit-charm-3",
-        "name": "西装派对·彩窗挂件·图示款3",
+        "name": "西装派对·彩窗挂件·简·杜",
         "category": "挂件",
         "price": 15,
         "unit": "个",
@@ -89799,7 +89880,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p5-year-fridge-1",
-        "name": "ANOTHER YEAR·木制冰箱贴·图示款1",
+        "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -89824,7 +89905,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p5-year-fridge-2",
-        "name": "ANOTHER YEAR·木制冰箱贴·图示款2",
+        "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -89849,7 +89930,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p5-year-fridge-3",
-        "name": "ANOTHER YEAR·木制冰箱贴·图示款3",
+        "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -89874,7 +89955,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p5-year-fridge-4",
-        "name": "ANOTHER YEAR·木制冰箱贴·图示款4",
+        "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -89899,7 +89980,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p5-year-fridge-5",
-        "name": "ANOTHER YEAR·木制冰箱贴·图示款5",
+        "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -89924,7 +90005,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p5-year-fridge-6",
-        "name": "ANOTHER YEAR·木制冰箱贴·图示款6",
+        "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -89949,7 +90030,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p5-year-fridge-7",
-        "name": "ANOTHER YEAR·木制冰箱贴·图示款7",
+        "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -89974,7 +90055,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p5-year-fridge-8",
-        "name": "ANOTHER YEAR·木制冰箱贴·图示款8",
+        "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -90173,7 +90254,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p6-gift-random-card-1",
-        "name": "消费满88赠·衍射卡·图示款1",
+        "name": "消费满88赠·衍射卡·哲",
         "category": "卡片",
         "price": null,
         "unit": "个",
@@ -90197,7 +90278,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p6-gift-random-card-2",
-        "name": "消费满88赠·衍射卡·图示款2",
+        "name": "消费满88赠·衍射卡·铃",
         "category": "卡片",
         "price": null,
         "unit": "个",
@@ -90438,7 +90519,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p7-angels-fridge-1",
-        "name": "ANGELS～·冰箱贴·图示款1",
+        "name": "ANGELS～·冰箱贴·千夏",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -90462,7 +90543,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p7-angels-fridge-2",
-        "name": "ANGELS～·冰箱贴·图示款2",
+        "name": "ANGELS～·冰箱贴·南宫羽",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -90486,7 +90567,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p7-angels-fridge-3",
-        "name": "ANGELS～·冰箱贴·图示款3",
+        "name": "ANGELS～·冰箱贴·爱芮",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -90510,7 +90591,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p7-angels-fridge-4",
-        "name": "ANGELS～·冰箱贴·图示款4",
+        "name": "ANGELS～·冰箱贴·南宫羽",
         "category": "生活用品",
         "price": 12,
         "unit": "个",
@@ -90558,7 +90639,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p7-angels-thick-1",
-        "name": "ANGELS～·厚立·图示款1",
+        "name": "ANGELS～·厚立·南宫羽",
         "category": "摆件",
         "price": 10,
         "unit": "个",
@@ -90582,7 +90663,7 @@ export const booths = [
       },
       {
         "id": "c06-electronic-p7-angels-thick-2",
-        "name": "ANGELS～·厚立·图示款2",
+        "name": "ANGELS～·厚立·南宫羽",
         "category": "摆件",
         "price": 10,
         "unit": "个",
@@ -91451,7 +91532,7 @@ export const booths = [
       },
       {
         "id": "c07-via-free-instax-1",
-        "name": "珠光纸拍立得无料·白发款",
+        "name": "珠光纸拍立得无料·赛维里安",
         "category": "卡片",
         "acquisition": "free",
         "characters": [
@@ -91474,7 +91555,7 @@ export const booths = [
       },
       {
         "id": "c07-via-free-instax-2",
-        "name": "珠光纸拍立得无料·黑发兽耳款",
+        "name": "珠光纸拍立得无料·星见雅",
         "category": "卡片",
         "acquisition": "free",
         "characters": [
@@ -91497,10 +91578,12 @@ export const booths = [
       },
       {
         "id": "c07-via-free-instax-3",
-        "name": "珠光纸拍立得无料·蓝白发兽耳款",
+        "name": "珠光纸拍立得无料·狛野真斗",
         "category": "卡片",
         "acquisition": "free",
-        "characters": [],
+        "characters": [
+          "狛野真斗"
+        ],
         "price": null,
         "unit": "张",
         "note": "来摊任选1张；关注2位画师账号可再取1张。自取无料在摊位右侧窗口；数量有限。此页未写该款角色中文名，按外观选款。",
@@ -91515,15 +91598,15 @@ export const booths = [
           "sourcePoster": "assets/c07-via/menu-2.webp"
         },
         "sourceKey": "c07-via",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c07-via-free-instax-3"
         }
       },
       {
         "id": "c07-via-exchange-round",
-        "name": "Alexandrina Sebastiane圆形无料",
+        "name": "丽娜圆形无料",
         "category": "徽章",
         "acquisition": "free",
         "characters": [
@@ -91618,7 +91701,7 @@ export const booths = [
       },
       {
         "id": "c07-via-exchange-severian",
-        "name": "SEVERIAN LOWELL竖版无料",
+        "name": "赛维里安竖版无料",
         "category": "卡片",
         "acquisition": "free",
         "characters": [
@@ -91667,7 +91750,7 @@ export const booths = [
       },
       {
         "id": "c07-via-exchange-alexandrina",
-        "name": "Alexandrina Sebastiane方形无料",
+        "name": "丽娜方形无料",
         "category": "卡片",
         "acquisition": "free",
         "characters": [
@@ -91693,7 +91776,7 @@ export const booths = [
       },
       {
         "id": "c07-via-exchange-genderbend-black",
-        "name": "黑发兽耳角色性转无料",
+        "name": "星见雅性转无料",
         "category": "卡片",
         "acquisition": "free",
         "characters": [
@@ -91716,7 +91799,7 @@ export const booths = [
       },
       {
         "id": "c07-via-exchange-genderbend-blond",
-        "name": "金发角色性转无料",
+        "name": "伊芙琳性转无料",
         "category": "卡片",
         "acquisition": "free",
         "characters": [
@@ -91762,7 +91845,7 @@ export const booths = [
       },
       {
         "id": "c07-via-gold-stamp-target-severian-blue",
-        "name": "烫金四联邮票·SEVERIAN蓝色款目标款",
+        "name": "烫金四联邮票·赛维里安蓝色款目标款",
         "category": "卡片",
         "acquisition": "gift",
         "characters": [
@@ -91851,7 +91934,7 @@ export const booths = [
       },
       {
         "id": "c07-via-gold-stamp-target-severian-chibi",
-        "name": "烫金四联邮票·SEVERIAN黑金Q版款目标款",
+        "name": "烫金四联邮票·赛维里安黑金Q版款目标款",
         "category": "卡片",
         "acquisition": "gift",
         "characters": [
@@ -92644,7 +92727,7 @@ export const booths = [
       },
       {
         "id": "c08-hj-promeia-badge",
-        "name": "PROMEIA·双闪吧唧",
+        "name": "普罗米娅·双闪吧唧",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -92670,7 +92753,7 @@ export const booths = [
       },
       {
         "id": "c08-hj-promeia-instax",
-        "name": "PROMEIA·双面逆向拍立得",
+        "name": "普罗米娅·双面逆向拍立得",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -92696,7 +92779,7 @@ export const booths = [
       },
       {
         "id": "c08-hj-promeia-postcard",
-        "name": "PROMEIA·触感银明信片",
+        "name": "普罗米娅·触感银明信片",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -92722,7 +92805,7 @@ export const booths = [
       },
       {
         "id": "c08-hj-promeia-gem",
-        "name": "PROMEIA·宝石亚克力",
+        "name": "普罗米娅·宝石亚克力",
         "category": "亚克力砖",
         "acquisition": "sale",
         "characters": [
@@ -92748,7 +92831,7 @@ export const booths = [
       },
       {
         "id": "c08-hj-promeia-shikishi",
-        "name": "PROMEIA·包边色纸",
+        "name": "普罗米娅·包边色纸",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -95428,7 +95511,7 @@ export const booths = [
       },
       {
         "id": "c09-bw-coaster-0",
-        "name": "黑白主题·亚克力杯垫·粉色上排左款",
+        "name": "黑白主题·亚克力杯垫·艾莲",
         "sourceImage": 1,
         "price": 18,
         "category": "杯垫",
@@ -95456,7 +95539,7 @@ export const booths = [
       },
       {
         "id": "c09-bw-coaster-1",
-        "name": "黑白主题·亚克力杯垫·紫色上排中款",
+        "name": "黑白主题·亚克力杯垫·薇薇安",
         "sourceImage": 1,
         "price": 18,
         "category": "杯垫",
@@ -95484,7 +95567,7 @@ export const booths = [
       },
       {
         "id": "c09-bw-coaster-2",
-        "name": "黑白主题·亚克力杯垫·黄色上排右款",
+        "name": "黑白主题·亚克力杯垫·仪玄",
         "sourceImage": 1,
         "price": 18,
         "category": "杯垫",
@@ -95507,7 +95590,7 @@ export const booths = [
       },
       {
         "id": "c09-bw-coaster-3",
-        "name": "黑白主题·亚克力杯垫·蓝色中排左款",
+        "name": "黑白主题·亚克力杯垫·莱卡恩",
         "sourceImage": 1,
         "price": 18,
         "category": "杯垫",
@@ -95535,7 +95618,7 @@ export const booths = [
       },
       {
         "id": "c09-bw-coaster-4",
-        "name": "黑白主题·亚克力杯垫·紫色中排中款",
+        "name": "黑白主题·亚克力杯垫·雨果",
         "sourceImage": 1,
         "price": 18,
         "category": "杯垫",
@@ -95563,7 +95646,7 @@ export const booths = [
       },
       {
         "id": "c09-bw-coaster-5",
-        "name": "黑白主题·亚克力杯垫·粉色中排右款",
+        "name": "黑白主题·亚克力杯垫·爱丽丝",
         "sourceImage": 1,
         "price": 18,
         "category": "杯垫",
@@ -95591,7 +95674,7 @@ export const booths = [
       },
       {
         "id": "c09-bw-coaster-6",
-        "name": "黑白主题·亚克力杯垫·粉色角色款（待确认）",
+        "name": "黑白主题·亚克力杯垫·浮波柚叶",
         "sourceImage": 1,
         "price": 18,
         "category": "杯垫",
@@ -98677,7 +98760,7 @@ export const booths = [
       },
       {
         "id": "c09-film-2-10",
-        "name": "自选菲林摇摇乐·棕发兽耳款（组合选项）",
+        "name": "自选菲林摇摇乐·叶瞬光（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -98839,7 +98922,7 @@ export const booths = [
       },
       {
         "id": "c09-film-3-6",
-        "name": "自选菲林摇摇乐·金发兽耳眼镜款（组合选项）",
+        "name": "自选菲林摇摇乐·波可娜（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -98974,7 +99057,7 @@ export const booths = [
       },
       {
         "id": "c09-film-4-1",
-        "name": "自选菲林摇摇乐·蓝发双髻款（组合选项）",
+        "name": "自选菲林摇摇乐·卢西娅（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99001,7 +99084,7 @@ export const booths = [
       },
       {
         "id": "c09-film-4-2",
-        "name": "自选菲林摇摇乐·蓝发帽子款（组合选项）",
+        "name": "自选菲林摇摇乐·卢西娅（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99028,7 +99111,7 @@ export const booths = [
       },
       {
         "id": "c09-film-4-3",
-        "name": "自选菲林摇摇乐·浅金发眼镜款（组合选项）",
+        "name": "自选菲林摇摇乐·伊德海莉（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99055,7 +99138,7 @@ export const booths = [
       },
       {
         "id": "c09-film-4-4",
-        "name": "自选菲林摇摇乐·金发双辫款（组合选项）",
+        "name": "自选菲林摇摇乐·爱丽丝（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99082,7 +99165,7 @@ export const booths = [
       },
       {
         "id": "c09-film-4-5",
-        "name": "自选菲林摇摇乐·红发绿眼款（组合选项）",
+        "name": "自选菲林摇摇乐·浮波柚叶（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99109,7 +99192,7 @@ export const booths = [
       },
       {
         "id": "c09-film-4-6",
-        "name": "自选菲林摇摇乐·红发兽耳款（组合选项）",
+        "name": "自选菲林摇摇乐·狛野真斗（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99163,7 +99246,7 @@ export const booths = [
       },
       {
         "id": "c09-film-4-8",
-        "name": "自选菲林摇摇乐·银发兽耳款（组合选项）",
+        "name": "自选菲林摇摇乐·赛斯（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99244,7 +99327,7 @@ export const booths = [
       },
       {
         "id": "c09-film-5-1",
-        "name": "自选菲林摇摇乐·橙发双马尾款（组合选项）",
+        "name": "自选菲林摇摇乐·奥菲丝（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99271,7 +99354,7 @@ export const booths = [
       },
       {
         "id": "c09-film-5-2",
-        "name": "自选菲林摇摇乐·白发金饰款（组合选项）",
+        "name": "自选菲林摇摇乐·仪玄（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99325,7 +99408,7 @@ export const booths = [
       },
       {
         "id": "c09-film-5-4",
-        "name": "自选菲林摇摇乐·金发眼罩款（组合选项）",
+        "name": "自选菲林摇摇乐·扳机（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99352,7 +99435,7 @@ export const booths = [
       },
       {
         "id": "c09-film-5-5",
-        "name": "自选菲林摇摇乐·白发橙镜款（组合选项）",
+        "name": "自选菲林摇摇乐·11号（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99379,7 +99462,7 @@ export const booths = [
       },
       {
         "id": "c09-film-5-6",
-        "name": "自选菲林摇摇乐·黑白发双髻款（组合选项）",
+        "name": "自选菲林摇摇乐·琉音（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99406,7 +99489,7 @@ export const booths = [
       },
       {
         "id": "c09-film-5-7",
-        "name": "自选菲林摇摇乐·粉发辫子款（组合选项）",
+        "name": "自选菲林摇摇乐·照（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99433,7 +99516,7 @@ export const booths = [
       },
       {
         "id": "c09-film-5-8",
-        "name": "自选菲林摇摇乐·橙发团子款（组合选项）",
+        "name": "自选菲林摇摇乐·橘福福（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99460,7 +99543,7 @@ export const booths = [
       },
       {
         "id": "c09-film-5-9",
-        "name": "自选菲林摇摇乐·蓝紫发遮眼款（组合选项）",
+        "name": "自选菲林摇摇乐·普罗米娅（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99487,11 +99570,13 @@ export const booths = [
       },
       {
         "id": "c09-film-5-10",
-        "name": "自选菲林摇摇乐·黑发短发款（组合选项）",
+        "name": "自选菲林摇摇乐·简·杜（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
-        "characters": [],
+        "characters": [
+          "简·杜"
+        ],
         "note": "原图第5排第10款；整套35元，外壳约8×7cm，可装5粒，角色粒直径2.5cm/厚约3mm；此项为选粒目标，不是单粒售价。",
         "unit": "选项",
         "acquisition": "sale",
@@ -99509,9 +99594,9 @@ export const booths = [
         "sourcePriceLabel": "35元/套（可选5粒）",
         "parentProductId": "c09-film-complete-set",
         "saleUnit": "component",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "c09-film-5-10"
         }
       },
@@ -99571,7 +99656,7 @@ export const booths = [
       },
       {
         "id": "c09-film-6-3",
-        "name": "自选菲林摇摇乐·金发蓝眼款（组合选项）",
+        "name": "自选菲林摇摇乐·希格莉德（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99598,7 +99683,7 @@ export const booths = [
       },
       {
         "id": "c09-film-6-4",
-        "name": "自选菲林摇摇乐·蓝白发兽耳款（组合选项）",
+        "name": "自选菲林摇摇乐·维琳娜（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99625,7 +99710,7 @@ export const booths = [
       },
       {
         "id": "c09-film-6-5",
-        "name": "自选菲林摇摇乐·金发冠冕款（组合选项）",
+        "name": "自选菲林摇摇乐·诺姆（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99733,7 +99818,7 @@ export const booths = [
       },
       {
         "id": "c09-film-6-9",
-        "name": "自选菲林摇摇乐·金发长发款（组合选项）",
+        "name": "自选菲林摇摇乐·菲欧妮（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -99760,7 +99845,7 @@ export const booths = [
       },
       {
         "id": "c09-film-6-10",
-        "name": "自选菲林摇摇乐·红黄金发款（组合选项）",
+        "name": "自选菲林摇摇乐·克拉蕾（组合选项）",
         "sourceImage": 4,
         "price": null,
         "category": "亚克力摇摇乐",
@@ -100168,7 +100253,7 @@ export const booths = [
       },
       {
         "id": "c09-free-badge-10",
-        "name": "关注无料·红发角色款·58mm双闪徽章",
+        "name": "关注无料·浮波柚叶·58mm双闪徽章",
         "sourceImage": 5,
         "price": null,
         "category": "吧唧",
@@ -100451,7 +100536,7 @@ export const booths = [
       },
       {
         "id": "c09-free-charm-10",
-        "name": "关注无料·红发角色款·7cm彩色挂件",
+        "name": "关注无料·浮波柚叶·7cm彩色挂件",
         "sourceImage": 5,
         "price": null,
         "category": "挂件",
@@ -100742,7 +100827,7 @@ export const booths = [
       },
       {
         "id": "c09-buygift-stand-9",
-        "name": "购入无料·橙发角色款·6cm亚克力厚立牌",
+        "name": "购入无料·奥菲丝·6cm亚克力厚立牌",
         "sourceImage": 5,
         "price": null,
         "category": "立牌",
@@ -101210,7 +101295,7 @@ export const booths = [
       },
       {
         "id": "d01-ym-badge-target-severian",
-        "name": "典藏徽章盲盒·SEVERIAN LOWELL（白发兽耳款）目标款",
+        "name": "典藏徽章盲盒·赛维里安（白发兽耳款）目标款",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -101237,7 +101322,7 @@ export const booths = [
       },
       {
         "id": "d01-ym-photo-target-severian",
-        "name": "光影收藏相卡盲袋·SEVERIAN LOWELL（白发兽耳款）目标款",
+        "name": "光影收藏相卡盲袋·赛维里安（白发兽耳款）目标款",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -101264,7 +101349,7 @@ export const booths = [
       },
       {
         "id": "d01-ym-stand-severian",
-        "name": "亚克力典藏摆台·SEVERIAN LOWELL（白发兽耳款）",
+        "name": "亚克力典藏摆台·赛维里安（白发兽耳款）",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -101743,7 +101828,7 @@ export const booths = [
       },
       {
         "id": "d01-ym-character-set-severian",
-        "name": "单人套组·SEVERIAN LOWELL（白发兽耳款）",
+        "name": "单人套组·赛维里安（白发兽耳款）",
         "category": "套组",
         "acquisition": "sale",
         "characters": [
@@ -102589,7 +102674,7 @@ export const booths = [
       },
       {
         "id": "d02-apple-soft-charm-1",
-        "name": "软胶挂件·图示款1",
+        "name": "软胶挂件·没认出来",
         "category": "挂件",
         "price": 25,
         "characters": [],
@@ -102610,13 +102695,13 @@ export const booths = [
         "creatorName": "SuperAppleMan",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "d02-apple-soft-charm-1"
         }
       },
       {
         "id": "d02-apple-soft-charm-2",
-        "name": "软胶挂件·图示款2",
+        "name": "软胶挂件·没认出来",
         "category": "挂件",
         "price": 25,
         "characters": [],
@@ -102637,16 +102722,18 @@ export const booths = [
         "creatorName": "SuperAppleMan",
         "characterIdentification": "unconfirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "d02-apple-soft-charm-2"
         }
       },
       {
         "id": "d02-apple-soft-charm-3",
-        "name": "软胶挂件·图示款3",
+        "name": "软胶挂件·诺姆",
         "category": "挂件",
         "price": 25,
-        "characters": [],
+        "characters": [
+          "诺姆"
+        ],
         "unit": "个",
         "note": "5×5cm；原帖此处未标文字角色名，按左至右编号，不猜填角色。",
         "acquisition": "sale",
@@ -102662,15 +102749,15 @@ export const booths = [
         "sourceKey": "d02-superapple-menu",
         "sourceUrl": "https://www.xiaohongshu.com/user/profile/64ac0c75000000000b01600b/6affbe89000000000f03aed7?xsec_token=ABv65Wqxj1iyykusbQv0_PIfb0EHLwC_tQcsV5mEIW28A=&xsec_source=pc_user",
         "creatorName": "SuperAppleMan",
-        "characterIdentification": "unconfirmed",
+        "characterIdentification": "confirmed",
         "characterReviewEvidence": {
-          "file": "evidence/role-rereview-cd-20261126.json",
+          "file": "evidence/user-character-review-20261126.json",
           "id": "d02-apple-soft-charm-3"
         }
       },
       {
         "id": "d02-apple-magnetic-pair-1",
-        "name": "磁吸对挂·图示第1组",
+        "name": "磁吸对挂·哲、丽娜",
         "category": "挂件",
         "price": null,
         "characters": [
@@ -102702,7 +102789,7 @@ export const booths = [
       },
       {
         "id": "d02-apple-magnetic-pair-2",
-        "name": "磁吸对挂·图示第2组",
+        "name": "磁吸对挂·波可娜、柏妮思",
         "category": "挂件",
         "price": null,
         "characters": [
@@ -102734,7 +102821,7 @@ export const booths = [
       },
       {
         "id": "d02-apple-plush-10cm",
-        "name": "毛绒娃娃·10cm图示款",
+        "name": "毛绒娃娃·10cm·柏妮思",
         "category": "毛绒",
         "price": 60,
         "characters": [
@@ -102763,7 +102850,7 @@ export const booths = [
       },
       {
         "id": "d02-apple-plush-15cm",
-        "name": "毛绒娃娃·15cm图示熊耳款",
+        "name": "毛绒娃娃·15cm·橘福福",
         "category": "毛绒",
         "price": 90,
         "characters": [
@@ -103247,7 +103334,7 @@ export const booths = [
       },
       {
         "id": "d04-dream-badge-1",
-        "name": "循旧时梦·Dracaene·圆形双闪吧唧",
+        "name": "循旧时梦·德蕾琪娜·圆形双闪吧唧",
         "sourceImage": 5,
         "price": 15,
         "category": "吧唧",
@@ -103285,7 +103372,7 @@ export const booths = [
       },
       {
         "id": "d04-dream-badge-2",
-        "name": "循旧时梦·Eldreda·圆形双闪吧唧",
+        "name": "循旧时梦·艾尔妲·圆形双闪吧唧",
         "sourceImage": 5,
         "price": 15,
         "category": "吧唧",
@@ -103323,7 +103410,7 @@ export const booths = [
       },
       {
         "id": "d04-dream-badge-3",
-        "name": "循旧时梦·Lindverne·圆形双闪吧唧",
+        "name": "循旧时梦·林德薇恩·圆形双闪吧唧",
         "sourceImage": 5,
         "price": 15,
         "category": "吧唧",
@@ -103472,7 +103559,7 @@ export const booths = [
       },
       {
         "id": "d04-dream-gem-1",
-        "name": "循旧时梦·Dracaene·亚克力宝石",
+        "name": "循旧时梦·德蕾琪娜·亚克力宝石",
         "sourceImage": 8,
         "price": 25,
         "category": "亚克力摆件",
@@ -103510,7 +103597,7 @@ export const booths = [
       },
       {
         "id": "d04-dream-gem-2",
-        "name": "循旧时梦·Eldreda·亚克力宝石",
+        "name": "循旧时梦·艾尔妲·亚克力宝石",
         "sourceImage": 8,
         "price": 25,
         "category": "亚克力摆件",
@@ -103548,7 +103635,7 @@ export const booths = [
       },
       {
         "id": "d04-dream-gem-3",
-        "name": "循旧时梦·Lindverne·亚克力宝石",
+        "name": "循旧时梦·林德薇恩·亚克力宝石",
         "sourceImage": 8,
         "price": 25,
         "category": "亚克力摆件",
@@ -104443,7 +104530,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-velina-badge",
-        "name": "2026FES·Velina双闪徽章",
+        "name": "2026FES·维琳娜双闪徽章",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -104470,7 +104557,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-velina-postcard",
-        "name": "2026FES·Velina明信片",
+        "name": "2026FES·维琳娜明信片",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -104497,7 +104584,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-velina-shikishi",
-        "name": "2026FES·Velina滚边色纸",
+        "name": "2026FES·维琳娜滚边色纸",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -104524,7 +104611,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-velina-brick",
-        "name": "2026FES·Velina亚克力砖",
+        "name": "2026FES·维琳娜亚克力砖",
         "category": "亚克力砖",
         "acquisition": "sale",
         "characters": [
@@ -104551,7 +104638,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-velina-stand",
-        "name": "2026FES·Velina立牌",
+        "name": "2026FES·维琳娜立牌",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -104698,7 +104785,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-claret-badge",
-        "name": "2026FES·Claret双闪徽章",
+        "name": "2026FES·克拉蕾双闪徽章",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -104737,7 +104824,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-claret-postcard",
-        "name": "2026FES·Claret明信片",
+        "name": "2026FES·克拉蕾明信片",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -104776,7 +104863,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-claret-shikishi",
-        "name": "2026FES·Claret滚边色纸",
+        "name": "2026FES·克拉蕾滚边色纸",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -104815,7 +104902,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-claret-brick",
-        "name": "2026FES·Claret亚克力砖",
+        "name": "2026FES·克拉蕾亚克力砖",
         "category": "亚克力砖",
         "acquisition": "sale",
         "characters": [
@@ -104854,7 +104941,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-claret-stand",
-        "name": "2026FES·Claret立牌",
+        "name": "2026FES·克拉蕾立牌",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -104893,7 +104980,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-norma-badge",
-        "name": "2026FES·Norma双闪徽章",
+        "name": "2026FES·诺姆双闪徽章",
         "category": "徽章",
         "acquisition": "sale",
         "characters": [
@@ -104920,7 +105007,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-norma-postcard",
-        "name": "2026FES·Norma明信片",
+        "name": "2026FES·诺姆明信片",
         "category": "卡片",
         "acquisition": "sale",
         "characters": [
@@ -104947,7 +105034,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-norma-shikishi",
-        "name": "2026FES·Norma滚边色纸",
+        "name": "2026FES·诺姆滚边色纸",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -104974,7 +105061,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-norma-brick",
-        "name": "2026FES·Norma亚克力砖",
+        "name": "2026FES·诺姆亚克力砖",
         "category": "亚克力砖",
         "acquisition": "sale",
         "characters": [
@@ -105001,7 +105088,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-fes-norma-stand",
-        "name": "2026FES·Norma立牌",
+        "name": "2026FES·诺姆立牌",
         "category": "立牌",
         "acquisition": "sale",
         "characters": [
@@ -105435,7 +105522,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-bonsai-micro",
-        "name": "金发角色盆栽图艺术微喷色纸",
+        "name": "橘福福、潘引壶盆栽图艺术微喷色纸",
         "category": "色纸",
         "acquisition": "sale",
         "characters": [
@@ -107631,7 +107718,7 @@ export const booths = [
       },
       {
         "id": "d05-noah-socks-sunbringer",
-        "name": "SUNBRINGER印象袜",
+        "name": "挽昼印象袜",
         "category": "服饰",
         "acquisition": "unknown",
         "characters": [
@@ -107983,7 +108070,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-silver-badge-blue",
-        "name": "触感银吧唧·图示蓝白发猫耳款",
+        "name": "触感银吧唧·赛斯",
         "category": "徽章",
         "price": 15,
         "unit": "个",
@@ -108007,7 +108094,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-silver-badge-glasses",
-        "name": "触感银吧唧·图示白发眼镜款（角色待核）",
+        "name": "触感银吧唧·赛维里安",
         "category": "徽章",
         "price": 15,
         "unit": "个",
@@ -108103,7 +108190,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-1",
-        "name": "逆银明信片·图示款1",
+        "name": "逆银明信片·赛维里安",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108127,7 +108214,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-2",
-        "name": "逆银明信片·图示款2",
+        "name": "逆银明信片·赛维里安",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108151,7 +108238,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-3",
-        "name": "逆银明信片·图示款3",
+        "name": "逆银明信片·赛维里安",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108175,7 +108262,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-4",
-        "name": "逆银明信片·图示款4",
+        "name": "逆银明信片·赛维里安",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108199,7 +108286,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-5",
-        "name": "逆银明信片·图示款5",
+        "name": "逆银明信片·赛维里安",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108223,7 +108310,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-6",
-        "name": "逆银明信片·图示款6",
+        "name": "逆银明信片·浅羽悠真",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108247,7 +108334,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-7",
-        "name": "逆银明信片·图示款7",
+        "name": "逆银明信片·浅羽悠真",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108271,7 +108358,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-8",
-        "name": "逆银明信片·图示款8",
+        "name": "逆银明信片·浅羽悠真",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108295,7 +108382,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-9",
-        "name": "逆银明信片·图示款9",
+        "name": "逆银明信片·浅羽悠真",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108319,7 +108406,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-10",
-        "name": "逆银明信片·图示款10",
+        "name": "逆银明信片·浅羽悠真",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108343,7 +108430,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-11",
-        "name": "逆银明信片·图示款11",
+        "name": "逆银明信片·赛斯",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108367,7 +108454,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-12",
-        "name": "逆银明信片·图示款12",
+        "name": "逆银明信片·赛斯",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108391,7 +108478,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-13",
-        "name": "逆银明信片·图示款13",
+        "name": "逆银明信片·赛斯",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108415,7 +108502,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-14",
-        "name": "逆银明信片·图示款14",
+        "name": "逆银明信片·赛斯",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108439,7 +108526,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-postcard-15",
-        "name": "逆银明信片·图示款15",
+        "name": "逆银明信片·赛斯",
         "category": "明信片",
         "price": 8,
         "unit": "张",
@@ -108516,7 +108603,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-gift-card-1",
-        "name": "满赠方卡·图示款1",
+        "name": "满赠方卡·浅羽悠真",
         "category": "卡片",
         "price": null,
         "unit": "个",
@@ -108540,7 +108627,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-gift-card-2",
-        "name": "满赠方卡·图示款2",
+        "name": "满赠方卡·浅羽悠真",
         "category": "卡片",
         "price": null,
         "unit": "个",
@@ -108564,7 +108651,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-gift-card-3",
-        "name": "满赠方卡·图示款3",
+        "name": "满赠方卡·浅羽悠真",
         "category": "卡片",
         "price": null,
         "unit": "个",
@@ -108588,7 +108675,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p2-gift-card-4",
-        "name": "满赠方卡·图示款4",
+        "name": "满赠方卡·浅羽悠真",
         "category": "卡片",
         "price": null,
         "unit": "个",
@@ -108636,7 +108723,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p3-flash-badge-1",
-        "name": "双闪吧唧·图示款1",
+        "name": "双闪吧唧·浅羽悠真",
         "category": "徽章",
         "price": 18,
         "unit": "个",
@@ -108660,7 +108747,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p3-flash-badge-2",
-        "name": "双闪吧唧·图示款2",
+        "name": "双闪吧唧·浅羽悠真",
         "category": "徽章",
         "price": 18,
         "unit": "个",
@@ -108684,7 +108771,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p3-flash-badge-3",
-        "name": "双闪吧唧·图示款3",
+        "name": "双闪吧唧·浅羽悠真",
         "category": "徽章",
         "price": 18,
         "unit": "个",
@@ -108708,7 +108795,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p3-flash-badge-4",
-        "name": "双闪吧唧·图示款4",
+        "name": "双闪吧唧·浅羽悠真",
         "category": "徽章",
         "price": 18,
         "unit": "个",
@@ -108732,7 +108819,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p3-photo-1",
-        "name": "仿真拍立得·图示款1",
+        "name": "仿真拍立得·浅羽悠真",
         "category": "卡片",
         "price": 5,
         "unit": "张",
@@ -108756,7 +108843,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p3-photo-2",
-        "name": "仿真拍立得·图示款2",
+        "name": "仿真拍立得·浅羽悠真",
         "category": "卡片",
         "price": 5,
         "unit": "张",
@@ -108780,7 +108867,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p3-photo-3",
-        "name": "仿真拍立得·图示款3",
+        "name": "仿真拍立得·浅羽悠真",
         "category": "卡片",
         "price": 5,
         "unit": "张",
@@ -108804,7 +108891,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p3-photo-4",
-        "name": "仿真拍立得·图示款4",
+        "name": "仿真拍立得·浅羽悠真",
         "category": "卡片",
         "price": 5,
         "unit": "张",
@@ -108924,7 +109011,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p4-board-1",
-        "name": "触感银逆向无边色纸·图示款1",
+        "name": "触感银逆向无边色纸·浅羽悠真",
         "category": "色纸",
         "price": 25,
         "unit": "个",
@@ -108948,7 +109035,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p4-board-2",
-        "name": "触感银逆向无边色纸·图示款2",
+        "name": "触感银逆向无边色纸·浅羽悠真",
         "category": "色纸",
         "price": 25,
         "unit": "个",
@@ -108972,7 +109059,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p4-board-3",
-        "name": "触感银逆向无边色纸·图示款3",
+        "name": "触感银逆向无边色纸·浅羽悠真",
         "category": "色纸",
         "price": 25,
         "unit": "个",
@@ -108996,7 +109083,7 @@ export const booths = [
       },
       {
         "id": "d07-xigua-p4-board-4",
-        "name": "触感银逆向无边色纸·图示款4",
+        "name": "触感银逆向无边色纸·浅羽悠真",
         "category": "色纸",
         "price": 25,
         "unit": "个",

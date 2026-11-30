@@ -17,11 +17,13 @@
   "products": [
     {
       "id": "c06-electronic-p1-bagel-gacha-1",
-      "name": "贝果计划·实色板挂件扭蛋·图示款1",
+      "name": "贝果计划·实色板挂件扭蛋·赛维里安",
       "category": "挂件",
       "price": null,
       "unit": "抽",
-      "characters": [],
+      "characters": [
+        "赛维里安"
+      ],
       "note": "6元/抽，随机扭蛋；图示款可用于心愿标记，不代表可单独指定购买。",
       "acquisition": "sale",
       "sourceImage": 1,
@@ -37,15 +39,15 @@
       },
       "sourceKey": "c06-electronic",
       "creatorName": "电子罐头",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c06-electronic-p1-bagel-gacha-1"
       }
     },
     {
       "id": "c06-electronic-p1-bagel-gacha-2",
-      "name": "贝果计划·实色板挂件扭蛋·图示款2",
+      "name": "贝果计划·实色板挂件扭蛋·艾尔妲、林德薇恩、德蕾琪娜",
       "category": "挂件",
       "price": null,
       "unit": "抽",
@@ -70,7 +72,7 @@
     },
     {
       "id": "c06-electronic-p1-bagel-gacha-3",
-      "name": "贝果计划·实色板挂件扭蛋·图示款3",
+      "name": "贝果计划·实色板挂件扭蛋·千夏、南宫羽、爱芮",
       "category": "挂件",
       "price": null,
       "unit": "抽",
@@ -95,7 +97,7 @@
     },
     {
       "id": "c06-electronic-p1-bagel-gacha-4",
-      "name": "贝果计划·实色板挂件扭蛋·图示款4",
+      "name": "贝果计划·实色板挂件扭蛋·哲、铃",
       "category": "挂件",
       "price": null,
       "unit": "抽",
@@ -119,7 +121,7 @@
     },
     {
       "id": "c06-electronic-p1-bagel-gacha-5",
-      "name": "贝果计划·实色板挂件扭蛋·图示款5",
+      "name": "贝果计划·实色板挂件扭蛋·没认出来",
       "category": "挂件",
       "price": null,
       "unit": "抽",
@@ -141,13 +143,13 @@
       "creatorName": "电子罐头",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c06-electronic-p1-bagel-gacha-5"
       }
     },
     {
       "id": "c06-electronic-p1-bagel-gacha-6",
-      "name": "贝果计划·实色板挂件扭蛋·图示款6",
+      "name": "贝果计划·实色板挂件扭蛋·没认出来",
       "category": "挂件",
       "price": null,
       "unit": "抽",
@@ -169,7 +171,7 @@
       "creatorName": "电子罐头",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c06-electronic-p1-bagel-gacha-6"
       }
     },
@@ -374,7 +376,7 @@
     },
     {
       "id": "c06-electronic-p2-sunna-bag",
-      "name": "SUNNA·杜邦袋",
+      "name": "千夏·杜邦袋",
       "category": "生活用品",
       "price": 36,
       "unit": "个",
@@ -396,7 +398,7 @@
     },
     {
       "id": "c06-electronic-p2-sunna-stamps",
-      "name": "SUNNA·四联印章",
+      "name": "千夏·四联印章",
       "category": "生活用品",
       "price": 25,
       "unit": "套",
@@ -418,7 +420,7 @@
     },
     {
       "id": "c06-electronic-p2-sunna-felt",
-      "name": "SUNNA·毛毡垫",
+      "name": "千夏·毛毡垫",
       "category": "生活用品",
       "price": 18,
       "unit": "套",
@@ -574,7 +576,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-badge-1",
-      "name": "西装派对·双闪徽章·图示款1",
+      "name": "西装派对·双闪徽章·哲、铃",
       "category": "徽章",
       "price": 16,
       "unit": "个",
@@ -597,7 +599,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-badge-2",
-      "name": "西装派对·双闪徽章·图示款2",
+      "name": "西装派对·双闪徽章·简·杜",
       "category": "徽章",
       "price": 16,
       "unit": "个",
@@ -619,7 +621,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-badge-3",
-      "name": "西装派对·双闪徽章·图示款3",
+      "name": "西装派对·双闪徽章·莱卡恩",
       "category": "徽章",
       "price": 16,
       "unit": "个",
@@ -641,7 +643,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-badge-4",
-      "name": "西装派对·双闪徽章·图示款4",
+      "name": "西装派对·双闪徽章·浅羽悠真",
       "category": "徽章",
       "price": 16,
       "unit": "个",
@@ -663,7 +665,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-badge-5",
-      "name": "西装派对·双闪徽章·图示款5",
+      "name": "西装派对·双闪徽章·浅羽悠真",
       "category": "徽章",
       "price": 16,
       "unit": "个",
@@ -685,7 +687,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-card-1",
-      "name": "西装派对·逆向方卡·图示款1",
+      "name": "西装派对·逆向方卡·哲、铃",
       "category": "卡片",
       "price": 5,
       "unit": "张",
@@ -708,7 +710,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-card-2",
-      "name": "西装派对·逆向方卡·图示款2",
+      "name": "西装派对·逆向方卡·浅羽悠真",
       "category": "卡片",
       "price": 5,
       "unit": "张",
@@ -730,7 +732,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-charm-1",
-      "name": "西装派对·彩窗挂件·图示款1",
+      "name": "西装派对·彩窗挂件·浅羽悠真",
       "category": "挂件",
       "price": 15,
       "unit": "个",
@@ -752,7 +754,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-charm-2",
-      "name": "西装派对·彩窗挂件·图示款2",
+      "name": "西装派对·彩窗挂件·浅羽悠真",
       "category": "挂件",
       "price": 15,
       "unit": "个",
@@ -774,7 +776,7 @@
     },
     {
       "id": "c06-electronic-p2-suit-charm-3",
-      "name": "西装派对·彩窗挂件·图示款3",
+      "name": "西装派对·彩窗挂件·简·杜",
       "category": "挂件",
       "price": 15,
       "unit": "个",
@@ -1308,7 +1310,7 @@
     },
     {
       "id": "c06-electronic-p5-year-fridge-1",
-      "name": "ANOTHER YEAR·木制冰箱贴·图示款1",
+      "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1331,7 +1333,7 @@
     },
     {
       "id": "c06-electronic-p5-year-fridge-2",
-      "name": "ANOTHER YEAR·木制冰箱贴·图示款2",
+      "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1354,7 +1356,7 @@
     },
     {
       "id": "c06-electronic-p5-year-fridge-3",
-      "name": "ANOTHER YEAR·木制冰箱贴·图示款3",
+      "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1377,7 +1379,7 @@
     },
     {
       "id": "c06-electronic-p5-year-fridge-4",
-      "name": "ANOTHER YEAR·木制冰箱贴·图示款4",
+      "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1400,7 +1402,7 @@
     },
     {
       "id": "c06-electronic-p5-year-fridge-5",
-      "name": "ANOTHER YEAR·木制冰箱贴·图示款5",
+      "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1423,7 +1425,7 @@
     },
     {
       "id": "c06-electronic-p5-year-fridge-6",
-      "name": "ANOTHER YEAR·木制冰箱贴·图示款6",
+      "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1446,7 +1448,7 @@
     },
     {
       "id": "c06-electronic-p5-year-fridge-7",
-      "name": "ANOTHER YEAR·木制冰箱贴·图示款7",
+      "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1469,7 +1471,7 @@
     },
     {
       "id": "c06-electronic-p5-year-fridge-8",
-      "name": "ANOTHER YEAR·木制冰箱贴·图示款8",
+      "name": "ANOTHER YEAR·木制冰箱贴·耀嘉音、伊芙琳",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1652,7 +1654,7 @@
     },
     {
       "id": "c06-electronic-p6-gift-random-card-1",
-      "name": "消费满88赠·衍射卡·图示款1",
+      "name": "消费满88赠·衍射卡·哲",
       "category": "卡片",
       "price": null,
       "unit": "个",
@@ -1674,7 +1676,7 @@
     },
     {
       "id": "c06-electronic-p6-gift-random-card-2",
-      "name": "消费满88赠·衍射卡·图示款2",
+      "name": "消费满88赠·衍射卡·铃",
       "category": "卡片",
       "price": null,
       "unit": "个",
@@ -1901,7 +1903,7 @@
     },
     {
       "id": "c06-electronic-p7-angels-fridge-1",
-      "name": "ANGELS～·冰箱贴·图示款1",
+      "name": "ANGELS～·冰箱贴·千夏",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1923,7 +1925,7 @@
     },
     {
       "id": "c06-electronic-p7-angels-fridge-2",
-      "name": "ANGELS～·冰箱贴·图示款2",
+      "name": "ANGELS～·冰箱贴·南宫羽",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1945,7 +1947,7 @@
     },
     {
       "id": "c06-electronic-p7-angels-fridge-3",
-      "name": "ANGELS～·冰箱贴·图示款3",
+      "name": "ANGELS～·冰箱贴·爱芮",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -1967,7 +1969,7 @@
     },
     {
       "id": "c06-electronic-p7-angels-fridge-4",
-      "name": "ANGELS～·冰箱贴·图示款4",
+      "name": "ANGELS～·冰箱贴·南宫羽",
       "category": "生活用品",
       "price": 12,
       "unit": "个",
@@ -2011,7 +2013,7 @@
     },
     {
       "id": "c06-electronic-p7-angels-thick-1",
-      "name": "ANGELS～·厚立·图示款1",
+      "name": "ANGELS～·厚立·南宫羽",
       "category": "摆件",
       "price": 10,
       "unit": "个",
@@ -2033,7 +2035,7 @@
     },
     {
       "id": "c06-electronic-p7-angels-thick-2",
-      "name": "ANGELS～·厚立·图示款2",
+      "name": "ANGELS～·厚立·南宫羽",
       "category": "摆件",
       "price": 10,
       "unit": "个",

@@ -418,7 +418,7 @@
     },
     {
       "id": "c07-via-free-instax-1",
-      "name": "珠光纸拍立得无料·白发款",
+      "name": "珠光纸拍立得无料·赛维里安",
       "category": "卡片",
       "acquisition": "free",
       "characters": [
@@ -440,7 +440,7 @@
     },
     {
       "id": "c07-via-free-instax-2",
-      "name": "珠光纸拍立得无料·黑发兽耳款",
+      "name": "珠光纸拍立得无料·星见雅",
       "category": "卡片",
       "acquisition": "free",
       "characters": [
@@ -462,10 +462,12 @@
     },
     {
       "id": "c07-via-free-instax-3",
-      "name": "珠光纸拍立得无料·蓝白发兽耳款",
+      "name": "珠光纸拍立得无料·狛野真斗",
       "category": "卡片",
       "acquisition": "free",
-      "characters": [],
+      "characters": [
+        "狛野真斗"
+      ],
       "price": null,
       "unit": "张",
       "note": "来摊任选1张；关注2位画师账号可再取1张。自取无料在摊位右侧窗口；数量有限。此页未写该款角色中文名，按外观选款。",
@@ -480,15 +482,15 @@
         "sourcePoster": "assets/c07-via/menu-2.webp"
       },
       "sourceKey": "c07-via",
-      "characterIdentification": "unconfirmed",
+      "characterIdentification": "confirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-cd-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "c07-via-free-instax-3"
       }
     },
     {
       "id": "c07-via-exchange-round",
-      "name": "Alexandrina Sebastiane圆形无料",
+      "name": "丽娜圆形无料",
       "category": "徽章",
       "acquisition": "free",
       "characters": [
@@ -576,7 +578,7 @@
     },
     {
       "id": "c07-via-exchange-severian",
-      "name": "SEVERIAN LOWELL竖版无料",
+      "name": "赛维里安竖版无料",
       "category": "卡片",
       "acquisition": "free",
       "characters": [
@@ -620,7 +622,7 @@
     },
     {
       "id": "c07-via-exchange-alexandrina",
-      "name": "Alexandrina Sebastiane方形无料",
+      "name": "丽娜方形无料",
       "category": "卡片",
       "acquisition": "free",
       "characters": [
@@ -642,7 +644,7 @@
     },
     {
       "id": "c07-via-exchange-genderbend-black",
-      "name": "黑发兽耳角色性转无料",
+      "name": "星见雅性转无料",
       "category": "卡片",
       "acquisition": "free",
       "characters": [
@@ -664,7 +666,7 @@
     },
     {
       "id": "c07-via-exchange-genderbend-blond",
-      "name": "金发角色性转无料",
+      "name": "伊芙琳性转无料",
       "category": "卡片",
       "acquisition": "free",
       "characters": [
@@ -708,7 +710,7 @@
     },
     {
       "id": "c07-via-gold-stamp-target-severian-blue",
-      "name": "烫金四联邮票·SEVERIAN蓝色款目标款",
+      "name": "烫金四联邮票·赛维里安蓝色款目标款",
       "category": "卡片",
       "acquisition": "gift",
       "characters": [
@@ -775,7 +777,7 @@
     },
     {
       "id": "c07-via-gold-stamp-target-severian-chibi",
-      "name": "烫金四联邮票·SEVERIAN黑金Q版款目标款",
+      "name": "烫金四联邮票·赛维里安黑金Q版款目标款",
       "category": "卡片",
       "acquisition": "gift",
       "characters": [

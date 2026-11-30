@@ -1,0 +1,1152 @@
+{
+  "sources": [
+    {
+      "file": "images/20261127-215729.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215731.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215732.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215734.jpeg",
+      "status": "skipped",
+      "note": "已比对现有目录221项其他蕾米埃尔商品及A08摩卡预览；现场CYBER票/黑白翼系列无完全一致图案对应，摊位及商品ID不能确证。"
+    },
+    {
+      "file": "images/20261127-215735.jpeg",
+      "status": "skipped",
+      "note": "与40为同一蕾米埃尔展示；已比对现有目录蕾米埃尔系列，现场菜单及立牌未找到完全一致预览，不按角色强配。"
+    },
+    {
+      "file": "images/20261127-215737.jpeg",
+      "status": "skipped",
+      "note": "现场罐装娃娃/盲盒摊位，暂不能与现有目录图案及产品形态确证。"
+    },
+    {
+      "file": "images/20261127-215738.jpeg",
+      "status": "skipped",
+      "note": "现场徽章和亚克力板与罐装娃娃同摊，尚未找到完全一致原预览。"
+    },
+    {
+      "file": "images/20261127-215740.jpeg",
+      "status": "skipped",
+      "note": "现场罐装娃娃及薇薇安插画，尚未找到完全一致原预览；不以相同角色匹配。"
+    },
+    {
+      "file": "images/20261127-215741.jpeg",
+      "status": "skipped",
+      "note": "罐装坐姿娃娃无现有商品预览的确切对应，跳过。"
+    },
+    {
+      "file": "images/20261127-215742.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215744.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215745.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215747.jpeg",
+      "status": "duplicate",
+      "note": "与编号38 images/20261127-215731.jpeg 的SHA256完全相同，采用38。"
+    },
+    {
+      "file": "images/20261127-215748.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215750.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215751.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215752.jpeg",
+      "status": "matched",
+      "note": "已逐项核对可见图案与原预览，裁切匹配见matches；其余遮挡/材质无法确认的部分未绑定。"
+    },
+    {
+      "file": "images/20261127-215754.jpeg",
+      "status": "duplicate",
+      "note": "与编号37 images/20261127-215729.jpeg 的SHA256完全相同，采用37。"
+    }
+  ],
+  "matches": [
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        521,
+        1028,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-01",
+      "evidence": "实拍黑色展示板第1排第1枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        860,
+        1043,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-02",
+      "evidence": "实拍黑色展示板第1排第2枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1206,
+        1061,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-03",
+      "evidence": "实拍黑色展示板第1排第3枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1553,
+        1061,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-04",
+      "evidence": "实拍黑色展示板第1排第4枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1914,
+        1084,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-05",
+      "evidence": "实拍黑色展示板第1排第5枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2372,
+        1080,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-07",
+      "evidence": "实拍黑色展示板第1排第6枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        659,
+        1367,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-11",
+      "evidence": "实拍黑色展示板第2排第1枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        983,
+        1385,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-12",
+      "evidence": "实拍黑色展示板第2排第2枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1333,
+        1389,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-13",
+      "evidence": "实拍黑色展示板第2排第3枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1780,
+        1400,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-14",
+      "evidence": "实拍黑色展示板第2排第4枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2115,
+        1400,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-15",
+      "evidence": "实拍黑色展示板第2排第5枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2476,
+        1422,
+        320,
+        321
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-06",
+      "evidence": "实拍黑色展示板第2排第6枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        492,
+        1702,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-18",
+      "evidence": "实拍黑色展示板第3排第1枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        979,
+        1702,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-19",
+      "evidence": "实拍黑色展示板第3排第2枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1434,
+        1735,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-20",
+      "evidence": "实拍黑色展示板第3排第3枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1791,
+        1739,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-17",
+      "evidence": "实拍黑色展示板第3排第4枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2122,
+        1739,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-16",
+      "evidence": "实拍黑色展示板第3排第5枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2472,
+        1754,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-30",
+      "evidence": "实拍黑色展示板第3排第6枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        525,
+        2037,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-23",
+      "evidence": "实拍黑色展示板第4排第1枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        987,
+        2033,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-24",
+      "evidence": "实拍黑色展示板第4排第2枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1445,
+        2089,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-28",
+      "evidence": "实拍黑色展示板第4排第3枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1895,
+        2111,
+        321,
+        321
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-22",
+      "evidence": "实拍黑色展示板第4排第4枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2312,
+        2115,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-21",
+      "evidence": "实拍黑色展示板第4排第5枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        633,
+        2346,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-10",
+      "evidence": "实拍黑色展示板第5排第1枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        972,
+        2365,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-08",
+      "evidence": "实拍黑色展示板第5排第2枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1318,
+        2368,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-09",
+      "evidence": "实拍黑色展示板第5排第3枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1769,
+        2398,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-26",
+      "evidence": "实拍黑色展示板第5排第4枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2096,
+        2405,
+        321,
+        321
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-25",
+      "evidence": "实拍黑色展示板第5排第5枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2409,
+        2435,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-35",
+      "evidence": "实拍黑色展示板第5排第6枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        506,
+        2700,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-31",
+      "evidence": "实拍黑色展示板第6排第1枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1031,
+        2681,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-32",
+      "evidence": "实拍黑色展示板第6排第2枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1437,
+        2726,
+        321,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-33",
+      "evidence": "实拍黑色展示板第6排第3枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        1866,
+        2748,
+        320,
+        320
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-34",
+      "evidence": "实拍黑色展示板第6排第4枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        2294,
+        2755,
+        320,
+        321
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-badge38-36",
+      "evidence": "实拍黑色展示板第6排第5枚；与原预览相同的Q版面部表情、发型和双色环形背景，已逐枚视觉核对。"
+    },
+    {
+      "photo": "images/20261127-215732.jpeg",
+      "box": [
+        544,
+        1866,
+        528,
+        614
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-metalbadge-miyabi",
+      "evidence": "画框内上方金属徽章：黑长发兽耳Q版、蓝绿色波纹底座及手持武器，轮廓与原预览完全对应。"
+    },
+    {
+      "photo": "images/20261127-215732.jpeg",
+      "box": [
+        387,
+        2644,
+        481,
+        484
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-metalbadge-lycaon",
+      "evidence": "画框内左下金属徽章：白色狼头、斜抱吉他及VON LYCAON字样，与原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215732.jpeg",
+      "box": [
+        942,
+        2618,
+        335,
+        461
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-metalbadge-harumasa",
+      "evidence": "画框内右下金属徽章：黑发黄挑染少年坐姿、脚边白猫轮廓，与原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215732.jpeg",
+      "box": [
+        1415,
+        2446,
+        1434,
+        1613
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-phaethon-noodle",
+      "evidence": "圆形泡面盖为荧光绿紫蓝色LIVE图案，两位Q版主角持麦克风/耳机；图案与原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215748.jpeg",
+      "box": [
+        3027,
+        2182,
+        1021,
+        812
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-phaethon-cup",
+      "evidence": "米黄色带把马克杯正面为棕色双人LIVE图案，与原预览杯型和印花一致。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        0,
+        2811,
+        1266,
+        1285
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-phaethon-plate",
+      "evidence": "吐司形橙色边陶瓷盘，中央棕色双人LIVE图案，与原预览盘型和印花一致；照片左边缘略切盘沿。"
+    },
+    {
+      "photo": "images/20261127-215732.jpeg",
+      "box": [
+        1545,
+        1180,
+        1076,
+        1427
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-stand-01",
+      "evidence": "紫色双插立牌：后板紫发红瞳水手服半身，前片持紫伞全身人物及白色星形底座，与原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215751.jpeg",
+      "box": [
+        175,
+        1825,
+        1415,
+        1642
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-stand-02",
+      "evidence": "蓝白色双插立牌：后板白发蓝瞳黑绑带上衣，前片持粉红电吉他，与原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215751.jpeg",
+      "box": [
+        1452,
+        1899,
+        1620,
+        1795
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-stand-03",
+      "evidence": "蓝色双插立牌：后板紫发金瞳半身，前片蓝裙持扇人物及淡黄色星形底座，与原预览一致；右侧扇缘略切。"
+    },
+    {
+      "photo": "images/20261127-215748.jpeg",
+      "box": [
+        1568,
+        1389,
+        1117,
+        1277
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-stand-04",
+      "evidence": "粉色双插立牌：戴耳机粉发半身，前片黑红连衣裙白翼少女，星形底座，与原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215750.jpeg",
+      "box": [
+        1154,
+        775,
+        1494,
+        1798
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-stand-05",
+      "evidence": "橙白双插立牌：后板金发眼镜红领结少女，前片同角色坐姿，红色心形杆件，与原预览一致；底部部分被前排立牌遮挡。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        1780,
+        734,
+        495,
+        532
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-coaster-01",
+      "evidence": "镜头签双面纸杯垫的正面：人物姿势、星形底纹、配色及签名字形均与原预览该角色款一致；不把双面另拆商品。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        667,
+        287,
+        569,
+        510
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-coaster-02",
+      "evidence": "镜头签双面纸杯垫的正面：人物姿势、星形底纹、配色及签名字形均与原预览该角色款一致；不把双面另拆商品。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        1210,
+        231,
+        521,
+        521
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-coaster-03",
+      "evidence": "镜头签双面纸杯垫的正面：人物姿势、星形底纹、配色及签名字形均与原预览该角色款一致；不把双面另拆商品。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        1705,
+        249,
+        522,
+        503
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-coaster-04",
+      "evidence": "镜头签双面纸杯垫的正面：人物姿势、星形底纹、配色及签名字形均与原预览该角色款一致；不把双面另拆商品。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        1262,
+        778,
+        522,
+        514
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-coaster-05",
+      "evidence": "镜头签双面纸杯垫的正面：人物姿势、星形底纹、配色及签名字形均与原预览该角色款一致；不把双面另拆商品。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        786,
+        782,
+        495,
+        510
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-coaster-06",
+      "evidence": "镜头签双面纸杯垫的正面：人物姿势、星形底纹、配色及签名字形均与原预览该角色款一致；不把双面另拆商品。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        242,
+        812,
+        689,
+        860
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-unwrap-pvc-01",
+      "evidence": "SEVERIAN LOWELL标题、裸胸长发人物及纵向透明PVC卡形制，与拆礼物PVC预览一致；不是白底触感银小卡。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        93,
+        339,
+        678,
+        689
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-unwrap-pvc-03",
+      "evidence": "HUGO VLAD标题、手抚领口长发人物及纵向透明PVC卡形制，与拆礼物PVC预览一致；下缘略被前卡遮挡。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        2264,
+        667,
+        737,
+        558
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lemon-postcard",
+      "evidence": "黄色底横向浅羽悠真图、右下Lemonade字样与明信片预览一致，与同图的青色装饰画及黑框色纸区别明确。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        1903,
+        112,
+        946,
+        692
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-shikishi-01",
+      "evidence": "镜头签大幅透明底烫色色纸：白狼正面张嘴、蓝色星形烫色，构图与该款原预览一致；照片可见框边及表面烫色，局部下沿受前排商品遮挡。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        793,
+        707,
+        1140,
+        1114
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-shikishi-02",
+      "evidence": "镜头签大幅透明底烫色色纸：黑发黄挑染少年举笔、白衬衫和黄色签名，构图与该款原预览一致；照片可见框边及表面烫色，局部下沿受前排商品遮挡。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        1899,
+        722,
+        961,
+        693
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-shikishi-03",
+      "evidence": "镜头签大幅透明底烫色色纸：红围巾黑发人物、红色烫色签名，构图与该款原预览一致；照片可见框边及表面烫色，局部下沿受前排商品遮挡。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        339,
+        115,
+        853,
+        697
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lens-shikishi-04",
+      "evidence": "镜头签大幅透明底烫色色纸：长黑发侧脸人物、棕金星形和签名，构图与该款原预览一致；照片可见框边及表面烫色，局部下沿受前排商品遮挡。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        1266,
+        1344,
+        1728,
+        901
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lemon-shikishi",
+      "evidence": "黑色框边横向色纸、青色背景与黄色Lemonade大字、毛领少年趴靠姿势，与柠檬汽水色纸预览一致；下缘被圆章遮挡。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        2041,
+        2636,
+        990,
+        890
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-glory-badges",
+      "evidence": "同一包装内金发雨果及白狼莱卡恩两枚大椭圆徽章，蓝绿色闪面与红白背卡均与荣耀向我俯首一对预览一致，保持一对商品ID。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        0,
+        2257,
+        1743,
+        968
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-glory-decoration",
+      "evidence": "蓝黑横向双人全身插图、角部金属支撑螺丝及水波纹反光，与荣耀向我俯首装饰画一致；下部被陶瓷盘遮挡，未误配鼠标垫。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        808,
+        2547,
+        425,
+        384
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-badge-01",
+      "evidence": "维罗妮卡圆形徽章：角色插图、蓝/青色字母背景与对应75mm吧唧原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215731.jpeg",
+      "box": [
+        1188,
+        2536,
+        458,
+        402
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-badge-04",
+      "evidence": "维罗妮卡圆形徽章：角色插图、蓝/青色字母背景与对应75mm吧唧原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        2234,
+        3359,
+        715,
+        670
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-badge-02",
+      "evidence": "粉发黑翼人物圆章、粉紫背景与VERONICA字样，与蕾米埃尔75mm吧唧原预览一致。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        1307,
+        3292,
+        678,
+        726
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-badge-03",
+      "evidence": "棕发人物、白色宽帽和黄橙背景圆章，与叶瞬光75mm吧唧预览一致。"
+    },
+    {
+      "photo": "images/20261127-215752.jpeg",
+      "box": [
+        1233,
+        1903,
+        621,
+        540
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-lemon-badge",
+      "evidence": "圆形柠檬汽水徽章：黑发黄挑染少年、黄色外圈青色背景与Lemonade字样，图案一致。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        1880,
+        2592,
+        1192,
+        916
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-decoration-01",
+      "evidence": "前排有金属支撑螺丝的水波纹亚克力装饰画；对应角色姿势、字样和蓝/青色画面与原预览一致，区别于后排带框色纸。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        276,
+        2610,
+        1333,
+        760
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-decoration-04",
+      "evidence": "前排有金属支撑螺丝的水波纹亚克力装饰画；对应角色姿势、字样和蓝/青色画面与原预览一致，区别于后排带框色纸。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        220,
+        722,
+        1147,
+        432
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-shikishi-01",
+      "evidence": "后排带框的维罗妮卡亚克力色纸；该角色姿势、边框及背景文字对应原预览，下沿受前排商品遮挡。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        82,
+        1125,
+        1210,
+        681
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-shikishi-02",
+      "evidence": "后排带框的维罗妮卡亚克力色纸；该角色姿势、边框及背景文字对应原预览，下沿受前排商品遮挡。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        1255,
+        1154,
+        1162,
+        659
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-shikishi-03",
+      "evidence": "后排带框的维罗妮卡亚克力色纸；该角色姿势、边框及背景文字对应原预览，下沿受前排商品遮挡。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        909,
+        2055,
+        752,
+        607
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-postcard-01",
+      "evidence": "中排白瓷明信片为该角色同图双面款，字母布局和人物姿势对应预览，尺寸和无框纸面形态与色纸/装饰画区分。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        11,
+        2055,
+        935,
+        637
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-postcard-02",
+      "evidence": "中排白瓷明信片为该角色同图双面款，字母布局和人物姿势对应预览，尺寸和无框纸面形态与色纸/装饰画区分。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        1653,
+        2067,
+        920,
+        640
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-veronica-postcard-04",
+      "evidence": "中排白瓷明信片为该角色同图双面款，字母布局和人物姿势对应预览，尺寸和无框纸面形态与色纸/装饰画区分。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        655,
+        1746,
+        555,
+        358
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-coaster-01",
+      "evidence": "甜食日方形镜面杯垫：角色半身、左上心形图标和对应底色，与原预览同款一致；下缘略被前排明信片遮挡。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        2204,
+        1776,
+        533,
+        451
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-coaster-03",
+      "evidence": "甜食日方形镜面杯垫：角色半身、左上心形图标和对应底色，与原预览同款一致；下缘略被前排明信片遮挡。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        1195,
+        1765,
+        540,
+        365
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-coaster-04",
+      "evidence": "甜食日方形镜面杯垫：角色半身、左上心形图标和对应底色，与原预览同款一致；下缘略被前排明信片遮挡。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        78,
+        1754,
+        581,
+        350
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-coaster-05",
+      "evidence": "甜食日方形镜面杯垫：角色半身、左上心形图标和对应底色，与原预览同款一致；下缘略被前排明信片遮挡。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        789,
+        11,
+        738,
+        492
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-badgecard-01",
+      "evidence": "同一透明袋内为长方形吧唧与白瓷小卡，人物姿势、边角心形和底色同原预览；作为套组整体匹配，未拆吧唧单卖。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        1467,
+        376,
+        670,
+        480
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-badgecard-02",
+      "evidence": "同一透明袋内为长方形吧唧与白瓷小卡，人物姿势、边角心形和底色同原预览；作为套组整体匹配，未拆吧唧单卖。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        760,
+        540,
+        756,
+        462
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-badgecard-03",
+      "evidence": "同一透明袋内为长方形吧唧与白瓷小卡，人物姿势、边角心形和底色同原预览；作为套组整体匹配，未拆吧唧单卖。"
+    },
+    {
+      "photo": "images/20261127-215729.jpeg",
+      "box": [
+        1478,
+        827,
+        633,
+        365
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-az-dessert-badgecard-04",
+      "evidence": "同一透明袋内为长方形吧唧与白瓷小卡，人物姿势、边角心形和底色同原预览；作为套组整体匹配，未拆吧唧单卖。"
+    },
+    {
+      "photo": "images/20261127-215745.jpeg",
+      "box": [
+        2309,
+        1437,
+        1456,
+        764
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-gift-poster-01",
+      "evidence": "顶部悬挂单张海报，完整角色大幅插画、背景配色和字母布局与全摊满188赠对应海报原预览一致；保持赠品ID。"
+    },
+    {
+      "photo": "images/20261127-215745.jpeg",
+      "box": [
+        1381,
+        1434,
+        980,
+        767
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-gift-poster-02",
+      "evidence": "顶部悬挂单张海报，完整角色大幅插画、背景配色和字母布局与全摊满188赠对应海报原预览一致；保持赠品ID。"
+    },
+    {
+      "photo": "images/20261127-215745.jpeg",
+      "box": [
+        398,
+        1497,
+        1088,
+        711
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-gift-poster-03",
+      "evidence": "顶部悬挂单张海报，完整角色大幅插画、背景配色和字母布局与全摊满188赠对应海报原预览一致；保持赠品ID。"
+    },
+    {
+      "photo": "images/20261127-215744.jpeg",
+      "box": [
+        964,
+        1568,
+        1635,
+        912
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-gift-poster-04",
+      "evidence": "顶部悬挂单张海报，完整角色大幅插画、背景配色和字母布局与全摊满188赠对应海报原预览一致；保持赠品ID。"
+    },
+    {
+      "photo": "images/20261127-215744.jpeg",
+      "box": [
+        987,
+        2413,
+        1891,
+        1154
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-gift-poster-05",
+      "evidence": "顶部悬挂单张海报，完整角色大幅插画、背景配色和字母布局与全摊满188赠对应海报原预览一致；保持赠品ID。"
+    },
+    {
+      "photo": "images/20261127-215742.jpeg",
+      "box": [
+        577,
+        3042,
+        2368,
+        886
+      ],
+      "boothId": "zzz-fes-2026-hangzhou-c05",
+      "productId": "c05-wwc-bracelet",
+      "evidence": "同款刺绣手环的多件展示：黑猫、粉猫、蓝猫、白狼的固定顺序，青色菱形带身与黑色扣件均与原预览一致；裁切仅保留同款手环及托盘，不拆款。"
+    }
+  ]
+}

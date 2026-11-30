@@ -104,7 +104,7 @@
     },
     {
       "id": "b05-55-cotton-0-0",
-      "name": "掌心棉花糖·浅金发款·吧唧",
+      "name": "掌心棉花糖·菲欧妮·吧唧",
       "sourceImage": 1,
       "price": 12,
       "category": "吧唧",
@@ -126,7 +126,7 @@
     },
     {
       "id": "b05-55-cotton-0-1",
-      "name": "掌心棉花糖·浅金发款·拍立得",
+      "name": "掌心棉花糖·菲欧妮·拍立得",
       "sourceImage": 1,
       "price": 5,
       "category": "拍立得",
@@ -148,7 +148,7 @@
     },
     {
       "id": "b05-55-cotton-0-2",
-      "name": "掌心棉花糖·浅金发款·色纸",
+      "name": "掌心棉花糖·菲欧妮·色纸",
       "sourceImage": 1,
       "price": 22,
       "category": "色纸",
@@ -170,7 +170,7 @@
     },
     {
       "id": "b05-55-cotton-1-0",
-      "name": "掌心棉花糖·绿发眼镜款·吧唧",
+      "name": "掌心棉花糖·洛克茜·吧唧",
       "sourceImage": 1,
       "price": 12,
       "category": "吧唧",
@@ -192,7 +192,7 @@
     },
     {
       "id": "b05-55-cotton-1-1",
-      "name": "掌心棉花糖·绿发眼镜款·拍立得",
+      "name": "掌心棉花糖·洛克茜·拍立得",
       "sourceImage": 1,
       "price": 5,
       "category": "拍立得",
@@ -214,7 +214,7 @@
     },
     {
       "id": "b05-55-cotton-1-2",
-      "name": "掌心棉花糖·绿发眼镜款·色纸",
+      "name": "掌心棉花糖·洛克茜·色纸",
       "sourceImage": 1,
       "price": 22,
       "category": "色纸",
@@ -1164,7 +1164,7 @@
     },
     {
       "id": "b05-55-click0",
-      "name": "CLICK!!逆向拍立得·A",
+      "name": "CLICK!!逆向拍立得·浅羽悠真",
       "sourceImage": 1,
       "price": 5,
       "category": "拍立得",
@@ -1186,7 +1186,7 @@
     },
     {
       "id": "b05-55-click1",
-      "name": "CLICK!!逆向拍立得·B",
+      "name": "CLICK!!逆向拍立得·浅羽悠真",
       "sourceImage": 1,
       "price": 5,
       "category": "拍立得",
@@ -1208,7 +1208,7 @@
     },
     {
       "id": "b05-55-click2",
-      "name": "CLICK!!逆向拍立得·C",
+      "name": "CLICK!!逆向拍立得·浅羽悠真",
       "sourceImage": 1,
       "price": 5,
       "category": "拍立得",
@@ -1230,7 +1230,7 @@
     },
     {
       "id": "b05-55-click3",
-      "name": "CLICK!!逆向拍立得·D",
+      "name": "CLICK!!逆向拍立得·浅羽悠真",
       "sourceImage": 1,
       "price": 5,
       "category": "拍立得",
@@ -1322,7 +1322,7 @@
     },
     {
       "id": "b05-55-gift99-0",
-      "name": "满99随机角色哑膜色纸·1款",
+      "name": "满99随机角色哑膜色纸·南宫羽、爱芮、千夏",
       "sourceImage": 1,
       "price": null,
       "category": "色纸",
@@ -1346,7 +1346,7 @@
     },
     {
       "id": "b05-55-gift99-1",
-      "name": "满99随机角色哑膜色纸·2款",
+      "name": "满99随机角色哑膜色纸·蕾米埃尔",
       "sourceImage": 1,
       "price": null,
       "category": "色纸",
@@ -1368,7 +1368,7 @@
     },
     {
       "id": "b05-55-gift99-2",
-      "name": "满99随机角色哑膜色纸·3款",
+      "name": "满99随机角色哑膜色纸·赛维里安",
       "sourceImage": 1,
       "price": null,
       "category": "色纸",
@@ -1390,7 +1390,7 @@
     },
     {
       "id": "b05-55-gift99-3",
-      "name": "满99随机角色哑膜色纸·4款",
+      "name": "满99随机角色哑膜色纸·浅羽悠真",
       "sourceImage": 1,
       "price": null,
       "category": "色纸",
@@ -1412,7 +1412,7 @@
     },
     {
       "id": "b05-55-free-polaroid-0",
-      "name": "到摊无料珠光仿拍立得·1款",
+      "name": "到摊无料珠光仿拍立得·浅羽悠真",
       "sourceImage": 1,
       "price": null,
       "category": "拍立得",
@@ -1434,7 +1434,7 @@
     },
     {
       "id": "b05-55-free-polaroid-1",
-      "name": "到摊无料珠光仿拍立得·2款",
+      "name": "到摊无料珠光仿拍立得·洛克茜",
       "sourceImage": 1,
       "price": null,
       "category": "拍立得",
@@ -1456,7 +1456,7 @@
     },
     {
       "id": "b05-55-activity-card-0",
-      "name": "关注与收藏礼·触感膜对裱小卡·1款",
+      "name": "关注与收藏礼·触感膜对裱小卡·蕾米埃尔",
       "sourceImage": 1,
       "price": null,
       "category": "卡片",
@@ -1478,7 +1478,7 @@
     },
     {
       "id": "b05-55-activity-card-1",
-      "name": "关注与收藏礼·触感膜对裱小卡·2款",
+      "name": "关注与收藏礼·触感膜对裱小卡·没认出来",
       "sourceImage": 1,
       "price": null,
       "category": "卡片",
@@ -1498,7 +1498,7 @@
       "sourceKey": "b05-wuwanwu",
       "characterIdentification": "unconfirmed",
       "characterReviewEvidence": {
-        "file": "evidence/role-rereview-ab-20261126.json",
+        "file": "evidence/user-character-review-20261126.json",
         "id": "b05-55-activity-card-1"
       }
     }

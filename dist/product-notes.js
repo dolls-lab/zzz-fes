@@ -35,5 +35,5 @@ export function productGroupKeys(product, grouping, visibleCharacters, category)
   // A whole set stays one displayed product, while its full participant list
   // remains available to the individual character filters.
   if (isWholeSet(product) && visibleCharacters.length > 1) return ['多人套组'];
-  return visibleCharacters.length ? visibleCharacters : ['角色待确认'];
+  return visibleCharacters.length ? visibleCharacters : [product.characterIdentification === 'not-applicable' ? '无角色图案' : product.characterIdentification === 'not-shown' ? '待公开' : '没认出来'];
 }

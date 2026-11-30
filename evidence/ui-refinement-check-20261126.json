@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "surface": "Codex built-in browser",
+  "url": "http://localhost:4173/",
+  "scope": "Local Web edition; not Xiaohongshu container acceptance",
+  "verified": [
+    "B03 titles display 新风尚·双闪吧唧·千夏 and 绳网精选·双闪透色吧唧·叶瞬光 with matching character labels",
+    "B03 street badge displays 狛野真斗",
+    "Direct viewport click on 想要 leaves modal scrollTop at 2626 and toggles aria-pressed",
+    "Direct viewport click on quantity plus leaves modal scrollTop at 2626 and changes quantity from 1 to 2",
+    "Shopping shows 千夏 x2 at 12 yuan each, total 24 yuan, first gift shortfall 1 yuan to threshold 25",
+    "Shopping no longer shows long explanatory paragraphs",
+    "Removed test cart entry, returned wanted state to false, closed the test tab"
+  ],
+  "observation": "Locator clicks scrolled controls into view; direct coordinate clicks were used to isolate actual click behavior from automation positioning.",
+  "followup": "Removed stale mobile CSS note pointing to deleted 我的清单 navigation after observing it in this test.",
+  "pending": [
+    "Xiaohongshu native close-button overlap and scroll behavior",
+    "creator platform simulator",
+    "Android device",
+    "iOS device"
+  ]
+}

@@ -444,9 +444,7 @@
       "category": "生活用品",
       "price": 16,
       "unit": "",
-      "characters": [
-        "可可"
-      ],
+      "characters": [],
       "note": "",
       "acquisition": "sale",
       "sourceImage": 2,
@@ -458,6 +456,11 @@
         "sourceWidth": 91,
         "sourceHeight": 79,
         "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      },
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-hamburger-milk-coaster-2"
       }
     },
     {
@@ -466,9 +469,7 @@
       "category": "摆件",
       "price": 15,
       "unit": "",
-      "characters": [
-        "可可"
-      ],
+      "characters": [],
       "note": "",
       "acquisition": "sale",
       "sourceImage": 2,
@@ -480,6 +481,11 @@
         "sourceWidth": 80,
         "sourceHeight": 70,
         "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      },
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-hamburger-milk-stand-2"
       }
     },
     {
@@ -489,8 +495,7 @@
       "price": 8,
       "unit": "套",
       "characters": [
-        "蕾米埃尔",
-        "可可"
+        "蕾米埃尔"
       ],
       "note": "两张一套。",
       "acquisition": "sale",
@@ -503,6 +508,11 @@
         "sourceWidth": 134,
         "sourceHeight": 103,
         "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      },
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-hamburger-milk-stamp-set"
       }
     },
     {
@@ -629,7 +639,7 @@
     },
     {
       "id": "a07-hamburger-green-mini-badge",
-      "name": "绿色角色图示款·双闪迷你徽章",
+      "name": "可琳·双闪迷你徽章",
       "category": "徽章",
       "price": 6,
       "unit": "",
@@ -695,7 +705,7 @@
     },
     {
       "id": "a07-hamburger-phaethon-thick-1",
-      "name": "法厄同·彩窗厚亚克力立牌·图示款1",
+      "name": "法厄同·彩窗厚亚克力立牌·哲、铃",
       "category": "摆件",
       "price": 15,
       "unit": "",
@@ -718,7 +728,7 @@
     },
     {
       "id": "a07-hamburger-phaethon-thick-2",
-      "name": "法厄同·彩窗厚亚克力立牌·图示款2",
+      "name": "法厄同·彩窗厚亚克力立牌·哲、铃",
       "category": "摆件",
       "price": 15,
       "unit": "",
@@ -1002,9 +1012,7 @@
       "category": "满赠",
       "price": null,
       "unit": "",
-      "characters": [
-        "可可"
-      ],
+      "characters": [],
       "note": "随单附赠；原图写蕾米、可可杯套各×1。",
       "acquisition": "gift",
       "sourceImage": 2,
@@ -1020,6 +1028,11 @@
         "sourceWidth": 139,
         "sourceHeight": 62,
         "sourcePoster": "assets/a07-hamburger-part2/menu-2.webp"
+      },
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-hamburger-gift-cupsleeve-2"
       }
     },
     {

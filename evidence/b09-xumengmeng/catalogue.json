@@ -248,7 +248,7 @@
     },
     {
       "id": "b09-xmm-stand8",
-      "name": "绝区零宝宝·90mm双面亚克力立牌·浅金发白衣角色（待核）",
+      "name": "绝区零宝宝·90mm双面亚克力立牌·菲欧妮",
       "sourceImage": 2,
       "price": 15,
       "category": "立牌",
@@ -360,7 +360,7 @@
     },
     {
       "id": "b09-xmm-stand12",
-      "name": "绝区零宝宝·90mm双面亚克力立牌·红发双马尾角色（待核）",
+      "name": "绝区零宝宝·90mm双面亚克力立牌·浮波柚叶",
       "sourceImage": 2,
       "price": 15,
       "category": "立牌",
@@ -562,7 +562,7 @@
     },
     {
       "id": "b09-xmm-stand19",
-      "name": "绝区零宝宝·90mm双面亚克力立牌·金发短发角色（待核）",
+      "name": "绝区零宝宝·90mm双面亚克力立牌·伊芙琳",
       "sourceImage": 2,
       "price": 15,
       "category": "立牌",
@@ -1150,7 +1150,7 @@
     },
     {
       "id": "b09-xmm-key8",
-      "name": "绝区零宝宝·90mm双面亚克力挂件·金发短发角色（待核）",
+      "name": "绝区零宝宝·90mm双面亚克力挂件·伊芙琳",
       "sourceImage": 2,
       "price": 15,
       "category": "挂件",
@@ -1346,7 +1346,7 @@
     },
     {
       "id": "b09-xmm-key15",
-      "name": "绝区零宝宝·90mm双面亚克力挂件·红发双马尾角色（待核）",
+      "name": "绝区零宝宝·90mm双面亚克力挂件·浮波柚叶",
       "sourceImage": 2,
       "price": 15,
       "category": "挂件",
@@ -1692,7 +1692,7 @@
     },
     {
       "id": "b09-xmm-badge584",
-      "name": "绝区零宝宝·58mm双闪徽章·红发双马尾角色（待核）",
+      "name": "绝区零宝宝·58mm双闪徽章·浮波柚叶",
       "sourceImage": 2,
       "price": 6,
       "category": "吧唧",
@@ -1786,7 +1786,7 @@
     },
     {
       "id": "b09-xmm-badge588",
-      "name": "绝区零宝宝·58mm双闪徽章·浅金发白衣角色（待核）",
+      "name": "绝区零宝宝·58mm双闪徽章·菲欧妮",
       "sourceImage": 2,
       "price": 6,
       "category": "吧唧",
@@ -1896,7 +1896,7 @@
     },
     {
       "id": "b09-xmm-badge5813",
-      "name": "绝区零宝宝·58mm双闪徽章·金发短发角色（待核）",
+      "name": "绝区零宝宝·58mm双闪徽章·伊芙琳",
       "sourceImage": 2,
       "price": 6,
       "category": "吧唧",
@@ -2510,7 +2510,7 @@
     },
     {
       "id": "b09-xmm-paper107",
-      "name": "绝区零宝宝·10cm磨砂色纸·金发短发角色（待核）",
+      "name": "绝区零宝宝·10cm磨砂色纸·伊芙琳",
       "sourceImage": 2,
       "price": 10,
       "category": "色纸",
@@ -2538,7 +2538,7 @@
     },
     {
       "id": "b09-xmm-paper108",
-      "name": "绝区零宝宝·10cm磨砂色纸·浅金发白衣角色（待核）",
+      "name": "绝区零宝宝·10cm磨砂色纸·菲欧妮",
       "sourceImage": 2,
       "price": 10,
       "category": "色纸",
@@ -2650,7 +2650,7 @@
     },
     {
       "id": "b09-xmm-paper1012",
-      "name": "绝区零宝宝·10cm磨砂色纸·红发双马尾角色（待核）",
+      "name": "绝区零宝宝·10cm磨砂色纸·浮波柚叶",
       "sourceImage": 2,
       "price": 10,
       "category": "色纸",
@@ -3860,7 +3860,7 @@
     },
     {
       "id": "b09-xmm-badge75-2",
-      "name": "75mm马口铁双闪徽章·红发双马尾角色（待核）",
+      "name": "75mm马口铁双闪徽章·浮波柚叶",
       "sourceImage": 2,
       "price": 9,
       "category": "吧唧",
@@ -4172,7 +4172,7 @@
     },
     {
       "id": "b09-xmm-soft7",
-      "name": "5cm人造革PU皮软徽章·蓝发角色（待核）",
+      "name": "5cm人造革PU皮软徽章·普罗米娅",
       "sourceImage": 2,
       "price": 8,
       "category": "吧唧",
@@ -4206,7 +4206,7 @@
     },
     {
       "id": "b09-xmm-soft8",
-      "name": "5cm人造革PU皮软徽章·银发红饰角色（待核）",
+      "name": "5cm人造革PU皮软徽章·艾尔妲",
       "sourceImage": 2,
       "price": 8,
       "category": "吧唧",
@@ -4240,7 +4240,7 @@
     },
     {
       "id": "b09-xmm-soft9",
-      "name": "5cm人造革PU皮软徽章·银发双角角色（待核）",
+      "name": "5cm人造革PU皮软徽章·林德薇恩",
       "sourceImage": 2,
       "price": 8,
       "category": "吧唧",
@@ -4274,7 +4274,7 @@
     },
     {
       "id": "b09-xmm-soft10",
-      "name": "5cm人造革PU皮软徽章·银发黑领角色（待核）",
+      "name": "5cm人造革PU皮软徽章·德蕾琪娜",
       "sourceImage": 2,
       "price": 8,
       "category": "吧唧",
@@ -4364,7 +4364,7 @@
     },
     {
       "id": "b09-xmm-soft13",
-      "name": "5cm人造革PU皮软徽章·白发长发角色（待核）",
+      "name": "5cm人造革PU皮软徽章·维琳娜",
       "sourceImage": 2,
       "price": 8,
       "category": "吧唧",
@@ -5348,7 +5348,7 @@
     },
     {
       "id": "b09-xmm-paper21-4",
-      "name": "14×21cm双闪色纸·深发黄衫角色（待核）",
+      "name": "14×21cm双闪色纸·哲",
       "sourceImage": 2,
       "price": 25,
       "category": "色纸",
@@ -5458,7 +5458,7 @@
     },
     {
       "id": "b09-xmm-paper21-8",
-      "name": "14×21cm双闪色纸·红发双马尾角色（待核）",
+      "name": "14×21cm双闪色纸·浮波柚叶",
       "sourceImage": 2,
       "price": 25,
       "category": "色纸",
@@ -5644,7 +5644,7 @@
     },
     {
       "id": "b09-xmm-clear7",
-      "name": "10×14cm PVC绳网透卡·银发红饰角色（待核）",
+      "name": "10×14cm PVC绳网透卡·艾尔妲",
       "sourceImage": 2,
       "price": 5,
       "category": "卡片",
@@ -5672,7 +5672,7 @@
     },
     {
       "id": "b09-xmm-clear8",
-      "name": "10×14cm PVC绳网透卡·银发双角角色（待核）",
+      "name": "10×14cm PVC绳网透卡·林德薇恩",
       "sourceImage": 2,
       "price": 5,
       "category": "卡片",
@@ -5700,7 +5700,7 @@
     },
     {
       "id": "b09-xmm-clear9",
-      "name": "10×14cm PVC绳网透卡·银发黑领角色（待核）",
+      "name": "10×14cm PVC绳网透卡·德蕾琪娜",
       "sourceImage": 2,
       "price": 5,
       "category": "卡片",
@@ -5772,7 +5772,7 @@
     },
     {
       "id": "b09-xmm-clear12",
-      "name": "10×14cm PVC绳网透卡·白发长发角色（待核）",
+      "name": "10×14cm PVC绳网透卡·维琳娜",
       "sourceImage": 2,
       "price": 5,
       "category": "卡片",
@@ -5866,7 +5866,7 @@
     },
     {
       "id": "b09-xmm-clear16",
-      "name": "10×14cm PVC绳网透卡·红发双马尾角色（待核）",
+      "name": "10×14cm PVC绳网透卡·浮波柚叶",
       "sourceImage": 2,
       "price": 5,
       "category": "卡片",
@@ -5960,7 +5960,7 @@
     },
     {
       "id": "b09-xmm-clear20",
-      "name": "10×14cm PVC绳网透卡·蓝发角色（待核）",
+      "name": "10×14cm PVC绳网透卡·普罗米娅",
       "sourceImage": 2,
       "price": 5,
       "category": "卡片",
@@ -6389,7 +6389,7 @@
     },
     {
       "id": "b09-xmm-free-badge4",
-      "name": "58mm磨砂细闪无料徽章·红发双马尾角色（待核）",
+      "name": "58mm磨砂细闪无料徽章·浮波柚叶",
       "sourceImage": 5,
       "price": null,
       "category": "吧唧",

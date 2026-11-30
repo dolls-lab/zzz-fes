@@ -373,9 +373,7 @@
       "category": "生活用品",
       "price": 16,
       "unit": "",
-      "characters": [
-        "可可"
-      ],
+      "characters": [],
       "note": "",
       "acquisition": "sale",
       "sourceImage": 2,
@@ -384,7 +382,12 @@
         586,
         756,
         665
-      ]
+      ],
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-hamburger-milk-coaster-2"
+      }
     },
     {
       "id": "a07-hamburger-milk-stand-2",
@@ -392,9 +395,7 @@
       "category": "摆件",
       "price": 15,
       "unit": "",
-      "characters": [
-        "可可"
-      ],
+      "characters": [],
       "note": "",
       "acquisition": "sale",
       "sourceImage": 2,
@@ -403,7 +404,12 @@
         660,
         714,
         730
-      ]
+      ],
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-hamburger-milk-stand-2"
+      }
     },
     {
       "id": "a07-hamburger-milk-stamp-set",
@@ -412,8 +418,7 @@
       "price": 8,
       "unit": "套",
       "characters": [
-        "蕾米埃尔",
-        "可可"
+        "蕾米埃尔"
       ],
       "note": "两张一套。",
       "acquisition": "sale",
@@ -423,7 +428,12 @@
         590,
         924,
         693
-      ]
+      ],
+      "characterIdentification": "partial",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-hamburger-milk-stamp-set"
+      }
     },
     {
       "id": "a07-hamburger-vampire-cd-card",
@@ -853,9 +863,7 @@
       "category": "满赠",
       "price": null,
       "unit": "",
-      "characters": [
-        "可可"
-      ],
+      "characters": [],
       "note": "随单附赠；原图写蕾米、可可杯套各×1。",
       "acquisition": "gift",
       "sourceImage": 2,
@@ -868,6 +876,11 @@
       "giftCondition": {
         "creatorName": "麦O劳美味大汉堡",
         "type": "with-order"
+      },
+      "characterIdentification": "unconfirmed",
+      "characterReviewEvidence": {
+        "file": "evidence/user-character-corrections-20261127.json",
+        "id": "a07-hamburger-gift-cupsleeve-2"
       }
     },
     {

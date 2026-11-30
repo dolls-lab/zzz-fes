@@ -1,0 +1,88 @@
+{
+  "bytes": 9858658,
+  "files": 174,
+  "unpackedBytes": 12106988,
+  "sha256": "e75f3326a5c36f06c566e10e4486d69da84f9bc0da0be0ba52d4d54b5b214133",
+  "zip": "绝区零FES-小红书小工具.zip",
+  "maxFiles": 200,
+  "productImages": 4211,
+  "atlasFiles": 144,
+  "referenceImages": 372,
+  "referenceProducts": 372,
+  "referenceAtlasFiles": 26,
+  "crc": "passed",
+  "entry": "index.html",
+  "removedPreviousArchives": [],
+  "retention": "latest-only",
+  "syntax": "ES2017 / Chrome 61 (static)",
+  "pending": [
+    "creator platform simulator",
+    "Android device",
+    "iOS device",
+    "Chrome 61 CSS/device performance"
+  ],
+  "date": "2026-11-30",
+  "purpose": "Final FES repository handoff and portable builds from reviewed photo crops",
+  "projectStatus": "Event ended; no further updates planned",
+  "skill": "minitool-zip-builder 1.11.1",
+  "contract": "https://miniapp-sandbox.xiaohongshu.com/minitool/doc",
+  "directoryAudit": {
+    "status": "pass",
+    "warnings": [
+      "catalog.js is 2.24 MiB; review parse and memory cost"
+    ]
+  },
+  "zipAudit": {
+    "status": "pass",
+    "warnings": [
+      "ZIP exceeds recommended 2 MiB but is below strict 10000000-byte limit",
+      "catalog.js is 2.24 MiB; review parse and memory cost"
+    ]
+  },
+  "tests": {
+    "unit": 167,
+    "artifact": 8,
+    "failed": 0
+  },
+  "cleanSourceValidation": {
+    "source": "export of staged Git index",
+    "originalCameraPhotosPresent": false,
+    "priorGeneratedOutputPresent": false,
+    "dependencySetup": "existing node_modules reused with unchanged package-lock.json; dependency reinstall not performed",
+    "commandsPassed": [
+      "npm run build",
+      "npm test",
+      "npm run build:xhs",
+      "npm run test:xhs"
+    ],
+    "unitPassed": 167,
+    "artifactPassed": 8,
+    "packedContentsMatchWorkspace": true,
+    "packageBytes": 9858658,
+    "packageFiles": 174
+  },
+  "photoBuild": {
+    "inputMode": "reviewed-crops",
+    "crops": 372,
+    "booths": 12,
+    "originalPreviews": 4211,
+    "originalPhotoHashesVerified": false,
+    "publishedCropHashesVerified": true,
+    "checks": [
+      "exact reviewed product mapping",
+      "file hashes",
+      "WebP dimensions and format",
+      "no redirected files",
+      "unchanged input hashes during packaging"
+    ],
+    "sourceReview": "evidence/real-photos-20261127/review-summary.json"
+  },
+  "personalData": "Browser and container records excluded; original camera photos, local review outputs and generated ZIP ignored by Git",
+  "priorBrowserValidation": "See evidence/xhs-delivery-check-20261127.json; no UI behavior changed during repository wrap-up",
+  "changes": [
+    "Mark event complete and no planned updates in README",
+    "Track 372 reviewed compressed reference images",
+    "Build web and Xiaohongshu outputs from reviewed crops without original camera archive",
+    "Add 4 regression cases for missing/changed crops and mismatched reference mapping"
+  ]
+}

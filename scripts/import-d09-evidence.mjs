@@ -3,6 +3,7 @@ import { readFile, writeFile, mkdir, copyFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { eventInfo, booths } from '../dist/data.js';
+import { applyProductNames, recordProductNameCorrections } from './apply-product-names.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = name => readFile(new URL(name, root), 'utf8').then(JSON.parse);
@@ -84,5 +85,6 @@ Object.assign(booth, {
   products: allProducts,
   posterImages: [1, 2, 3, 4].map(n => ({src:`assets/d09/menu-${n}.webp`, alt:`D09正式摊宣第${n}页`, sourceUrl})),
 });
+await recordProductNameCorrections(booths, applyProductNames(booths));
 await writeFile(new URL('dist/data.js', root), '// 公开摊宣目录；核验状态逐条记录，未知字段不作猜测。\nexport const eventInfo = ' + JSON.stringify(eventInfo, null, 2) + ';\n\nexport const booths = ' + JSON.stringify(booths, null, 2) + ';\n');
 console.log('D09已更新：20组商品、44个售卖选项、4种赠品，全部48条均使用独立WebP小图，原摊宣保留。');

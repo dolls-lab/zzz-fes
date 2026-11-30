@@ -1,0 +1,520 @@
+{
+  "reviewDate": "2026-11-26",
+  "scope": "用户对 27 项图片核对页逐项反馈；仅以用户明确说明补角色，问号候选与未认出项保持空角色。",
+  "source": "user-provided-image-review",
+  "notOfficialVerification": true,
+  "userInstruction": "看不清或者认不出来的就写“没认出来”",
+  "reviews": [
+    {
+      "id": "a04-fp-p3-one-polaroid-02",
+      "number": 1,
+      "boothNumber": "A04",
+      "userText": "1是qianyuyouzhen",
+      "oldName": "the One·触感银拍立得·角色待确认",
+      "newName": "the One·触感银拍立得·浅羽悠真",
+      "oldCharacters": [],
+      "newCharacters": [
+        "浅羽悠真"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/a04-fangperson/products/a04-fp-p3-one-polaroid-02.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-4",
+      "number": 2,
+      "boothNumber": "A06",
+      "userText": "2是xingjianya",
+      "oldName": "新艾利都画册·明信片·角色待确认",
+      "newName": "新艾利都画册·明信片·星见雅",
+      "oldCharacters": [],
+      "newCharacters": [
+        "星见雅"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-4.webp"
+      ]
+    },
+    {
+      "id": "a06-maomaotou-p7-city-card-9",
+      "number": 3,
+      "boothNumber": "A06",
+      "userText": "3我也看不清",
+      "oldName": "新艾利都画册·明信片·角色待确认",
+      "newName": "新艾利都画册·明信片·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/a06-maomaotou/products/a06-maomaotou-p7-city-card-9.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-4",
+      "number": 4,
+      "boothNumber": "B05",
+      "userText": "4是爱丽丝？",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户以问号提出爱丽丝，尚未确认；候选仅留在审计中，商品标记“没认出来”，不填确定角色标签。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-4.webp"
+      ],
+      "candidateCharacters": [
+        "爱丽丝"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-6",
+      "number": 5,
+      "boothNumber": "B05",
+      "userText": "5是谁？",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-6.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-7",
+      "number": 6,
+      "boothNumber": "B05",
+      "userText": "6是谁",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-7.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-8",
+      "number": 7,
+      "boothNumber": "B05",
+      "userText": "7是谁",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-8.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-9",
+      "number": 8,
+      "boothNumber": "B05",
+      "userText": "8是saiweilian",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·赛维里安",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-9.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-15",
+      "number": 9,
+      "boothNumber": "B05",
+      "userText": "9上yeshunguang",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·叶瞬光",
+      "oldCharacters": [],
+      "newCharacters": [
+        "叶瞬光"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-15.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-16",
+      "number": 10,
+      "boothNumber": "B05",
+      "userText": "10-13看不清",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-16.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-17",
+      "number": 11,
+      "boothNumber": "B05",
+      "userText": "10-13看不清",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-17.webp"
+      ]
+    },
+    {
+      "id": "b05-tn-secret-18",
+      "number": 12,
+      "boothNumber": "B05",
+      "userText": "10-13看不清",
+      "oldName": "TOP SECRET FILE随机杯垫·角色待确认",
+      "newName": "TOP SECRET FILE随机杯垫·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-tongrennv/products/b05-tn-secret-18.webp"
+      ]
+    },
+    {
+      "id": "b05-55-activity-card-1",
+      "number": 13,
+      "boothNumber": "B05",
+      "userText": "10-13看不清",
+      "oldName": "关注与收藏礼·触感膜对裱小卡·角色待确认",
+      "newName": "关注与收藏礼·触感膜对裱小卡·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/b05-wuwanwu/products/b05-55-activity-card-1.webp"
+      ]
+    },
+    {
+      "id": "c05-wwc-mini-human-04",
+      "number": 14,
+      "boothNumber": "C05",
+      "userText": "14是照",
+      "oldName": "4cm厚亚克力小立牌·角色待确认",
+      "newName": "4cm厚亚克力小立牌·照",
+      "oldCharacters": [],
+      "newCharacters": [
+        "照"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c05-wawacai/products/c05-wwc-mini-human-04.webp"
+      ]
+    },
+    {
+      "id": "c05-wwc-stamp-04",
+      "number": 15,
+      "boothNumber": "C05",
+      "userText": "15是诺姆",
+      "oldName": "烫色邮票·角色待确认",
+      "newName": "烫色邮票·诺姆",
+      "oldCharacters": [],
+      "newCharacters": [
+        "诺姆"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c05-wawacai/products/c05-wwc-stamp-04.webp"
+      ]
+    },
+    {
+      "id": "c05-wwc-gift-paper-01",
+      "number": 16,
+      "boothNumber": "C05",
+      "userText": "16是xixifu",
+      "oldName": "任意消费无料纸片·角色待确认",
+      "newName": "任意消费无料纸片·希希芙",
+      "oldCharacters": [],
+      "newCharacters": [
+        "希希芙"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c05-wawacai/products/c05-wwc-gift-paper-01.webp"
+      ]
+    },
+    {
+      "id": "c06-p2-shikishi-1",
+      "number": 17,
+      "boothNumber": "C06",
+      "userText": "17看不清",
+      "oldName": "手绘签绘·角色待确认",
+      "newName": "手绘签绘·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c06/products/c06-p2-shikishi-1.webp"
+      ]
+    },
+    {
+      "id": "c06-p2-shikishi-2",
+      "number": 18,
+      "boothNumber": "C06",
+      "userText": "18看不清",
+      "oldName": "手绘签绘·角色待确认",
+      "newName": "手绘签绘·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c06/products/c06-p2-shikishi-2.webp"
+      ]
+    },
+    {
+      "id": "c06-p2-shikishi-3",
+      "number": 19,
+      "boothNumber": "C06",
+      "userText": "19看不清",
+      "oldName": "手绘签绘·角色待确认",
+      "newName": "手绘签绘·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c06/products/c06-p2-shikishi-3.webp"
+      ]
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-1",
+      "number": 20,
+      "boothNumber": "C06",
+      "userText": "20是saiweiliaan",
+      "oldName": "贝果计划·实色板挂件扭蛋·角色待确认",
+      "newName": "贝果计划·实色板挂件扭蛋·赛维里安",
+      "oldCharacters": [],
+      "newCharacters": [
+        "赛维里安"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-1.webp"
+      ]
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-5",
+      "number": 21,
+      "boothNumber": "C06",
+      "userText": "21-22认不出来",
+      "oldName": "贝果计划·实色板挂件扭蛋·角色待确认",
+      "newName": "贝果计划·实色板挂件扭蛋·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-5.webp"
+      ]
+    },
+    {
+      "id": "c06-electronic-p1-bagel-gacha-6",
+      "number": 22,
+      "boothNumber": "C06",
+      "userText": "21-22认不出来",
+      "oldName": "贝果计划·实色板挂件扭蛋·角色待确认",
+      "newName": "贝果计划·实色板挂件扭蛋·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c06-electronic/products/c06-electronic-p1-bagel-gacha-6.webp"
+      ]
+    },
+    {
+      "id": "c07-via-free-instax-3",
+      "number": 23,
+      "boothNumber": "C07",
+      "userText": "23是真逗",
+      "oldName": "珠光纸拍立得无料·角色待确认",
+      "newName": "珠光纸拍立得无料·狛野真斗",
+      "oldCharacters": [],
+      "newCharacters": [
+        "狛野真斗"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c07-via/products/c07-via-free-instax-3.webp"
+      ]
+    },
+    {
+      "id": "c09-film-5-10",
+      "number": 24,
+      "boothNumber": "C09",
+      "userText": "24是jian",
+      "oldName": "自选菲林摇摇乐·角色待确认（组合选项）",
+      "newName": "自选菲林摇摇乐·简·杜（组合选项）",
+      "oldCharacters": [],
+      "newCharacters": [
+        "简·杜"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/c09-noon/products/c09-film-5-10.webp"
+      ]
+    },
+    {
+      "id": "d02-apple-soft-charm-1",
+      "number": 25,
+      "boothNumber": "D02",
+      "userText": "25-26认不出来",
+      "oldName": "软胶挂件·角色待确认",
+      "newName": "软胶挂件·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-1.webp"
+      ]
+    },
+    {
+      "id": "d02-apple-soft-charm-2",
+      "number": 26,
+      "boothNumber": "D02",
+      "userText": "25-26认不出来",
+      "oldName": "软胶挂件·角色待确认",
+      "newName": "软胶挂件·没认出来",
+      "oldCharacters": [],
+      "newCharacters": [],
+      "status": "unconfirmed",
+      "roleScope": "unknown",
+      "provenance": "user-review",
+      "reason": "用户未认出或无法看清；按用户要求标记“没认出来”，不填猜测角色。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-2.webp"
+      ]
+    },
+    {
+      "id": "d02-apple-soft-charm-3",
+      "number": 27,
+      "boothNumber": "D02",
+      "userText": "27是诺姆",
+      "oldName": "软胶挂件·角色待确认",
+      "newName": "软胶挂件·诺姆",
+      "oldCharacters": [],
+      "newCharacters": [
+        "诺姆"
+      ],
+      "status": "confirmed",
+      "roleScope": "single-character",
+      "provenance": "user-review",
+      "reason": "用户在编号核对页明确给出人物，转写为既有中文角色名。",
+      "evidence": [
+        "output/character-review/items.json",
+        "dist/assets/d02-superapple-menu/products/d02-apple-soft-charm-3.webp"
+      ]
+    }
+  ]
+}

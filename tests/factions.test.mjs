@@ -21,7 +21,7 @@ test('factions have sources and unambiguous Chinese and English aliases', () => 
   assert.equal(normalizeFaction('aobolesi小队'), '防卫军·奥波勒斯小队');
 });
 
-test('Obol members are separate people and group labels never invent pictured members', () => {
+test('Obol source members retain affiliation and faction labels never invent pictured members', () => {
   for (const character of ['11号', '扳机', '席德', '奥菲丝', '鬼火']) {
     assert.ok(matchesFactionCharacter({characters:[character]}, '奥波勒斯小队', character));
   }
@@ -33,6 +33,14 @@ test('Obol members are separate people and group labels never invent pictured me
   assert.deepEqual(charactersForFaction(logo.characters), []);
   assert.deepEqual(charactersForFaction(['妄想天使','千夏']), ['千夏']);
   assert.deepEqual(factionsOf({characters:['KRAMPUS']}), ['其他']);
+  const paired={characters:['奥菲丝','鬼火']};
+  assert.deepEqual(characterGroupsFor(charactersForFaction(paired.characters,'奥波勒斯小队')),['奥菲丝＆鬼火']);
+  assert.ok(matchesFactionCharacter(paired,'奥波勒斯小队','奥菲丝＆鬼火'));
+  for(const sourceName of paired.characters) {
+    assert.deepEqual(officialFactionsForCharacters([sourceName]),['防卫军·奥波勒斯小队']);
+    assert.ok(matchesFactionCharacter({characters:[sourceName]},'奥波勒斯小队','奥菲丝＆鬼火'));
+    assert.ok(!matchesFactionCharacter({characters:[sourceName]},'狡兔屋','奥菲丝＆鬼火'));
+  }
 });
 
 test('merged person filters preserve each agent form affiliation and hide the requested choice', () => {
@@ -67,18 +75,22 @@ test('combined filters must match the same depicted participant', () => {
 });
 
 test('named Bangboo and unknown characters do not inherit broad or guessed factions', () => {
-  for (const name of ['哲','铃','艾尔妲·挽昼','可可','罗斯凯利法','伊埃斯','Fairy','邦布','鲨鱼布','狮耶','瘦长邦影','叶释渊','星期日','未知角色']) {
+  for (const name of ['哲','铃','伊埃斯','邦布','鲨鱼布','狮耶','瘦长邦影','叶释渊','星期日','未知角色']) {
     assert.deepEqual(factionsOf({characters:[name]}), ['其他'], name);
     assert.ok(matchesFactionCharacter({characters:[name]}, 'all', name));
+  }
+  for(const label of ['可可','Fairy']) {
+    assert.deepEqual(factionsOf({characters:[label]}),['其他']);
+    assert.ok(!matchesFactionCharacter({characters:[label]},'all',label));
   }
   assert.deepEqual(factionsOf({characters:[]}), ['其他']);
   assert.ok(matchesFactionCharacter({characters:[]}));
 });
 
 // Evaluate actual application filtering in a JavaScript-only context.
-const modules = await Promise.all(['characters.js','factions.js','product-types.js','product-notes.js','cart.js','gift-rules.js','app.js'].map(file=>readFile(new URL(`../dist/${file}`,import.meta.url),'utf8')));
+const modules = await Promise.all(['characters.js','factions.js','product-types.js','product-notes.js','product-names.js','cart.js','gift-rules.js','app.js'].map(file=>readFile(new URL(`../dist/${file}`,import.meta.url),'utf8')));
 const unmodule = source=>source.replace(/^import[^\n]+\n/gm,'').replace(/export\s+(?=(?:const|function)\s)/g,'');
-const appPrefix = modules.at(-1).split("$('event-status').textContent =")[0];
+const appPrefix = modules.at(-1).split("$('all-view').addEventListener(")[0];
 const context = createContext({booths,eventInfo,localStorage:{getItem:()=>null},queueMicrotask,URL,setTimeout,clearTimeout});
 new Script([...modules.slice(0,-1),appPrefix].map(unmodule).join('\n') + `
   globalThis.factionTestAPI = {
@@ -138,10 +150,10 @@ test('offline version contains the same faction and person identity behavior', a
 });
 
 test('only agent attribute affiliations appear and other participants remain filterable', () => {
-  assert.ok(!factionDefinitions.some(f=>f.name==='罗斯凯利法'));
+  assert.deepEqual(factionDefinitions.find(f=>f.name==='罗斯凯利法').members,['挽昼','艾尔妲','林德薇恩','德蕾琪娜']);
   assert.deepEqual(factionsOf({characters:['哲','铃'],factions:['法厄同']}),['其他']);
-  const mixed={characters:['丽娜','可可']};
+  const mixed={characters:['丽娜','红豆']};
   assert.deepEqual(factionsOf(mixed),['维多利亚家政','其他']);
-  assert.ok(matchesFactionCharacter(mixed,'其他','可可'));
+  assert.ok(matchesFactionCharacter(mixed,'其他','红豆'));
   assert.ok(!matchesFactionCharacter(mixed,'其他','丽娜'));
 });

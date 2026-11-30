@@ -7,3 +7,7 @@ body { padding-top: 46px; padding-top: calc(46px + var(--safe-area-inset-top, en
 dialog.xhs-fallback-dialog { display: none; }
 dialog.xhs-fallback-dialog[open] { display: block; position: fixed; z-index: 100; top: 54px; bottom: 20px; margin: auto; overflow: auto; box-shadow: 0 0 0 100vmax #17232499; }
 @media(max-width:580px) { .site-header { padding-top: 12px; } }
+
+/* Keep app close actions away from the container's top-right exit capsule. */
+dialog > .dialog-top { position: sticky; top: 0; z-index: 5; min-height: 52px; padding: 4px 0; background: #fff; justify-content: flex-start; }
+dialog > .dialog-top > .icon-button { order: -1; flex: 0 0 44px; width: 44px; height: 44px; margin: 0 12px 0 0; }

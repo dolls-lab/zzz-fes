@@ -45,7 +45,7 @@
     },
     {
       "id": "d07-xigua-p2-silver-badge-blue",
-      "name": "触感银吧唧·图示蓝白发猫耳款",
+      "name": "触感银吧唧·赛斯",
       "category": "徽章",
       "price": 15,
       "unit": "个",
@@ -67,7 +67,7 @@
     },
     {
       "id": "d07-xigua-p2-silver-badge-glasses",
-      "name": "触感银吧唧·图示白发眼镜款（角色待核）",
+      "name": "触感银吧唧·赛维里安",
       "category": "徽章",
       "price": 15,
       "unit": "个",
@@ -155,7 +155,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-1",
-      "name": "逆银明信片·图示款1",
+      "name": "逆银明信片·赛维里安",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -177,7 +177,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-2",
-      "name": "逆银明信片·图示款2",
+      "name": "逆银明信片·赛维里安",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -199,7 +199,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-3",
-      "name": "逆银明信片·图示款3",
+      "name": "逆银明信片·赛维里安",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -221,7 +221,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-4",
-      "name": "逆银明信片·图示款4",
+      "name": "逆银明信片·赛维里安",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -243,7 +243,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-5",
-      "name": "逆银明信片·图示款5",
+      "name": "逆银明信片·赛维里安",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -265,7 +265,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-6",
-      "name": "逆银明信片·图示款6",
+      "name": "逆银明信片·浅羽悠真",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -287,7 +287,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-7",
-      "name": "逆银明信片·图示款7",
+      "name": "逆银明信片·浅羽悠真",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -309,7 +309,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-8",
-      "name": "逆银明信片·图示款8",
+      "name": "逆银明信片·浅羽悠真",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -331,7 +331,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-9",
-      "name": "逆银明信片·图示款9",
+      "name": "逆银明信片·浅羽悠真",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -353,7 +353,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-10",
-      "name": "逆银明信片·图示款10",
+      "name": "逆银明信片·浅羽悠真",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -375,7 +375,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-11",
-      "name": "逆银明信片·图示款11",
+      "name": "逆银明信片·赛斯",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -397,7 +397,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-12",
-      "name": "逆银明信片·图示款12",
+      "name": "逆银明信片·赛斯",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -419,7 +419,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-13",
-      "name": "逆银明信片·图示款13",
+      "name": "逆银明信片·赛斯",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -441,7 +441,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-14",
-      "name": "逆银明信片·图示款14",
+      "name": "逆银明信片·赛斯",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -463,7 +463,7 @@
     },
     {
       "id": "d07-xigua-p2-postcard-15",
-      "name": "逆银明信片·图示款15",
+      "name": "逆银明信片·赛斯",
       "category": "明信片",
       "price": 8,
       "unit": "张",
@@ -536,7 +536,7 @@
     },
     {
       "id": "d07-xigua-p2-gift-card-1",
-      "name": "满赠方卡·图示款1",
+      "name": "满赠方卡·浅羽悠真",
       "category": "卡片",
       "price": null,
       "unit": "个",
@@ -558,7 +558,7 @@
     },
     {
       "id": "d07-xigua-p2-gift-card-2",
-      "name": "满赠方卡·图示款2",
+      "name": "满赠方卡·浅羽悠真",
       "category": "卡片",
       "price": null,
       "unit": "个",
@@ -580,7 +580,7 @@
     },
     {
       "id": "d07-xigua-p2-gift-card-3",
-      "name": "满赠方卡·图示款3",
+      "name": "满赠方卡·浅羽悠真",
       "category": "卡片",
       "price": null,
       "unit": "个",
@@ -602,7 +602,7 @@
     },
     {
       "id": "d07-xigua-p2-gift-card-4",
-      "name": "满赠方卡·图示款4",
+      "name": "满赠方卡·浅羽悠真",
       "category": "卡片",
       "price": null,
       "unit": "个",
@@ -646,7 +646,7 @@
     },
     {
       "id": "d07-xigua-p3-flash-badge-1",
-      "name": "双闪吧唧·图示款1",
+      "name": "双闪吧唧·浅羽悠真",
       "category": "徽章",
       "price": 18,
       "unit": "个",
@@ -668,7 +668,7 @@
     },
     {
       "id": "d07-xigua-p3-flash-badge-2",
-      "name": "双闪吧唧·图示款2",
+      "name": "双闪吧唧·浅羽悠真",
       "category": "徽章",
       "price": 18,
       "unit": "个",
@@ -690,7 +690,7 @@
     },
     {
       "id": "d07-xigua-p3-flash-badge-3",
-      "name": "双闪吧唧·图示款3",
+      "name": "双闪吧唧·浅羽悠真",
       "category": "徽章",
       "price": 18,
       "unit": "个",
@@ -712,7 +712,7 @@
     },
     {
       "id": "d07-xigua-p3-flash-badge-4",
-      "name": "双闪吧唧·图示款4",
+      "name": "双闪吧唧·浅羽悠真",
       "category": "徽章",
       "price": 18,
       "unit": "个",
@@ -734,7 +734,7 @@
     },
     {
       "id": "d07-xigua-p3-photo-1",
-      "name": "仿真拍立得·图示款1",
+      "name": "仿真拍立得·浅羽悠真",
       "category": "卡片",
       "price": 5,
       "unit": "张",
@@ -756,7 +756,7 @@
     },
     {
       "id": "d07-xigua-p3-photo-2",
-      "name": "仿真拍立得·图示款2",
+      "name": "仿真拍立得·浅羽悠真",
       "category": "卡片",
       "price": 5,
       "unit": "张",
@@ -778,7 +778,7 @@
     },
     {
       "id": "d07-xigua-p3-photo-3",
-      "name": "仿真拍立得·图示款3",
+      "name": "仿真拍立得·浅羽悠真",
       "category": "卡片",
       "price": 5,
       "unit": "张",
@@ -800,7 +800,7 @@
     },
     {
       "id": "d07-xigua-p3-photo-4",
-      "name": "仿真拍立得·图示款4",
+      "name": "仿真拍立得·浅羽悠真",
       "category": "卡片",
       "price": 5,
       "unit": "张",
@@ -910,7 +910,7 @@
     },
     {
       "id": "d07-xigua-p4-board-1",
-      "name": "触感银逆向无边色纸·图示款1",
+      "name": "触感银逆向无边色纸·浅羽悠真",
       "category": "色纸",
       "price": 25,
       "unit": "个",
@@ -932,7 +932,7 @@
     },
     {
       "id": "d07-xigua-p4-board-2",
-      "name": "触感银逆向无边色纸·图示款2",
+      "name": "触感银逆向无边色纸·浅羽悠真",
       "category": "色纸",
       "price": 25,
       "unit": "个",
@@ -954,7 +954,7 @@
     },
     {
       "id": "d07-xigua-p4-board-3",
-      "name": "触感银逆向无边色纸·图示款3",
+      "name": "触感银逆向无边色纸·浅羽悠真",
       "category": "色纸",
       "price": 25,
       "unit": "个",
@@ -976,7 +976,7 @@
     },
     {
       "id": "d07-xigua-p4-board-4",
-      "name": "触感银逆向无边色纸·图示款4",
+      "name": "触感银逆向无边色纸·浅羽悠真",
       "category": "色纸",
       "price": 25,
       "unit": "个",
